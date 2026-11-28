@@ -1,0 +1,145 @@
+RUN 46181530940 | send/main | slot auto | 2026-11-28T19:30:55Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-11-28T23:00+03:30 | WEEK 2026-11-28 | MODE SEND
+QUOTA tools 2/31 | models 2/24 | security 1/11 | business 0/11
+DAILY 5/11
+DIVERSITY_TARGET security | slot 23:00
+DEFERRED_POOL 29
+  DEFERRED source_daily | try 0/3 | دسترسی به API هوش مصنوعی 💥🆓
+  DEFERRED source_daily | try 0/3 | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"
+  DEFERRED source_daily | try 0/3 | 😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.
+  DEFERRED source_daily | try 0/3 | Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+  DEFERRED source_daily | try 0/3 | UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+SOURCE_DISCOVERY already_ran date=2026-11-28 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=232 nodate=0 nonai=0 dup=15 dup_other=0 kept=37 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=315 pending=31 leads=3 nolink=1 nonai=0 denied=6 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:878,review:17 delivered=895 window=30d
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+  REVIEW_ITEM id=c0ddb1b098 message=321
+  REVIEW_REQUIRED reason=denied_link sent=321
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-11-28/23-00-71f1ed1b
+REVIEW_DRAFT Code.Cloud | کـــد کلاد | 🎬 گیت‌هاب مخصوص تدوین ویدیو با هوش مصنوعی هم از راه رسید! | 811 chars
+  REVIEW_ITEM id=c18827224f message=322
+  REVIEW_REQUIRED reason=denied_link sent=322
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-11-28/23-00-531f3284
+RELEVANCE candidates=35 kept=19 dropped=16
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-charts 0.4a0
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-mcp 0.4
+  SKIP_NOT_AI TechCrunch | Is Alice Huang a spy or not?
+  SKIP_NOT_AI TechCrunch | Grand Theft Auto VI proves why efficiency isn’t a virtue
+  SKIP_NOT_AI TechCrunch | This new sports app is designed specifically for women’s sports
+  SKIP_NOT_AI Product Hunt | RankTheSearch
+  SKIP_NOT_AI The Record | Japan’s education ministry discloses breach of government procurement system
+  SKIP_NOT_AI The Record | Software giant SAP confirms cyber incident amid reports of source code breach
+  SKIP_NOT_AI ... +8 more
+DIVERSITY target=security queue=2 fresh=4 deferred=29 rejected=source_daily:28,category_consecutive:2
+  DIVERSITY_QUEUE security:Simon Willison - Prompt Injection | tools:Code.Cloud | کـــد کلاد
+QUEUE_SKIPPED 31
+  QUEUE_SKIP source_daily | ArchiveTell | دسترسی به API هوش مصنوعی 💥🆓
+  QUEUE_SKIP source_daily | The Decoder | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"
+  QUEUE_SKIP source_daily | ArchiveTell | 😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.
+  QUEUE_SKIP source_daily | TechCrunch | Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+  QUEUE_SKIP source_daily | The Decoder | UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+  QUEUE_SKIP source_daily | The Decoder | Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots
+  QUEUE_SKIP source_daily | ArchiveTell | 🔘ابزاری رایگان که به شما کمک میکنه تا فرآیند بررسی در App Store و Google Play
+  QUEUE_SKIP source_daily | The Decoder | OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers
+  QUEUE_SKIP source_daily | The Decoder | Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports
+  QUEUE_SKIP source_daily | The Decoder | Hackers breached the US Air Force's flagship Cloud One platform, report says
+  QUEUE_SKIP ... +21 more
+QUEUE_HELD 3
+  QUEUE_HOLD source_daily | The Decoder | New study casts doubt on how AI companies test the safety systems meant to keep their agents in check
+  QUEUE_HOLD source_daily | TechCrunch | OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+  QUEUE_HOLD category_consecutive | Simon Willison - Prompt Injection | Code-driven AI illustrations are more useful than images from dedicated image models
+ATTEMPT 1/2 | deferred 0/3 Simon Willison - Prompt Injection | Quoting Jack Despain Zhou | 1.9h
+  TOOL_LINK candidate https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude | score 16
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این ورودی یک نقل‌قول شخصی درباره تأثیر هوش مصنوعی بر فردیت است و خبر یا رویداد مشخصی درباره ابزار، مدل، امنیت یا کسب‌وکا
+ATTEMPT 2/2 Code.Cloud | کـــد کلاد | 🎬 این ۸ پروژه گیت‌هاب رو حتماً سیو کنید! | 1.7h
+  TOOL_LINK candidate https://github.com/sarpstar/cinecode | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://github.com/sarpstar/cinecode
+POST 1/2 status=sent category=tools | QA 42/43 | $0.001693 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-28/23-00
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.003188 | post $0.001693 | tokens 53678
+TITLE سینکد: فیلم‌سازی کامل با یک ایجنت کدنویسی
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-28/23-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.001693 | سینکد: فیلم‌سازی کامل با یک ایجنت کدنویسی
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-11-28T19:31:43Z
+# گزارش روزانه 2026-11-28 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 6 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 6، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 6 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 5 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 4
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.014685
+- توکن: 183689
+- میانگین هر پست ارسال‌شده: $0.002447
+
+## سهمیه هفتگی (هفته 2026-11-28)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 3 | 31 | 28 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 6 | 77 | 71 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.003192 | 21385 | سه مطالعه جدید از مسیر JEPA لکان حمایت می‌کنند |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000930 | 23769 | اوپن‌گیم؛ استودیوی بازی‌سازی اوپن سورس |
+| 11:30 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.000964 | 23392 | نیویورک فروش اسباب‌بازی‌های هوش مصنوعی را ممنوع کرد |
+| 14:00 |  | خالی | — | $0.003588 | 34223 |  |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.001997 | 22839 | خوشه‌بندی اسناد با Scikit-LLM و مدل زبانی |
+| 20:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.002320 | 23278 | بنچمارک Gamefeel امتیاز دو مدل Gemini را اصلاح کرد |
+| 23:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.001693 | 34803 | سینکد: فیلم‌سازی کامل با یک ایجنت کدنویسی |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 14
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 10، جزئیات ابزار کامل نشد 1
+- آموزش‌های بازبینی امروز: 5 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 31
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-11-28.md
+SOURCE_STATUS 2026-11-28T19:31:44Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-11-28.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۷ آذر ۱۴۰۵
+پست امروز: 6 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 6
+صف بازبینی: 290 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 31
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46181530940
+STATUS_CARD_END
+STATUS_SENT message_id=376 target=report
