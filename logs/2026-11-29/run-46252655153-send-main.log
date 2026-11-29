@@ -1,0 +1,137 @@
+RUN 46252655153 | send/main | slot auto | 2026-11-29T10:30:55Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-11-29T14:00+03:30 | WEEK 2026-11-28 | MODE SEND
+QUOTA tools 4/31 | models 3/24 | security 2/11 | business 0/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 14:00
+DEFERRED_POOL 20
+  DEFERRED source_daily | try 0/3 | New study casts doubt on how AI companies test the safety systems meant to keep their agents in check
+  DEFERRED source_daily | try 0/3 | OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+  DEFERRED source_daily | try 0/3 | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"
+  DEFERRED source_daily | try 0/3 | 😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.
+  DEFERRED source_daily | try 0/3 | UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+SOURCE_DISCOVERY already_ran date=2026-11-29 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=237 nodate=0 nonai=0 dup=16 dup_other=0 kept=34 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=312 pending=38 leads=6 nolink=1 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:897,review:17 delivered=914 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE The Decoder | AI's 22-minute archive find has historians wondering whether their math moment has arrived | already main: دو مدل جدید GPT-6.2 با قیمت کمتر معرفی شدند
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | به‌نظر می‌رسه پشتیبانی از اشتراک Google AI قراره از ۲ دسامبر به پلتفرم OpenClaw اضافه بشه. | 408 chars
+  REVIEW_ITEM id=2831dc3a8d message=335
+  REVIEW_REQUIRED reason=denied_link sent=335
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-11-29/14-00-7839cbb9
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ هوش مصنوعی شاید بشر رو نابود نکنه، اما برای امنیت سایبری خطر جدی داره | 479 chars
+  REVIEW_ITEM id=97e5078c58 message=336
+  REVIEW_REQUIRED reason=denied_link sent=336
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-11-29/14-00-04626f5a
+RELEVANCE candidates=31 kept=14 dropped=17
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-charts 0.4a0
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-mcp 0.4
+  SKIP_NOT_AI TechCrunch | Is Alice Huang a spy or not?
+  SKIP_NOT_AI TechCrunch | Grand Theft Auto VI proves why efficiency isn’t a virtue
+  SKIP_NOT_AI هوش مصنوعی | محمد زمانی | این روزها خیلی جاها می‌گن یه اشتباه توی Google Antigravity کل جیمیل‌تون رو هم بن می‌کنه؛
+  SKIP_NOT_AI TechCrunch | Iran reportedly used Starlink in military operations against U.S.
+  SKIP_NOT_AI Product Hunt | Yalqen Browser
+  SKIP_NOT_AI TechCrunch | This new sports app is designed specifically for women’s sports
+  SKIP_NOT_AI ... +9 more
+DIVERSITY target=tools queue=2 fresh=5 deferred=20 rejected=source_daily:15,source_consecutive:4,category_consecutive:1
+  DIVERSITY_QUEUE tools:ArchiveTell | tools:دانیجت | Dunijet
+QUEUE_SKIPPED 23
+  QUEUE_SKIP source_daily | The Decoder | New study casts doubt on how AI companies test the safety systems meant to keep their agents in check
+  QUEUE_SKIP source_consecutive | TechCrunch | OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+  QUEUE_SKIP source_daily | The Decoder | Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"
+  QUEUE_SKIP source_daily | The Decoder | UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+  QUEUE_SKIP source_daily | The Decoder | Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots
+  QUEUE_SKIP source_daily | The Decoder | OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers
+  QUEUE_SKIP source_daily | The Decoder | Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports
+  QUEUE_SKIP source_daily | The Decoder | OpenAI is building "Athena" data platform to cut down on AI agent guesswork
+  QUEUE_SKIP source_daily | The Decoder | Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?
+  QUEUE_SKIP source_daily | The Decoder | SAP plans to cut at least 10,000 jobs as it pivots to AI
+  QUEUE_SKIP ... +13 more
+QUEUE_HELD 2
+  QUEUE_HOLD source_daily | The Decoder | Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data
+  QUEUE_HOLD source_consecutive | TechCrunch | Anthropic denies that Claude is ‘trained to sabotage work’
+ATTEMPT 1/2 | deferred 0/3 ArchiveTell | 🔘ابزاری رایگان که به شما کمک میکنه تا فرآیند بررسی در App Store و Google Play | 1.4h
+  OFFER_SKIP offer_stale
+ATTEMPT 2/2 دانیجت | Dunijet | ایجنت کدنویسی Grok رایگان روی گیت‌هاب منتشر شد | 0.9h
+  TOOL_LINK candidate https://github.com/xai-org/grok-build | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=798c5dfea7 message=337
+  REVIEW_REQUIRED reason=model_skip sent=337
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-11-29/14-00-cc7d258f
+  MODEL_SKIP off_topic | متن خبر درباره یک ابزار برنامه‌نویسی است و هیچ اشاره‌ای به هوش مصنوعی یا مدل‌های زبانی ندارد.
+RESULT EMPTY attempts=4 reviews=3 deferred=21 | cost $0.001694 | tokens 28670
+  EMPTY_ATTEMPT review reason=denied_link | به‌نظر می‌رسه پشتیبانی از اشتراک Google AI قراره از ۲ دسامبر به پلتفرم OpenClaw اضافه بشه.
+  EMPTY_ATTEMPT review reason=denied_link | ✅ هوش مصنوعی شاید بشر رو نابود نکنه، اما برای امنیت سایبری خطر جدی داره
+  EMPTY_ATTEMPT offer_skip reason=offer_stale | 🔘ابزاری رایگان که به شما کمک میکنه تا فرآیند بررسی در App Store و Google Play
+  EMPTY_ATTEMPT review reason=model_skip | GitHub - xai-org/grok-build: SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-11-29T10:31:59Z
+# گزارش روزانه 2026-11-29 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: امنیت و حریم خصوصی 1، ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 6
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: امنیت و حریم خصوصی 1، ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.004986
+- توکن: 85341
+- میانگین هر پست ارسال‌شده: $0.001662
+
+## سهمیه هفتگی (هفته 2026-11-28)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 4 | 31 | 27 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 9 | 77 | 68 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000370 | 10255 | هکرها به پلتفرم ابری اصلی نیروی هوایی آمریکا نفوذ کردند |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000828 | 22926 | تصاویر ساخته‌شده با کد، از خروجی مدل‌های تصویری کاربردی‌ترند |
+| 11:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.002093 | 23490 | Sakana AI مدل پایه بومی Sawara را می‌سازد |
+| 14:00 |  | خالی | — | $0.001694 | 28670 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 14
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 9، مدل این مورد را رد کرد 2
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 21
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-11-29.md
+SOURCE_STATUS 2026-11-29T10:31:59Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-11-29.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۸ آذر ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 3
+صف بازبینی: 304 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 21
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46252655153
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
