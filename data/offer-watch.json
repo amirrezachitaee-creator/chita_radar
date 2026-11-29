@@ -2,100 +2,100 @@
   "version": 1,
   "targets": {
     "perq": {
-      "hash": "aa734483ddc38af6",
-      "chars": 114007,
+      "hash": "34e962edcf555e8e",
+      "chars": 115598,
       "url": "https://perq.sh/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "ai-free": {
-      "hash": "090a6af13418388e",
-      "chars": 36572,
+      "hash": "86fb1871066ea218",
+      "chars": 36962,
       "url": "https://aifree.dev/free-api-credits",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "free-llm-api-hub": {
       "hash": "ab9605e86228ccb0",
       "chars": 43896,
       "url": "https://raw.githubusercontent.com/pacocartones/free-llm-api-hub/main/collections/no-credit-card.md",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "free-inference": {
-      "hash": "53ccdf398fccbd66",
-      "chars": 6026,
+      "hash": "d1dc992fca7c01f9",
+      "chars": 6483,
       "url": "https://www.freeinference.dev/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "google-ai-studio": {
       "hash": "bc76b790be6997a3",
       "chars": 60,
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "openrouter": {
-      "hash": "2f124967ac330b98",
+      "hash": "5187bc9ad45b08ad",
       "chars": 3592,
       "url": "https://openrouter.ai/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "cloudflare-workers-ai": {
       "hash": "586fe32e73476cdd",
       "chars": 5491,
       "url": "https://developers.cloudflare.com/workers-ai/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "zai": {
-      "hash": "76364bec787f1ab5",
+      "hash": "eac0152426665fc8",
       "chars": 99407,
       "url": "https://docs.z.ai/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "deepgram": {
       "hash": "89b513a20bd5ad87",
       "chars": 6600,
       "url": "https://deepgram.com/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "jina-ai": {
       "hash": "20763805bd554f3e",
       "chars": 11022,
       "url": "https://jina.ai/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "huggingface": {
-      "hash": "d3a0f204e893262c",
+      "hash": "1ece1055b7a6830c",
       "chars": 4598,
       "url": "https://huggingface.co/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "nvidia-build": {
       "hash": "09008c31e59306e0",
       "chars": 1381,
       "url": "https://build.nvidia.com/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "qoder": {
-      "hash": "898a4ccec5559888",
+      "hash": "47b27a10c8b99232",
       "chars": 10029,
       "url": "https://docs.qoder.com/events/100credits",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "cline": {
       "hash": "6697ec019cc31baf",
       "chars": 3169,
       "url": "https://cline.bot/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "elevenlabs": {
       "hash": "439ede73695044fb",
       "chars": 11785,
       "url": "https://elevenlabs.io/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     },
     "ollama": {
-      "hash": "20f86063df737001",
+      "hash": "2a253b692b9d9360",
       "chars": 529,
       "url": "https://ollama.com/",
-      "fetched_at": "2026-11-28T05:01:23.227Z"
+      "fetched_at": "2026-11-29T05:01:00.783Z"
     }
   },
   "seen": {
@@ -504,7 +504,28 @@
       "status": "review",
       "reason": "source_not_official",
       "source": "change"
+    },
+    "396252e6b4f88c03": {
+      "vendor": "perq",
+      "first_seen": "2026-11-29T05:01:00.783Z",
+      "status": "review",
+      "reason": "source_not_official",
+      "source": "change"
+    },
+    "7a4c8fe545010f25": {
+      "vendor": "ai-free",
+      "first_seen": "2026-11-29T05:01:00.783Z",
+      "status": "review",
+      "reason": "source_not_official",
+      "source": "change"
+    },
+    "5634a2cd6c0fceaf": {
+      "vendor": "free-inference",
+      "first_seen": "2026-11-29T05:01:00.783Z",
+      "status": "review",
+      "reason": "source_not_official",
+      "source": "change"
     }
   },
-  "updated_at": "2026-11-28T05:01:23.227Z"
+  "updated_at": "2026-11-29T05:01:00.783Z"
 }
