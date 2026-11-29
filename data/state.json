@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T10:31:59.643Z",
+  "updatedAt": "2026-11-29T13:31:58.704Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -20336,109 +20336,63 @@
       "slot": "2026-11-29T14:00+03:30",
       "title": "ایجنت کدنویسی Grok رایگان روی گیت‌هاب منتشر شد",
       "url": "http://github.com/xai-org/grok-build"
+    },
+    "url:bc34cd14f5cd8ff3": {
+      "at": "2026-11-29T13:31:08.431Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "🤯 سرعت پیشرفت هوش مصنوعی در سال ۲۰۲۶",
+      "url": "https://t.me/thenimaonAI/621"
+    },
+    "title:37c77d86afa4e5ad": {
+      "at": "2026-11-29T13:31:08.431Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "🤯 سرعت پیشرفت هوش مصنوعی در سال ۲۰۲۶",
+      "url": "https://t.me/thenimaonAI/621"
+    },
+    "url:14773af8901cb110": {
+      "at": "2026-11-29T13:31:54.590Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "✅ فروش چت‌های 21 میلیون کاربر پلتفرم ورشکسته Character.‌AI",
+      "url": "https://t.me/techiin_ir/20878"
+    },
+    "title:7c660fc26d38c48b": {
+      "at": "2026-11-29T13:31:54.590Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "✅ فروش چت‌های 21 میلیون کاربر پلتفرم ورشکسته Character.‌AI",
+      "url": "https://t.me/techiin_ir/20878"
+    },
+    "url:9983cbd2d3708dd2": {
+      "at": "2026-11-29T13:31:58.692Z",
+      "decision": "review",
+      "reason": "model_skip",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.",
+      "url": "https://app.getavori.com/?amp%3Bft_landing=%2F&amp%3Bft_present=1&amp%3Binterval=monthly&amp%3Bplan=pro&amp%3Bseats=1&signup=1"
+    },
+    "title:c9cde2597fd5d2c6": {
+      "at": "2026-11-29T13:31:58.692Z",
+      "decision": "review",
+      "reason": "model_skip",
+      "category": "",
+      "slot": "2026-11-29T17:00+03:30",
+      "title": "😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.",
+      "url": "https://app.getavori.com/?amp%3Bft_landing=%2F&amp%3Bft_present=1&amp%3Binterval=monthly&amp%3Bplan=pro&amp%3Bseats=1&signup=1"
     }
   },
   "deferred": {
-    "defer:url:3f9ab1df906b7868": {
-      "id": "defer:url:3f9ab1df906b7868",
-      "at": "2026-11-26T13:31:13.620Z",
-      "firstAt": "2026-11-26T13:31:13.620Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:3f9ab1df906b7868",
-        "title:4212a50d47728b58"
-      ],
-      "canonical": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks",
-      "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-        "link": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-        "canonical": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks",
-        "published": "Thu, 26 Nov 2026 11:30:06 +0000",
-        "summary": "Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and North Korea, along with criminal organizations, are already using the system. Microsoft recommends deception techniques like honeypots and faked success signals as defenses, but how long those will hold up against agents that learn and adapt remains an open question. The article Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/microsoft_human_touch.png"
-        ],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:3f9ab1df906b7868",
-          "title:4212a50d47728b58"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ce3f7b36cf64547": {
-      "id": "defer:url:5ce3f7b36cf64547",
-      "at": "2026-11-26T13:31:13.620Z",
-      "firstAt": "2026-11-26T13:31:13.620Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5ce3f7b36cf64547",
-        "title:22df3f26accffa94"
-      ],
-      "canonical": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls",
-      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-        "link": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-        "canonical": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls",
-        "published": "Thu, 26 Nov 2026 11:21:16 +0000",
-        "summary": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud executive describes \"chaos\", Loans and major deals are now on the line for Southeast Asia's data centers. The article Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png"
-        ],
-        "ageHours": 2.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:5ce3f7b36cf64547",
-          "title:22df3f26accffa94"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:86a29c35a6741c4a": {
       "id": "defer:url:86a29c35a6741c4a",
       "at": "2026-11-26T14:37:21.250Z",
@@ -21032,71 +20986,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:9983cbd2d3708dd2": {
-      "id": "defer:url:9983cbd2d3708dd2",
-      "at": "2026-11-28T17:02:07.871Z",
-      "firstAt": "2026-11-28T17:02:07.871Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:9983cbd2d3708dd2",
-        "title:c9cde2597fd5d2c6"
-      ],
-      "canonical": "https://app.getavori.com/?amp%3Bft_landing=%2F&amp%3Bft_present=1&amp%3Binterval=monthly&amp%3Bplan=pro&amp%3Bseats=1&signup=1",
-      "title": "😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.",
-        "link": "https://app.getavori.com/?signup=1&amp;plan=pro&amp;interval=monthly&amp;seats=1&amp;ft_present=1&amp;ft_landing=%2F",
-        "canonical": "https://app.getavori.com/?amp%3Bft_landing=%2F&amp%3Bft_present=1&amp%3Binterval=monthly&amp%3Bplan=pro&amp%3Bseats=1&signup=1",
-        "messageText": "😀 دسترسی رایگان به فضای کاری مدل‌های پیشرفته هوش مصنوعی.\n\n🔘مدل‌های موجود:\nClaude Opus 5.5,\nClaude Fable 5.2,\nGemini 4 Neon,\nGemini 4 Carbon,\nGPT 6.2 Astra,\nو سایر موارد...\n\n🔘روش کار:\n1. در وب‌سایت ثبت‌نام کنید. از ایمیل‌های موقت استفاده کنید.\n2. طرح آزمایشی (تریال) با بالاترین سطح رو فعال کنید.\n🍿 روش پرداخت\n\n🔘محدودیت‌ها:\nمحدودیت‌ها زیاد نیستن، با استفاده از ایمیل‌های موقت، حساب‌های مختلفی ایجاد کنید.\n\n💻 اتصال به کامپیوتر:\nبرای سیستم‌عامل مک، یه برنامه دسکتاپ وجود داره که میتونید اون رو از وب‌سایت سرویس دانلود کنید.\nبرای ویندوز، میتونید از MCP برای دسترسی به پروژه‌های محلی استفاده کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤19🔥1🫡1🗿1",
-        "leadPostUrl": "https://t.me/ArchiveTell/8624",
-        "published": "2026-11-28T14:13:35+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/nr8fnYb-jY8R9DvKEXrQxzg60vgkZdwBenQwwU51uzZ63f5dyAHHdOhBB0FRHZxrfR4Q6LgEBZSdcBvcspbD6GDP4J-00r7r_OueF0NUil5ZOE6ethDGKoYuZwg2x3idCXzgdEQRhF0iR8zklFJd3G_y2NKgsIZ4okPeujzHXWBpl0o2dfdi9lABPNSnrVkoVTVEDoZ1edmF_JrrxH0vUjRv641QeTII3QZ5Md6HACeVxbXus11imBIRxVXaHj36oaC6Eo_Wdhf-o7-qFZ-tx9wa2eVF0CXHmG03jdGbn6IxEmBpvVpFK6B9KuLxRWwi9xnxiU-12rRyQTX26Bd6wg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://app.getavori.com/?amp%3Bft_landing=%2F&amp%3Bft_present=1&amp%3Binterval=monthly&amp%3Bplan=pro&amp%3Bseats=1&signup=1"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:9983cbd2d3708dd2",
-          "title:c9cde2597fd5d2c6"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 8624,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:e6b9a392e9dfb234": {
       "id": "defer:url:e6b9a392e9dfb234",
       "at": "2026-11-28T17:02:07.871Z",
@@ -21387,6 +21276,106 @@
         "keys": [
           "url:2af49dfd9704840b",
           "title:68007466225c3ac2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4da8bf39a0ce4c3e": {
+      "id": "defer:url:4da8bf39a0ce4c3e",
+      "at": "2026-11-29T13:31:54.609Z",
+      "firstAt": "2026-11-29T13:31:54.609Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:4da8bf39a0ce4c3e",
+        "title:8f26766414f9040f"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+        "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "canonical": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+        "published": "Sun, 29 Nov 2026 12:37:38 +0000",
+        "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:4da8bf39a0ce4c3e",
+          "title:8f26766414f9040f"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:a1e95d06c2b6e8e7": {
+      "id": "defer:url:a1e95d06c2b6e8e7",
+      "at": "2026-11-29T13:31:54.609Z",
+      "firstAt": "2026-11-29T13:31:54.609Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:a1e95d06c2b6e8e7",
+        "title:c63a1f52958fb88a"
+      ],
+      "canonical": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "canonical": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+        "published": "Sun, 29 Nov 2026 11:12:57 +0000",
+        "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png"
+        ],
+        "ageHours": 2.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:a1e95d06c2b6e8e7",
+          "title:c63a1f52958fb88a"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25817,6 +25806,14 @@
       "cost": 0.0016937424,
       "tokens": 28670,
       "posts": []
+    },
+    "2026-11-29T17:00+03:30": {
+      "at": "2026-11-29T13:31:58.702Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.00283052,
+      "tokens": 19422,
+      "posts": []
     }
   },
   "published": [
@@ -28763,104 +28760,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8632,
-      "last_at": "2026-11-29T09:44:17+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "last_id": 8638,
+      "last_at": "2026-11-29T12:26:40+00:00",
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "pedramgholizadeh": {
       "last_id": 823,
       "last_at": "2026-11-28T15:14:47+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "ai_farshad": {
-      "last_id": 6554,
-      "last_at": "2026-11-29T10:26:10+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "last_id": 6555,
+      "last_at": "2026-11-29T12:52:04+00:00",
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "Mohammad_zammani": {
       "last_id": 7297,
       "last_at": "2026-11-29T09:21:34+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "techiin_ir": {
-      "last_id": 20877,
+      "last_id": 20878,
       "last_at": "2026-11-27T17:45:17+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "mgh_mobin": {
       "last_id": 523,
       "last_at": "2026-11-29T05:44:21+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "web3nabu": {
-      "last_id": 2205,
-      "last_at": "2026-11-28T19:27:29+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "last_id": 2206,
+      "last_at": "2026-11-29T12:31:37+00:00",
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "asrnovin_ir": {
       "last_id": 11566,
       "last_at": "2026-11-28T18:39:53+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "shayanode": {
-      "last_id": 275,
-      "last_at": "2026-11-29T08:55:51+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "last_id": 276,
+      "last_at": "2026-11-29T08:56:48+00:00",
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "aibysadeghi": {
       "last_id": 72,
       "last_at": "2026-11-19T20:20:03+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "codecloude": {
       "last_id": 2629,
       "last_at": "2026-11-28T17:50:09+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "dunijet_ai": {
       "last_id": 2643,
       "last_at": "2026-11-29T10:19:47+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "marketing_aida": {
       "last_id": 114,
       "last_at": "2026-11-26T11:03:22+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "miladxtalks": {
       "last_id": 253,
       "last_at": "2026-11-27T17:28:25+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "Sajadverse": {
       "last_id": 1263,
       "last_at": "2026-11-21T09:35:07+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "MatinSenPaii": {
       "last_id": 6017,
       "last_at": "2026-11-29T07:20:29+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "checked_at": "2026-11-29T13:30:55.180Z"
     },
     "thenimaonAI": {
-      "last_id": 620,
-      "last_at": "2026-11-29T07:18:40+00:00",
-      "checked_at": "2026-11-29T10:30:55.143Z"
+      "last_id": 621,
+      "last_at": "2026-11-29T11:59:32+00:00",
+      "checked_at": "2026-11-29T13:30:55.180Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-15|tg-codecloude|https://t.me/codecloude/2589",
-      "date": "2026-11-15",
-      "at": "2026-11-15T13:30:50.391Z",
-      "source": "tg-codecloude",
-      "title": "lumabar - Smart Dock for Windows 11: a Taskbar Replacement with Live Widgets",
-      "url": "https://t.me/codecloude/2589",
-      "reason": "denied_link",
-      "slot": "2026-11-15T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-15|tg-archive-tell|https://t.me/ArchiveTell/8419",
       "date": "2026-11-15",
@@ -32494,6 +32479,42 @@
       "url": "https://github.com/xai-org/grok-build",
       "reason": "model_skip",
       "slot": "2026-11-29T14:00+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-thenima|https://t.me/thenimaonAI/621",
+      "date": "2026-11-29",
+      "at": "2026-11-29T13:30:55.180Z",
+      "source": "tg-thenima",
+      "title": "🤯 سرعت پیشرفت هوش مصنوعی در سال ۲۰۲۶",
+      "url": "https://t.me/thenimaonAI/621",
+      "reason": "denied_link",
+      "slot": "2026-11-29T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-techiin|https://t.me/techiin_ir/20878",
+      "date": "2026-11-29",
+      "at": "2026-11-29T13:30:55.180Z",
+      "source": "tg-techiin",
+      "title": "✅ فروش چت‌های 21 میلیون کاربر پلتفرم ورشکسته Character.‌AI",
+      "url": "https://t.me/techiin_ir/20878",
+      "reason": "denied_link",
+      "slot": "2026-11-29T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-archive-tell|https://app.getavori.com/?signup=1&amp;plan=pro&amp;interval=monthly&amp;seats=1&amp;ft_present=1&amp;ft_landing=%2F",
+      "date": "2026-11-29",
+      "at": "2026-11-29T13:30:55.180Z",
+      "source": "tg-archive-tell",
+      "title": "Avori",
+      "url": "https://app.getavori.com/?signup=1&amp;plan=pro&amp;interval=monthly&amp;seats=1&amp;ft_present=1&amp;ft_landing=%2F",
+      "reason": "model_skip",
+      "slot": "2026-11-29T17:00+03:30",
       "kind": "offer",
       "mainEligible": false
     }
