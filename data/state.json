@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T05:04:05.741Z",
+  "updatedAt": "2026-11-29T08:15:40.624Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -20174,6 +20174,78 @@
       "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
       "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says",
       "benchmark": false
+    },
+    "url:a39e6cd3a340993b": {
+      "at": "2026-11-29T08:01:30.077Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Polymarket (@Polymarket) on X",
+      "url": "https://t.me/mgh_mobin/523"
+    },
+    "title:6a7c015c5084621b": {
+      "at": "2026-11-29T08:01:30.077Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Polymarket (@Polymarket) on X",
+      "url": "https://t.me/mgh_mobin/523"
+    },
+    "url:9070688d2beec1bc": {
+      "at": "2026-11-29T08:01:38.039Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "✅ واگذاری اراده انسان به هوش مصنوعی ایده مضحک و پوچی است",
+      "url": "https://t.me/techiin_ir/20876"
+    },
+    "title:ab30c4ade5822bed": {
+      "at": "2026-11-29T08:01:38.039Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "✅ واگذاری اراده انسان به هوش مصنوعی ایده مضحک و پوچی است",
+      "url": "https://t.me/techiin_ir/20876"
+    },
+    "url:e9d4642a1f7c3555": {
+      "at": "2026-11-29T08:03:39.980Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "benchmark": false
+    },
+    "title:f91aef5f7dfc3ae2": {
+      "at": "2026-11-29T08:03:39.980Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "benchmark": false
+    },
+    "url:3b601806e50ea410": {
+      "at": "2026-11-29T08:15:40.620Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "benchmark": false
+    },
+    "title:7d3369cf352a9e0b": {
+      "at": "2026-11-29T08:15:40.620Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-11-29T11:30+03:30",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -21100,54 +21172,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:3b601806e50ea410": {
-      "id": "defer:url:3b601806e50ea410",
-      "at": "2026-11-28T17:02:07.872Z",
-      "firstAt": "2026-11-28T17:02:07.872Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:3b601806e50ea410",
-        "title:7d3369cf352a9e0b"
-      ],
-      "canonical": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "canonical": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-        "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "images": [],
-        "ageHours": 3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:3b601806e50ea410",
-          "title:7d3369cf352a9e0b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:9ae9502f9a56afa9": {
       "id": "defer:url:9ae9502f9a56afa9",
       "at": "2026-11-28T19:31:17.274Z",
@@ -21240,52 +21264,6 @@
         "keys": [
           "url:7c875fdd7738d5e8",
           "title:aba12f7b83423350"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:e9d4642a1f7c3555": {
-      "id": "defer:url:e9d4642a1f7c3555",
-      "at": "2026-11-28T19:31:17.274Z",
-      "firstAt": "2026-11-28T19:31:17.274Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:e9d4642a1f7c3555",
-        "title:f91aef5f7dfc3ae2"
-      ],
-      "canonical": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "canonical": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-        "published": "2026-11-28T17:45:40+00:00",
-        "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p> <h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4> <p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p> <blockquote> <p><code>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</code></p> </blockquote> <p>It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.</p> <blockquote> <p><code>Make the kakapo a bit more realistic, especially the face (image search for references)</code></p> </blockquote> <p>Then:</p> <blockquote> <p>[IMAGE] <code>The text here doesn't fit the pill, fix it</code></p> </blockquote> <p>And:</p> <blockquote> <p>[IMAGE 2], [IMAGE 3] <code>Also these</code></p> </blockquote> <p><a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F0ee45eec7763782019cd20f571e4a7be\">Here's the full transcript</a>, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.</p> <p>The end result is pretty solid:</p> <p><img src=\"https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp\" alt=\"Retro-style illustrated conservation poster in cream, dark teal, orange and yellow. Header text: &quot;★ AOTEAROA NEW ZEALAND • TAONGA CONSERVATION ★&quot;, large title &quot;KĀKĀPŌ&quot;, banner &quot;RECOVERY PROGRAMME • PROTECT THE NIGHT PARROT&quot;. Centre: a plump green kākāpō with a grey beak and whiskered face perched on a branch with red rimu berries, in front of concentric orange and yellow rings on a starry night-sky arch, with curved text &quot;★ STRIGOPS HABROPTILUS • WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT ★&quot;. Orange starburst badge: &quot;2026 RECORD 325 BIRDS ALIVE UP FROM 51&quot;. Three stats below: &quot;1995 → 2026 51 TO 325 75-YEAR POPULATION HIGH&quot;, &quot;2026 RIMU MAST 90 CHICKS SINGLE-SEASON RECORD&quot;, &quot;PREDATOR-FREE 3 ISLANDS WHENUA HOU • PUKENUI • TE KĀKAHU&quot;. Footer banner: &quot;ADOPT A KĀKĀPŌ • KEEP SANCTUARIES WILD&quot;, &quot;DOC TE PAPA ATAWHAI &amp; NGĀI TAHU • DOC.GOVT.NZ/KAKAPO&quot;.\" style=\"max-width: 100%;\" /></p> <p>AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are <a href=\"https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season\">essential for the breeding season</a>.</p> <p>Whether or not you like the poster, the key thing about it is that <em>everything is editable</em>. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or <a href=\"https://boxy-svg.com/app\">Boxy SVG</a> and edit it visually.</p> <h4 id=\"it-s-not-just-svg\">It's not just SVG</h4> <p>I have a <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\">well documented fondness</a> for SVG generation, but it's not the only game in town.</p> <p>A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.</p> <p>One of the reasons <a href=\"https://simonwillison.net/2026/Oct/28/vibe-game-development/\">vibe game development has exploded</a> recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.</p> <p>Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.</p> <h4 id=\"in-comparison-to-image-models\">In comparison to image models</h4> <p>Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.</p> <p>They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.</p> <p>They are also inherently <em>flat</em>. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.</p> <p><strong>Update</strong>: There has been innovation here that I was unaware of when I wrote this article. <a href=\"https://ideogram.ai/models/4.0/\">Ideogram 4.0</a> for example claims \"bounding-box layout control\" through structured JSON prompting.</p> <p>Images created through generated code solve all of those problems.</p> <p>If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.</p> <h4 id=\"i-thought-anthropic-was-at-a-disadvantage\">I thought Anthropic was at a disadvantage</h4> <p>After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.</p> <p>OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now <a href=\"https://deepmind.google/models/gemini-omni/\">Omni</a>, OpenAI <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\">sunset Sora</a>.</p> <p>The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.</p> <p>These days Claude can quite happily churn out visually compelling presentations and website designs, and <a href=\"https://claude.com/product/design\">Claude Design</a> provides a full design system platform. All built around code-driven images!</p> <p>This feels like another variant of the <a href=\"https://en.wikipedia.org/wiki/Bitter_lesson\">bitter lesson</a>: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/design\">design</a>, <a href=\"https://simonwillison.net/tags/svg\">svg</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/text-to-image\">text-to-image</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "images": [],
-        "ageHours": 1.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e9d4642a1f7c3555",
-          "title:f91aef5f7dfc3ae2"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25662,6 +25640,52 @@
           "at": "2026-11-29T05:04:05.736Z"
         }
       ]
+    },
+    "2026-11-29T11:30+03:30": {
+      "at": "2026-11-29T08:03:39.980Z",
+      "status": "sent",
+      "category": "models",
+      "title": "Sakana AI مدل پایه بومی Sawara را می‌سازد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-29/11-30-2",
+      "messageId": 183,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0044086896,
+      "tokens": 65278,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "تصاویر ساخته‌شده با کد، از خروجی مدل‌های تصویری کاربردی‌ترند",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 182,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-29/11-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008280664,
+          "tokens": 22926,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-11-29T08:03:39.980Z"
+        },
+        {
+          "title": "Sakana AI مدل پایه بومی Sawara را می‌سازد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 183,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-29/11-30-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.002093392,
+          "tokens": 23490,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-11-29T08:15:40.620Z"
+        }
+      ]
     }
   },
   "published": [
@@ -28568,144 +28592,132 @@
       "sourceTitle": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
       "sourceText": "Hackers breached the US Air Force's flagship cloud platform. Reuters reports that attackers penetrated Cloud One, the Air Force's central cloud infrastructure, potentially exposing sensitive tactical, personnel, and logistics data. The breach was discovered last month during routine system upgrades.\nAccording to one source, the attackers exploited a software vulnerability to gain access to the platform's control plane. Cloud One has pooled cloud resources from Microsoft, Amazon, Oracle, and Alphabet since 2017, running applications that include air defense radar and munitions management. In response, the Air Force paused migration of additional applications, blocked updates, and revoked administrator privileges. US Cyber Command is assessing the damage.\nThe breach comes amid growing concern about AI-powered attacks, as AI models can rapidly identify vulnerabilities across large cloud networks. At least six other cyber incidents have hit US government agencies recently, and Microsoft's cybersecurity division reported widespread use of the AI tool ARTEX . Who carried out the attack and whether any data was exfiltrated remain unknown. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.",
       "at": "2026-11-29T05:04:05.736Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-11-29T11:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "تصاویر ساخته‌شده با کد، از خروجی مدل‌های تصویری کاربردی‌ترند",
+      "why": "این یعنی می‌تونی هر تصویر رو مستقیم ویرایش کنی و لازم نیست با مدل متن‌محور دوباره تکرارش کنی.",
+      "dedupe_key": "simonwillison-code-driven-illustrations",
+      "post_key": "2026-11-29/11-30/1",
+      "sourceId": "simon-willison-prompt-injection",
+      "sourceName": "Simon Willison - Prompt Injection",
+      "sourceType": "blog_tag",
+      "benchmark": false,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "sourceTitle": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "sourceText": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\nIt took some iteration, partly because AI Studio doesn’t render SVGs, so the models there can’t spot visual mistakes without assistance.\nMake the kakapo a bit more realistic, especially the face (image search for references)\nHere’s the full transcript , exported from AI Studio as Markdown because I couldn’t find a way to share a session that didn’t require a Google login to view.\nAI Studio ran Google searches to find those numbers—I’ve checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season .\nWhether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can o",
+      "at": "2026-11-29T08:03:39.981Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-11-29T11:30+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "Sakana AI مدل پایه بومی Sawara را می‌سازد",
+      "why": "ساخت مدل پایه بومی یعنی ژاپن برای کاربردهای حساس دیگه به مدل‌های خارجی وابسته نیست و می‌تونه سیستم‌های امنیتی خودش رو مستقل پیش ببره.",
+      "dedupe_key": "sakana-sawara-foundation-model",
+      "post_key": "2026-11-29/11-30/2",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "sourceTitle": "Sakana AI's CEO says its homegrown models are about more than Japan's national security | TechCrunch",
+      "sourceText": "Sakana AI , a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.\nSakana AI’s co-founder and CEO, David Ha, told TechCrunch that its upcoming foundation model, Sawara, is part of the company’s broader goal of supporting and strengthening Japan’s industrial and manufacturing sectors using AI. In addition, Ha noted rising cybersecurity threats and stressed the need for domestic AI alternatives for sensitive applications, particularly if access to foreign models becomes limited.\n“When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind, and we still do. This is our long-term vision,” Ha said. “But short-term, I think Japan has a real need for security-related capabilities as well.”\nSakana will begin working on Sawara this month, aiming to train and release a smaller-scale model in early 2027, followed by a larger version.\nThe project comes roughly five months after Sakana launched Fugu, an AI orchestration system that ropes in other large language models, including those developed by U.S. AI labs, to assemble AI agents according to the task at hand. The Tokyo-based startup has also built Namazu, a Japanese-focused language model that fine-tunes existing open-weight models from Meta and DeepSeek to better understand Japanese language, culture, and business needs, including translation, political questions, and AI agent tasks.\n“We c",
+      "at": "2026-11-29T08:15:40.620Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
       "last_id": 8630,
       "last_at": "2026-11-28T19:57:21+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "pedramgholizadeh": {
       "last_id": 823,
       "last_at": "2026-11-28T15:14:47+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "ai_farshad": {
       "last_id": 6552,
       "last_at": "2026-11-28T19:32:38+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "Mohammad_zammani": {
       "last_id": 7294,
       "last_at": "2026-11-28T16:07:53+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "techiin_ir": {
-      "last_id": 20875,
+      "last_id": 20876,
       "last_at": "2026-11-27T14:04:55+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "mgh_mobin": {
-      "last_id": 522,
-      "last_at": "2026-11-28T06:13:54+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "last_id": 523,
+      "last_at": "2026-11-29T05:44:21+00:00",
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "web3nabu": {
       "last_id": 2205,
       "last_at": "2026-11-28T19:27:29+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "asrnovin_ir": {
       "last_id": 11566,
       "last_at": "2026-11-28T18:39:53+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "shayanode": {
       "last_id": 274,
       "last_at": "2026-11-26T11:43:08+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "aibysadeghi": {
       "last_id": 72,
       "last_at": "2026-11-19T20:20:03+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "codecloude": {
       "last_id": 2629,
       "last_at": "2026-11-28T17:50:09+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "dunijet_ai": {
       "last_id": 2641,
       "last_at": "2026-11-28T12:12:24+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "marketing_aida": {
       "last_id": 114,
       "last_at": "2026-11-26T11:03:22+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "miladxtalks": {
       "last_id": 253,
       "last_at": "2026-11-27T17:28:25+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "Sajadverse": {
       "last_id": 1263,
       "last_at": "2026-11-21T09:35:07+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "MatinSenPaii": {
-      "last_id": 6016,
-      "last_at": "2026-11-29T01:10:14+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "last_id": 6017,
+      "last_at": "2026-11-29T07:20:29+00:00",
+      "checked_at": "2026-11-29T08:01:09.628Z"
     },
     "thenimaonAI": {
-      "last_id": 619,
-      "last_at": "2026-11-28T20:22:43+00:00",
-      "checked_at": "2026-11-29T05:01:00.783Z"
+      "last_id": 620,
+      "last_at": "2026-11-29T07:18:40+00:00",
+      "checked_at": "2026-11-29T08:01:09.628Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-15|tg-thenima|https://t.me/thenimaonAI/516",
-      "date": "2026-11-15",
-      "at": "2026-11-15T08:00:54.448Z",
-      "source": "tg-thenima",
-      "title": "📌 بچه‌ها عضویت تو AI Lab هنوزم فعاله و میتونید ثبت‌نام کنید.",
-      "url": "https://t.me/thenimaonAI/516",
-      "reason": "no_link",
-      "slot": "2026-11-15T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-15|tg-marketing-aida|https://t.me/marketing_aida/107",
-      "date": "2026-11-15",
-      "at": "2026-11-15T08:00:54.448Z",
-      "source": "tg-marketing-aida",
-      "title": "بچه ها اگه میخواید با Grok Bot + Claude پول دربیارید، این PDF یه راهنمای کامله",
-      "url": "https://t.me/marketing_aida/107",
-      "reason": "denied_link",
-      "slot": "2026-11-15T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-15|tg-thenima|https://t.me/thenimaonAI/514",
-      "date": "2026-11-15",
-      "at": "2026-11-15T08:00:54.448Z",
-      "source": "tg-thenima",
-      "title": "Anthropic حالا پشتیبانی از تم‌های سفارشی رو به نسخه‌ی دسکتاپ Claude Code اضافه کرده. لازم نیست",
-      "url": "https://t.me/thenimaonAI/514",
-      "reason": "denied_link",
-      "slot": "2026-11-15T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-15|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7213",
-      "date": "2026-11-15",
-      "at": "2026-11-15T08:00:54.448Z",
-      "source": "tg-mohammad-zammani",
-      "title": "🤖گوگل یه آپدیت جزئی روی صفحه تنظیمات آرتیفکت جدید «Comic» تو Gemini Notebook اعمال کرده که",
-      "url": "https://t.me/Mohammad_zammani/7213",
-      "reason": "denied_link",
-      "slot": "2026-11-15T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-15|tg-matin-senpai|https://t.me/MatinSenPaii/5881",
       "date": "2026-11-15",
@@ -32316,6 +32328,30 @@
       "reason": "model_skip",
       "slot": "2026-11-29T08:30+03:30",
       "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-mgh-mobin|https://t.me/mgh_mobin/523",
+      "date": "2026-11-29",
+      "at": "2026-11-29T08:01:09.628Z",
+      "source": "tg-mgh-mobin",
+      "title": "Polymarket (@Polymarket) on X",
+      "url": "https://t.me/mgh_mobin/523",
+      "reason": "denied_link",
+      "slot": "2026-11-29T11:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-techiin|https://t.me/techiin_ir/20876",
+      "date": "2026-11-29",
+      "at": "2026-11-29T08:01:09.628Z",
+      "source": "tg-techiin",
+      "title": "✅ واگذاری اراده انسان به هوش مصنوعی ایده مضحک و پوچی است",
+      "url": "https://t.me/techiin_ir/20876",
+      "reason": "denied_link",
+      "slot": "2026-11-29T11:30+03:30",
+      "kind": "post",
       "mainEligible": false
     }
   ],
