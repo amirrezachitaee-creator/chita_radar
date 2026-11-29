@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T17:01:37.871Z",
+  "updatedAt": "2026-11-29T19:32:00.266Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -20480,6 +20480,60 @@
       "slot": "2026-11-29T20:30+03:30",
       "title": "وسط کد زدن، Claude Code بن شد یا خوردی به سقف ۵ ساعته؟ 😤",
       "url": "https://tars.chat/s/4x3zqk"
+    },
+    "url:e83b0c6dad0f6cad": {
+      "at": "2026-11-29T19:31:25.089Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "گوگل داره به رقیب جدی ElevenLabs تبدیل می‌شه! 🎙️",
+      "url": "https://t.me/codecloude/2631"
+    },
+    "title:ba55788abc6fd2de": {
+      "at": "2026-11-29T19:31:25.089Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "گوگل داره به رقیب جدی ElevenLabs تبدیل می‌شه! 🎙️",
+      "url": "https://t.me/codecloude/2631"
+    },
+    "url:cfa83d9b6d404e14": {
+      "at": "2026-11-29T19:31:57.498Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "tools",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "🍿 دسکتاپ ویندوزت رو با DeskBox مرتب کن",
+      "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
+    },
+    "title:4769846cbdbcd6e8": {
+      "at": "2026-11-29T19:31:57.498Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "tools",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "🍿 دسکتاپ ویندوزت رو با DeskBox مرتب کن",
+      "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
+    },
+    "url:b9c6481e8be5e430": {
+      "at": "2026-11-29T19:32:00.263Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "انویدیا وارد رقابت جدی تولید محتوای بصری با هوش مصنوعی شد! 🔥",
+      "url": "http://huggingface.co/nvidia"
+    },
+    "title:4b79c8682042e1b7": {
+      "at": "2026-11-29T19:32:00.263Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-11-29T23:00+03:30",
+      "title": "انویدیا وارد رقابت جدی تولید محتوای بصری با هوش مصنوعی شد! 🔥",
+      "url": "http://huggingface.co/nvidia"
     }
   },
   "deferred": {
@@ -25931,6 +25985,14 @@
       "cost": 0.0013517,
       "tokens": 9459,
       "posts": []
+    },
+    "2026-11-29T23:00+03:30": {
+      "at": "2026-11-29T19:32:00.263Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0018362512,
+      "tokens": 20686,
+      "posts": []
     }
   },
   "published": [
@@ -28877,128 +28939,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8639,
-      "last_at": "2026-11-29T13:53:54+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 8641,
+      "last_at": "2026-11-29T18:00:53+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "pedramgholizadeh": {
       "last_id": 823,
       "last_at": "2026-11-28T15:14:47+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "ai_farshad": {
-      "last_id": 6557,
-      "last_at": "2026-11-29T15:30:59+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 6558,
+      "last_at": "2026-11-29T18:37:21+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "Mohammad_zammani": {
       "last_id": 7297,
       "last_at": "2026-11-29T09:21:34+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "techiin_ir": {
-      "last_id": 20882,
-      "last_at": "2026-11-27T19:47:10+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 20884,
+      "last_at": "2026-11-28T09:03:07+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "mgh_mobin": {
       "last_id": 523,
       "last_at": "2026-11-29T05:44:21+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "web3nabu": {
-      "last_id": 2208,
-      "last_at": "2026-11-29T16:01:12+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 2210,
+      "last_at": "2026-11-29T19:01:16+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "asrnovin_ir": {
       "last_id": 11569,
       "last_at": "2026-11-29T16:08:47+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "shayanode": {
-      "last_id": 278,
-      "last_at": "2026-11-29T09:01:03+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 279,
+      "last_at": "2026-11-29T09:01:49+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "aibysadeghi": {
       "last_id": 72,
       "last_at": "2026-11-19T20:20:03+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "codecloude": {
-      "last_id": 2629,
-      "last_at": "2026-11-28T17:50:09+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 2632,
+      "last_at": "2026-11-29T19:06:53+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "dunijet_ai": {
-      "last_id": 2646,
-      "last_at": "2026-11-29T14:02:45+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "last_id": 2647,
+      "last_at": "2026-11-29T18:20:30+00:00",
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "marketing_aida": {
       "last_id": 114,
       "last_at": "2026-11-26T11:03:22+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "miladxtalks": {
       "last_id": 253,
       "last_at": "2026-11-27T17:28:25+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "Sajadverse": {
       "last_id": 1268,
       "last_at": "2026-11-29T14:18:45+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "MatinSenPaii": {
       "last_id": 6017,
       "last_at": "2026-11-29T07:20:29+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     },
     "thenimaonAI": {
       "last_id": 621,
       "last_at": "2026-11-29T11:59:32+00:00",
-      "checked_at": "2026-11-29T17:01:05.178Z"
+      "checked_at": "2026-11-29T19:31:10.756Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-15|tg-archive-tell|https://t.me/ArchiveTell/8420",
-      "date": "2026-11-15",
-      "at": "2026-11-15T19:31:03.958Z",
-      "source": "tg-archive-tell",
-      "title": "📣 تلگرام یک دستیار مبتنی بر هوش مصنوعی جدید معرفی خواهد کرد.",
-      "url": "https://t.me/ArchiveTell/8420",
-      "reason": "denied_link",
-      "slot": "2026-11-15T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-15|tg-techiin|https://t.me/techiin_ir/20781",
-      "date": "2026-11-15",
-      "at": "2026-11-15T19:31:03.958Z",
-      "source": "tg-techiin",
-      "title": "✅ تصویب تشکیل صندوق سرمایه‌گذاری خطرپذیر بورسی هوش‌مصنوعی",
-      "url": "https://t.me/techiin_ir/20781",
-      "reason": "denied_link",
-      "slot": "2026-11-15T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-15|tg-shayanode|https://t.me/shayanode/208",
-      "date": "2026-11-15",
-      "at": "2026-11-15T19:31:03.958Z",
-      "source": "tg-shayanode",
-      "title": "ربات شخص سازی شده برای شرکت ها و بیزنس ها قابل سفارشه🙏🏼",
-      "url": "https://t.me/shayanode/208",
-      "reason": "denied_link",
-      "slot": "2026-11-15T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-16|offer-watch:ai-free|https://aifree.dev/free-api-credits",
       "date": "2026-11-16",
@@ -32608,6 +32634,18 @@
       "url": "https://tars.chat/?utm_campaign=dev-claude-code&utm_content=sut-ad&utm_medium=social&utm_source=telegram",
       "reason": "source_not_official",
       "slot": "2026-11-29T20:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-11-29|tg-codecloude|https://t.me/codecloude/2631",
+      "date": "2026-11-29",
+      "at": "2026-11-29T19:31:10.756Z",
+      "source": "tg-codecloude",
+      "title": "گوگل داره به رقیب جدی ElevenLabs تبدیل می‌شه! 🎙️",
+      "url": "https://t.me/codecloude/2631",
+      "reason": "denied_link",
+      "slot": "2026-11-29T23:00+03:30",
       "kind": "offer",
       "mainEligible": false
     }
