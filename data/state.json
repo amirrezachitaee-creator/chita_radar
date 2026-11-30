@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T17:15:39.463Z",
+  "updatedAt": "2026-11-30T19:43:53.575Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -21173,59 +21173,135 @@
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "benchmark": false
+    },
+    "url:2dd9d07fb14f0013": {
+      "at": "2026-11-30T19:31:33.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "به مدت یک هفته API چهار مدل زیر به‌صورت رایگان در HyperAPI ارائه خواهند شد💰",
+      "url": "http://hyperapi.cloud/pricing"
+    },
+    "title:e32054007677f27e": {
+      "at": "2026-11-30T19:31:33.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "به مدت یک هفته API چهار مدل زیر به‌صورت رایگان در HyperAPI ارائه خواهند شد💰",
+      "url": "http://hyperapi.cloud/pricing"
+    },
+    "url:82d2b5a2e2566c8a": {
+      "at": "2026-11-30T19:31:34.763Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "✅ معرفی مدل هوش مصنوعی MAGI-2 با توانایی تولید ویدئوهای 30 ثانیه‌ای",
+      "url": "https://t.me/techiin_ir/20892"
+    },
+    "title:8ca9750c854e519d": {
+      "at": "2026-11-30T19:31:34.763Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "✅ معرفی مدل هوش مصنوعی MAGI-2 با توانایی تولید ویدئوهای 30 ثانیه‌ای",
+      "url": "https://t.me/techiin_ir/20892"
+    },
+    "url:06da91611aef6ab1": {
+      "at": "2026-11-30T19:31:35.055Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "🌿 با یک عکس، راهنمای کامل نگهداری گیاهت رو بساز!",
+      "url": "https://t.me/ai_farshad/6562"
+    },
+    "title:9eb2a7a97125d973": {
+      "at": "2026-11-30T19:31:35.055Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "🌿 با یک عکس، راهنمای کامل نگهداری گیاهت رو بساز!",
+      "url": "https://t.me/ai_farshad/6562"
+    },
+    "url:4cb5023c07b7f074": {
+      "at": "2026-11-30T19:31:38.114Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4"
+    },
+    "title:00f8eba890026099": {
+      "at": "2026-11-30T19:31:38.114Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4"
+    },
+    "url:1925a887711cbaf2": {
+      "at": "2026-11-30T19:31:52.048Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "benchmark": false
+    },
+    "title:85a76663204aa1c1": {
+      "at": "2026-11-30T19:31:52.048Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "benchmark": false
+    },
+    "url:90afa130b1a563a0": {
+      "at": "2026-11-30T19:31:54.250Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+    },
+    "title:185026caae7e5e71": {
+      "at": "2026-11-30T19:31:54.250Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+    },
+    "url:a435f3dde9cf1dba": {
+      "at": "2026-11-30T19:43:53.571Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "benchmark": false
+    },
+    "title:905937160d751590": {
+      "at": "2026-11-30T19:43:53.571Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-11-30T23:00+03:30",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:0cda3e0008b79c9a": {
-      "id": "defer:url:0cda3e0008b79c9a",
-      "at": "2026-11-27T19:31:52.417Z",
-      "firstAt": "2026-11-27T19:31:52.417Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:0cda3e0008b79c9a",
-        "title:e7689753812c4484"
-      ],
-      "canonical": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports",
-      "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-        "link": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-        "canonical": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports",
-        "published": "Fri, 27 Nov 2026 18:27:02 +0000",
-        "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
-        ],
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:0cda3e0008b79c9a",
-          "title:e7689753812c4484"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:08f091640aa6ea32": {
       "id": "defer:url:08f091640aa6ea32",
       "at": "2026-11-27T20:25:06.210Z",
@@ -21774,9 +21850,9 @@
     },
     "defer:url:1ab986922507779e": {
       "id": "defer:url:1ab986922507779e",
-      "at": "2026-11-30T17:01:43.285Z",
+      "at": "2026-11-30T19:31:35.220Z",
       "firstAt": "2026-11-30T13:31:20.365Z",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "fetch_failed",
       "reasons": [
         "category_consecutive",
@@ -21822,56 +21898,10 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:1ab986922507779e",
-          "attempts": 0
+          "attempts": 1
         }
       },
       "detail": "HTTP 403 <!DOCTYPE html><title>Checking your browser...</title><noscript><p>Javascript required</p></noscript><meta content=\"widt"
-    },
-    "defer:url:4cb5023c07b7f074": {
-      "id": "defer:url:4cb5023c07b7f074",
-      "at": "2026-11-30T13:31:20.365Z",
-      "firstAt": "2026-11-30T13:31:20.365Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:4cb5023c07b7f074",
-        "title:00f8eba890026099"
-      ],
-      "canonical": "https://www.producthunt.com/products/parallel-4",
-      "title": "Parallel AI for Google Ads",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Parallel AI for Google Ads",
-        "link": "https://www.producthunt.com/products/parallel-4",
-        "canonical": "https://www.producthunt.com/products/parallel-4",
-        "published": "2026-11-29T18:55:07-08:00",
-        "summary": "<p> Stop burning ad spend. Audit, build & run campaigns safely </p> <p> <a href=\"https://www.producthunt.com/products/parallel-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1336340?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/parallel-4",
-        "images": [],
-        "ageHours": 10.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:4cb5023c07b7f074",
-          "title:00f8eba890026099"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:66895e1347c8d6ff": {
       "id": "defer:url:66895e1347c8d6ff",
@@ -22646,374 +22676,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:51c00065a2131004": {
-      "id": "defer:url:51c00065a2131004",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:51c00065a2131004",
-        "title:a19780b61d4038ae"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37948v1",
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-        "link": "https://arxiv.org/abs/2611.37948v1",
-        "canonical": "https://arxiv.org/abs/2611.37948v1",
-        "published": "2026-11-27T18:59:03Z",
-        "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37948v1",
-        "images": [],
-        "ageHours": 70,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:51c00065a2131004",
-          "title:a19780b61d4038ae"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a2e973da45677f6b": {
-      "id": "defer:url:a2e973da45677f6b",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a2e973da45677f6b",
-        "title:e259ae0cc3bc71c9"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37955v1",
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-        "link": "https://arxiv.org/abs/2611.37955v1",
-        "canonical": "https://arxiv.org/abs/2611.37955v1",
-        "published": "2026-11-27T18:59:52Z",
-        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37955v1",
-        "images": [],
-        "ageHours": 70,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a2e973da45677f6b",
-          "title:e259ae0cc3bc71c9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d248d7b70acb8540": {
-      "id": "defer:url:d248d7b70acb8540",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:d248d7b70acb8540",
-        "title:1b6590de0d9a215c"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37953v1",
-      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-        "link": "https://arxiv.org/abs/2611.37953v1",
-        "canonical": "https://arxiv.org/abs/2611.37953v1",
-        "published": "2026-11-27T18:59:45Z",
-        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. We derive theoretical results showing that, under abrupt changes in the data distribution, LACI applies a stronger corrective update than ACI and hence can improve the calibration within operational local window. Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37953v1",
-        "images": [],
-        "ageHours": 70,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d248d7b70acb8540",
-          "title:1b6590de0d9a215c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:4b8e3dd5e10fce6f": {
-      "id": "defer:url:4b8e3dd5e10fce6f",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:4b8e3dd5e10fce6f",
-        "title:04f998005a7029cb"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37952v1",
-      "title": "Native Position Reindexing for Sparse Attention",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Native Position Reindexing for Sparse Attention",
-        "link": "https://arxiv.org/abs/2611.37952v1",
-        "canonical": "https://arxiv.org/abs/2611.37952v1",
-        "published": "2026-11-27T18:59:26Z",
-        "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points ($74.10 \\to 80.24$) and 4.40 HELMET points ($42.97 \\to 47.37$). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37952v1",
-        "images": [],
-        "ageHours": 70,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:4b8e3dd5e10fce6f",
-          "title:04f998005a7029cb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a1671a5a48a364dd": {
-      "id": "defer:url:a1671a5a48a364dd",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a1671a5a48a364dd",
-        "title:9ffbbef68da9bbb6"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37936v1",
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-        "link": "https://arxiv.org/abs/2611.37936v1",
-        "canonical": "https://arxiv.org/abs/2611.37936v1",
-        "published": "2026-11-27T18:57:10Z",
-        "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37936v1",
-        "images": [],
-        "ageHours": 70.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a1671a5a48a364dd",
-          "title:9ffbbef68da9bbb6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7722888ae1d33fa1": {
-      "id": "defer:url:7722888ae1d33fa1",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7722888ae1d33fa1",
-        "title:49d94bafe6b705d0"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37941v1",
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-        "link": "https://arxiv.org/abs/2611.37941v1",
-        "canonical": "https://arxiv.org/abs/2611.37941v1",
-        "published": "2026-11-27T18:58:09Z",
-        "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37941v1",
-        "images": [],
-        "ageHours": 70.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7722888ae1d33fa1",
-          "title:49d94bafe6b705d0"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:dde419891fc124dd": {
-      "id": "defer:url:dde419891fc124dd",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:dde419891fc124dd",
-        "title:adc72a683fa82eb8"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37917v1",
-      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-        "link": "https://arxiv.org/abs/2611.37917v1",
-        "canonical": "https://arxiv.org/abs/2611.37917v1",
-        "published": "2026-11-27T18:52:43Z",
-        "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model failure modes can be reshaped so that, when defenses fail, they preferentially produce reduced-actionability outputs rather than highly actionable harm. Inspired by honeypots in computer security, we construct responses that are frequently flagged as harmful by automated judges yet provide limited real-world operational value, and treat them as hard negatives in the safety training pipeline. Our findings show that shaping how models fail under attack can improve overall safety by reducing both the real-world impact and the frequency of harmful failures, and serves as a practical complement to ASR-based evaluations. Our code is available at https://github.com/samuelsimko/training_with_honeypots.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37917v1",
-        "images": [],
-        "ageHours": 70.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:dde419891fc124dd",
-          "title:adc72a683fa82eb8"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c2fa296a373e2b11": {
-      "id": "defer:url:c2fa296a373e2b11",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c2fa296a373e2b11",
-        "title:c196762df45c3589"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.37905v1",
-      "title": "Neurosymbolic disaster assessment from satellite imagery",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Neurosymbolic disaster assessment from satellite imagery",
-        "link": "https://arxiv.org/abs/2611.37905v1",
-        "canonical": "https://arxiv.org/abs/2611.37905v1",
-        "published": "2026-11-27T18:47:03Z",
-        "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.37905v1",
-        "images": [],
-        "ageHours": 70.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c2fa296a373e2b11",
-          "title:c196762df45c3589"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:d8ce1ccdf4ac4fcb": {
       "id": "defer:url:d8ce1ccdf4ac4fcb",
       "at": "2026-11-30T17:01:43.265Z",
@@ -23055,6 +22717,203 @@
         "keys": [
           "url:d8ce1ccdf4ac4fcb",
           "title:b45e9635ef03cfaf"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:231649c88b437bc2": {
+      "id": "defer:url:231649c88b437bc2",
+      "at": "2026-11-30T19:31:35.069Z",
+      "firstAt": "2026-11-30T19:31:35.069Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:231649c88b437bc2",
+        "title:48a9fbef9f612d2e"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "canonical": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+        "published": "Mon, 30 Nov 2026 19:10:31 +0000",
+        "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png"
+        ],
+        "ageHours": 0.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:231649c88b437bc2",
+          "title:48a9fbef9f612d2e"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2270c217aa861566": {
+      "id": "defer:url:2270c217aa861566",
+      "at": "2026-11-30T19:31:35.069Z",
+      "firstAt": "2026-11-30T19:31:35.069Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:2270c217aa861566",
+        "title:b694f53de0a71430"
+      ],
+      "canonical": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+        "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+        "canonical": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+        "published": "Mon, 30 Nov 2026 17:28:24 +0000",
+        "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+        "images": [],
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:2270c217aa861566",
+          "title:b694f53de0a71430"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:97656cdd38fc84c5": {
+      "id": "defer:url:97656cdd38fc84c5",
+      "at": "2026-11-30T19:31:35.069Z",
+      "firstAt": "2026-11-30T19:31:35.069Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:97656cdd38fc84c5",
+        "title:b7f46dc9a775b4bf"
+      ],
+      "canonical": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "canonical": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+        "published": "Mon, 30 Nov 2026 17:22:08 +0000",
+        "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-500x500.jpg"
+        ],
+        "ageHours": 2.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:97656cdd38fc84c5",
+          "title:b7f46dc9a775b4bf"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c342853d324ffd16": {
+      "id": "defer:url:c342853d324ffd16",
+      "at": "2026-11-30T19:31:35.069Z",
+      "firstAt": "2026-11-30T19:31:35.069Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:c342853d324ffd16",
+        "title:784d5aefad88cc80"
+      ],
+      "canonical": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "link": "https://openai.com/business/customer-stories/netomi-2026",
+        "canonical": "https://openai.com/business/customer-stories/netomi-2026",
+        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/business/customer-stories/netomi-2026",
+        "images": [],
+        "ageHours": 11.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c342853d324ffd16",
+          "title:784d5aefad88cc80"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27671,6 +27530,52 @@
           "at": "2026-11-30T17:15:39.460Z"
         }
       ]
+    },
+    "2026-11-30T23:00+03:30": {
+      "at": "2026-11-30T19:31:52.048Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "دستیار هوش مصنوعی امنیت سایبری برای کسب‌وکارهای کوچک",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-30/23-00-2",
+      "messageId": 191,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0031339336,
+      "tokens": 63714,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "حمله سایبری با ابزارهای هوش مصنوعی به حساب‌های College Board",
+          "category": "security",
+          "status": "sent",
+          "messageId": 190,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-30/23-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007669928,
+          "tokens": 21911,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-11-30T19:31:52.047Z"
+        },
+        {
+          "title": "دستیار هوش مصنوعی امنیت سایبری برای کسب‌وکارهای کوچک",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 191,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-11-30/23-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008399496,
+          "tokens": 22683,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-11-30T19:43:53.571Z"
+        }
+      ]
     }
   },
   "published": [
@@ -30721,120 +30626,132 @@
       "sourceTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "sourceText": "Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources.\nModel suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on MMLU and supports a context length of just 2,048 tokens.\nResearchers have asked us for small, open models they can study on modest hardware. With Olmicro, we’re bringing Pythia’s approach to a newer generation of language models.\nOur largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers. All five models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs. We also demonstrate that even the smallest Olmicro models can be post-trained to substantially improve their mathematical reasoning capabilities with relatively little compute.\nWe’re opening the entire training process, including all five models, intermediate checkpoints, tr",
       "at": "2026-11-30T17:15:39.460Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-11-30T23:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "حمله سایبری با ابزارهای هوش مصنوعی به حساب‌های College Board",
+      "why": "این حمله نشان می‌ده که ابزارهای هوش مصنوعی حالا تهدیدی جدی برای زیرساخت‌های آموزشی و حساب‌های کاربری میلیون‌ها نفر هستن و سازمان‌ها باید امنیت خودشون رو جدی‌تر بگیرن.",
+      "dedupe_key": "college-board-cyberattack-ai",
+      "post_key": "2026-11-30/23-00/1",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "sourceTitle": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "sourceText": "The nonprofit behind the SAT and AP exams said it suffered a cyberattack last week involving hackers using “sophisticated AI tools.”\nCollege Board released multiple statements over the weekend warning that user accounts and some of their products were impacted by a recent cybersecurity incident.\n“Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,” the organization said. “While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile [College Scholarship Service] applications for financial aid.”\nThe hackers gained access to basic information about users and the ability to reset passwords.\nFederal law enforcement has been contacted about the incident but the College Board reiterated that there is no evidence showing the hackers accessed their repository of test scores or content.\nCollege Board has existed since 1899 and now runs the SAT college entrance exam as well as the AP exams. According to ProPublica, the organization reported $1.17 billion in revenue in 2024.\nNew College Board accounts cannot currently be created due to the attack but existing accounts can be accessed. The accounts that were accessed were proactively disabled and users were urged to contact College Board for assistance.\nThe organization plans to contact all users affected by the incident, and an extra authentication step was added to the l",
+      "at": "2026-11-30T19:31:52.048Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-11-30T23:00+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "دستیار هوش مصنوعی امنیت سایبری برای کسب‌وکارهای کوچک",
+      "why": "بیشتر کسب‌وکارهای کوچک تیم امنیتی ندارند؛ این ابزار به صاحبانشان می‌گوید اول چه کاری را انجام بدهند و قدم‌به‌قدم همراهی‌شان می‌کند.",
+      "dedupe_key": "openai-smart-biz-it-dots",
+      "post_key": "2026-11-30/23-00/2",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots/",
+      "sourceTitle": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "sourceText": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.\nShawn Thornton is building a cybersecurity product while running the services business behind it. At Detroit-based ⁠ (opens in a new window) Smart Biz iT ⁠ (opens in a new window) , his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav ⁠ (opens in a new window) , their cyber coach that gives business owners a prioritized security plan.\nShawn uses his dot, which he named Alfred, as a chief of staff to help manage client work and SecuriNav development.\nShawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes.\nBefore dots, Shawn was often jumping between AI chats, tracking progress, and carrying information from one conversation to the next. Keeping work moving required too much manual work.\nNow Shawn uses his dot to sort incoming requests, organize his schedule, keep track of follow-ups, and coordinate SecuriNav product development.\nShawn still sets the priorities and makes the decisions. Alfred makes it easier by gathering information and bringing back what’s ready for review or needs Shawn’s judgment. He says, “I don’t have to keep checking five places to know what needs a decision or a follow-up.”\nFor example, Shawn asked Alfred to gather evidence for an internal security review. Alfred opened a separate task and came back with a clea",
+      "at": "2026-11-30T19:43:53.571Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8653,
-      "last_at": "2026-11-30T16:29:49+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 8656,
+      "last_at": "2026-11-30T18:24:46+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "ai_farshad": {
-      "last_id": 6561,
-      "last_at": "2026-11-30T13:30:02+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 6562,
+      "last_at": "2026-11-30T17:20:48+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "Mohammad_zammani": {
       "last_id": 7301,
       "last_at": "2026-11-30T16:33:49+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "techiin_ir": {
-      "last_id": 20890,
-      "last_at": "2026-11-28T17:59:59+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 20892,
+      "last_at": "2026-11-28T18:39:15+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "mgh_mobin": {
       "last_id": 527,
       "last_at": "2026-11-30T13:05:50+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "web3nabu": {
-      "last_id": 2212,
-      "last_at": "2026-11-30T16:43:00+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 2213,
+      "last_at": "2026-11-30T19:03:31+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "asrnovin_ir": {
-      "last_id": 11573,
-      "last_at": "2026-11-30T10:51:22+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 11576,
+      "last_at": "2026-11-30T17:53:45+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "shayanode": {
-      "last_id": 290,
-      "last_at": "2026-11-29T13:32:59+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "last_id": 291,
+      "last_at": "2026-11-29T13:35:32+00:00",
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "codecloude": {
       "last_id": 2635,
       "last_at": "2026-11-29T21:59:50+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "dunijet_ai": {
       "last_id": 2649,
       "last_at": "2026-11-30T09:34:24+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "marketing_aida": {
       "last_id": 116,
       "last_at": "2026-11-30T12:02:56+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "miladxtalks": {
       "last_id": 253,
       "last_at": "2026-11-27T17:28:25+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "Sajadverse": {
       "last_id": 1268,
       "last_at": "2026-11-29T14:18:45+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "MatinSenPaii": {
       "last_id": 6023,
       "last_at": "2026-11-30T12:46:01+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     },
     "thenimaonAI": {
       "last_id": 628,
       "last_at": "2026-11-30T13:30:01+00:00",
-      "checked_at": "2026-11-30T17:01:27.459Z"
+      "checked_at": "2026-11-30T19:31:17.925Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-16|techcrunch|https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-      "date": "2026-11-16",
-      "at": "2026-11-16T17:57:09.157Z",
-      "source": "techcrunch",
-      "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM | TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-      "reason": "source_not_official",
-      "slot": "2026-11-16T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-16|tg-codecloude|https://t.me/codecloude/2593",
-      "date": "2026-11-16",
-      "at": "2026-11-16T19:30:56.427Z",
-      "source": "tg-codecloude",
-      "title": "🎬 یه سناریو بنویس، یه فیلم کامل تحویل بگیر! 🤯🔥",
-      "url": "https://t.me/codecloude/2593",
-      "reason": "denied_link",
-      "slot": "2026-11-16T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-17|offer-watch:perq|https://perq.sh/",
       "date": "2026-11-17",
@@ -34350,16 +34267,21 @@
       "slot": "2026-11-30T20:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-11-30|tg-techiin|https://t.me/techiin_ir/20892",
+      "date": "2026-11-30",
+      "at": "2026-11-30T19:31:17.925Z",
+      "source": "tg-techiin",
+      "title": "✅ معرفی مدل هوش مصنوعی MAGI-2 با توانایی تولید ویدئوهای 30 ثانیه‌ای",
+      "url": "https://t.me/techiin_ir/20892",
+      "reason": "denied_link",
+      "slot": "2026-11-30T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-shayanode",
-      "title": "پیش‌فروش مینی‌دوره ساخت ربات تلگرام با Codex 🤖",
-      "url": "https://t.me/shaynmll",
-      "slot": "2026-11-16T23:00+03:30",
-      "at": "2026-11-16T19:30:56.427Z"
-    },
     {
       "source": "tg-techiin",
       "title": "✅ حرفه‌ای ترین دوره‌های آموزش پایتون دنیا برای کاربران تِک‌این رایگان شد",
@@ -34737,6 +34659,13 @@
       "url": "https://t.me/thenimaonAI/625",
       "slot": "2026-11-30T17:00+03:30",
       "at": "2026-11-30T13:31:00.205Z"
+    },
+    {
+      "source": "tg-ai-farshad",
+      "title": "🌿 با یک عکس، راهنمای کامل نگهداری گیاهت رو بساز!",
+      "url": "https://t.me/ai_farshad/6562",
+      "slot": "2026-11-30T23:00+03:30",
+      "at": "2026-11-30T19:31:17.925Z"
     }
   ],
   "reviewPending": {},
