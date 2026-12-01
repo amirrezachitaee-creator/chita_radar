@@ -1,0 +1,166 @@
+RUN 46627281932 | send/main | slot auto | 2026-12-01T10:31:21Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-01T14:00+03:30 | WEEK 2026-11-28 | MODE SEND
+QUOTA tools 8/31 | models 6/24 | security 3/11 | business 4/11
+DAILY 4/11
+DIVERSITY_TARGET business | slot 14:00
+DEFERRED_POOL 35
+  DEFERRED source_daily | try 0/3 | AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst
+  DEFERRED category_consecutive | try 1/3 | مدل جدید OpenAI یه معما تاریخی رو توی ۲۰ دقیقه حل کرد
+  DEFERRED source_daily | try 0/3 | OpenAI echoes Anthropic’s call to pace AI, minus the details
+  DEFERRED source_daily | try 0/3 | Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+  DEFERRED source_daily | try 0/3 | OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.
+SOURCE_DISCOVERY already_ran date=2026-12-01 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=173 nodate=0 nonai=0 dup=17 dup_other=0 kept=70 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=318 pending=31 leads=5 nolink=1 nonai=0 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:966,review:17 delivered=983 window=30d
+TELEGRAM_EDU_DUPLICATES 1 skipped=worked_story
+  EDU_DUPLICATE shayanode | این یک بخش کوچیک از قسمت اوله دوره ساخت ربات تلگرامه وقتی میگم قراره یکی از | already main: این یک بخش کوچیک از قسمت اوله دوره ساخت ربات تلگرامه
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | ✴️ دسترسی رایگان به مدل DeepSeek V4.1 Flash از 1 تا 14 دسامبر در WorkBuddy | already main: 🔥مدل Hy4 Flash رایگان در OpenCode
+  STORY_DUPLICATE arXiv | The Emergence of Action Spaces in Reinforcement Learning | already main: GTAGym: AAA Game Tasks Environment for Evaluation and Reinforcement Learning
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+REVIEW_DRAFT ArchiveTell | 🤡 بلک‌فرایدی Infinall: همه مدل‌ها رایگان | 419 chars
+  REVIEW_ITEM id=ac02bcfd08 message=386
+  REVIEW_REQUIRED reason=referral_link sent=386
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/14-00-4919735e
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD codecloude | education | خب کپ‌کات هم رسماً به ChatGPT اومد؛ تدوین ویدیو فقط با چت کردن! 🔥
+  EDU_REVIEW leads=1 sent=1 ids=387 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/14-00-education/education.txt
+RELEVANCE candidates=65 kept=48 dropped=17
+  SKIP_NOT_AI Product Hunt | AWS Quick Docs, Sheets & Slides
+  SKIP_NOT_AI Product Hunt | Aulopolis 2.0
+  SKIP_NOT_AI arXiv | Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation
+  SKIP_NOT_AI Product Hunt | Xiaomi-Lens-0
+  SKIP_NOT_AI The Record | Azerbaijani civil society figures targeted with novel Windows malware made for spying
+  SKIP_NOT_AI TechCrunch | Eight Sleep offers free replacements after update disables some of its older devices
+  SKIP_NOT_AI TechCrunch | Africa’s Loftyinc Capital closes $60M fund to back early-stage startups
+  SKIP_NOT_AI Artificial Analysis Articles | Toward a safer future: the Artificial Analysis Safety Index
+  SKIP_NOT_AI ... +9 more
+DIVERSITY target=business queue=4 fresh=28 deferred=35 rejected=source_daily:15,source_consecutive:1,category_daily:5
+  DIVERSITY_QUEUE tools:The Decoder | tools:Product Hunt | models:NVIDIA AI Blog | models:arXiv
+QUEUE_SKIPPED 54
+  QUEUE_SKIP source_daily | TechCrunch | AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI echoes Anthropic’s call to pace AI, minus the details
+  QUEUE_SKIP source_daily | TechCrunch | Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.
+  QUEUE_SKIP category_daily | The Decoder | SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August
+  QUEUE_SKIP source_daily | TechCrunch | UK says cyberattack on pensions department was ‘AI-enabled’
+  QUEUE_SKIP source_daily | TechCrunch | New AI-driven chemistry discovery points the way to ‘alien science’
+  QUEUE_SKIP source_daily | TechCrunch | Google backtracks on controversial AI training policy
+  QUEUE_SKIP source_daily | TechCrunch | Nvidia tightens chip controls with new hires and tracking requirements
+  QUEUE_SKIP source_daily | TechCrunch | Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia
+  QUEUE_SKIP ... +44 more
+QUEUE_HELD 4
+  QUEUE_HOLD source_daily | M G H M O B I N | APInex — One API for every model
+  QUEUE_HOLD category_daily | NVIDIA AI Blog | America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers
+  QUEUE_HOLD source_daily | TechCrunch | India leads Soket’s $27M round after VCs balked at its AI model ambitions
+  QUEUE_HOLD source_consecutive | The Record | Cyberattack on British government was AI-enabled, Prime Minister says
+ATTEMPT 1/4 | deferred 1/3 The Decoder | Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data | 0.9h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED category_fresh | one repair retry
+  REPAIR_QA PASS | score 4/4 | problems none | warnings none
+  MODEL_SKIP stale | این آیتم برای دسته tools تازه نیست؛ سن خبر از حداکثر سن مجاز گذشته است.
+ATTEMPT 2/4 | deferred 0/3 Product Hunt | Kogvio 2.0 | 17.8h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 300 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط یک تیتر و لینک است و هیچ جزئیات، عدد یا توضیح قابل ردیابی درباره ابزار ندارد.
+ATTEMPT 3/4 NVIDIA AI Blog | NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks | 0.5h
+  TOOL_LINK candidate https://github.com/NVIDIA/model-risk-bench | score 38
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  CATEGORY_FIX tools->models model_release
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED body_paragraphs | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 43/43 | problems none | warnings none
+POST 1/2 status=sent category=models | QA 43/43 | $0.000781 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-01/14-00
+ATTEMPT 4/4 arXiv | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | 15.5h
+  TOOL_LINK candidate https://github.com/jingchenchen/SelfGuard | score 28
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED ai_relevance | score 40/43
+RESULT SENT category=models | offer=no | image=yes | QA 43/43 | cost $0.003354 | post $0.000781 | tokens 72976
+TITLE انویدیا ابزار ارزیابی ریسک مدل‌های هوش مصنوعی را معرفی کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-01/14-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST models | sent | $0.000781 | انویدیا ابزار ارزیابی ریسک مدل‌های هوش مصنوعی را معرفی کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-01T10:32:32Z
+# گزارش روزانه 2026-12-01 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 5 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 5
+
+## آمار روز
+- پست ارسال‌شده: 5 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2، کسب‌وکار و بازار 2، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 12
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2، کسب‌وکار و بازار 2، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.005826
+- توکن: 118358
+- میانگین هر پست ارسال‌شده: $0.001165
+
+## سهمیه هفتگی (هفته 2026-11-28)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 8 | 31 | 23 |
+| مدل‌ها و پژوهش | 7 | 24 | 17 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 22 | 77 | 55 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001083 | 24560 | آنتروپیک آموزش مدل بعدی‌اش را شش هفته عقب انداخت |
+| 08:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001050 | 26356 | آنتوپیک طرح قانون ایمنی هوش مصنوعی را پیشنهاد کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000934 | 24396 | ۵ اسکریپت پایتون برای ساخت اولین ایجنت هوش مصنوعی |
+| 11:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 43/43 | $0.001979 | 21396 | گوگل مسدود کردن تاریخچه جستجو را برای انصراف‌دهندگان متوقف کرد |
+| 14:00 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000781 | 21650 | انویدیا ابزار ارزیابی ریسک مدل‌های هوش مصنوعی را معرفی کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 17
+- دلایل: از رصد آفر پیدا شد 4، لینک خارجی این پست پذیرفته نشد 10، لینک قابل استفاده ندارد 1، دریافت صفحه اصلی ناموفق بود 1، لینک ارجاعی حل نشده است 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 37
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-01.md
+SOURCE_STATUS 2026-12-01T10:32:32Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-01.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۱۰ آذر ۱۴۰۵
+پست امروز: 5 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 5
+صف بازبینی: 207 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 37
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46627281932
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
