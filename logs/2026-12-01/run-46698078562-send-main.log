@@ -1,0 +1,175 @@
+RUN 46698078562 | send/main | slot auto | 2026-12-01T17:01:08Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-01T20:30+03:30 | WEEK 2026-11-28 | MODE SEND
+QUOTA tools 9/31 | models 7/24 | security 3/11 | business 4/11
+DAILY 6/11
+DIVERSITY_TARGET models | slot 20:30
+DEFERRED_POOL 51
+  DEFERRED category_daily | try 0/3 | Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO
+  DEFERRED source_daily | try 0/3 | AI ‘encryption-breaking’ discovery is not a threat, cryptographers say
+  DEFERRED category_consecutive | try 1/3 | یه نفر با ترکیب چند تا Skill و مدل‌های Opus و Astra یه صحنه بی‌نهایت سایبرپانک
+  DEFERRED category_consecutive | try 0/3 | OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness
+  DEFERRED source_consecutive | try 0/3 | NVIDIA Advances Wireless Networks as Platforms for Physical AI
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 50h | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+SOURCE_DISCOVERY already_ran date=2026-12-01 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=158 nodate=0 nonai=0 dup=20 dup_other=0 kept=79 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=321 pending=33 leads=6 nolink=1 nonai=2 denied=1 promo=0 stale=0 before=0 dup=3 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:976,review:17 delivered=993 window=30d
+  EDU_LANG_SKIP Machine Learning Mastery | persian=0 latin=303 | Anatomy of an LLM Serving Engine
+  EDU_LANG_SKIP Machine Learning Mastery | persian=0 latin=49 | LLM Inference Engineering Roadmap
+TELEGRAM_EDU_LANG_SKIPPED 2 skipped=not_persian min_persian=10
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE The Decoder | OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss | already main: Anthropic Closes Up 17% After Massive IPO
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=c0c9ccb553 message=392
+  REVIEW_REQUIRED reason=denied_link sent=392
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/20-30-8dd6b09e
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | تیم Mosaic یه ابزار هوش مصنوعی جدید به اسم Motion (با عنوان کامل The General Video | 1594 chars
+  REVIEW_DRAFT_QA FAIL source | $0.001576
+  REVIEW_ITEM id=d71a3066ca message=393
+  REVIEW_REQUIRED reason=denied_link sent=393
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/20-30-d32bff08
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ مجهز شدن اپلیکیشن دوربین سامسونگ به دو قابلیت هوش مصنوعی جدید | 532 chars
+  REVIEW_ITEM id=eb3c5653ff message=394
+  REVIEW_REQUIRED reason=denied_link sent=394
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/20-30-f79f00cc
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | آموزش ساخت ویدیو های مستند وایرال با هوش مصنوعی به سبک ویدیو های نتفلیکس 🎥
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=395 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-01/20-30-education/education.txt
+RELEVANCE candidates=72 kept=53 dropped=19
+  SKIP_NOT_AI TechCrunch | Google expands its tools for publishers as search traffic dries up
+  SKIP_NOT_AI Product Hunt | Besydr
+  SKIP_NOT_AI arXiv | Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation
+  SKIP_NOT_AI The Record | Suspected Chinese-speaking hackers spy on Android phones in Romania, UAE
+  SKIP_NOT_AI TechCrunch | Google fixes Authenticator bug that locked iPhone users out of their accounts
+  SKIP_NOT_AI TechCrunch | Disney+ and Hulu officially merge into one streaming app
+  SKIP_NOT_AI TechCrunch | Threads now lets users propose and vote on new communities, adds recommendations
+  SKIP_NOT_AI TechCrunch | Khosla Ventures files to raise more than $6B across three new funds
+  SKIP_NOT_AI ... +11 more
+DIVERSITY target=models queue=4 fresh=19 deferred=51 rejected=source_daily:30,source_consecutive:8,category_daily:4,category_consecutive:2
+  DIVERSITY_QUEUE models:دانیجت | Dunijet | models:Hugging Face Blog | models:Google DeepMind Blog | security:Simon Willison - Prompt Injection
+QUEUE_SKIPPED 62
+  QUEUE_SKIP category_daily | Crunchbase News | Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO
+  QUEUE_SKIP source_daily | The Record | AI ‘encryption-breaking’ discovery is not a threat, cryptographers say
+  QUEUE_SKIP category_consecutive | دانیجت | Dunijet | یه نفر با ترکیب چند تا Skill و مدل‌های Opus و Astra یه صحنه بی‌نهایت سایبرپانک
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | NVIDIA Advances Wireless Networks as Platforms for Physical AI
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies
+  QUEUE_SKIP source_daily | NVIDIA AI Blog | America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers
+  QUEUE_SKIP ... +52 more
+QUEUE_HELD 12
+  QUEUE_HOLD source_daily | KDnuggets | The Only Free Course You Need To Become a Professional Data Engineer
+  QUEUE_HOLD category_daily | OpenAI News | OpenAI and AWS expand partnership at re:Invent
+  QUEUE_HOLD source_consecutive | The Decoder | GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap
+  QUEUE_HOLD source_daily | TechCrunch | Canada may take some public services offline following AI-powered hacks on government departments
+  QUEUE_HOLD source_daily | TechCrunch | Huang defends China chip strategy, denies national security violations
+  QUEUE_HOLD source_daily | KDnuggets | Frameworks That Will Define Agentic AI Development in 2027
+  QUEUE_HOLD source_daily | TechCrunch | FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome
+  QUEUE_HOLD source_daily | KDnuggets | 5 Free Zoomcamps From Data Pipelines to AI Agents
+  QUEUE_HOLD source_daily | KDnuggets | 7 Best Rust Packages for Building AI Agents in 2026
+  QUEUE_HOLD source_consecutive | The Decoder | Codex gains browser and desktop control, letting it build and test web apps autonomously
+  QUEUE_HOLD ... +2 more
+ATTEMPT 1/4 | deferred 1/3 دانیجت | Dunijet | مدل جدید OpenAI یه معما تاریخی رو توی ۲۰ دقیقه حل کرد | 0.7h
+  TOOL_LINK candidate https://techcrunch.com/latest/ | score 19
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  BODY_TRIM
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=models | QA 42/43 | $0.000915 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-01/20-30
+ATTEMPT 2/4 | deferred 0/3 Hugging Face Blog | Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion | 1.9h
+  TOOL_LINK candidate https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground | score 46
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
+  SLOT_GAP_WAIT 682s
+POST 2/2 status=sent category=tools | QA 42/43 | $0.000811 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-01/20-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.003452 | post $0.000811 | tokens 65185
+TITLE مدل‌های Granite Docling V2 از IBM منتشر شدند
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-01/20-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.000915 | مدل جدید OpenAI معمای تاریخی را در ۲۰ دقیقه حل کرد
+  POST tools | sent | $0.000811 | مدل‌های Granite Docling V2 از IBM منتشر شدند
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-01T17:14:24Z
+# گزارش روزانه 2026-12-01 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 8 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 8
+
+## آمار روز
+- پست ارسال‌شده: 8 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، کسب‌وکار و بازار 2، ابزارها و محصولات 3
+- آفر: ارسال‌شده 0 | بازبینی 6
+- آموزش‌های بازبینی: 4 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، کسب‌وکار و بازار 2، ابزارها و محصولات 3
+
+## هزینه
+- هزینه مدل: $0.009051
+- توکن: 173644
+- میانگین هر پست ارسال‌شده: $0.001131
+
+## سهمیه هفتگی (هفته 2026-11-28)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 10 | 31 | 21 |
+| مدل‌ها و پژوهش | 8 | 24 | 16 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 25 | 77 | 52 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001083 | 24560 | آنتروپیک آموزش مدل بعدی‌اش را شش هفته عقب انداخت |
+| 08:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001050 | 26356 | آنتوپیک طرح قانون ایمنی هوش مصنوعی را پیشنهاد کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000934 | 24396 | ۵ اسکریپت پایتون برای ساخت اولین ایجنت هوش مصنوعی |
+| 11:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 43/43 | $0.001979 | 21396 | گوگل مسدود کردن تاریخچه جستجو را برای انصراف‌دهندگان متوقف کرد |
+| 14:00 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000781 | 21650 | انویدیا ابزار ارزیابی ریسک مدل‌های هوش مصنوعی را معرفی کرد |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.001499 | 10002 | آمازون ابزارهای اداری هوش مصنوعی را از دسامبر عرضه می‌کند |
+| 20:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000915 | 23234 | مدل جدید OpenAI معمای تاریخی را در ۲۰ دقیقه حل کرد |
+| 20:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000811 | 22050 | مدل‌های Granite Docling V2 از IBM منتشر شدند |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 23
+- دلایل: از رصد آفر پیدا شد 4، لینک خارجی این پست پذیرفته نشد 15، لینک قابل استفاده ندارد 1، دریافت صفحه اصلی ناموفق بود 1، لینک ارجاعی حل نشده است 1، منبع رسمی شرکت نیست 1
+- آموزش‌های بازبینی امروز: 4 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-01.md
+SOURCE_STATUS 2026-12-01T17:14:24Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-01.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۱۰ آذر ۱۴۰۵
+پست امروز: 8 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 8
+صف بازبینی: 213 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46698078562
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
