@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T17:14:24.108Z",
+  "updatedAt": "2026-12-01T19:32:04.664Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -22163,112 +22163,162 @@
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "benchmark": false
+    },
+    "url:b8cf44a7b1b615f0": {
+      "at": "2026-12-01T19:31:13.586Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "گوگل دیپ‌مایند مدل CellGemma رو معرفی کرد؛ یه مدل باز برای پیش‌بینی واکنش سلول‌ها به دارو",
+      "url": "http://huggingface.co/google/cellgemma-e4b"
+    },
+    "title:39e95041d1b1d72c": {
+      "at": "2026-12-01T19:31:13.586Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "گوگل دیپ‌مایند مدل CellGemma رو معرفی کرد؛ یه مدل باز برای پیش‌بینی واکنش سلول‌ها به دارو",
+      "url": "http://huggingface.co/google/cellgemma-e4b"
+    },
+    "url:31b76658de041f9b": {
+      "at": "2026-12-01T19:31:15.990Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
+    },
+    "title:c166f1773457f03a": {
+      "at": "2026-12-01T19:31:15.990Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
+    },
+    "url:03881458dcd16810": {
+      "at": "2026-12-01T19:31:16.460Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "فایل راهنمای مارکتینگ در عصر AI",
+      "url": "https://t.me/marketing_aida/119"
+    },
+    "title:d3c3190c70eba6ec": {
+      "at": "2026-12-01T19:31:16.460Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "فایل راهنمای مارکتینگ در عصر AI",
+      "url": "https://t.me/marketing_aida/119"
+    },
+    "url:4b3002123d945500": {
+      "at": "2026-12-01T19:31:20.472Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "✅ توافق رئیس‌جمهور آمریکا و چین: هوش مصنوعی نباید تصمیم‌های بزرگ نظامی بگیره",
+      "url": "https://t.me/techiin_ir/20900"
+    },
+    "title:672c6e056f18dcae": {
+      "at": "2026-12-01T19:31:20.472Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "✅ توافق رئیس‌جمهور آمریکا و چین: هوش مصنوعی نباید تصمیم‌های بزرگ نظامی بگیره",
+      "url": "https://t.me/techiin_ir/20900"
+    },
+    "url:a81757f0639b271a": {
+      "at": "2026-12-01T19:31:20.721Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "امشب قسمت اول آموزش ساخت ربات تلگرام با هوش مصنوعی برای بچه هایی که دوره رو",
+      "url": "https://t.me/shayanode/297"
+    },
+    "title:c8297933af2da797": {
+      "at": "2026-12-01T19:31:20.721Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "امشب قسمت اول آموزش ساخت ربات تلگرام با هوش مصنوعی برای بچه هایی که دوره رو",
+      "url": "https://t.me/shayanode/297"
+    },
+    "url:c342853d324ffd16": {
+      "at": "2026-12-01T19:31:42.378Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    "title:784d5aefad88cc80": {
+      "at": "2026-12-01T19:31:42.378Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    "url:c3885bfd56234a6b": {
+      "at": "2026-12-01T19:31:48.407Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "models",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "آمازون به طور غیرمنتظره یه مدل هوش مصنوعی بسیار قدرتمند به نام Ergo رو با وزن‌های",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    "title:063b46a9be185cc1": {
+      "at": "2026-12-01T19:31:48.407Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "models",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "آمازون به طور غیرمنتظره یه مدل هوش مصنوعی بسیار قدرتمند به نام Ergo رو با وزن‌های",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    "url:40767f2242060206": {
+      "at": "2026-12-01T19:32:04.660Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
+    },
+    "title:81a12f0c887ad8c2": {
+      "at": "2026-12-01T19:32:04.660Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-01T23:00+03:30",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
     }
   },
   "deferred": {
-    "defer:url:08fba4038b5b168c": {
-      "id": "defer:url:08fba4038b5b168c",
-      "at": "2026-11-30T17:01:43.265Z",
-      "firstAt": "2026-11-30T17:01:43.265Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:08fba4038b5b168c",
-        "title:b9be85fc0f550858"
-      ],
-      "canonical": "https://huggingface.co/blog/nvidia/autofa",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "AutoFA: Towards Targeted AI Improvement",
-        "link": "https://huggingface.co/blog/nvidia/autofa",
-        "canonical": "https://huggingface.co/blog/nvidia/autofa",
-        "published": "Mon, 30 Nov 2026 13:56:10 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/nvidia/autofa",
-        "images": [],
-        "ageHours": 3.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:08fba4038b5b168c",
-          "title:b9be85fc0f550858"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:2270c217aa861566": {
-      "id": "defer:url:2270c217aa861566",
-      "at": "2026-11-30T19:31:35.069Z",
-      "firstAt": "2026-11-30T19:31:35.069Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:2270c217aa861566",
-        "title:b694f53de0a71430"
-      ],
-      "canonical": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-        "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-        "canonical": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
-        "published": "Mon, 30 Nov 2026 17:28:24 +0000",
-        "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-        "images": [],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:2270c217aa861566",
-          "title:b694f53de0a71430"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:97656cdd38fc84c5": {
       "id": "defer:url:97656cdd38fc84c5",
-      "at": "2026-11-30T19:31:35.069Z",
+      "at": "2026-12-01T19:31:42.196Z",
       "firstAt": "2026-11-30T19:31:35.069Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
+      "attempts": 1,
+      "reason": "category_daily_cap",
       "reasons": [
-        "category_consecutive"
+        "category_consecutive",
+        "category_daily_cap"
       ],
       "keys": [
         "url:97656cdd38fc84c5",
@@ -22310,561 +22360,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c342853d324ffd16": {
-      "id": "defer:url:c342853d324ffd16",
-      "at": "2026-11-30T19:31:35.069Z",
-      "firstAt": "2026-11-30T19:31:35.069Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c342853d324ffd16",
-        "title:784d5aefad88cc80"
-      ],
-      "canonical": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "link": "https://openai.com/business/customer-stories/netomi-2026",
-        "canonical": "https://openai.com/business/customer-stories/netomi-2026",
-        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/business/customer-stories/netomi-2026",
-        "images": [],
-        "ageHours": 11.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c342853d324ffd16",
-          "title:784d5aefad88cc80"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b23dde9f733522e4": {
-      "id": "defer:url:b23dde9f733522e4",
-      "at": "2026-12-01T08:02:27.249Z",
-      "firstAt": "2026-12-01T08:02:27.249Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:b23dde9f733522e4",
-        "title:c0a982b1bada8918"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-        "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-        "canonical": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-        "published": "Tue, 01 Dec 2026 08:00:00 +0000",
-        "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-        "images": [],
-        "ageHours": 0,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:b23dde9f733522e4",
-          "title:c0a982b1bada8918"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:06fe4a7f7faa0298": {
-      "id": "defer:url:06fe4a7f7faa0298",
-      "at": "2026-12-01T08:02:27.249Z",
-      "firstAt": "2026-12-01T08:02:27.249Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:06fe4a7f7faa0298",
-        "title:f372cfbfa815ec94"
-      ],
-      "canonical": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "canonical": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-        "published": "Mon, 30 Nov 2026 21:17:40 +0000",
-        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "images": [],
-        "ageHours": 10.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:06fe4a7f7faa0298",
-          "title:f372cfbfa815ec94"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f20994380a973d73": {
-      "id": "defer:url:f20994380a973d73",
-      "at": "2026-12-01T08:02:27.249Z",
-      "firstAt": "2026-12-01T08:02:27.249Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:f20994380a973d73",
-        "title:8e929234df5a68bb"
-      ],
-      "canonical": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-        "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-        "canonical": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis",
-        "published": "Mon, 30 Nov 2026 20:59:55 +0000",
-        "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-        "images": [],
-        "ageHours": 11,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:f20994380a973d73",
-          "title:8e929234df5a68bb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:31b76658de041f9b": {
-      "id": "defer:url:31b76658de041f9b",
-      "at": "2026-12-01T08:02:27.249Z",
-      "firstAt": "2026-12-01T08:02:27.249Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:31b76658de041f9b",
-        "title:c166f1773457f03a"
-      ],
-      "canonical": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-        "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-        "canonical": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-        "published": "Mon, 30 Nov 2026 20:09:28 +0000",
-        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-        "images": [],
-        "ageHours": 11.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:31b76658de041f9b",
-          "title:c166f1773457f03a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:e3fea6f898bac265": {
-      "id": "defer:url:e3fea6f898bac265",
-      "at": "2026-12-01T08:02:27.249Z",
-      "firstAt": "2026-12-01T08:02:27.249Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:e3fea6f898bac265",
-        "title:e4d5e25819018b82"
-      ],
-      "canonical": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-        "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-        "canonical": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-        "published": "Mon, 30 Nov 2026 20:00:35 +0000",
-        "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-        "images": [
-          "http://the-decoder.com/wp-content/uploads/2026/11/grobuildlaunch.mp4",
-          "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
-        ],
-        "ageHours": 12,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:e3fea6f898bac265",
-          "title:e4d5e25819018b82"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:af6f245f558be2b2": {
-      "id": "defer:url:af6f245f558be2b2",
-      "at": "2026-12-01T08:07:33.404Z",
-      "firstAt": "2026-12-01T08:07:33.404Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:af6f245f558be2b2",
-        "title:94ae4c6d5a139e54"
-      ],
-      "canonical": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "How agents are reshaping software engineering",
-      "candidate": {
-        "sourceId": "google-ai-blog",
-        "sourceName": "Google AI Blog",
-        "sourceType": "official_blog",
-        "title": "How agents are reshaping software engineering",
-        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-        "canonical": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-        "published": "Mon, 30 Nov 2026 17:00:00 +0000",
-        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-        "messageText": "",
-        "leadPostUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-        "images": [
-          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-        ],
-        "ageHours": 15,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:af6f245f558be2b2",
-          "title:94ae4c6d5a139e54"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:97656cdd38fc84c5",
+          "attempts": 0
+        }
       },
-      "detail": "tools"
-    },
-    "defer:url:d7ae4dbab21b2426": {
-      "id": "defer:url:d7ae4dbab21b2426",
-      "at": "2026-12-01T10:31:52.038Z",
-      "firstAt": "2026-12-01T10:31:52.038Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:d7ae4dbab21b2426",
-        "title:e7ab604df934fc09"
-      ],
-      "canonical": "https://apinex.bond/integrations",
-      "title": "APInex — One API for every model",
-      "candidate": {
-        "sourceId": "tg-mgh-mobin",
-        "sourceName": "M G H M O B I N",
-        "sourceType": "telegram_channel",
-        "title": "APInex — One API for every model",
-        "link": "https://apinex.bond/integrations",
-        "canonical": "https://apinex.bond/integrations",
-        "messageText": "🔑 یه کلید API برای چند مدل هوش مصنوعی\nبا APInex می‌تونی مدل‌هایی مثل GPT‑6 Luna، DeepSeek، GLM و Kimi رو با یه کلید امتحان کنی. برای مقایسهٔ مدل‌ها، ساخت ایجنت یا تست یه پروژهٔ شخصی کاربردیه.\nبرای شروع، توی سایت ثبت‌نام کن، کلید API بگیر و با راهنمای رسمی به Claude Code، Codex یا Cursor وصلش کن.\n\n🌐 سایت APInex\n🛠 راهنمای اتصال\n📋 فهرست مدل‌ها و تعرفه‌ها\n\nسهمیهٔ مدل‌های رایگان به شرایط حسابت بستگی داره و توی داشبورد می‌تونی مقدارش رو ببینی.\n\n@mgh_mobin",
-        "leadPostUrl": "https://t.me/mgh_mobin/532",
-        "published": "2026-12-01T09:39:52+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://apinex.bond/",
-          "https://apinex.bond/integrations",
-          "https://apinex.bond/models"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:d7ae4dbab21b2426",
-          "title:e7ab604df934fc09"
-        ],
-        "leadSource": "mgh_mobin",
-        "leadMessageId": 532,
-        "leadChannelUrl": "https://t.me/mgh_mobin",
-        "sourceFocus": "education",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:151a0506ebc8a5b9": {
-      "id": "defer:url:151a0506ebc8a5b9",
-      "at": "2026-12-01T10:31:52.038Z",
-      "firstAt": "2026-12-01T10:31:52.038Z",
-      "attempts": 0,
-      "reason": "category_daily",
-      "reasons": [
-        "category_daily"
-      ],
-      "keys": [
-        "url:151a0506ebc8a5b9",
-        "title:e20542521688931f"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-        "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-        "canonical": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
-        "published": "Tue, 01 Dec 2026 10:00:05 +0000",
-        "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog-842x450.jpg"
-        ],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:151a0506ebc8a5b9",
-          "title:e20542521688931f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7ed52d05c039e2e4": {
-      "id": "defer:url:7ed52d05c039e2e4",
-      "at": "2026-12-01T10:31:52.038Z",
-      "firstAt": "2026-12-01T10:31:52.038Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:7ed52d05c039e2e4",
-        "title:e145749db6785441"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-        "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-        "canonical": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-        "published": "Tue, 01 Dec 2026 08:30:00 +0000",
-        "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-        "images": [],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7ed52d05c039e2e4",
-          "title:e145749db6785441"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:db8ab48f347015ce": {
-      "id": "defer:url:db8ab48f347015ce",
-      "at": "2026-12-01T10:31:52.038Z",
-      "firstAt": "2026-12-01T10:31:52.038Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:db8ab48f347015ce",
-        "title:3439d5b189eb8af0"
-      ],
-      "canonical": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-      "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-        "link": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-        "canonical": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-        "published": "Tue, 01 Dec 2026 00:00:00 GMT",
-        "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-        "images": [
-          "http://cms.therecord.media/uploads/Screenshot_2026_12_01_at_08_31_53_6d2028242a.png"
-        ],
-        "ageHours": 10.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:db8ab48f347015ce",
-          "title:3439d5b189eb8af0"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
+      "detail": "business"
     },
     "defer:url:e14239524c5ae524": {
       "id": "defer:url:e14239524c5ae524",
@@ -24627,6 +24129,635 @@
         "webEducation": false,
         "leadKind": ""
       }
+    },
+    "defer:url:12da4fca64b00dc6": {
+      "id": "defer:url:12da4fca64b00dc6",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:12da4fca64b00dc6",
+        "title:e688d02b0db1fd63"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "canonical": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+        "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+        "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "images": [],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:12da4fca64b00dc6",
+          "title:e688d02b0db1fd63"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b7073784e6eb9b21": {
+      "id": "defer:url:b7073784e6eb9b21",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:b7073784e6eb9b21",
+        "title:25708a92a3c5f094"
+      ],
+      "canonical": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
+      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+        "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "canonical": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
+        "published": "Tue, 01 Dec 2026 18:19:21 +0000",
+        "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png"
+        ],
+        "ageHours": 1.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:b7073784e6eb9b21",
+          "title:25708a92a3c5f094"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ebd0cfe65adb5a4c": {
+      "id": "defer:url:ebd0cfe65adb5a4c",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ebd0cfe65adb5a4c",
+        "title:9b447768f3dff616"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+        "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "canonical": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+        "published": "Tue, 01 Dec 2026 18:00:22 +0000",
+        "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1-842x450.jpg"
+        ],
+        "ageHours": 1.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ebd0cfe65adb5a4c",
+          "title:9b447768f3dff616"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:26b6a1d268d925a2": {
+      "id": "defer:url:26b6a1d268d925a2",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:26b6a1d268d925a2",
+        "title:3b01bb933466d0e4"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "canonical": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+        "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+        "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "images": [],
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:26b6a1d268d925a2",
+          "title:3b01bb933466d0e4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3943613949082ac1": {
+      "id": "defer:url:3943613949082ac1",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3943613949082ac1",
+        "title:276e25b22708dfa7"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+        "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+        "canonical": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+        "published": "Tue, 01 Dec 2026 17:15:52 +0000",
+        "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+        "images": [],
+        "ageHours": 2.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:3943613949082ac1",
+          "title:276e25b22708dfa7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0ed80c8cee92c3c4": {
+      "id": "defer:url:0ed80c8cee92c3c4",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:0ed80c8cee92c3c4",
+        "title:76dee0b8ca42fd0d"
+      ],
+      "canonical": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+        "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "canonical": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
+        "published": "Tue, 01 Dec 2026 17:08:05 +0000",
+        "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
+        ],
+        "ageHours": 2.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:0ed80c8cee92c3c4",
+          "title:76dee0b8ca42fd0d"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2675f1d861e58c09": {
+      "id": "defer:url:2675f1d861e58c09",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:2675f1d861e58c09",
+        "title:ae168b239fcf384b"
+      ],
+      "canonical": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "candidate": {
+        "sourceId": "the-record",
+        "sourceName": "The Record",
+        "sourceType": "news",
+        "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+        "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+        "canonical": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+        "published": "Tue, 01 Dec 2026 16:59:00 GMT",
+        "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+        "messageText": "",
+        "leadPostUrl": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+        "images": [
+          "http://cms.therecord.media/uploads/cisa_logo_red_1daff5a43f.jpg"
+        ],
+        "ageHours": 2.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:2675f1d861e58c09",
+          "title:ae168b239fcf384b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:18751b3135b0ef1c": {
+      "id": "defer:url:18751b3135b0ef1c",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:18751b3135b0ef1c",
+        "title:fa3b840fc8d1d1e3"
+      ],
+      "canonical": "https://www.producthunt.com/products/mistral-7b",
+      "title": "Mistral Clipstral",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "Mistral Clipstral",
+        "link": "https://www.producthunt.com/products/mistral-7b",
+        "canonical": "https://www.producthunt.com/products/mistral-7b",
+        "published": "2026-11-30T06:13:10-08:00",
+        "summary": "<p> Mistral's 1.2B open model for multimodal retrieval </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1337127?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/mistral-7b",
+        "images": [],
+        "ageHours": 29.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:18751b3135b0ef1c",
+          "title:fa3b840fc8d1d1e3"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8cc7aaa86434c7f0": {
+      "id": "defer:url:8cc7aaa86434c7f0",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "category_daily",
+      "reasons": [
+        "category_daily"
+      ],
+      "keys": [
+        "url:8cc7aaa86434c7f0",
+        "title:ef2f45772629afe8"
+      ],
+      "canonical": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain",
+      "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+      "candidate": {
+        "sourceId": "crunchbase-news",
+        "sourceName": "Crunchbase News",
+        "sourceType": "news",
+        "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+        "link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+        "canonical": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain",
+        "published": "Mon, 30 Nov 2026 12:00:05 +0000",
+        "summary": "When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report “Harnessing Enterprise Value – The […]",
+        "messageText": "",
+        "leadPostUrl": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+        "images": [
+          "https://news.crunchbase.com/wp-content/uploads/2021/03/startup_funding.jpg"
+        ],
+        "ageHours": 31.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:8cc7aaa86434c7f0",
+          "title:ef2f45772629afe8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:6852b0c2f6764cdd": {
+      "id": "defer:url:6852b0c2f6764cdd",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:6852b0c2f6764cdd",
+        "title:d11a86e2417564ff"
+      ],
+      "canonical": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Edge AI in wonderland",
+        "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "canonical": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "published": "Mon, 30 Nov 2026 11:16:32 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "images": [],
+        "ageHours": 32.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:6852b0c2f6764cdd",
+          "title:d11a86e2417564ff"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4429878c784dc5cc": {
+      "id": "defer:url:4429878c784dc5cc",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:4429878c784dc5cc",
+        "title:8ccc7a034b7cda92"
+      ],
+      "canonical": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "canonical": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "published": "Tue, 01 Dec 2026 15:56:55 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "images": [],
+        "ageHours": 3.6,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:4429878c784dc5cc",
+          "title:8ccc7a034b7cda92"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:167cc122864d48b1": {
+      "id": "defer:url:167cc122864d48b1",
+      "at": "2026-12-01T19:31:20.741Z",
+      "firstAt": "2026-12-01T19:31:20.741Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:167cc122864d48b1",
+        "title:41163ef0a955d7d5"
+      ],
+      "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "published": "Tue, 01 Dec 2026 15:50:26 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "images": [],
+        "ageHours": 3.7,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:167cc122864d48b1",
+          "title:41163ef0a955d7d5"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8a3a6b050a30c2cc": {
+      "id": "defer:url:8a3a6b050a30c2cc",
+      "at": "2026-12-01T19:32:02.713Z",
+      "firstAt": "2026-12-01T19:32:02.713Z",
+      "attempts": 1,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:8a3a6b050a30c2cc",
+        "title:5f1ae3aa79acfab2"
+      ],
+      "canonical": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "candidate": {
+        "sourceId": "deepmind-blog",
+        "sourceName": "Google DeepMind Blog",
+        "sourceType": "official_blog",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "canonical": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "published": "Tue, 01 Dec 2026 16:58:29 +0000",
+        "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "messageText": "",
+        "leadPostUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "images": [
+          "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
+        ],
+        "ageHours": 2.5,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:8a3a6b050a30c2cc",
+          "title:5f1ae3aa79acfab2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      },
+      "detail": "tools"
     }
   },
   "slots": {
@@ -29484,6 +29615,14 @@
           "at": "2026-12-01T17:14:24.103Z"
         }
       ]
+    },
+    "2026-12-01T23:00+03:30": {
+      "at": "2026-12-01T19:32:04.660Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.004322746400000001,
+      "tokens": 81774,
+      "posts": []
     }
   },
   "published": [
@@ -32718,116 +32857,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8670,
-      "last_at": "2026-12-01T15:52:25+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 8674,
+      "last_at": "2026-12-01T18:57:56+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "ai_farshad": {
       "last_id": 6566,
       "last_at": "2026-12-01T16:41:26+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "Mohammad_zammani": {
       "last_id": 7307,
       "last_at": "2026-12-01T15:31:16+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "techiin_ir": {
-      "last_id": 20898,
-      "last_at": "2026-11-29T14:15:51+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 20900,
+      "last_at": "2026-11-29T16:31:57+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "mgh_mobin": {
       "last_id": 534,
       "last_at": "2026-12-01T10:40:16+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "web3nabu": {
-      "last_id": 2214,
-      "last_at": "2026-11-30T21:36:45+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 2216,
+      "last_at": "2026-12-01T18:55:39+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "asrnovin_ir": {
       "last_id": 11584,
       "last_at": "2026-12-01T16:31:48+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "shayanode": {
-      "last_id": 296,
-      "last_at": "2026-11-30T11:09:55+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 297,
+      "last_at": "2026-11-30T11:53:10+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "codecloude": {
       "last_id": 2638,
       "last_at": "2026-12-01T08:09:55+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "dunijet_ai": {
-      "last_id": 2658,
-      "last_at": "2026-12-01T16:00:32+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 2659,
+      "last_at": "2026-12-01T19:09:04+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "marketing_aida": {
-      "last_id": 118,
-      "last_at": "2026-12-01T10:43:01+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "last_id": 120,
+      "last_at": "2026-12-01T19:19:49+00:00",
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "miladxtalks": {
       "last_id": 253,
       "last_at": "2026-11-27T17:28:25+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "Sajadverse": {
       "last_id": 1268,
       "last_at": "2026-11-29T14:18:45+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "MatinSenPaii": {
       "last_id": 6024,
       "last_at": "2026-12-01T11:17:10+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     },
     "thenimaonAI": {
       "last_id": 636,
       "last_at": "2026-12-01T09:16:35+00:00",
-      "checked_at": "2026-12-01T17:01:08.971Z"
+      "checked_at": "2026-12-01T19:30:58.564Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-17|tg-techiin|https://t.me/techiin_ir/20795",
-      "date": "2026-11-17",
-      "at": "2026-11-17T17:01:38.206Z",
-      "source": "tg-techiin",
-      "title": "😊تقی‌پور: باید در جمع 10 کشور برتر جهان در حوزه هوش مصنوعی قرار بگیریم",
-      "url": "https://t.me/techiin_ir/20795",
-      "reason": "denied_link",
-      "slot": "2026-11-17T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-17|arstechnica-ai|https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-      "date": "2026-11-17",
-      "at": "2026-11-17T17:01:38.206Z",
-      "source": "arstechnica-ai",
-      "title": "US moves to cut China’s remote access to AI chips",
-      "url": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-      "reason": "source_not_official",
-      "slot": "2026-11-17T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-17|tg-shayanode|https://t.me/shayanode/242",
       "date": "2026-11-17",
@@ -36415,6 +36530,30 @@
       "slot": "2026-12-01T20:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-01|tg-marketing-aida|https://t.me/marketing_aida/119",
+      "date": "2026-12-01",
+      "at": "2026-12-01T19:30:58.564Z",
+      "source": "tg-marketing-aida",
+      "title": "فایل راهنمای مارکتینگ در عصر AI",
+      "url": "https://t.me/marketing_aida/119",
+      "reason": "denied_link",
+      "slot": "2026-12-01T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-01|tg-techiin|https://t.me/techiin_ir/20900",
+      "date": "2026-12-01",
+      "at": "2026-12-01T19:30:58.564Z",
+      "source": "tg-techiin",
+      "title": "✅ توافق رئیس‌جمهور آمریکا و چین: هوش مصنوعی نباید تصمیم‌های بزرگ نظامی بگیره",
+      "url": "https://t.me/techiin_ir/20900",
+      "reason": "denied_link",
+      "slot": "2026-12-01T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -36823,6 +36962,13 @@
       "url": "https://youtu.be/K6ttcfKedL8",
       "slot": "2026-12-01T20:30+03:30",
       "at": "2026-12-01T17:01:08.971Z"
+    },
+    {
+      "source": "tg-shayanode",
+      "title": "امشب قسمت اول آموزش ساخت ربات تلگرام با هوش مصنوعی برای بچه هایی که دوره رو",
+      "url": "https://t.me/shayanode/297",
+      "slot": "2026-12-01T23:00+03:30",
+      "at": "2026-12-01T19:30:58.564Z"
     }
   ],
   "reviewPending": {},
