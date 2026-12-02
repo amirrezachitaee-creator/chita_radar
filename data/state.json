@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T12:10:14.973Z",
+  "updatedAt": "2026-12-02T13:31:33.089Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -22856,6 +22856,78 @@
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "benchmark": false
+    },
+    "url:f5a4e38284889ee6": {
+      "at": "2026-12-02T13:31:16.897Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028"
+    },
+    "title:ad763f5dbe2f035e": {
+      "at": "2026-12-02T13:31:16.897Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028"
+    },
+    "url:f8a64b9e511baa51": {
+      "at": "2026-12-02T13:31:16.897Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "به نظر می‌رسه گوگل داره خودش رو برای معرفی Gemini 4 Live آماده می‌کنه؛ یه مدل",
+      "url": "https://t.me/Mohammad_zammani/7312"
+    },
+    "title:8b3ad19e1e307365": {
+      "at": "2026-12-02T13:31:16.897Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "به نظر می‌رسه گوگل داره خودش رو برای معرفی Gemini 4 Live آماده می‌کنه؛ یه مدل",
+      "url": "https://t.me/Mohammad_zammani/7312"
+    },
+    "url:0578a492dd719d53": {
+      "at": "2026-12-02T13:31:30.051Z",
+      "decision": "review",
+      "reason": "offer_qa_failed",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    "title:e8e26d4867208795": {
+      "at": "2026-12-02T13:31:30.051Z",
+      "decision": "review",
+      "reason": "offer_qa_failed",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    "url:09a7ccac78bfbb74": {
+      "at": "2026-12-02T13:31:33.080Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Software Factory Security",
+      "url": "https://www.producthunt.com/products/permit-io"
+    },
+    "title:b4a98d2841e38062": {
+      "at": "2026-12-02T13:31:33.080Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Software Factory Security",
+      "url": "https://www.producthunt.com/products/permit-io"
     }
   },
   "deferred": {
@@ -23061,451 +23133,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:868629a362e99bcf": {
-      "id": "defer:url:868629a362e99bcf",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:868629a362e99bcf",
-        "title:da58b9b9f3b96f63"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-        "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
-        "published": "Tue, 01 Dec 2026 10:00:31 +0000",
-        "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450.jpg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:868629a362e99bcf",
-          "title:da58b9b9f3b96f63"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8edc021ed3b536e5": {
-      "id": "defer:url:8edc021ed3b536e5",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:8edc021ed3b536e5",
-        "title:5657ec63d940ebe1"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-        "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-        "published": "Tue, 01 Dec 2026 10:00:47 +0000",
-        "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo-842x450.jpeg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8edc021ed3b536e5",
-          "title:5657ec63d940ebe1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d626a3e2ee5d3dea": {
-      "id": "defer:url:d626a3e2ee5d3dea",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:d626a3e2ee5d3dea",
-        "title:3d03048e8b604390"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-        "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-        "canonical": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
-        "published": "Tue, 01 Dec 2026 10:00:02 +0000",
-        "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450.jpg",
-          "https://s.w.org/images/core/emoji/17.0.2/72x72/1f350.png"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d626a3e2ee5d3dea",
-          "title:3d03048e8b604390"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:bbca157462792c02": {
-      "id": "defer:url:bbca157462792c02",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:bbca157462792c02",
-        "title:5f19b3481aab1492"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-        "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-        "canonical": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
-        "published": "Tue, 01 Dec 2026 10:00:02 +0000",
-        "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx-842x450.jpg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:bbca157462792c02",
-          "title:5f19b3481aab1492"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c7ef57665e5e9d64": {
-      "id": "defer:url:c7ef57665e5e9d64",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:c7ef57665e5e9d64",
-        "title:fc425a8e9ecda2a7"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-        "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-        "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-        "published": "Tue, 01 Dec 2026 10:00:26 +0000",
-        "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1-842x450.jpg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c7ef57665e5e9d64",
-          "title:fc425a8e9ecda2a7"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:10d2162787d225eb": {
-      "id": "defer:url:10d2162787d225eb",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:10d2162787d225eb",
-        "title:5b269639a16e45ab"
-      ],
-      "canonical": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "State of Open Source on Hugging Face: Fall 2026",
-        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "canonical": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "published": "Mon, 30 Nov 2026 22:15:02 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "images": [],
-        "ageHours": 15.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:10d2162787d225eb",
-          "title:5b269639a16e45ab"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:28dfa0b1ccbdbc68": {
-      "id": "defer:url:28dfa0b1ccbdbc68",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:28dfa0b1ccbdbc68",
-        "title:e9a3e06c8a5d5b11"
-      ],
-      "canonical": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
-      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-        "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-        "canonical": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
-        "published": "Mon, 30 Nov 2026 19:38:08 +0000",
-        "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png"
-        ],
-        "ageHours": 17.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:28dfa0b1ccbdbc68",
-          "title:e9a3e06c8a5d5b11"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:dfc01eb12bc89da9": {
-      "id": "defer:url:dfc01eb12bc89da9",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:dfc01eb12bc89da9",
-        "title:4d9e4016760d1cf0"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.41901v1",
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "link": "https://arxiv.org/abs/2611.41901v1",
-        "canonical": "https://arxiv.org/abs/2611.41901v1",
-        "published": "2026-11-30T18:59:23Z",
-        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $τ^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.41901v1",
-        "images": [],
-        "ageHours": 18.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:dfc01eb12bc89da9",
-          "title:4d9e4016760d1cf0"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:6d81b353c012fe85": {
-      "id": "defer:url:6d81b353c012fe85",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6d81b353c012fe85",
-        "title:23f3a996f8956c89"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.41908v1",
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-        "link": "https://arxiv.org/abs/2611.41908v1",
-        "canonical": "https://arxiv.org/abs/2611.41908v1",
-        "published": "2026-11-30T18:59:48Z",
-        "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.41908v1",
-        "images": [],
-        "ageHours": 18.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:6d81b353c012fe85",
-          "title:23f3a996f8956c89"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ed36a6f663ddfbb0": {
       "id": "defer:url:ed36a6f663ddfbb0",
       "at": "2026-12-01T13:31:32.066Z",
@@ -23664,53 +23291,6 @@
         "keys": [
           "url:ad90ffe38bba2a6e",
           "title:dd3f455375e2c95f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0578a492dd719d53": {
-      "id": "defer:url:0578a492dd719d53",
-      "at": "2026-12-01T17:01:56.161Z",
-      "firstAt": "2026-12-01T17:01:56.161Z",
-      "attempts": 0,
-      "reason": "category_daily",
-      "reasons": [
-        "category_daily"
-      ],
-      "keys": [
-        "url:0578a492dd719d53",
-        "title:e8e26d4867208795"
-      ],
-      "canonical": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "OpenAI and AWS expand partnership at re:Invent",
-        "link": "https://openai.com/index/openai-aws-reinvent-2026",
-        "canonical": "https://openai.com/index/openai-aws-reinvent-2026",
-        "published": "Tue, 01 Dec 2026 16:30:00 GMT",
-        "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/openai-aws-reinvent-2026",
-        "images": [],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:0578a492dd719d53",
-          "title:e8e26d4867208795"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25223,6 +24803,604 @@
         "keys": [
           "url:896831ab91ab147d",
           "title:afaab7890ae06453"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8d3ef52e32eb442e": {
+      "id": "defer:url:8d3ef52e32eb442e",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:8d3ef52e32eb442e",
+        "title:5df4ecc00548870a"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+        "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "canonical": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+        "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+        "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "images": [],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:8d3ef52e32eb442e",
+          "title:5df4ecc00548870a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f6962ed895d01c07": {
+      "id": "defer:url:f6962ed895d01c07",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:f6962ed895d01c07",
+        "title:66df0bb0485f732d"
+      ],
+      "canonical": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+        "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+        "canonical": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+        "published": "Wed, 02 Dec 2026 12:59:04 +0000",
+        "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerable to existing therapies. The article Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png"
+        ],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:f6962ed895d01c07",
+          "title:66df0bb0485f732d"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:37d9db18320a2c0f": {
+      "id": "defer:url:37d9db18320a2c0f",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:37d9db18320a2c0f",
+        "title:32302b1049544547"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+        "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "canonical": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+        "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+        "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "images": [],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:37d9db18320a2c0f",
+          "title:32302b1049544547"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e410f4ac82e02c00": {
+      "id": "defer:url:e410f4ac82e02c00",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:e410f4ac82e02c00",
+        "title:f15a01ea9882f1c6"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+        "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "canonical": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+        "published": "Wed, 02 Dec 2026 12:42:42 +0000",
+        "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat.png"
+        ],
+        "ageHours": 0.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e410f4ac82e02c00",
+          "title:f15a01ea9882f1c6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:5493af44cbfdd5ee": {
+      "id": "defer:url:5493af44cbfdd5ee",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:5493af44cbfdd5ee",
+        "title:bf1ebf401e551fe8"
+      ],
+      "canonical": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
+      "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+        "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "canonical": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
+        "published": "Wed, 02 Dec 2026 12:43:38 +0000",
+        "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg"
+        ],
+        "ageHours": 0.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:5493af44cbfdd5ee",
+          "title:bf1ebf401e551fe8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c0c7287ee59eac7c": {
+      "id": "defer:url:c0c7287ee59eac7c",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:c0c7287ee59eac7c",
+        "title:47685dbf305bc453"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+        "published": "Wed, 02 Dec 2026 01:19:00 +0000",
+        "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-4-960x540.jpg"
+        ],
+        "ageHours": 12.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c0c7287ee59eac7c",
+          "title:47685dbf305bc453"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3fae9eb3c3040db1": {
+      "id": "defer:url:3fae9eb3c3040db1",
+      "at": "2026-12-02T13:31:19.221Z",
+      "firstAt": "2026-12-02T13:31:19.221Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3fae9eb3c3040db1",
+        "title:dbae3fe3405e48f7"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+        "published": "Tue, 01 Dec 2026 23:13:57 +0000",
+        "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-custom-super-intelligence-960x640.jpeg"
+        ],
+        "ageHours": 14.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3fae9eb3c3040db1",
+          "title:dbae3fe3405e48f7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f39c9aca009b5edb": {
+      "id": "defer:url:f39c9aca009b5edb",
+      "at": "2026-12-02T13:31:19.222Z",
+      "firstAt": "2026-12-02T13:31:19.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:f39c9aca009b5edb",
+        "title:4a1a2cb8fdfb8e72"
+      ],
+      "canonical": "https://www.producthunt.com/products/atelier-social-mcp",
+      "title": "Atelier Social MCP",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "Atelier Social MCP",
+        "link": "https://www.producthunt.com/products/atelier-social-mcp",
+        "canonical": "https://www.producthunt.com/products/atelier-social-mcp",
+        "published": "2026-12-01T15:03:56-08:00",
+        "summary": "<p> Let your AI agent run your social media </p> <p> <a href=\"https://www.producthunt.com/products/atelier-social-mcp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1339320?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/atelier-social-mcp",
+        "images": [],
+        "ageHours": 14.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:f39c9aca009b5edb",
+          "title:4a1a2cb8fdfb8e72"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7486f92aee53bd2c": {
+      "id": "defer:url:7486f92aee53bd2c",
+      "at": "2026-12-02T13:31:19.222Z",
+      "firstAt": "2026-12-02T13:31:19.222Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:7486f92aee53bd2c",
+        "title:d07001f84e9387cb"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+        "published": "Tue, 01 Dec 2026 22:23:50 +0000",
+        "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202560-1680x945.jpg"
+        ],
+        "ageHours": 15.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:7486f92aee53bd2c",
+          "title:d07001f84e9387cb"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7bbbb31517cedfc7": {
+      "id": "defer:url:7bbbb31517cedfc7",
+      "at": "2026-12-02T13:31:19.222Z",
+      "firstAt": "2026-12-02T13:31:19.222Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:7bbbb31517cedfc7",
+        "title:b9bfaba648c24e48"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+        "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+        "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+        "published": "Tue, 01 Dec 2026 22:12:59 +0000",
+        "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36192-1680x945.jpg"
+        ],
+        "ageHours": 15.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:7bbbb31517cedfc7",
+          "title:b9bfaba648c24e48"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:151a0506ebc8a5b9": {
+      "id": "defer:url:151a0506ebc8a5b9",
+      "at": "2026-12-02T13:31:19.222Z",
+      "firstAt": "2026-12-02T13:31:19.222Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:151a0506ebc8a5b9",
+        "title:e20542521688931f"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+        "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+        "canonical": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+        "published": "Tue, 01 Dec 2026 10:00:05 +0000",
+        "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog-842x450.jpg"
+        ],
+        "ageHours": 27.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:151a0506ebc8a5b9",
+          "title:e20542521688931f"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:a65a484546ff728e": {
+      "id": "defer:url:a65a484546ff728e",
+      "at": "2026-12-02T13:31:19.222Z",
+      "firstAt": "2026-12-02T13:31:19.222Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:a65a484546ff728e",
+        "title:fc653b1ffa40e4fb"
+      ],
+      "canonical": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "candidate": {
+        "sourceId": "deepmind-blog",
+        "sourceName": "Google DeepMind Blog",
+        "sourceType": "official_blog",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "canonical": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "published": "Tue, 01 Dec 2026 17:01:46 +0000",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "images": [],
+        "ageHours": 20.5,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:a65a484546ff728e",
+          "title:fc653b1ffa40e4fb"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -30232,6 +30410,14 @@
       "model": "DeepSeek-V4-Flash",
       "fallback": null,
       "qa": "43/43"
+    },
+    "2026-12-02T17:00+03:30": {
+      "at": "2026-12-02T13:31:33.081Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0016909312,
+      "tokens": 19788,
+      "posts": []
     }
   },
   "published": [
@@ -33574,188 +33760,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8688,
-      "last_at": "2026-12-02T11:45:31+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "last_id": 8695,
+      "last_at": "2026-12-02T13:24:02+00:00",
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "ai_farshad": {
       "last_id": 6568,
       "last_at": "2026-12-02T10:44:32+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7311,
-      "last_at": "2026-12-02T10:01:39+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "last_id": 7313,
+      "last_at": "2026-12-02T13:21:02+00:00",
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "techiin_ir": {
-      "last_id": 20909,
-      "last_at": "2026-11-30T17:50:58+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "last_id": 20910,
+      "last_at": "2026-11-30T18:31:43+00:00",
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "mgh_mobin": {
       "last_id": 536,
       "last_at": "2026-12-02T08:17:20+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "web3nabu": {
       "last_id": 2216,
       "last_at": "2026-12-01T18:55:39+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "asrnovin_ir": {
       "last_id": 11587,
       "last_at": "2026-12-02T11:54:57+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "shayanode": {
-      "last_id": 304,
-      "last_at": "2026-12-01T21:57:42+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "last_id": 305,
+      "last_at": "2026-12-02T12:13:43+00:00",
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "codecloude": {
       "last_id": 2638,
       "last_at": "2026-12-01T08:09:55+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "dunijet_ai": {
       "last_id": 2663,
       "last_at": "2026-12-02T10:35:03+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "miladxtalks": {
       "last_id": 255,
       "last_at": "2026-12-01T22:16:53+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "MatinSenPaii": {
       "last_id": 6027,
       "last_at": "2026-12-02T11:01:51+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     },
     "thenimaonAI": {
       "last_id": 645,
       "last_at": "2026-12-02T07:51:15+00:00",
-      "checked_at": "2026-12-02T11:56:12.921Z"
+      "checked_at": "2026-12-02T13:31:00.124Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-18|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7240",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-mohammad-zammani",
-      "title": "بیشتر کسایی که ویدیوهای موشن‌گرافیک و تیزرهای معرفی محصول رو با هوش مصنوعی می‌سازن، فقط خروجی",
-      "url": "https://t.me/Mohammad_zammani/7240",
-      "reason": "denied_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-archive-tell|https://t.me/ArchiveTell/8445",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-archive-tell",
-      "title": "حاجی خبر داری Gemini 4 Neon معرفی شده",
-      "url": "https://t.me/ArchiveTell/8445",
-      "reason": "no_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-matin-senpai|https://t.me/MatinSenPaii/5908",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-matin-senpai",
-      "title": "گذاشتم قویترین AI دنیا ماینکرفت بازی کنه! GPT 6 Astra + Jev توی این ویدئو، با",
-      "url": "https://t.me/MatinSenPaii/5908",
-      "reason": "denied_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-asr-novin|https://t.me/asrnovin_ir/11486",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-asr-novin",
-      "title": "بالاخره ویدیویی که با هوش مصنوعی ساختم آماده شد",
-      "url": "https://t.me/asrnovin_ir/11486",
-      "reason": "denied_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-matin-senpai|https://t.me/MatinSenPaii/5903",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-matin-senpai",
-      "title": "ساخت ویدئو با Claude Fable 5.2 و Higgsfield mcp😒",
-      "url": "https://t.me/MatinSenPaii/5903",
-      "reason": "denied_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-mgh-mobin|https://t.me/mgh_mobin/494",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-mgh-mobin",
-      "title": "🚨 گوگل داره Gemini رو به یه دستیار اجرایی تبدیل می‌کنه!",
-      "url": "https://t.me/mgh_mobin/494",
-      "reason": "denied_link",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|tg-ai-farshad|https://github.com/thedotmack/claude-mem",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "tg-ai-farshad",
-      "title": "GitHub - thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "reason": "source_not_official",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-18|crunchbase-news|https://news.crunchbase.com/venture/voice-ai-startup-funding-peaks-2026/",
-      "date": "2026-11-18",
-      "at": "2026-11-18T13:30:57.568Z",
-      "source": "crunchbase-news",
-      "title": "Sector Snapshot: Investors Turn Up The Volume On Voice AI",
-      "url": "https://news.crunchbase.com/venture/voice-ai-startup-funding-peaks-2026/",
-      "reason": "qa_failed",
-      "slot": "2026-11-18T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-18|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7241",
       "date": "2026-11-18",
@@ -37271,16 +37361,21 @@
       "slot": "2026-12-02T14:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-02|openai-news|https://openai.com/index/openai-aws-reinvent-2026/",
+      "date": "2026-12-02",
+      "at": "2026-12-02T13:31:00.124Z",
+      "source": "openai-news",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "reason": "offer_qa_failed",
+      "slot": "2026-12-02T17:00+03:30",
+      "kind": "offer",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-matin-senpai",
-      "title": "توهم فهمیدن: هزینه پنهان کد زدن با هوش مصنوعی + نقشه یادگیری برای تازه‌کارها",
-      "url": "https://youtu.be/7LQEWL5E3Vw",
-      "slot": "2026-11-18T17:00+03:30",
-      "at": "2026-11-18T13:30:57.568Z"
-    },
     {
       "source": "tg-archive-tell",
       "title": "🔁 بقا، تکنولوژی و بازسازی تمدن در یک پکیج!",
