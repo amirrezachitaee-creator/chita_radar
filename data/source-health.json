@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T14:22:18.948Z",
+  "updatedAt": "2026-12-02T17:06:28.480Z",
   "lastStatusDate": "2026-12-01",
   "lastStatusAt": "2026-12-01T19:32:05.462Z",
   "sources": {
@@ -175,18 +175,18 @@
       "protected": true,
       "status": "active",
       "reason": "protected_source",
-      "score": 0.9375,
+      "score": 0.9412,
       "negativeRate": 0,
       "counts": {
         "rejects": 0,
         "rewrites": 0,
         "manualPublishes": 0,
-        "autoPublishes": 14,
-        "publishes": 14,
-        "decisions": 14
+        "autoPublishes": 15,
+        "publishes": 15,
+        "decisions": 15
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-01T17:14:24.104Z",
+      "lastEventAt": "2026-12-02T14:26:07.492Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",
