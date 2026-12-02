@@ -1,4 +1,4 @@
-RUN 46837440917 | send/main | slot auto | 2026-12-02T08:01:01Z
+RUN 46838729201 | send/main | slot auto | 2026-12-02T08:15:49Z
 RUN_ARGS --send --max-candidates 8
 SLOT 2026-12-02T11:30+03:30 | WEEK 2026-11-28 | MODE SEND
 QUOTA tools 11/31 | models 8/24 | security 4/11 | business 4/11
@@ -17,54 +17,55 @@ SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
   SOURCE_LIMIT tg-techiin per_run=1
   SOURCE_LIMIT tg-shayanode per_run=1
 POLICY_STATE saved
-COLLECT sources=25 items=206 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=143 nodate=0 nonai=1 dup=21 dup_other=0 kept=78 errors=2
+COLLECT sources=25 items=206 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=145 nodate=0 nonai=1 dup=21 dup_other=0 kept=76 errors=2
   FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
   FEED_ERROR arxiv: HTTP 403 <!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
-TELEGRAM channels=17 posts=321 pending=36 leads=8 nolink=3 nonai=1 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+TELEGRAM channels=17 posts=321 pending=39 leads=8 nolink=5 nonai=1 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=1 ocr_text=1 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
 MEMORY lanes=main:994,review:17 delivered=1011 window=30d
 TELEGRAM_EDU_DUPLICATES 1 skipped=worked_story
   EDU_DUPLICATE shayanode | دوستانی که دوره ساخت ربات تلگرام رو خریداری کردن و هنوز لایسنس براشون ارسال نشده به | already main: 🚨‼️قابل توچه دوستانی که دوره ساخت
 REVIEW_LEADS 6 separate_from_main=yes cap=none
 REVIEW_DRAFT Thenima.one | پرو مجازی لباس با هوش مصنوعی | BeforeAI | 584 chars
-  REVIEW_ITEM id=fd70d446f5 message=404
-  REVIEW_REQUIRED reason=denied_link sent=404
+  REVIEW_ITEM id=da259e42e5 message=411
+  REVIEW_REQUIRED reason=denied_link sent=411
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-a10be11c
 REVIEW_DRAFT Thenima.one | سؤالی که دارم اینه که واقعاً نقطه برنده این آدم‌ها چی بوده؟ | 700 chars
-  REVIEW_ITEM id=6c83caf868 message=405
-  REVIEW_REQUIRED reason=no_link sent=405
+  REVIEW_ITEM id=206699b01b message=412
+  REVIEW_REQUIRED reason=no_link sent=412
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-763e270c
 REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖 آنتروپیک روز ۱۰ آذر اپلیکیشن کلود رو برای اپل واچ منتشر کرده تا کاربرها بتونن | 1597 chars
-  REVIEW_ITEM id=f9975d366f message=406
-  REVIEW_REQUIRED reason=denied_link sent=406
+  REVIEW_ITEM id=ce578e83b0 message=413
+  REVIEW_REQUIRED reason=denied_link sent=413
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-0cc1f2a0
 REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 👁️ انودیا تو رویداد GTC واشنگتن دی‌سی از دو مدل جدیدش یعنی Nemotron 4 Super و | 728 chars
-  REVIEW_ITEM id=9a5b9cf6e5 message=407
-  REVIEW_REQUIRED reason=denied_link sent=407
+  REVIEW_ITEM id=13829147c0 message=414
+  REVIEW_REQUIRED reason=denied_link sent=414
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-9fa2a5ea
 REVIEW_DRAFT Hugging Face Daily Papers | Can VLMs Reason When to Stop for Human Safety? | 1174 chars
-  REVIEW_ITEM id=0ef725d151 message=408
-  REVIEW_REQUIRED reason=research_paper sent=408
+  REVIEW_DRAFT_QA PASS none | $0.000265
+  REVIEW_ITEM id=76a5ddca40 message=415
+  REVIEW_REQUIRED reason=research_paper sent=415
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-c0526419
 REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ عارف: به دنبال کسب رتبه اول هوش مصنوعی در دنیا هستیم | 638 chars
-  REVIEW_ITEM id=b71d55a8e7 message=409
-  REVIEW_REQUIRED reason=denied_link sent=409
+  REVIEW_ITEM id=525fb3ecd1 message=416
+  REVIEW_REQUIRED reason=denied_link sent=416
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-48983708
 TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
   EDU_LEAD thenimaonAI | education | به نظرم یکی از بزرگ‌ترین فرصت‌های این دوره، لزوماً ساختن یه ابزار جدید هوش مصنوعی نیست؛
-  EDU_REVIEW leads=1 sent=1 ids=410 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-education/education.txt
-RELEVANCE candidates=70 kept=47 dropped=23
+  EDU_REVIEW leads=1 sent=1 ids=417 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-02/11-30-education/education.txt
+RELEVANCE candidates=68 kept=46 dropped=22
+  SKIP_NOT_AI Product Hunt | Amazon Ergo
   SKIP_NOT_AI TechCrunch | The unfolding Jensen Huang scandal: a timeline
   SKIP_NOT_AI Simon Willison - Prompt Injection | ty 1.0
   SKIP_NOT_AI TechCrunch | SpaceX wants to power Starmind data center by skirting major source air pollution regulations
   SKIP_NOT_AI TechCrunch | Meta’s Muse Charm is officially on sale
-  SKIP_NOT_AI Product Hunt | Ritemark
+  SKIP_NOT_AI Product Hunt | HobCrew
   SKIP_NOT_AI Product Hunt | Phanera
   SKIP_NOT_AI TechCrunch | Europe’s Planet A looks beyond climate tech with new $215M fund
-  SKIP_NOT_AI Product Hunt | Snuggly
-  SKIP_NOT_AI ... +15 more
-DIVERSITY target=models queue=4 fresh=13 deferred=49 rejected=source_daily:1,source_weekly:21,source_consecutive:3,category_consecutive:6
+  SKIP_NOT_AI ... +14 more
+DIVERSITY target=models queue=4 fresh=12 deferred=49 rejected=source_daily:1,source_weekly:21,source_consecutive:3,category_consecutive:5
   DIVERSITY_QUEUE models:NVIDIA AI Blog | models:Ars Technica AI | models:دانیجت | Dunijet | models:Google AI Blog
-QUEUE_SKIPPED 53
+QUEUE_SKIPPED 52
   QUEUE_SKIP source_weekly | TechCrunch | You can now use Claude by talking to your Apple Watch
   QUEUE_SKIP source_weekly | TechCrunch | SpaceX is planning to launch $19 billion of chips into space every year
   QUEUE_SKIP source_weekly | TechCrunch | Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder
@@ -75,53 +76,49 @@ QUEUE_SKIPPED 53
   QUEUE_SKIP source_weekly | TechCrunch | AI data startup Eon raises $250M at $7B valuation
   QUEUE_SKIP source_weekly | TechCrunch | OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
   QUEUE_SKIP source_weekly | The Decoder | Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses
-  QUEUE_SKIP ... +43 more
-QUEUE_HELD 1
-  QUEUE_HOLD category_consecutive | Product Hunt | Atelier Social MCP
+  QUEUE_SKIP ... +42 more
 ATTEMPT 1/4 | deferred 0/3 NVIDIA AI Blog | NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI | 1.5h
   TOOL_LINK candidate https://www.nvidia.com/en-us/data-center/technologies/rubin/ | score 19
   MODEL DeepSeek-V4-Flash | image forbidden_url
   WRITER primary model=DeepSeek-V4-Flash
   BODY_TRIM
   QUOTE_TRIM
-POST 1/2 status=sent category=models | QA 43/43 | $0.000465 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/11-30
+  TOOL_LINK applied https://www.nvidia.com/en-us/data-center/technologies/rubin/
+  DIVERSITY_CATEGORY_CONSECUTIVE tools
+  DEFERRED category_consecutive | try 1/3
 ATTEMPT 2/4 | deferred 1/3 Ars Technica AI | Anthropic delays AI model training to address safety, "self improvement" concerns | 2.2h
   TOOL_LINK candidate none | source fallback
   MODEL DeepSeek-V4-Flash | image forbidden_url
   WRITER primary model=DeepSeek-V4-Flash
   BODY_TRIM
   QUOTE_TRIM
-  IMAGE_SET_BY_POLICY
-  QA_FAILED schema,verification_enum,verification_source,source_url | one repair retry
-  BODY_TRIM
-  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
   REPAIR_QA PASS | score 42/43 | problems none | warnings why
-  DIVERSITY_CATEGORY_CONSECUTIVE models
-  DEFERRED category_consecutive | try 2/3
-ATTEMPT 3/4 دانیجت | Dunijet | شرکت Amazon اولین مدل open-weight خودش رو با اسم Ergo منتشر کرد؛ تمرکزش روی کدنویسی و | 0.9h
+POST 1/2 status=sent category=models | QA 42/43 | $0.003450 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/11-30
+ATTEMPT 3/4 دانیجت | Dunijet | شرکت Amazon اولین مدل open-weight خودش رو با اسم Ergo منتشر کرد؛ تمرکزش روی کدنویسی و | 1.2h
   TOOL_LINK candidate https://huggingface.co/Amazon-FMR/Ergo | score 100
   MODEL DeepSeek-V4-Flash | image allowed
   WRITER primary model=DeepSeek-V4-Flash
   BODY_TRIM
   QUOTE_TRIM
-  QA_FAILED ai_relevance | score 42/43
-ATTEMPT 4/4 Google AI Blog | How agents are reshaping software engineering | 39h
+  QA_FAILED ai_relevance | score 41/43
+ATTEMPT 4/4 Google AI Blog | How agents are reshaping software engineering | 39.3h
   TOOL_LINK candidate none | source fallback
   MODEL DeepSeek-V4-Flash | image allowed
   WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
   BODY_TRIM
-  QUOTE_TRIM
   TOOL_LINK none | source line kept
-  SLOT_GAP_WAIT 604s
-POST 2/2 status=sent category=tools | QA 43/43 | $0.000553 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/11-30-2
-RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.005830 | post $0.000553 | tokens 113595
-TITLE قابلیت‌های عامل‌محور جدید به Google Antigravity اضافه شد
+  SLOT_GAP_WAIT 666s
+POST 2/2 status=sent category=tools | QA 42/43 | $0.000543 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/11-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.007249 | post $0.000543 | tokens 114394
+TITLE گوگل آنتی‌گراویتی را با ایجنت‌های چندمدلی ارتقا داد
 OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/11-30-2
 SLOT_POSTS 2/2 sent=2 review=0
-  POST models | sent | $0.000465 | پلتفرم Vera Rubin انویدیا روی EC2 آمازون عمومی شد
-  POST tools | sent | $0.000553 | قابلیت‌های عامل‌محور جدید به Google Antigravity اضافه شد
+  POST models | sent | $0.003450 | آنتروپیک آموزش مدل جدیدش را شش هفته عقب انداخت
+  POST tools | sent | $0.000543 | گوگل آنتی‌گراویتی را با ایجنت‌های چندمدلی ارتقا داد
 SENT_TO_TELEGRAM
-DAILY_REPORT 2026-12-02T08:15:24Z
+DAILY_REPORT 2026-12-02T08:34:02Z
 # گزارش روزانه 2026-12-02 (چهارشنبه)
 
 ## ارسال و سقف روز
@@ -138,9 +135,9 @@ DAILY_REPORT 2026-12-02T08:15:24Z
 - دسته‌های ارسال‌شده: امنیت و حریم خصوصی 1، ابزارها و محصولات 2، مدل‌ها و پژوهش 1
 
 ## هزینه
-- هزینه مدل: $0.002986
-- توکن: 71338
-- میانگین هر پست ارسال‌شده: $0.000746
+- هزینه مدل: $0.005961
+- توکن: 83093
+- میانگین هر پست ارسال‌شده: $0.001490
 
 ## سهمیه هفتگی (هفته 2026-11-28)
 | دسته | مصرف | سهمیه | باقی‌مانده |
@@ -156,30 +153,31 @@ DAILY_REPORT 2026-12-02T08:15:24Z
 | --- | --- | --- | --- | --- | --- | --- |
 | 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000944 | 23056 | کشف رمزنگاری Anthropic تهدید فوری نیست |
 | 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.001023 | 25452 | چارچوب‌های اصلی توسعه ایجنت‌های هوش مصنوعی در ۲۰۲۷ |
-| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000465 | 11262 | پلتفرم Vera Rubin انویدیا روی EC2 آمازون عمومی شد |
-| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000553 | 11568 | قابلیت‌های عامل‌محور جدید به Google Antigravity اضافه شد |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.003450 | 23052 | آنتروپیک آموزش مدل جدیدش را شش هفته عقب انداخت |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000543 | 11533 | گوگل آنتی‌گراویتی را با ایجنت‌های چندمدلی ارتقا داد |
 
 ## بازبینی
 - کپی‌های بازبینی امروز: 11
 - دلایل: از رصد آفر پیدا شد 3، لینک قابل استفاده ندارد 2، مقاله پژوهشی منتخب 2، لینک خارجی این پست پذیرفته نشد 4
+- واجد شرایط کانال اصلی: 1
 - آموزش‌های بازبینی امروز: 1 (بدون سقف)
 
 ## صف تعویق
-- در انتظار: 49
+- در انتظار: 48
 REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-02.md
-SOURCE_STATUS 2026-12-02T08:15:24Z
+SOURCE_STATUS 2026-12-02T08:34:02Z
 STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-02.md
 STATUS_CARD_BEGIN
 📊 وضعیت رادار — چهارشنبه ۱۱ آذر ۱۴۰۵
 پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 4
 صف بازبینی: 226 کارت
 امروز: 0 رد | 0 بازنویسی
-صف تعویق: 49
+صف تعویق: 48
 منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
 
 منابع حفاظت‌شده: 14
 
 گزارش اجرا:
-https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46837440917
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/46838729201
 STATUS_CARD_END
 STATUS_SKIP reason=before_22
