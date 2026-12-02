@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T08:34:02.709Z",
+  "updatedAt": "2026-12-02T10:33:07.816Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -22676,6 +22676,60 @@
       "title": "How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "benchmark": false
+    },
+    "url:ec0e9734d7a05e2a": {
+      "at": "2026-12-02T10:31:15.763Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "🤖تعدادی اکانت ChatGPT Plus یک‌ماهه، اختصاصی و از پیش ساخته‌شده با ۲۵ روز گارانتی موجود شده.",
+      "url": "https://t.me/Mohammad_zammani/7311"
+    },
+    "title:31252e4d2bf109bf": {
+      "at": "2026-12-02T10:31:15.763Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "🤖تعدادی اکانت ChatGPT Plus یک‌ماهه، اختصاصی و از پیش ساخته‌شده با ۲۵ روز گارانتی موجود شده.",
+      "url": "https://t.me/Mohammad_zammani/7311"
+    },
+    "url:00e40cf6e5a6daf6": {
+      "at": "2026-12-02T10:31:16.139Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "صفر تا صد ساخت اکستنشن گوگل با chatgpt",
+      "url": "https://t.me/shayanode/303"
+    },
+    "title:eac0e98267fdc7d2": {
+      "at": "2026-12-02T10:31:16.139Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "صفر تا صد ساخت اکستنشن گوگل با chatgpt",
+      "url": "https://t.me/shayanode/303"
+    },
+    "url:93fe6ebb35d5554e": {
+      "at": "2026-12-02T10:31:23.510Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "✅ چت‌جی‌پی‌تی چهار ساله شد",
+      "url": "https://t.me/techiin_ir/20908"
+    },
+    "title:d8cff3393fe8ff45": {
+      "at": "2026-12-02T10:31:23.510Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T14:00+03:30",
+      "title": "✅ چت‌جی‌پی‌تی چهار ساله شد",
+      "url": "https://t.me/techiin_ir/20908"
     }
   },
   "deferred": {
@@ -23320,52 +23374,6 @@
         "keys": [
           "url:6d81b353c012fe85",
           "title:23f3a996f8956c89"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:40412d65c4f280ee": {
-      "id": "defer:url:40412d65c4f280ee",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:40412d65c4f280ee",
-        "title:44f0dd9eefb1db27"
-      ],
-      "canonical": "https://arxiv.org/abs/2611.41910v1",
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-        "link": "https://arxiv.org/abs/2611.41910v1",
-        "canonical": "https://arxiv.org/abs/2611.41910v1",
-        "published": "2026-11-30T18:59:51Z",
-        "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2611.41910v1",
-        "images": [],
-        "ageHours": 18.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:40412d65c4f280ee",
-          "title:44f0dd9eefb1db27"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -24121,9 +24129,9 @@
     },
     "defer:url:ebd0cfe65adb5a4c": {
       "id": "defer:url:ebd0cfe65adb5a4c",
-      "at": "2026-12-02T08:18:52.673Z",
+      "at": "2026-12-02T10:32:03.989Z",
       "firstAt": "2026-12-01T19:31:20.741Z",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "category_consecutive",
       "reasons": [
         "source_daily",
@@ -24171,7 +24179,7 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:ebd0cfe65adb5a4c",
-          "attempts": 0
+          "attempts": 1
         }
       },
       "detail": "tools"
@@ -24608,9 +24616,9 @@
     },
     "defer:url:8a3a6b050a30c2cc": {
       "id": "defer:url:8a3a6b050a30c2cc",
-      "at": "2026-12-01T19:32:02.713Z",
+      "at": "2026-12-02T10:33:07.798Z",
       "firstAt": "2026-12-01T19:32:02.713Z",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "category_consecutive",
       "reasons": [
         "category_consecutive"
@@ -24652,7 +24660,11 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:8a3a6b050a30c2cc",
+          "attempts": 1
+        }
       },
       "detail": "tools"
     },
@@ -25040,6 +25052,162 @@
         "keys": [
           "url:c9a4bca8c7b4edd9",
           "title:8eadb1876f12d013"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:6ee8995c8d951989": {
+      "id": "defer:url:6ee8995c8d951989",
+      "at": "2026-12-02T10:31:23.531Z",
+      "firstAt": "2026-12-02T10:31:23.531Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:6ee8995c8d951989",
+        "title:c18ba9e506596753"
+      ],
+      "canonical": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "canonical": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+        "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+        "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg"
+        ],
+        "ageHours": 15.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:6ee8995c8d951989",
+          "title:c18ba9e506596753"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:5390c0ef27917529": {
+      "id": "defer:url:5390c0ef27917529",
+      "at": "2026-12-02T10:31:23.531Z",
+      "firstAt": "2026-12-02T10:31:23.531Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:5390c0ef27917529",
+        "title:1c14408a398353d4"
+      ],
+      "canonical": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "canonical": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+        "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg"
+        ],
+        "ageHours": 38.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:5390c0ef27917529",
+          "title:1c14408a398353d4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:896831ab91ab147d": {
+      "id": "defer:url:896831ab91ab147d",
+      "at": "2026-12-02T10:31:23.531Z",
+      "firstAt": "2026-12-02T10:31:23.531Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:896831ab91ab147d",
+        "title:afaab7890ae06453"
+      ],
+      "canonical": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "canonical": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+        "published": "Mon, 30 Nov 2026 22:07:30 +0000",
+        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg"
+        ],
+        "ageHours": 36.4,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:896831ab91ab147d",
+          "title:afaab7890ae06453"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -30002,6 +30170,14 @@
           "at": "2026-12-02T08:34:02.706Z"
         }
       ]
+    },
+    "2026-12-02T14:00+03:30": {
+      "at": "2026-12-02T10:33:07.812Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0048947024,
+      "tokens": 49188,
+      "posts": []
     }
   },
   "published": [
@@ -33308,89 +33484,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8683,
-      "last_at": "2026-12-02T08:06:48+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 8684,
+      "last_at": "2026-12-02T09:32:26+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "ai_farshad": {
       "last_id": 6567,
       "last_at": "2026-12-02T07:41:32+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7310,
-      "last_at": "2026-12-02T07:06:13+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 7311,
+      "last_at": "2026-12-02T10:01:39+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "techiin_ir": {
-      "last_id": 20904,
-      "last_at": "2026-11-30T09:03:20+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 20908,
+      "last_at": "2026-11-30T17:50:48+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "mgh_mobin": {
-      "last_id": 534,
-      "last_at": "2026-12-01T10:40:16+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 536,
+      "last_at": "2026-12-02T08:17:20+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "web3nabu": {
       "last_id": 2216,
       "last_at": "2026-12-01T18:55:39+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "asrnovin_ir": {
-      "last_id": 11585,
-      "last_at": "2026-12-01T20:06:01+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 11586,
+      "last_at": "2026-12-02T08:24:36+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "shayanode": {
-      "last_id": 301,
-      "last_at": "2026-12-01T16:27:34+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 303,
+      "last_at": "2026-12-01T21:57:22+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "codecloude": {
       "last_id": 2638,
       "last_at": "2026-12-01T08:09:55+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "dunijet_ai": {
       "last_id": 2662,
       "last_at": "2026-12-02T08:14:41+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "marketing_aida": {
-      "last_id": 120,
-      "last_at": "2026-12-01T19:19:49+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 121,
+      "last_at": "2026-12-02T10:21:10+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "miladxtalks": {
       "last_id": 255,
       "last_at": "2026-12-01T22:16:53+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "Sajadverse": {
-      "last_id": 1268,
-      "last_at": "2026-11-29T14:18:45+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 1270,
+      "last_at": "2026-12-02T09:38:02+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "MatinSenPaii": {
-      "last_id": 6025,
-      "last_at": "2026-12-01T21:35:37+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "last_id": 6026,
+      "last_at": "2026-12-02T10:09:21+00:00",
+      "checked_at": "2026-12-02T10:31:00.583Z"
     },
     "thenimaonAI": {
       "last_id": 645,
       "last_at": "2026-12-02T07:51:15+00:00",
-      "checked_at": "2026-12-02T08:15:49.955Z"
+      "checked_at": "2026-12-02T10:31:00.583Z"
     }
   },
   "offerReviews": [
@@ -36967,6 +37143,42 @@
       "url": "https://t.me/techiin_ir/20904",
       "reason": "denied_link",
       "slot": "2026-12-02T11:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-02|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7311",
+      "date": "2026-12-02",
+      "at": "2026-12-02T10:31:00.583Z",
+      "source": "tg-mohammad-zammani",
+      "title": "🤖تعدادی اکانت ChatGPT Plus یک‌ماهه، اختصاصی و از پیش ساخته‌شده با ۲۵ روز گارانتی موجود شده.",
+      "url": "https://t.me/Mohammad_zammani/7311",
+      "reason": "no_link",
+      "slot": "2026-12-02T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-02|tg-shayanode|https://t.me/shayanode/303",
+      "date": "2026-12-02",
+      "at": "2026-12-02T10:31:00.583Z",
+      "source": "tg-shayanode",
+      "title": "صفر تا صد ساخت اکستنشن گوگل با chatgpt",
+      "url": "https://t.me/shayanode/303",
+      "reason": "denied_link",
+      "slot": "2026-12-02T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-02|tg-techiin|https://t.me/techiin_ir/20908",
+      "date": "2026-12-02",
+      "at": "2026-12-02T10:31:00.583Z",
+      "source": "tg-techiin",
+      "title": "✅ چت‌جی‌پی‌تی چهار ساله شد",
+      "url": "https://t.me/techiin_ir/20908",
+      "reason": "denied_link",
+      "slot": "2026-12-02T14:00+03:30",
       "kind": "post",
       "mainEligible": false
     }
