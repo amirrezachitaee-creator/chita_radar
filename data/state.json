@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T17:10:09.998Z",
+  "updatedAt": "2026-12-02T19:32:17.486Z",
   "seen": {
     "url:933fd030f1efc51b": {
       "at": "2026-11-02T22:33:19.352Z",
@@ -23110,155 +23110,63 @@
       "slot": "2026-12-02T20:30+03:30",
       "title": "🔊 مدل صوتی زنده Gemini 4 Live در کاتالوگ گوگل دیده شد",
       "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "url:58d4b3b3e1f1a24f": {
+      "at": "2026-12-02T19:31:45.157Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥 بعد از حدود دو ماه",
+      "url": "https://t.me/codecloude/2641"
+    },
+    "title:051c3305a06ad70e": {
+      "at": "2026-12-02T19:31:45.157Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥 بعد از حدود دو ماه",
+      "url": "https://t.me/codecloude/2641"
+    },
+    "url:d75d27e44fe63040": {
+      "at": "2026-12-02T19:31:45.157Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+    },
+    "title:00c5becdd0874936": {
+      "at": "2026-12-02T19:31:45.157Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+    },
+    "url:6cdaf33fbee0f43d": {
+      "at": "2026-12-02T19:31:57.407Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "benchmark": true
+    },
+    "title:069e96932c04fd4d": {
+      "at": "2026-12-02T19:31:57.407Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-02T23:00+03:30",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "benchmark": true
     }
   },
   "deferred": {
-    "defer:url:12da4fca64b00dc6": {
-      "id": "defer:url:12da4fca64b00dc6",
-      "at": "2026-12-01T19:31:20.741Z",
-      "firstAt": "2026-12-01T19:31:20.741Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:12da4fca64b00dc6",
-        "title:e688d02b0db1fd63"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-        "canonical": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-        "published": "Tue, 01 Dec 2026 18:59:25 +0000",
-        "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-        "images": [],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:12da4fca64b00dc6",
-          "title:e688d02b0db1fd63"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b7073784e6eb9b21": {
-      "id": "defer:url:b7073784e6eb9b21",
-      "at": "2026-12-01T19:31:20.741Z",
-      "firstAt": "2026-12-01T19:31:20.741Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:b7073784e6eb9b21",
-        "title:25708a92a3c5f094"
-      ],
-      "canonical": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
-      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-        "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-        "canonical": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
-        "published": "Tue, 01 Dec 2026 18:19:21 +0000",
-        "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png"
-        ],
-        "ageHours": 1.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:b7073784e6eb9b21",
-          "title:25708a92a3c5f094"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:26b6a1d268d925a2": {
-      "id": "defer:url:26b6a1d268d925a2",
-      "at": "2026-12-01T19:31:20.741Z",
-      "firstAt": "2026-12-01T19:31:20.741Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:26b6a1d268d925a2",
-        "title:3b01bb933466d0e4"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-        "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "canonical": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-        "published": "Tue, 01 Dec 2026 17:45:00 +0000",
-        "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "images": [],
-        "ageHours": 1.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:26b6a1d268d925a2",
-          "title:3b01bb933466d0e4"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:e8bc786bcefd719a": {
       "id": "defer:url:e8bc786bcefd719a",
       "at": "2026-12-02T05:01:38.319Z",
@@ -23447,202 +23355,6 @@
         "keys": [
           "url:f90d11dc993d2e50",
           "title:9f1fba0c2d5b440c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b09ee60cd6b9e041": {
-      "id": "defer:url:b09ee60cd6b9e041",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:b09ee60cd6b9e041",
-        "title:605872fd40cb45b1"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "There’s a lot of open-source robotics data all of a sudden",
-        "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "canonical": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-        "published": "Tue, 01 Dec 2026 20:50:04 +0000",
-        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "images": [],
-        "ageHours": 8.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:b09ee60cd6b9e041",
-          "title:605872fd40cb45b1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ad1fa54ba96d425": {
-      "id": "defer:url:5ad1fa54ba96d425",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5ad1fa54ba96d425",
-        "title:6d83448d7a1a0fdc"
-      ],
-      "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
-      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-        "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
-        "published": "Tue, 01 Dec 2026 20:36:00 +0000",
-        "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png"
-        ],
-        "ageHours": 8.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5ad1fa54ba96d425",
-          "title:6d83448d7a1a0fdc"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d5861adb9dba40ce": {
-      "id": "defer:url:d5861adb9dba40ce",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d5861adb9dba40ce",
-        "title:d00794a66d23ac3b"
-      ],
-      "canonical": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-        "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-        "canonical": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
-        "published": "Tue, 01 Dec 2026 19:57:20 +0000",
-        "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png"
-        ],
-        "ageHours": 9.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d5861adb9dba40ce",
-          "title:d00794a66d23ac3b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c9a4bca8c7b4edd9": {
-      "id": "defer:url:c9a4bca8c7b4edd9",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:c9a4bca8c7b4edd9",
-        "title:8eadb1876f12d013"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "AI data startup Eon raises $250M at $7B valuation",
-        "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-        "canonical": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
-        "published": "Tue, 01 Dec 2026 19:38:52 +0000",
-        "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-        "images": [],
-        "ageHours": 9.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:c9a4bca8c7b4edd9",
-          "title:8eadb1876f12d013"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -24897,52 +24609,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:6cdaf33fbee0f43d": {
-      "id": "defer:url:6cdaf33fbee0f43d",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6cdaf33fbee0f43d",
-        "title:069e96932c04fd4d"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02456v1",
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-        "link": "https://arxiv.org/abs/2612.02456v1",
-        "canonical": "https://arxiv.org/abs/2612.02456v1",
-        "published": "2026-12-01T18:59:57Z",
-        "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02456v1",
-        "images": [],
-        "ageHours": 22.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:6cdaf33fbee0f43d",
-          "title:069e96932c04fd4d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:28d07cfcf2352afe": {
       "id": "defer:url:28d07cfcf2352afe",
       "at": "2026-12-02T17:08:21.403Z",
@@ -25557,6 +25223,482 @@
         "leadKind": ""
       },
       "detail": "tools"
+    },
+    "defer:url:8c610753872d3de0": {
+      "id": "defer:url:8c610753872d3de0",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "category_daily",
+      "reasons": [
+        "category_daily"
+      ],
+      "keys": [
+        "url:8c610753872d3de0",
+        "title:e166a826e1a1b842"
+      ],
+      "canonical": "https://api.numes.ai/api/v1",
+      "title": "🔥مدل‌های رایگان AMAZON و DeepSeek",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔥مدل‌های رایگان AMAZON و DeepSeek",
+        "link": "https://api.numes.ai/api/v1",
+        "canonical": "https://api.numes.ai/api/v1",
+        "messageText": "🔥مدل‌های رایگان AMAZON و DeepSeek\n\ndeepseek/deepseek-v4.1-flash:free\namazon/ergo-1.0:free\n\nBaseUrl: \n\n🔗 \n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14🔥1🗿1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/8708",
+        "published": "2026-12-02T19:20:00+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn1.telesco.pe/file/XM7-YBgQwKB05SUtoR6N1S8H3fT-yAtY0WaLGHxBdZWqoAg8SOaYuyba3Bb-Yn7Y8MARDubN74C4M1iAj4yMIO_QZBINlqg9v3p6CjyVl1ah7iXmTPQxeMr346Y_W-A-4Sy-Sqz3donszCRyBBXGQUbckQmD-X-G0qYsLeeKBLojLnDvXXIww0D3X5MDODyZei14M7IvpdShFKfsYnwhSVYKPdO9oi721ydQusnLivd_-wHQjCfDM-8oXedJOfWDL6Fii1hmosuckTzgX1VrDek1KDp9iNoH4jVNcVXML2KIsCtIVAHeM5gh39SBBPeyHs6tpFoBLReMV_kYBL0cwA.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://api.numes.ai/api/v1",
+          "https://numes.ai/"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:8c610753872d3de0",
+          "title:e166a826e1a1b842"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 8708,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:d93486b9c6974125": {
+      "id": "defer:url:d93486b9c6974125",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:d93486b9c6974125",
+        "title:8eb6a3857110cbe9"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "canonical": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+        "published": "Wed, 02 Dec 2026 19:29:16 +0000",
+        "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "images": [],
+        "ageHours": 0,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:d93486b9c6974125",
+          "title:8eb6a3857110cbe9"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:66a06c37ae9835a3": {
+      "id": "defer:url:66a06c37ae9835a3",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:66a06c37ae9835a3",
+        "title:05aab55e211e7560"
+      ],
+      "canonical": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+        "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "canonical": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+        "published": "Wed, 02 Dec 2026 19:21:36 +0000",
+        "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp.png"
+        ],
+        "ageHours": 0.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:66a06c37ae9835a3",
+          "title:05aab55e211e7560"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f273a4db72029121": {
+      "id": "defer:url:f273a4db72029121",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:f273a4db72029121",
+        "title:e990aefacb83f706"
+      ],
+      "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+        "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
+        "published": "Wed, 02 Dec 2026 18:09:49 +0000",
+        "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png"
+        ],
+        "ageHours": 1.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:f273a4db72029121",
+          "title:e990aefacb83f706"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:10a8449d6c6775aa": {
+      "id": "defer:url:10a8449d6c6775aa",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:10a8449d6c6775aa",
+        "title:8d0c8f9de183064a"
+      ],
+      "canonical": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+      "candidate": {
+        "sourceId": "the-record",
+        "sourceName": "The Record",
+        "sourceType": "news",
+        "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+        "link": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "canonical": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "published": "Wed, 02 Dec 2026 17:55:00 GMT",
+        "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+        "messageText": "",
+        "leadPostUrl": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "images": [
+          "http://cms.therecord.media/uploads/anton_maksimov_5642_su_Ho_Tybva3_HQI_unsplash_1_deeae52818.jpg"
+        ],
+        "ageHours": 1.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:10a8449d6c6775aa",
+          "title:8d0c8f9de183064a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3dd96524dd1edfcf": {
+      "id": "defer:url:3dd96524dd1edfcf",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "category_daily",
+      "reasons": [
+        "category_daily"
+      ],
+      "keys": [
+        "url:3dd96524dd1edfcf",
+        "title:f92eb93ffb374823"
+      ],
+      "canonical": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
+      "candidate": {
+        "sourceId": "tg-codecloude",
+        "sourceName": "Code.Cloud | کـــد کلاد",
+        "sourceType": "telegram_channel",
+        "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
+        "link": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "canonical": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "messageText": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥\n\nبعد از حدود دو ماه عرضه اولیه در آمریکا، حالا Dots برای کاربران پلن‌های Plus، Pro، Business و Enterprise در کشورهای بیشتری، از جمله اتحادیه اروپا، در حال عرضه است.\n\nاگه هنوز با Dots آشنا نیستید، این قابلیت برخلاف چت‌بات‌های معمولی، یک دستیار شخصی همیشه‌فعال محسوب می‌شه که می‌تونه:\n\n▪️ اطلاعات، علایق و ترجیحات شما رو به خاطر بسپاره.\n▪️ بدون درخواست مکرر، درباره موضوعات تحقیق کنه.\n▪️ وظایف و پروژه‌هاتون رو بین گفتگوها پیش ببره.\n▪️ از کامپیوتر ابری اختصاصی خودش استفاده کنه.\n▪️ با اپلیکیشن‌ها و سرویس‌های متصل به حساب شما کار کنه.\n▪️ کارهای روزمره و تکراری رو پیگیری کنه.\nهم‌زمان، رابط کاربری جدید اپلیکیشن موبایل ChatGPT هم برای کاربران Plus، Pro و Business در حال عرضه است.\n\nرقابت بین Dots، Muse متا و سایر ایجنت‌های شخصی داره جدی‌تر می‌شه؛ دستیارهایی که قرار نیست فقط جواب سؤال‌هاتون رو بدن، بلکه قراره بخشی از کارهاتون رو انجام بدن!\n\n🔗 \n\n📚 راهنمای رسمی Dots:\n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤2",
+        "leadPostUrl": "https://t.me/codecloude/2640",
+        "published": "2026-12-02T17:30:10+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://chatgpt.com/",
+          "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "http://www.codecloude.ir/",
+          "https://x.com/codecloude",
+          "https://instagram.com/code.cloude"
+        ],
+        "offerHint": false,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": true,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:3dd96524dd1edfcf",
+          "title:f92eb93ffb374823"
+        ],
+        "leadSource": "codecloude",
+        "leadMessageId": 2640,
+        "leadChannelUrl": "https://t.me/codecloude",
+        "sourceFocus": "news",
+        "leadKind": "news",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:6852b0c2f6764cdd": {
+      "id": "defer:url:6852b0c2f6764cdd",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:6852b0c2f6764cdd",
+        "title:d11a86e2417564ff"
+      ],
+      "canonical": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Edge AI in wonderland",
+        "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "canonical": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "published": "Mon, 30 Nov 2026 11:16:32 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "images": [],
+        "ageHours": 56.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:6852b0c2f6764cdd",
+          "title:d11a86e2417564ff"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:167cc122864d48b1": {
+      "id": "defer:url:167cc122864d48b1",
+      "at": "2026-12-02T19:31:46.885Z",
+      "firstAt": "2026-12-02T19:31:46.885Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:167cc122864d48b1",
+        "title:41163ef0a955d7d5"
+      ],
+      "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "published": "Tue, 01 Dec 2026 15:50:26 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "images": [],
+        "ageHours": 27.7,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:167cc122864d48b1",
+          "title:41163ef0a955d7d5"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8914fd3ef0b5b92c": {
+      "id": "defer:url:8914fd3ef0b5b92c",
+      "at": "2026-12-02T19:32:17.486Z",
+      "firstAt": "2026-12-02T19:32:17.486Z",
+      "attempts": 1,
+      "reason": "category_daily_cap",
+      "reasons": [
+        "category_daily_cap"
+      ],
+      "keys": [
+        "url:8914fd3ef0b5b92c",
+        "title:066fc2473c421b37"
+      ],
+      "canonical": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "candidate": {
+        "sourceId": "google-models-research",
+        "sourceName": "Google Models & Research",
+        "sourceType": "official_blog",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "canonical": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+        "published": "Wed, 02 Dec 2026 17:00:00 +0000",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp\">Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+        "messageText": "",
+        "leadPostUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "images": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp"
+        ],
+        "ageHours": 2.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": true,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:8914fd3ef0b5b92c",
+          "title:066fc2473c421b37"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      },
+      "detail": "models"
     }
   },
   "slots": {
@@ -30624,6 +30766,37 @@
           "at": "2026-12-02T17:09:22.900Z"
         }
       ]
+    },
+    "2026-12-02T23:00+03:30": {
+      "at": "2026-12-02T19:31:57.407Z",
+      "status": "sent",
+      "category": "models",
+      "title": "بنچمارک Gamefeel برای ارزیابی ایجنت‌های جستجو منتشر شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/23-00",
+      "messageId": 210,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0019779816,
+      "tokens": 21865,
+      "qa": "41/43",
+      "posts": [
+        {
+          "title": "بنچمارک Gamefeel برای ارزیابی ایجنت‌های جستجو منتشر شد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 210,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/23-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0019779816,
+          "tokens": 21865,
+          "qa": "41/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-02T19:31:57.407Z"
+        }
+      ]
     }
   },
   "published": [
@@ -33998,108 +34171,114 @@
       "sourceTitle": "GitHub - josazar/skill-endless-scene: Agent skill: endless cinematic travel scenes in 3D (infinite road, treadmill ride, painted horizon, sprites, speed effects) for Claude Code, Codex and Gemini CLI",
       "sourceText": "یه نفر با ترکیب چند تا Skill و مدل‌های Opus و Astra یه صحنه بی‌نهایت سایبرپانک برای بازی ماشین‌سواری ساخته؛ خود ماشین هم کاملاً Procedural و فقط با کد ساخته شده!\n\nیکیش هم یه Skill هست که باهاش میشه صحنه‌های سه‌بعدی سینمایی و متحرک با حس حرکت بی‌نهایت ساخت:\n\ngithub.com/josazar/skill-endless-scene\n\n@dunijet_ai\n\n❤2",
       "at": "2026-12-02T17:09:22.901Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-02T23:00+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "بنچمارک Gamefeel برای ارزیابی ایجنت‌های جستجو منتشر شد",
+      "why": "این بنچمارک به تیم‌ها کمک می‌کنه بفهمن کدوم مدل برای کارهای جستجویی که نیاز به جمع‌آوری شواهد دارن، هم دقیق‌تره و هم هزینه کمتری داره.",
+      "dedupe_key": "gamefeel-benchmark-release",
+      "post_key": "2026-12-02/23-00/1",
+      "sourceId": "arxiv",
+      "sourceName": "arXiv",
+      "sourceType": "research_index",
+      "benchmark": true,
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "sourceTitle": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "sourceText": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+      "at": "2026-12-02T19:31:57.408Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8707,
-      "last_at": "2026-12-02T16:15:48+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 8708,
+      "last_at": "2026-12-02T19:20:00+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "ai_farshad": {
       "last_id": 6571,
       "last_at": "2026-12-02T16:35:01+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7315,
-      "last_at": "2026-12-02T15:29:51+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 7318,
+      "last_at": "2026-12-02T17:26:28+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "techiin_ir": {
-      "last_id": 20912,
-      "last_at": "2026-11-30T19:38:13+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 20913,
+      "last_at": "2026-11-30T19:38:26+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "mgh_mobin": {
       "last_id": 536,
       "last_at": "2026-12-02T08:17:20+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "web3nabu": {
-      "last_id": 2217,
-      "last_at": "2026-12-02T14:45:59+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 2218,
+      "last_at": "2026-12-02T18:10:02+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "asrnovin_ir": {
-      "last_id": 11589,
-      "last_at": "2026-12-02T16:34:29+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 11590,
+      "last_at": "2026-12-02T17:20:40+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "codecloude": {
-      "last_id": 2639,
-      "last_at": "2026-12-02T16:17:27+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "last_id": 2641,
+      "last_at": "2026-12-02T17:40:02+00:00",
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "dunijet_ai": {
       "last_id": 2664,
       "last_at": "2026-12-02T15:35:33+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "miladxtalks": {
       "last_id": 256,
       "last_at": "2026-12-02T15:32:40+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "MatinSenPaii": {
       "last_id": 6027,
       "last_at": "2026-12-02T11:01:51+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     },
     "thenimaonAI": {
       "last_id": 646,
       "last_at": "2026-12-02T14:54:25+00:00",
-      "checked_at": "2026-12-02T17:06:28.431Z"
+      "checked_at": "2026-12-02T19:31:30.008Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-18|tg-techiin|https://t.me/techiin_ir/20801",
-      "date": "2026-11-18",
-      "at": "2026-11-18T19:31:01.614Z",
-      "source": "tg-techiin",
-      "title": "✅ نام ایجنت جمینای Spark گوگل به Tasks تغییر کرد و رایگان شد",
-      "url": "https://t.me/techiin_ir/20801",
-      "reason": "denied_link",
-      "slot": "2026-11-18T23:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-19|offer-watch:perq|https://perq.sh/",
       "date": "2026-11-19",
