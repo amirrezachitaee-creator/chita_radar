@@ -11499,6 +11499,147 @@
       "previousMessageIds": [],
       "lastActionAt": "",
       "sentAt": ""
+    },
+    "15b5fd7f8f": {
+      "id": "15b5fd7f8f",
+      "messageId": 424,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-02T17:00+03:30",
+      "reason": "research_paper",
+      "kind": "post",
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "sourceType": "research_index",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442",
+      "leadPostUrl": "",
+      "messageText": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "keys": [
+        "url:fd875f1e8d29576a",
+        "title:8fb935b2311ae740"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": true,
+      "qaPass": true,
+      "post": {
+        "decision": "publish",
+        "reason_code": "ok",
+        "reason": "",
+        "category": "tools",
+        "post_type": "standard",
+        "importance": 4,
+        "title": "مایکروسافت فریم‌ورک جدید Freehand را معرفی کرد",
+        "body": "مایکروسافت فریم‌ورک جدیدی به اسم Freehand معرفی کرده که برخلاف ابزارهای فعلی، تقریباً همه تصمیم‌ها رو به خود مدل واگذار می‌کنه. طبق آزمایش‌ها، این فریم‌ورک در ۱۱ سناریوی مختلف از ابزارهای اختصاصی Codex، Claude Code و Gemini CLI بهتر عمل کرده و میانگین امتیازش ۵.۱ بالاتر بوده. هزینه اجراش هم به‌طور میانگین ۴۹ درصد کمتر از بقیه‌ست و سریع‌تر از همه اجرا می‌شه؛ ابزارهای دیگه در مقایسهٔ رو‌به‌رو، ۱۷ تا ۶۲ درصد کندتر بودن.\n\nاین یعنی با قوی‌تر شدن مدل‌ها، قید و بندهای از پیش تعیین‌شده می‌تونن به جای کمک، مانع عملکرد بشن و ابزارهایی که آزادی عمل بیشتری می‌دن، نتیجهٔ بهتری می‌گیرن.\n\nمنبع: [Hugging Face Daily Papers](https://huggingface.co/papers/2612.02442)",
+        "quote": "ایدهٔ اصلی اینه که ابزارهای فعلی خیلی از تصمیم‌ها رو به جای مدل می‌گیرن؛ از نحوهٔ انجام کار تا زمان‌بندی و اینکه چی یادش بمونه. این محدودیت‌ها برای مدل‌های ضعیف‌تر کمک‌کننده‌ست، ولی برای مدل‌های پیشرفته تبدیل به محدودیت می‌شه.\n\nFreehand به مدل یک شِل، حافظهٔ اختصاصی و یک متر می‌ده و بقیهٔ کارها رو به خودش واگذار می‌کنه. جالبه که با مدل‌های ضعیف‌تر، ابزارهای اختصاصی خود شرکت‌ها دوباره بهتر عمل می‌کنن؛ یعنی هرچی مدل قوی‌تر بشه، بهترین فریم‌ورک اونیه که کمترین تصمیم رو از قبل گرفته باشه.",
+        "key_facts": [
+          "Freehand در ۱۱ سناریو از ابزارهای اختصاصی Codex، Claude Code و Gemini CLI بهتر عمل کرده",
+          "میانگین امتیاز ۵.۱ بالاتر با ۴۹ درصد هزینه کمتر",
+          "سایر ابزارها در مقایسهٔ رو‌به‌رو ۱۷ تا ۶۲ درصد کندتر بودن"
+        ],
+        "numbers": [
+          {
+            "label": "میانگین امتیاز بالاتر",
+            "value": "5.1",
+            "unit": "امتیاز"
+          },
+          {
+            "label": "هزینه کمتر",
+            "value": "49",
+            "unit": "درصد"
+          },
+          {
+            "label": "کندی سایر ابزارها",
+            "value": "17-62",
+            "unit": "درصد"
+          }
+        ],
+        "entities": {
+          "companies": [
+            "Microsoft"
+          ],
+          "models": [
+            "Codex",
+            "Claude Code",
+            "Gemini CLI"
+          ],
+          "people": []
+        },
+        "verification": "official",
+        "source_url": "https://huggingface.co/papers/2612.02442",
+        "image_url": "",
+        "dedupe_key": "microsoft-freehand-launch"
+      },
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-02T14:22:18.901Z",
+      "updatedAt": "2026-12-02T14:22:18.901Z",
+      "lastActionAt": "",
+      "sentAt": ""
+    },
+    "2eabb0356c": {
+      "id": "2eabb0356c",
+      "messageId": 425,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-02T17:00+03:30",
+      "reason": "denied_link",
+      "kind": "post",
+      "source": "tg-techiin",
+      "sourceName": "تِک‌این | آموزش و فناوری",
+      "sourceType": "telegram_channel",
+      "title": "✅ معرفی اولین چت‌بات هوش مصنوعی با قابلیت رمزنگاری سرتاسری پیام‌ها",
+      "url": "https://t.me/techiin_ir/20911",
+      "leadPostUrl": "https://t.me/techiin_ir/20911",
+      "messageText": "✅ معرفی اولین چت‌بات هوش مصنوعی با قابلیت رمزنگاری سرتاسری پیام‌ها\n\nاستارتاپ Belfort Labs از نمونه آزمایشی چت‌بات هوش مصنوعی Bel-0 رونمایی کرد که با رمزنگاری همومورفیک می‌تونه پرسش‌های رمزگذاری‌شده رو پردازش کنه و پاسخ رمزگذاری‌شده تحویل بده. این روش رمزنگاری که امکان پردازش داده‌ها بدون رمزگشایی اون‌ها رو فراهم می‌کنه، اولین‌بار در سال 2009 از نظر نظری در شرکت IBM اثبات شد.\nجزئیات بیشتر",
+      "relatedLinks": [
+        "https://www.instagram.com/p/DgYCZMiCUku?avpt=Z3dldTgwd25pOW41",
+        "http://helixworld.ai/",
+        "https://www.instagram.com/techin_ir",
+        "https://youtube.com/@techin_ir?si=NiD_33Qz2d2IRTlP",
+        "https://x.com/techin_ir"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/hue4GaO8ekCgB3b2cbxhQ_62YC9L0n7JKN-HgM0_6s0Db_lxalf2Hi7vhrfvDftnLrpI4XazU3_vaN4lHh72tpRtiXaX3yFgPN0kocpio5jVrMuVGJ6cXMQkNYz9RTedMkvXWEbm3LYZlFD4jc4yzrckOsW4Ud1iWj_7lCwAqZDzF0AVhhicGwpYex43w-LVOnqZNe7bMaVW9PxkeP-LKUdy1IUNmPNUJ1ubO0WJhrXsWL-c34ArpH-zAhQZH5vCaFW2qdphZAkUE-iqgJgidq-1pLEqpFIGv3u-sHwfpUBv70Mw08uW-QFV7OZXtkABSYakGCqhoCaID2uH4uUH1w.jpg"
+      ],
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T18:32:02+00:00",
+      "keys": [
+        "url:33a7de7065a1e271",
+        "title:a28c206d793cde86"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": null,
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-02T14:22:18.901Z",
+      "updatedAt": "2026-12-02T14:22:18.901Z",
+      "lastActionAt": "",
+      "sentAt": ""
     }
   },
   "actions": [

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T13:31:33.089Z",
+  "updatedAt": "2026-12-02T14:26:07.495Z",
   "seen": {
     "url:cfe776d783ceaa5c": {
       "at": "2026-11-02T16:57:28.268Z",
@@ -22928,6 +22928,78 @@
       "slot": "2026-12-02T17:00+03:30",
       "title": "Software Factory Security",
       "url": "https://www.producthunt.com/products/permit-io"
+    },
+    "url:ed545c3695111a17": {
+      "at": "2026-12-02T14:22:31.028Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra"
+    },
+    "title:644ceab0fd7d1d0d": {
+      "at": "2026-12-02T14:22:31.028Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra"
+    },
+    "url:fd875f1e8d29576a": {
+      "at": "2026-12-02T14:23:23.166Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442"
+    },
+    "title:8fb935b2311ae740": {
+      "at": "2026-12-02T14:23:23.166Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442"
+    },
+    "url:33a7de7065a1e271": {
+      "at": "2026-12-02T14:23:32.068Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "✅ معرفی اولین چت‌بات هوش مصنوعی با قابلیت رمزنگاری سرتاسری پیام‌ها",
+      "url": "https://t.me/techiin_ir/20911"
+    },
+    "title:a28c206d793cde86": {
+      "at": "2026-12-02T14:23:32.068Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "✅ معرفی اولین چت‌بات هوش مصنوعی با قابلیت رمزنگاری سرتاسری پیام‌ها",
+      "url": "https://t.me/techiin_ir/20911"
+    },
+    "url:4429878c784dc5cc": {
+      "at": "2026-12-02T14:26:07.492Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "benchmark": false
+    },
+    "title:8ccc7a034b7cda92": {
+      "at": "2026-12-02T14:26:07.492Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-02T17:00+03:30",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -22974,159 +23046,6 @@
         "keys": [
           "url:e14239524c5ae524",
           "title:7f45f120a725aa5f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f17c796f9ef86606": {
-      "id": "defer:url:f17c796f9ef86606",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f17c796f9ef86606",
-        "title:c73284c2916fbcca"
-      ],
-      "canonical": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness",
-      "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-        "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-        "canonical": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness",
-        "published": "Tue, 01 Dec 2026 10:37:11 +0000",
-        "summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png"
-        ],
-        "ageHours": 2.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f17c796f9ef86606",
-          "title:c73284c2916fbcca"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:149ffec52895f1ca": {
-      "id": "defer:url:149ffec52895f1ca",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:149ffec52895f1ca",
-        "title:e412628b18a36905"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-        "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-        "canonical": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-        "published": "Tue, 01 Dec 2026 10:00:08 +0000",
-        "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-1-960x540.jpg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:149ffec52895f1ca",
-          "title:e412628b18a36905"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8a7311d1a47a0b3c": {
-      "id": "defer:url:8a7311d1a47a0b3c",
-      "at": "2026-12-01T13:31:32.065Z",
-      "firstAt": "2026-12-01T13:31:32.065Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:8a7311d1a47a0b3c",
-        "title:e4c7663fe86d7450"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-        "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-        "canonical": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-        "published": "Tue, 01 Dec 2026 10:00:52 +0000",
-        "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450.jpg"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:8a7311d1a47a0b3c",
-          "title:e4c7663fe86d7450"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -24163,53 +24082,6 @@
         "keys": [
           "url:6852b0c2f6764cdd",
           "title:d11a86e2417564ff"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:4429878c784dc5cc": {
-      "id": "defer:url:4429878c784dc5cc",
-      "at": "2026-12-01T19:31:20.741Z",
-      "firstAt": "2026-12-01T19:31:20.741Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:4429878c784dc5cc",
-        "title:8ccc7a034b7cda92"
-      ],
-      "canonical": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-        "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "canonical": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "published": "Tue, 01 Dec 2026 15:56:55 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "images": [],
-        "ageHours": 3.6,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:4429878c784dc5cc",
-          "title:8ccc7a034b7cda92"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25401,6 +25273,207 @@
         "keys": [
           "url:a65a484546ff728e",
           "title:fc653b1ffa40e4fb"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:9c24255ea816555a": {
+      "id": "defer:url:9c24255ea816555a",
+      "at": "2026-12-02T14:23:32.091Z",
+      "firstAt": "2026-12-02T14:23:32.091Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:9c24255ea816555a",
+        "title:28d64ea4d6b24bc4"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "canonical": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+        "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "images": [],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:9c24255ea816555a",
+          "title:28d64ea4d6b24bc4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:868629a362e99bcf": {
+      "id": "defer:url:868629a362e99bcf",
+      "at": "2026-12-02T14:23:32.091Z",
+      "firstAt": "2026-12-02T14:23:32.091Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:868629a362e99bcf",
+        "title:da58b9b9f3b96f63"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+        "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+        "published": "Tue, 01 Dec 2026 10:00:31 +0000",
+        "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450.jpg"
+        ],
+        "ageHours": 28.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:868629a362e99bcf",
+          "title:da58b9b9f3b96f63"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8edc021ed3b536e5": {
+      "id": "defer:url:8edc021ed3b536e5",
+      "at": "2026-12-02T14:23:32.091Z",
+      "firstAt": "2026-12-02T14:23:32.091Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:8edc021ed3b536e5",
+        "title:5657ec63d940ebe1"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+        "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+        "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+        "published": "Tue, 01 Dec 2026 10:00:47 +0000",
+        "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo-842x450.jpeg"
+        ],
+        "ageHours": 28.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:8edc021ed3b536e5",
+          "title:5657ec63d940ebe1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c7ef57665e5e9d64": {
+      "id": "defer:url:c7ef57665e5e9d64",
+      "at": "2026-12-02T14:23:32.091Z",
+      "firstAt": "2026-12-02T14:23:32.091Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:c7ef57665e5e9d64",
+        "title:fc425a8e9ecda2a7"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+        "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+        "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+        "published": "Tue, 01 Dec 2026 10:00:26 +0000",
+        "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1-842x450.jpg"
+        ],
+        "ageHours": 28.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c7ef57665e5e9d64",
+          "title:fc425a8e9ecda2a7"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -30413,11 +30486,35 @@
     },
     "2026-12-02T17:00+03:30": {
       "at": "2026-12-02T13:31:33.081Z",
-      "status": "empty",
+      "status": "sent",
       "reason": "all_candidates_rejected",
-      "cost": 0.0016909312,
-      "tokens": 19788,
-      "posts": []
+      "cost": 0.0053461128,
+      "tokens": 46880,
+      "posts": [
+        {
+          "title": "DR Tulu 2؛ ایجنت تحقیقاتی اوپن سورس با ۴ میلیارد پارامتر",
+          "category": "models",
+          "status": "sent",
+          "messageId": 208,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0024658928,
+          "tokens": 27296,
+          "qa": "41/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-02T14:26:07.491Z"
+        }
+      ],
+      "category": "models",
+      "title": "DR Tulu 2؛ ایجنت تحقیقاتی اوپن سورس با ۴ میلیارد پارامتر",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-02/17-00",
+      "messageId": 208,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "qa": "41/43"
     }
   },
   "published": [
@@ -33756,93 +33853,111 @@
       "sourceTitle": "Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind",
       "sourceText": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl\nTo help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity , our agentic science workbench.\nScientific literature is humanity’s cumulative record of knowledge and discovery. Before designing a wet-lab assay, training a new machine learning model, or testing a clinical hypothesis, researchers turn to the literature to check new ideas against the existing peer-reviewed evidence.\nYet with millions of papers published each year, working with literature has become a time-consuming task that can present a major bottleneck in the scientific discovery process. Critical measurements can be buried in prose, figures, and supplementary spreadsheets. Verifying every reference and claim against primary sources is tedious. Even retrieving complete papers to extract measurements and verify claims can be slow and brittle when performed at scale.\nOur two new Literature customizations are now available as part of the Scientific Literature plugin, a suite of skills and visualizers for interacting with papers and preprints. The new customizations are built around strict provenance and traceability and aim to support scientists by enhancing human-agent collaboration:\nTo support both of these and other literature-based journeys on Antigravity, we are also improving agentic capabilities to retrieve open-access PDFs, XMLs, figures, and supplements across open repositories with the Paper Finder skill. This p",
       "at": "2026-12-02T12:10:14.970Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-02T17:00+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "DR Tulu 2؛ ایجنت تحقیقاتی اوپن سورس با ۴ میلیارد پارامتر",
+      "why": "با این ابزار، تیم‌های کوچک هم می‌تونن ایجنت‌های تحقیقاتی تخصصی خودشون رو بدون وابستگی به APIهای گرون وب بسازن.",
+      "dedupe_key": "allenai-dr-tulu2-launch",
+      "post_key": "2026-12-02/17-00/1",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "sourceTitle": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "sourceText": "Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments.\nWith just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks.\nAverage accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer.\nDR Tulu 2 is the second of four releases as part of our Beyond the Model event , a week of fully open research releases to enable greater transparency and accountability in AI.\nTraining DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge.\nIn other agentic tasks such as coding, automaticall",
+      "at": "2026-12-02T14:26:07.492Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8695,
-      "last_at": "2026-12-02T13:24:02+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "last_id": 8700,
+      "last_at": "2026-12-02T14:03:25+00:00",
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "ai_farshad": {
-      "last_id": 6568,
-      "last_at": "2026-12-02T10:44:32+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "last_id": 6569,
+      "last_at": "2026-12-02T13:33:40+00:00",
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "Mohammad_zammani": {
       "last_id": 7313,
       "last_at": "2026-12-02T13:21:02+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "techiin_ir": {
-      "last_id": 20910,
-      "last_at": "2026-11-30T18:31:43+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "last_id": 20911,
+      "last_at": "2026-11-30T18:32:02+00:00",
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "mgh_mobin": {
       "last_id": 536,
       "last_at": "2026-12-02T08:17:20+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "web3nabu": {
       "last_id": 2216,
       "last_at": "2026-12-01T18:55:39+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "asrnovin_ir": {
-      "last_id": 11587,
-      "last_at": "2026-12-02T11:54:57+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "last_id": 11588,
+      "last_at": "2026-12-02T14:09:12+00:00",
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "codecloude": {
       "last_id": 2638,
       "last_at": "2026-12-01T08:09:55+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "dunijet_ai": {
       "last_id": 2663,
       "last_at": "2026-12-02T10:35:03+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "miladxtalks": {
       "last_id": 255,
       "last_at": "2026-12-01T22:16:53+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "MatinSenPaii": {
       "last_id": 6027,
       "last_at": "2026-12-02T11:01:51+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     },
     "thenimaonAI": {
       "last_id": 645,
       "last_at": "2026-12-02T07:51:15+00:00",
-      "checked_at": "2026-12-02T13:31:00.124Z"
+      "checked_at": "2026-12-02T14:22:18.901Z"
     }
   },
   "offerReviews": [
@@ -37372,6 +37487,30 @@
       "reason": "offer_qa_failed",
       "slot": "2026-12-02T17:00+03:30",
       "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-02|hf-papers|https://huggingface.co/papers/2612.02442",
+      "date": "2026-12-02",
+      "at": "2026-12-02T14:22:18.901Z",
+      "source": "hf-papers",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442",
+      "reason": "research_paper",
+      "slot": "2026-12-02T17:00+03:30",
+      "kind": "post",
+      "mainEligible": true
+    },
+    {
+      "id": "2026-12-02|tg-techiin|https://t.me/techiin_ir/20911",
+      "date": "2026-12-02",
+      "at": "2026-12-02T14:22:18.901Z",
+      "source": "tg-techiin",
+      "title": "✅ معرفی اولین چت‌بات هوش مصنوعی با قابلیت رمزنگاری سرتاسری پیام‌ها",
+      "url": "https://t.me/techiin_ir/20911",
+      "reason": "denied_link",
+      "slot": "2026-12-02T17:00+03:30",
+      "kind": "post",
       "mainEligible": false
     }
   ],
