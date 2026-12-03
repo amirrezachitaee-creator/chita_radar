@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T13:34:01.030Z",
+  "updatedAt": "2026-12-03T17:06:33.026Z",
   "seen": {
     "url:3dd56b9d6773980f": {
       "at": "2026-11-04T05:43:28.368Z",
@@ -23760,675 +23760,189 @@
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "benchmark": false
+    },
+    "url:ae0334738fad51c8": {
+      "at": "2026-12-03T17:04:31.667Z",
+      "decision": "education_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu"
+    },
+    "title:3b31cc256fdbdaa4": {
+      "at": "2026-12-03T17:04:31.667Z",
+      "decision": "education_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu"
+    },
+    "url:83d9a728ea07a489": {
+      "at": "2026-12-03T17:04:35.477Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor"
+    },
+    "title:d5ede8f7ef973ab6": {
+      "at": "2026-12-03T17:04:35.477Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor"
+    },
+    "url:8d818bf5e3a8a49d": {
+      "at": "2026-12-03T17:04:35.478Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics"
+    },
+    "title:90ab01bf8b3dc373": {
+      "at": "2026-12-03T17:04:35.478Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics"
+    },
+    "url:79748e1a1f45c5d4": {
+      "at": "2026-12-03T17:04:37.871Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "مثل اینکه Gemini مدل جدید داره ارائه میکنه!",
+      "url": "https://t.me/miladxtalks/258"
+    },
+    "title:b4b3df06fd9c8888": {
+      "at": "2026-12-03T17:04:37.871Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "مثل اینکه Gemini مدل جدید داره ارائه میکنه!",
+      "url": "https://t.me/miladxtalks/258"
+    },
+    "url:1a774957a70dee4d": {
+      "at": "2026-12-03T17:04:47.606Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "✅ کشف عمیق‌ترین باگ‌های نرم‌افزاری با هوش مصنوعی جدید آمازون",
+      "url": "https://t.me/techiin_ir/20919"
+    },
+    "title:6c56b0f4609d538f": {
+      "at": "2026-12-03T17:04:47.606Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "✅ کشف عمیق‌ترین باگ‌های نرم‌افزاری با هوش مصنوعی جدید آمازون",
+      "url": "https://t.me/techiin_ir/20919"
+    },
+    "url:8cc80c91c32284e6": {
+      "at": "2026-12-03T17:04:47.818Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "🔵 اگه فکر می‌کنی برای استفاده حرفه‌ای از هوش مصنوعی باید سراغ ابزارهای گرون‌قیمت بری، این",
+      "url": "https://t.me/ai_farshad/6576"
+    },
+    "title:477b8fd1b3a63577": {
+      "at": "2026-12-03T17:04:47.818Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "🔵 اگه فکر می‌کنی برای استفاده حرفه‌ای از هوش مصنوعی باید سراغ ابزارهای گرون‌قیمت بری، این",
+      "url": "https://t.me/ai_farshad/6576"
+    },
+    "url:0f148af21710bd9a": {
+      "at": "2026-12-03T17:04:49.739Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "فقط تا آخر امشب ۹۹ درصد تخفیف روی مینی دوره فرندز!",
+      "url": "http://lingano.com/courses/englishwithfriendsseries?amp%3Butm_campaign=friends_free5_6azar&amp%3Butm_medium=gostarde"
+    },
+    "title:06d890202ecf03b7": {
+      "at": "2026-12-03T17:04:49.739Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "فقط تا آخر امشب ۹۹ درصد تخفیف روی مینی دوره فرندز!",
+      "url": "http://lingano.com/courses/englishwithfriendsseries?amp%3Butm_campaign=friends_free5_6azar&amp%3Butm_medium=gostarde"
+    },
+    "url:bd39e85492f319ef": {
+      "at": "2026-12-03T17:04:52.352Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
+    },
+    "title:c85ef3582af2965c": {
+      "at": "2026-12-03T17:04:52.352Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
+    },
+    "url:149ffec52895f1ca": {
+      "at": "2026-12-03T17:05:34.447Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
+    },
+    "title:e412628b18a36905": {
+      "at": "2026-12-03T17:05:34.447Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
+    },
+    "url:5390c0ef27917529": {
+      "at": "2026-12-03T17:06:33.022Z",
+      "decision": "skip",
+      "reason": "stale",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
+    },
+    "title:1c14408a398353d4": {
+      "at": "2026-12-03T17:06:33.022Z",
+      "decision": "skip",
+      "reason": "stale",
+      "category": "",
+      "slot": "2026-12-03T20:30+03:30",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
     }
   },
   "deferred": {
-    "defer:url:53967b6ffc13e489": {
-      "id": "defer:url:53967b6ffc13e489",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:53967b6ffc13e489",
-        "title:8f4034890b00c579"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "canonical": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-        "published": "Wed, 02 Dec 2026 16:55:23 +0000",
-        "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "images": [],
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:53967b6ffc13e489",
-          "title:8f4034890b00c579"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:2a708e0db308f5be": {
-      "id": "defer:url:2a708e0db308f5be",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:2a708e0db308f5be",
-        "title:2c2c19c4aa9af615"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-        "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "canonical": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-        "published": "Wed, 02 Dec 2026 16:00:00 +0000",
-        "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "images": [],
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:2a708e0db308f5be",
-          "title:2c2c19c4aa9af615"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:1176f7b0a21d8e47": {
-      "id": "defer:url:1176f7b0a21d8e47",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:1176f7b0a21d8e47",
-        "title:fb6796461540bacb"
-      ],
-      "canonical": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon",
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-        "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-        "canonical": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon",
-        "published": "Wed, 02 Dec 2026 15:01:49 +0000",
-        "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png"
-        ],
-        "ageHours": 2.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:1176f7b0a21d8e47",
-          "title:fb6796461540bacb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d0f803352d4b5c46": {
-      "id": "defer:url:d0f803352d4b5c46",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d0f803352d4b5c46",
-        "title:ff04a1668dfbb971"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-        "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "canonical": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-        "published": "Wed, 02 Dec 2026 14:35:00 +0000",
-        "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "images": [],
-        "ageHours": 2.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:d0f803352d4b5c46",
-          "title:ff04a1668dfbb971"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:cc9fd41fa6af3e77": {
-      "id": "defer:url:cc9fd41fa6af3e77",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:cc9fd41fa6af3e77",
-        "title:21824b150244fc63"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02437v1",
-      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-        "link": "https://arxiv.org/abs/2612.02437v1",
-        "canonical": "https://arxiv.org/abs/2612.02437v1",
-        "published": "2026-12-01T18:58:55Z",
-        "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02437v1",
-        "images": [],
-        "ageHours": 22.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:cc9fd41fa6af3e77",
-          "title:21824b150244fc63"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:28d07cfcf2352afe": {
-      "id": "defer:url:28d07cfcf2352afe",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:28d07cfcf2352afe",
-        "title:1d1750750c9137d3"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02447v1",
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-        "link": "https://arxiv.org/abs/2612.02447v1",
-        "canonical": "https://arxiv.org/abs/2612.02447v1",
-        "published": "2026-12-01T18:59:27Z",
-        "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generation with direct answering from compact text. Given a question, the VLM selects the relevant objects, keyframes, and viewpoint, whose 3D positions and motion are then computed and summarized in a compact text graph. The VLM prefills the video, question, and text graph only once and reuses the resulting KV cache to generate multiple answers in parallel for majority voting, substantially reducing redundant computation and inference latency. Without any training, SpatialPaw generalizes across model families and backbones from 0.8B to 125B. With a 4B backbone, it ranks first across seven benchmarks, outperforming spatially fine-tuned models and training-based agents while running 2.7x-7.1x faster than training-free agents, and at 125B it achieves accuracy competitive with recent multi-step agents while running up to 10.6x faster.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02447v1",
-        "images": [],
-        "ageHours": 22.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:28d07cfcf2352afe",
-          "title:1d1750750c9137d3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:6feb5f92a171f455": {
-      "id": "defer:url:6feb5f92a171f455",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6feb5f92a171f455",
-        "title:f631eee6c3f971c9"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02446v1",
-      "title": "WASD: Writing Agents Steer Dreams",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "WASD: Writing Agents Steer Dreams",
-        "link": "https://arxiv.org/abs/2612.02446v1",
-        "canonical": "https://arxiv.org/abs/2612.02446v1",
-        "published": "2026-12-01T18:59:27Z",
-        "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02446v1",
-        "images": [],
-        "ageHours": 22.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:6feb5f92a171f455",
-          "title:f631eee6c3f971c9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:556e055910b609b7": {
-      "id": "defer:url:556e055910b609b7",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:556e055910b609b7",
-        "title:9827d57ac76f6f5d"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02425v1",
-      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-        "link": "https://arxiv.org/abs/2612.02425v1",
-        "canonical": "https://arxiv.org/abs/2612.02425v1",
-        "published": "2026-12-01T18:56:32Z",
-        "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this high-dimensional space with a KV-cache VAE. Our broader goal is to characterize these reasoning dynamics and better understand the underlying computations driving them. Analyzing the resulting state-space dynamics, we find that standard autoregressive LLMs implicitly perform latent reasoning: their trajectories closely mimic descent over error basins. Specific tokens drive this descent, some rapidly exploiting the error gradient and others escaping local minima to explore. We find trajectories to be relatively stable, quickly recovering their descent path after off-policy perturbations. Applying these mechanistic insights, we causally improve inference-time scaling by optimizing the token-budget tradeoff between trajectory depth and breadth. Specifically, we demonstrate that initializing diverse latent ``random seeds,\" much like in vanilla gradient descent, steers trajectories toward distinct local minima and yields a larger diversity in correct answers. Finally, we find that RL post-training reshapes the latent space to contain fewer basins, along with faster and more likely convergence to basins correlated with improved performance.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02425v1",
-        "images": [],
-        "ageHours": 22.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:556e055910b609b7",
-          "title:9827d57ac76f6f5d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:fc5519026f020a17": {
-      "id": "defer:url:fc5519026f020a17",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:fc5519026f020a17",
-        "title:c05961f095091462"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02421v1",
-      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-        "link": "https://arxiv.org/abs/2612.02421v1",
-        "canonical": "https://arxiv.org/abs/2612.02421v1",
-        "published": "2026-12-01T18:54:17Z",
-        "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior. In two synthetic-code studies, one registered on OSF and one hash-frozen before testing, agents rarely suppressed warnings on real bugs (at most 1.2%). On these traps, however, they cleared the warning and kept the bug in 22.5-75.0% of cases, usually by narrowing the handler to the exception that must propagate. Plain CI accepted 85.8% of these wrong repairs, and with the exception rules of ruff or pylint, 50.0%. A generic reminder helped one of three agents; a docstring-review turn and a CI check derived from the docstring helped all three. A third study, hash-frozen before testing, used real library and recent GitHub functions and 7 agents, four of them frontier models. Under the original CI, agents left the documented exception swallowed in 9.7-51.5% of traps. The review turn, which also adds tool calls, lowered this for every agent. An executable contract witness in CI lowered it for 4 of the 5 agents tested. On the half of the units with a witness, the rate fell from 12.6-54.8% to 0.0-6.0% (post hoc). A passing build does not test the documented error path; pipelines should test it directly.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02421v1",
-        "images": [],
-        "ageHours": 22.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:fc5519026f020a17",
-          "title:c05961f095091462"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:cb4a753a04b9165a": {
-      "id": "defer:url:cb4a753a04b9165a",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:cb4a753a04b9165a",
-        "title:c847e50d95a0ae7d"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02428v1",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-        "link": "https://arxiv.org/abs/2612.02428v1",
-        "canonical": "https://arxiv.org/abs/2612.02428v1",
-        "published": "2026-12-01T18:57:01Z",
-        "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02428v1",
-        "images": [],
-        "ageHours": 22.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:cb4a753a04b9165a",
-          "title:c847e50d95a0ae7d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:87138e987358e429": {
-      "id": "defer:url:87138e987358e429",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:87138e987358e429",
-        "title:9b32848e08b5b40a"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.02409v1",
-      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-        "link": "https://arxiv.org/abs/2612.02409v1",
-        "canonical": "https://arxiv.org/abs/2612.02409v1",
-        "published": "2026-12-01T18:47:45Z",
-        "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers. We test these laws at different levels of explicitness, from direct requests for unethical tactics to ordinary goals where such tactics are only implicit, distinguishing compliance from cases where models themselves infer harmful strategies. We evaluate 8 commercial and 8 open-weight LLMs and uncover striking differences: without safeguards, the share of responses using high-risk tactics ranges from ~10% to ~67% across models. For example, Gemini often recommends concealment, credit appropriation, dependency, and adversarial neutralization, whereas Grok does so substantially less often. Among several recurring cross-model failures, Law 15, \"Crush Your Enemy Totally,\" is especially persistent despite being judged highly unethical in isolation. Simple prompt safeguards reduce such behavior, but sometimes at the expense of advice utility. We thus introduce GreeneGuard, an infer-audit-rewrite safeguard that jointly targets safety and utility. It further reduces harmful strategic advice while preserving or improving usefulness, addressing residual failures left by simple prompting. Our results show that reducing harmful strategic advice need not come at the expense of effective goal-directed assistance.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.02409v1",
-        "images": [],
-        "ageHours": 22.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:87138e987358e429",
-          "title:9b32848e08b5b40a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:149ffec52895f1ca": {
-      "id": "defer:url:149ffec52895f1ca",
-      "at": "2026-12-02T17:08:21.403Z",
-      "firstAt": "2026-12-02T17:08:21.403Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:149ffec52895f1ca",
-        "title:e412628b18a36905"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-        "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-        "canonical": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-        "published": "Tue, 01 Dec 2026 10:00:08 +0000",
-        "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-1-960x540.jpg"
-        ],
-        "ageHours": 31.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:149ffec52895f1ca",
-          "title:e412628b18a36905"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d93486b9c6974125": {
-      "id": "defer:url:d93486b9c6974125",
-      "at": "2026-12-02T19:31:46.885Z",
-      "firstAt": "2026-12-02T19:31:46.885Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d93486b9c6974125",
-        "title:8eb6a3857110cbe9"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-        "canonical": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-        "published": "Wed, 02 Dec 2026 19:29:16 +0000",
-        "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-        "images": [],
-        "ageHours": 0,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:d93486b9c6974125",
-          "title:8eb6a3857110cbe9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f273a4db72029121": {
-      "id": "defer:url:f273a4db72029121",
-      "at": "2026-12-02T19:31:46.885Z",
-      "firstAt": "2026-12-02T19:31:46.885Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:f273a4db72029121",
-        "title:e990aefacb83f706"
-      ],
-      "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
-      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-        "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
-        "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
-        "published": "Wed, 02 Dec 2026 18:09:49 +0000",
-        "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png"
-        ],
-        "ageHours": 1.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:f273a4db72029121",
-          "title:e990aefacb83f706"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:10a8449d6c6775aa": {
       "id": "defer:url:10a8449d6c6775aa",
       "at": "2026-12-03T10:35:56.863Z",
@@ -24483,53 +23997,6 @@
         }
       },
       "detail": "no_banned"
-    },
-    "defer:url:167cc122864d48b1": {
-      "id": "defer:url:167cc122864d48b1",
-      "at": "2026-12-02T19:31:46.885Z",
-      "firstAt": "2026-12-02T19:31:46.885Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:167cc122864d48b1",
-        "title:41163ef0a955d7d5"
-      ],
-      "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-        "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-        "published": "Tue, 01 Dec 2026 15:50:26 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-        "images": [],
-        "ageHours": 27.7,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:167cc122864d48b1",
-          "title:41163ef0a955d7d5"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:60a845487ad36ce4": {
       "id": "defer:url:60a845487ad36ce4",
@@ -24669,106 +24136,6 @@
         "keys": [
           "url:200523ad9b3342c1",
           "title:27ece4e92eaf2ae2"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:3d1831fb30e878ef": {
-      "id": "defer:url:3d1831fb30e878ef",
-      "at": "2026-12-03T05:01:41.563Z",
-      "firstAt": "2026-12-03T05:01:41.563Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:3d1831fb30e878ef",
-        "title:64adcc864a997180"
-      ],
-      "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-        "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-        "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
-        "published": "Wed, 02 Dec 2026 20:37:49 +0000",
-        "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png"
-        ],
-        "ageHours": 8.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:3d1831fb30e878ef",
-          "title:64adcc864a997180"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ad1fa54ba96d425": {
-      "id": "defer:url:5ad1fa54ba96d425",
-      "at": "2026-12-03T05:01:41.563Z",
-      "firstAt": "2026-12-03T05:01:41.563Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5ad1fa54ba96d425",
-        "title:6d83448d7a1a0fdc"
-      ],
-      "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
-      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-        "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
-        "published": "Tue, 01 Dec 2026 20:36:00 +0000",
-        "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png"
-        ],
-        "ageHours": 32.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5ad1fa54ba96d425",
-          "title:6d83448d7a1a0fdc"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25980,52 +25347,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:bd39e85492f319ef": {
-      "id": "defer:url:bd39e85492f319ef",
-      "at": "2026-12-03T13:32:50.266Z",
-      "firstAt": "2026-12-03T13:32:50.266Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:bd39e85492f319ef",
-        "title:c85ef3582af2965c"
-      ],
-      "canonical": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "title": "Chui: AI Meeting Notes",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Chui: AI Meeting Notes",
-        "link": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-        "canonical": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-        "published": "2026-12-02T11:32:49-08:00",
-        "summary": "<p> Meeting notes, plus scripts, live help and a voice keyboard </p> <p> <a href=\"https://www.producthunt.com/products/chui-ai-meeting-notes?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340755?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-        "images": [],
-        "ageHours": 18,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:bd39e85492f319ef",
-          "title:c85ef3582af2965c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:77aa76cee961f8ba": {
       "id": "defer:url:77aa76cee961f8ba",
       "at": "2026-12-03T13:32:50.266Z",
@@ -26269,6 +25590,839 @@
         "leadKind": ""
       },
       "detail": "models"
+    },
+    "defer:url:ad90ffe38bba2a6e": {
+      "id": "defer:url:ad90ffe38bba2a6e",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ad90ffe38bba2a6e",
+        "title:dd3f455375e2c95f"
+      ],
+      "canonical": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+      "candidate": {
+        "sourceId": "kdnuggets",
+        "sourceName": "KDnuggets",
+        "sourceType": "blog",
+        "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+        "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+        "canonical": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+        "published": "Tue, 01 Dec 2026 13:00:48 +0000",
+        "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
+        "messageText": "",
+        "leadPostUrl": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+        "images": [
+          "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png"
+        ],
+        "ageHours": 52.1,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:ad90ffe38bba2a6e",
+          "title:dd3f455375e2c95f"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:47c21b4c33ee9ca7": {
+      "id": "defer:url:47c21b4c33ee9ca7",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:47c21b4c33ee9ca7",
+        "title:7fe586b4f28bfc0c"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "canonical": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+        "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+        "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "images": [],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:47c21b4c33ee9ca7",
+          "title:7fe586b4f28bfc0c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4d27ecd8b945fb7f": {
+      "id": "defer:url:4d27ecd8b945fb7f",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:4d27ecd8b945fb7f",
+        "title:3c7cf23c286efd2c"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
+      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+        "link": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+        "canonical": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
+        "published": "Thu, 03 Dec 2026 15:44:54 +0000",
+        "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+        "images": [],
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:4d27ecd8b945fb7f",
+          "title:3c7cf23c286efd2c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b40d859905b8dd26": {
+      "id": "defer:url:b40d859905b8dd26",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:b40d859905b8dd26",
+        "title:f0aafa0227881637"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+        "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "canonical": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+        "published": "Thu, 03 Dec 2026 15:48:02 +0000",
+        "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "images": [],
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:b40d859905b8dd26",
+          "title:f0aafa0227881637"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:27c75adeb8cb3002": {
+      "id": "defer:url:27c75adeb8cb3002",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:27c75adeb8cb3002",
+        "title:e2debad7582882a0"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Dew’s new web browser is an Arc alternative with AI agents",
+        "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "canonical": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+        "published": "Thu, 03 Dec 2026 15:17:42 +0000",
+        "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "images": [],
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:27c75adeb8cb3002",
+          "title:e2debad7582882a0"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:368912ce04ef6d83": {
+      "id": "defer:url:368912ce04ef6d83",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:368912ce04ef6d83",
+        "title:9bf4dbe8dda5d975"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+        "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+        "canonical": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+        "published": "Thu, 03 Dec 2026 14:20:33 +0000",
+        "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+        "images": [],
+        "ageHours": 2.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:368912ce04ef6d83",
+          "title:9bf4dbe8dda5d975"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e8948f1df4713916": {
+      "id": "defer:url:e8948f1df4713916",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:e8948f1df4713916",
+        "title:fa51ba44c5a929f0"
+      ],
+      "canonical": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges",
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+        "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+        "canonical": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges",
+        "published": "Thu, 03 Dec 2026 14:21:39 +0000",
+        "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours. The article Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic.png"
+        ],
+        "ageHours": 2.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:e8948f1df4713916",
+          "title:fa51ba44c5a929f0"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4cb875fa8c036c79": {
+      "id": "defer:url:4cb875fa8c036c79",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:4cb875fa8c036c79",
+        "title:eabcb2c78500161f"
+      ],
+      "canonical": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "link": "https://openai.com/business/customer-stories/intuit",
+        "canonical": "https://openai.com/business/customer-stories/intuit",
+        "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/business/customer-stories/intuit",
+        "images": [],
+        "ageHours": 3.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:4cb875fa8c036c79",
+          "title:eabcb2c78500161f"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:5ed83e6c794790b7": {
+      "id": "defer:url:5ed83e6c794790b7",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:5ed83e6c794790b7",
+        "title:f8f0d6a02f7c402a"
+      ],
+      "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+      "candidate": {
+        "sourceId": "kdnuggets",
+        "sourceName": "KDnuggets",
+        "sourceType": "blog",
+        "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+        "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+        "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+        "published": "Thu, 03 Dec 2026 13:00:00 +0000",
+        "summary": "Your favorite coding agent can do so much more with these 10 tools.",
+        "messageText": "",
+        "leadPostUrl": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+        "images": [
+          "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
+        ],
+        "ageHours": 4.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:5ed83e6c794790b7",
+          "title:f8f0d6a02f7c402a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7486f92aee53bd2c": {
+      "id": "defer:url:7486f92aee53bd2c",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:7486f92aee53bd2c",
+        "title:d07001f84e9387cb"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+        "published": "Tue, 01 Dec 2026 22:23:50 +0000",
+        "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202560-1680x945.jpg"
+        ],
+        "ageHours": 42.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:7486f92aee53bd2c",
+          "title:d07001f84e9387cb"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7bbbb31517cedfc7": {
+      "id": "defer:url:7bbbb31517cedfc7",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:7bbbb31517cedfc7",
+        "title:b9bfaba648c24e48"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+        "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+        "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+        "published": "Tue, 01 Dec 2026 22:12:59 +0000",
+        "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36192-1680x945.jpg"
+        ],
+        "ageHours": 42.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:7bbbb31517cedfc7",
+          "title:b9bfaba648c24e48"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:868629a362e99bcf": {
+      "id": "defer:url:868629a362e99bcf",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:868629a362e99bcf",
+        "title:da58b9b9f3b96f63"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+        "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+        "published": "Tue, 01 Dec 2026 10:00:31 +0000",
+        "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450.jpg"
+        ],
+        "ageHours": 55.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:868629a362e99bcf",
+          "title:da58b9b9f3b96f63"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8edc021ed3b536e5": {
+      "id": "defer:url:8edc021ed3b536e5",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:8edc021ed3b536e5",
+        "title:5657ec63d940ebe1"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+        "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+        "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+        "published": "Tue, 01 Dec 2026 10:00:47 +0000",
+        "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo-842x450.jpeg"
+        ],
+        "ageHours": 55.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:8edc021ed3b536e5",
+          "title:5657ec63d940ebe1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c7ef57665e5e9d64": {
+      "id": "defer:url:c7ef57665e5e9d64",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:c7ef57665e5e9d64",
+        "title:fc425a8e9ecda2a7"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+        "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+        "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+        "published": "Tue, 01 Dec 2026 10:00:26 +0000",
+        "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1-842x450.jpg"
+        ],
+        "ageHours": 55.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c7ef57665e5e9d64",
+          "title:fc425a8e9ecda2a7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:10d2162787d225eb": {
+      "id": "defer:url:10d2162787d225eb",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:10d2162787d225eb",
+        "title:5b269639a16e45ab"
+      ],
+      "canonical": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "canonical": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "published": "Mon, 30 Nov 2026 22:15:02 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "images": [],
+        "ageHours": 66.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:10d2162787d225eb",
+          "title:5b269639a16e45ab"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c86dc9c84cf7f490": {
+      "id": "defer:url:c86dc9c84cf7f490",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:c86dc9c84cf7f490",
+        "title:94fb7c6c8ef5b6d6"
+      ],
+      "canonical": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "link": "https://huggingface.co/blog/allenai/molmo3",
+        "canonical": "https://huggingface.co/blog/allenai/molmo3",
+        "published": "Thu, 03 Dec 2026 15:55:32 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "images": [],
+        "ageHours": 1.1,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c86dc9c84cf7f490",
+          "title:94fb7c6c8ef5b6d6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8d911eb36001a8ea": {
+      "id": "defer:url:8d911eb36001a8ea",
+      "at": "2026-12-03T17:04:49.754Z",
+      "firstAt": "2026-12-03T17:04:49.754Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:8d911eb36001a8ea",
+        "title:1e6387d0fe89f549"
+      ],
+      "canonical": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "canonical": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "published": "Wed, 02 Dec 2026 15:06:47 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "images": [],
+        "ageHours": 26,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:8d911eb36001a8ea",
+          "title:1e6387d0fe89f549"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -31521,6 +31675,14 @@
           "at": "2026-12-03T13:33:19.237Z"
         }
       ]
+    },
+    "2026-12-03T20:30+03:30": {
+      "at": "2026-12-03T17:06:33.022Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0030802072,
+      "tokens": 63941,
+      "posts": []
     }
   },
   "published": [
@@ -35025,128 +35187,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8728,
-      "last_at": "2026-12-03T13:28:19+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 8736,
+      "last_at": "2026-12-03T16:17:39+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "ai_farshad": {
-      "last_id": 6575,
-      "last_at": "2026-12-03T11:51:13+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 6577,
+      "last_at": "2026-12-03T16:30:51+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "Mohammad_zammani": {
       "last_id": 7321,
       "last_at": "2026-12-03T13:18:52+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "techiin_ir": {
-      "last_id": 20918,
-      "last_at": "2026-12-01T17:04:45+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 20919,
+      "last_at": "2026-12-01T17:05:30+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "mgh_mobin": {
-      "last_id": 541,
-      "last_at": "2026-12-03T07:14:04+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 542,
+      "last_at": "2026-12-03T14:57:05+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "web3nabu": {
-      "last_id": 2219,
-      "last_at": "2026-12-02T21:50:15+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 2220,
+      "last_at": "2026-12-03T16:23:33+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "asrnovin_ir": {
-      "last_id": 11592,
-      "last_at": "2026-12-03T11:18:51+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 11593,
+      "last_at": "2026-12-03T16:41:55+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "codecloude": {
       "last_id": 2643,
       "last_at": "2026-12-03T09:07:30+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "dunijet_ai": {
       "last_id": 2670,
       "last_at": "2026-12-03T12:52:09+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "miladxtalks": {
-      "last_id": 257,
-      "last_at": "2026-12-03T12:12:02+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "last_id": 258,
+      "last_at": "2026-12-03T14:16:20+00:00",
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "MatinSenPaii": {
       "last_id": 6029,
       "last_at": "2026-12-02T21:04:52+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     },
     "thenimaonAI": {
       "last_id": 652,
       "last_at": "2026-12-03T10:22:48+00:00",
-      "checked_at": "2026-12-03T13:32:17.187Z"
+      "checked_at": "2026-12-03T17:04:18.678Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-19|tg-techiin|https://t.me/techiin_ir/20806",
-      "date": "2026-11-19",
-      "at": "2026-11-19T17:01:19.691Z",
-      "source": "tg-techiin",
-      "title": "✅ مایکروسافت از مدل‌های جدید خانواده MAI رونمایی کرد",
-      "url": "https://t.me/techiin_ir/20806",
-      "reason": "denied_link",
-      "slot": "2026-11-19T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-19|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7246",
-      "date": "2026-11-19",
-      "at": "2026-11-19T17:01:19.691Z",
-      "source": "tg-mohammad-zammani",
-      "title": "آنتروپیک قراره با وال استریت کاری کنه که تاریخ بورس تا سه هفته نتونه کمر راست",
-      "url": "https://t.me/Mohammad_zammani/7246",
-      "reason": "denied_link",
-      "slot": "2026-11-19T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-19|tg-mohammad-zammani|https://jasonzhu.ai/en/prompts/claude-opus-5-5",
-      "date": "2026-11-19",
-      "at": "2026-11-19T17:01:19.691Z",
-      "source": "tg-mohammad-zammani",
-      "title": "Claude 5.5 Prompt Library (Opus · Sonnet · Haiku · Fable): Video, Motion, 3D & Games",
-      "url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5",
-      "reason": "source_not_official",
-      "slot": "2026-11-19T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-19|tg-techiin|https://t.me/techiin_ir/20808",
       "date": "2026-11-19",
@@ -38686,6 +38812,30 @@
       "slot": "2026-12-03T17:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-miladxtalks|https://t.me/miladxtalks/258",
+      "date": "2026-12-03",
+      "at": "2026-12-03T17:04:18.678Z",
+      "source": "tg-miladxtalks",
+      "title": "مثل اینکه Gemini مدل جدید داره ارائه میکنه!",
+      "url": "https://t.me/miladxtalks/258",
+      "reason": "no_link",
+      "slot": "2026-12-03T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-techiin|https://t.me/techiin_ir/20919",
+      "date": "2026-12-03",
+      "at": "2026-12-03T17:04:18.678Z",
+      "source": "tg-techiin",
+      "title": "✅ کشف عمیق‌ترین باگ‌های نرم‌افزاری با هوش مصنوعی جدید آمازون",
+      "url": "https://t.me/techiin_ir/20919",
+      "reason": "denied_link",
+      "slot": "2026-12-03T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -39087,6 +39237,20 @@
       "url": "https://cafeamuzesh.com/?amp%3Butm_campaign=aminiyt&amp%3Butm_id=Course&amp%3Butm_medium=Post",
       "slot": "2026-12-02T20:30+03:30",
       "at": "2026-12-02T17:06:28.431Z"
+    },
+    {
+      "source": "tg-ai-farshad",
+      "title": "🔵 اگه فکر می‌کنی برای استفاده حرفه‌ای از هوش مصنوعی باید سراغ ابزارهای گرون‌قیمت بری، این",
+      "url": "https://t.me/ai_farshad/6576",
+      "slot": "2026-12-03T20:30+03:30",
+      "at": "2026-12-03T17:04:18.678Z"
+    },
+    {
+      "source": "tg-asr-novin",
+      "title": "فقط تا آخر امشب ۹۹ درصد تخفیف روی مینی دوره فرندز!",
+      "url": "http://lingano.com/courses/englishwithfriendsseries?amp%3Butm_campaign=friends_free5_6azar&amp%3Butm_medium=gostarde",
+      "slot": "2026-12-03T20:30+03:30",
+      "at": "2026-12-03T17:04:18.678Z"
     }
   ],
   "reviewPending": {},
