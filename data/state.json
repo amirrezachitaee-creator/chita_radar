@@ -1,23 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T19:32:17.486Z",
+  "updatedAt": "2026-12-03T05:14:08.224Z",
   "seen": {
-    "url:933fd030f1efc51b": {
-      "at": "2026-11-02T22:33:19.352Z",
-      "decision": "publish",
-      "category": "business",
-      "slot": "manual-2026-11-03",
-      "title": "Anthropic grows revenue twelvefold but posts $23 billion loss",
-      "url": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-    },
-    "title:ae7443264d4258e9": {
-      "at": "2026-11-02T22:33:19.352Z",
-      "decision": "publish",
-      "category": "business",
-      "slot": "manual-2026-11-03",
-      "title": "Anthropic grows revenue twelvefold but posts $23 billion loss",
-      "url": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-    },
     "url:3dd56b9d6773980f": {
       "at": "2026-11-04T05:43:28.368Z",
       "decision": "education_review",
@@ -23164,203 +23148,171 @@
       "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
       "url": "https://arxiv.org/abs/2612.02456v1",
       "benchmark": true
+    },
+    "offerwatch:10eba1256d9c46a6": {
+      "at": "2026-12-03T05:01:13.397Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "offerwatch:8c88e699b15849ae": {
+      "at": "2026-12-03T05:01:13.648Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/"
+    },
+    "url:1e64b36b869d8d72": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    "title:4be54a05ca64c204": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    "url:b0b0d8a03e09294c": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    "title:a5bd47e50e65d8e7": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    "url:16d5f07f0244e9d5": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Inside the Wildlife Trafficking Economy, Up 1,570% from 2024 to 2026: A Myawaddy Telegram Vendor | TRM Labs",
+      "url": "https://www.trmlabs.com/resources/blog/inside-the-wildlife-trafficking-economy-up-1570-from-2024-to-2026-a-myawaddy-telegram-vendor"
+    },
+    "title:bf646abc89ac60c9": {
+      "at": "2026-12-03T05:01:31.151Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Inside the Wildlife Trafficking Economy, Up 1,570% from 2024 to 2026: A Myawaddy Telegram Vendor | TRM Labs",
+      "url": "https://www.trmlabs.com/resources/blog/inside-the-wildlife-trafficking-economy-up-1570-from-2024-to-2026-a-myawaddy-telegram-vendor"
+    },
+    "url:563a512018b50770": {
+      "at": "2026-12-03T05:01:38.301Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "شرکت Anthropic یه مقاله توی ریپوی formal-math گذاشته که ادعا می‌کنه یه اپراتور کران‌دار روی فضای",
+      "url": "https://t.me/dunijet_ai/2665"
+    },
+    "title:17055accc21bf53f": {
+      "at": "2026-12-03T05:01:38.301Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "شرکت Anthropic یه مقاله توی ریپوی formal-math گذاشته که ادعا می‌کنه یه اپراتور کران‌دار روی فضای",
+      "url": "https://t.me/dunijet_ai/2665"
+    },
+    "url:d2f35a8ad531a6f0": {
+      "at": "2026-12-03T05:01:41.307Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI (@OpenAI) on X",
+      "url": "https://t.me/mgh_mobin/537"
+    },
+    "title:9ee9a4705f9dfaf0": {
+      "at": "2026-12-03T05:01:41.307Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI (@OpenAI) on X",
+      "url": "https://t.me/mgh_mobin/537"
+    },
+    "url:265df70b45acd9b5": {
+      "at": "2026-12-03T05:01:41.539Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "مدل جدید آمازون - ارگو",
+      "url": "https://t.me/ArchiveTell/8713"
+    },
+    "title:2a1b54001360d93d": {
+      "at": "2026-12-03T05:01:41.539Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "مدل جدید آمازون - ارگو",
+      "url": "https://t.me/ArchiveTell/8713"
+    },
+    "url:3dd96524dd1edfcf": {
+      "at": "2026-12-03T05:02:03.182Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "benchmark": false
+    },
+    "title:f92eb93ffb374823": {
+      "at": "2026-12-03T05:02:03.182Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "benchmark": false
+    },
+    "url:02aec8b53abe4b23": {
+      "at": "2026-12-03T05:14:08.219Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "benchmark": false
+    },
+    "title:74adb1cb24d346d3": {
+      "at": "2026-12-03T05:14:08.219Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T08:30+03:30",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:e8bc786bcefd719a": {
-      "id": "defer:url:e8bc786bcefd719a",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e8bc786bcefd719a",
-        "title:b4f0713388862dff"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "canonical": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
-        "published": "Tue, 01 Dec 2026 23:25:16 +0000",
-        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "images": [],
-        "ageHours": 5.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:e8bc786bcefd719a",
-          "title:b4f0713388862dff"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8aba8b10a1c3397e": {
-      "id": "defer:url:8aba8b10a1c3397e",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:8aba8b10a1c3397e",
-        "title:a2727096b28d2c8c"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "canonical": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-        "published": "Tue, 01 Dec 2026 21:31:12 +0000",
-        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "images": [],
-        "ageHours": 7.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:8aba8b10a1c3397e",
-          "title:a2727096b28d2c8c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8d864c36271a572f": {
-      "id": "defer:url:8d864c36271a572f",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:8d864c36271a572f",
-        "title:62f9ab3caacc79bb"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "canonical": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
-        "published": "Tue, 01 Dec 2026 21:21:29 +0000",
-        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "images": [],
-        "ageHours": 7.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:8d864c36271a572f",
-          "title:62f9ab3caacc79bb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f90d11dc993d2e50": {
-      "id": "defer:url:f90d11dc993d2e50",
-      "at": "2026-12-02T05:01:38.319Z",
-      "firstAt": "2026-12-02T05:01:38.319Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:f90d11dc993d2e50",
-        "title:9f1fba0c2d5b440c"
-      ],
-      "canonical": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-        "canonical": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
-        "published": "Tue, 01 Dec 2026 21:12:55 +0000",
-        "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg"
-        ],
-        "ageHours": 7.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f90d11dc993d2e50",
-          "title:9f1fba0c2d5b440c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:6ee8995c8d951989": {
       "id": "defer:url:6ee8995c8d951989",
       "at": "2026-12-02T10:31:23.531Z",
@@ -23459,58 +23411,6 @@
         "keys": [
           "url:5390c0ef27917529",
           "title:1c14408a398353d4"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:896831ab91ab147d": {
-      "id": "defer:url:896831ab91ab147d",
-      "at": "2026-12-02T10:31:23.531Z",
-      "firstAt": "2026-12-02T10:31:23.531Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:896831ab91ab147d",
-        "title:afaab7890ae06453"
-      ],
-      "canonical": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "China’s new export rules may block US access to robotics hardware",
-        "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "canonical": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-        "published": "Mon, 30 Nov 2026 22:07:30 +0000",
-        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg"
-        ],
-        "ageHours": 36.4,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:896831ab91ab147d",
-          "title:afaab7890ae06453"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25176,54 +25076,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:02aec8b53abe4b23": {
-      "id": "defer:url:02aec8b53abe4b23",
-      "at": "2026-12-02T17:10:01.689Z",
-      "firstAt": "2026-12-02T17:10:01.689Z",
-      "attempts": 1,
-      "reason": "category_daily_cap",
-      "reasons": [
-        "category_daily_cap"
-      ],
-      "keys": [
-        "url:02aec8b53abe4b23",
-        "title:74adb1cb24d346d3"
-      ],
-      "canonical": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "title": "Bringing dots to more people in ChatGPT",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "Bringing dots to more people in ChatGPT",
-        "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "canonical": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "images": [],
-        "ageHours": 17.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": true,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:02aec8b53abe4b23",
-          "title:74adb1cb24d346d3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      },
-      "detail": "tools"
-    },
     "defer:url:8c610753872d3de0": {
       "id": "defer:url:8c610753872d3de0",
       "at": "2026-12-02T19:31:46.885Z",
@@ -25490,73 +25342,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:3dd96524dd1edfcf": {
-      "id": "defer:url:3dd96524dd1edfcf",
-      "at": "2026-12-02T19:31:46.885Z",
-      "firstAt": "2026-12-02T19:31:46.885Z",
-      "attempts": 0,
-      "reason": "category_daily",
-      "reasons": [
-        "category_daily"
-      ],
-      "keys": [
-        "url:3dd96524dd1edfcf",
-        "title:f92eb93ffb374823"
-      ],
-      "canonical": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-      "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥",
-        "link": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-        "canonical": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-        "messageText": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥\n\nبعد از حدود دو ماه عرضه اولیه در آمریکا، حالا Dots برای کاربران پلن‌های Plus، Pro، Business و Enterprise در کشورهای بیشتری، از جمله اتحادیه اروپا، در حال عرضه است.\n\nاگه هنوز با Dots آشنا نیستید، این قابلیت برخلاف چت‌بات‌های معمولی، یک دستیار شخصی همیشه‌فعال محسوب می‌شه که می‌تونه:\n\n▪️ اطلاعات، علایق و ترجیحات شما رو به خاطر بسپاره.\n▪️ بدون درخواست مکرر، درباره موضوعات تحقیق کنه.\n▪️ وظایف و پروژه‌هاتون رو بین گفتگوها پیش ببره.\n▪️ از کامپیوتر ابری اختصاصی خودش استفاده کنه.\n▪️ با اپلیکیشن‌ها و سرویس‌های متصل به حساب شما کار کنه.\n▪️ کارهای روزمره و تکراری رو پیگیری کنه.\nهم‌زمان، رابط کاربری جدید اپلیکیشن موبایل ChatGPT هم برای کاربران Plus، Pro و Business در حال عرضه است.\n\nرقابت بین Dots، Muse متا و سایر ایجنت‌های شخصی داره جدی‌تر می‌شه؛ دستیارهایی که قرار نیست فقط جواب سؤال‌هاتون رو بدن، بلکه قراره بخشی از کارهاتون رو انجام بدن!\n\n🔗 \n\n📚 راهنمای رسمی Dots:\n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤2",
-        "leadPostUrl": "https://t.me/codecloude/2640",
-        "published": "2026-12-02T17:30:10+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://chatgpt.com/",
-          "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": true,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:3dd96524dd1edfcf",
-          "title:f92eb93ffb374823"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2640,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:6852b0c2f6764cdd": {
       "id": "defer:url:6852b0c2f6764cdd",
       "at": "2026-12-02T19:31:46.885Z",
@@ -25699,6 +25484,250 @@
         "leadKind": ""
       },
       "detail": "models"
+    },
+    "defer:url:60a845487ad36ce4": {
+      "id": "defer:url:60a845487ad36ce4",
+      "at": "2026-12-03T05:01:41.563Z",
+      "firstAt": "2026-12-03T05:01:41.563Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:60a845487ad36ce4",
+        "title:b97a5180eeee97bd"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "canonical": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+        "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "images": [],
+        "ageHours": 2.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:60a845487ad36ce4",
+          "title:b97a5180eeee97bd"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:d9d412b2f4a912a3": {
+      "id": "defer:url:d9d412b2f4a912a3",
+      "at": "2026-12-03T05:01:41.563Z",
+      "firstAt": "2026-12-03T05:01:41.563Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:d9d412b2f4a912a3",
+        "title:ec19e5a328271f68"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "canonical": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+        "published": "Thu, 03 Dec 2026 01:44:59 +0000",
+        "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "images": [],
+        "ageHours": 3.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:d9d412b2f4a912a3",
+          "title:ec19e5a328271f68"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:200523ad9b3342c1": {
+      "id": "defer:url:200523ad9b3342c1",
+      "at": "2026-12-03T05:01:41.563Z",
+      "firstAt": "2026-12-03T05:01:41.563Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:200523ad9b3342c1",
+        "title:27ece4e92eaf2ae2"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "canonical": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+        "published": "Wed, 02 Dec 2026 20:46:53 +0000",
+        "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "images": [],
+        "ageHours": 8.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:200523ad9b3342c1",
+          "title:27ece4e92eaf2ae2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3d1831fb30e878ef": {
+      "id": "defer:url:3d1831fb30e878ef",
+      "at": "2026-12-03T05:01:41.563Z",
+      "firstAt": "2026-12-03T05:01:41.563Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:3d1831fb30e878ef",
+        "title:64adcc864a997180"
+      ],
+      "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+        "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+        "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
+        "published": "Wed, 02 Dec 2026 20:37:49 +0000",
+        "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png"
+        ],
+        "ageHours": 8.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3d1831fb30e878ef",
+          "title:64adcc864a997180"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:5ad1fa54ba96d425": {
+      "id": "defer:url:5ad1fa54ba96d425",
+      "at": "2026-12-03T05:01:41.563Z",
+      "firstAt": "2026-12-03T05:01:41.563Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:5ad1fa54ba96d425",
+        "title:6d83448d7a1a0fdc"
+      ],
+      "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "canonical": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+        "published": "Tue, 01 Dec 2026 20:36:00 +0000",
+        "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png"
+        ],
+        "ageHours": 32.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:5ad1fa54ba96d425",
+          "title:6d83448d7a1a0fdc"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -30797,6 +30826,52 @@
           "at": "2026-12-02T19:31:57.407Z"
         }
       ]
+    },
+    "2026-12-03T08:30+03:30": {
+      "at": "2026-12-03T05:02:03.181Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "دستیارهای هوشمند Dots برای همه کاربران پلاس فعال شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/08-30-2",
+      "messageId": 212,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0037919895999999997,
+      "tokens": 73307,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "دات چت‌جی‌پی‌تی برای پلاس و پرو فعال شد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 211,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/08-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0012016312,
+          "tokens": 28272,
+          "qa": "42/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-03T05:02:03.181Z"
+        },
+        {
+          "title": "دستیارهای هوشمند Dots برای همه کاربران پلاس فعال شد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 212,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/08-30-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0010979472,
+          "tokens": 26200,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-03T05:14:08.219Z"
+        }
+      ]
     }
   },
   "published": [
@@ -34189,132 +34264,132 @@
       "sourceTitle": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
       "sourceText": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
       "at": "2026-12-02T19:31:57.408Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-03T08:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "دات چت‌جی‌پی‌تی برای پلاس و پرو فعال شد",
+      "why": "این دستیار کارهای روزمره رو از دوشت برمی‌داره تا روی بخش‌های مهم‌تر تمرکز کنی.",
+      "dedupe_key": "openai-dot-launch",
+      "post_key": "2026-12-03/08-30/1",
+      "sourceId": "tg-codecloude",
+      "sourceName": "Code.Cloud | کـــد کلاد",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "sourceTitle": "Getting started with your dot | OpenAI Help Center",
+      "sourceText": "OpenAI بالاخره عرضه جهانی دستیار شخصی Dots رو آغاز کرد! 🔥\n\nبعد از حدود دو ماه عرضه اولیه در آمریکا، حالا Dots برای کاربران پلن‌های Plus، Pro، Business و Enterprise در کشورهای بیشتری، از جمله اتحادیه اروپا، در حال عرضه است.\n\nاگه هنوز با Dots آشنا نیستید، این قابلیت برخلاف چت‌بات‌های معمولی، یک دستیار شخصی همیشه‌فعال محسوب می‌شه که می‌تونه:\n\n▪️ اطلاعات، علایق و ترجیحات شما رو به خاطر بسپاره.\n▪️ بدون درخواست مکرر، درباره موضوعات تحقیق کنه.\n▪️ وظایف و پروژه‌هاتون رو بین گفتگوها پیش ببره.\n▪️ از کامپیوتر ابری اختصاصی خودش استفاده کنه.\n▪️ با اپلیکیشن‌ها و سرویس‌های متصل به حساب شما کار کنه.\n▪️ کارهای روزمره و تکراری رو پیگیری کنه.\nهم‌زمان، رابط کاربری جدید اپلیکیشن موبایل ChatGPT هم برای کاربران Plus، Pro و Business در حال عرضه است.\n\nرقابت بین Dots، Muse متا و سایر ایجنت‌های شخصی داره جدی‌تر می‌شه؛ دستیارهایی که قرار نیست فقط جواب سؤال‌هاتون رو بدن، بلکه قراره بخشی از کارهاتون رو انجام بدن!\n\n🔗 \n\n📚 راهنمای رسمی Dots:\n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤2",
+      "at": "2026-12-03T05:02:03.182Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-03T08:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "دستیارهای هوشمند Dots برای همه کاربران پلاس فعال شد",
+      "why": "با این به‌روزرسانی، دستیار هوشمند دیگه فقط یه ابزار نیست؛ می‌تونه همکار واقعی تیم‌ها بشه و کارهای تکراری رو از دوش آدم برداره.",
+      "dedupe_key": "openai-dots-chatgpt-plus-launch",
+      "post_key": "2026-12-03/08-30/2",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "sourceTitle": "Bringing dots to more people in ChatGPT",
+      "sourceText": "Now with ChatGPT Plus, you get a remarkably capable, proactive assistant.\nWe’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.\nDots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask.\nSave you money by catching an unexpected increase in your internet bill and look for a better deal.\nNotice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve.\nKeep an eye out for apartments across websites that match your budget and preferences.\nSpot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts.\nHelp you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows.\nFind a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal.\nFlag a bug that could disrupt your launch and help fix it before your announcement goes out.\nKeep your sales pipeline moving by tracking what you’ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off.\nYour dot spots what needs to be done and",
+      "at": "2026-12-03T05:14:08.220Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8708,
-      "last_at": "2026-12-02T19:20:00+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 8714,
+      "last_at": "2026-12-02T21:23:02+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "ai_farshad": {
       "last_id": 6571,
       "last_at": "2026-12-02T16:35:01+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7318,
-      "last_at": "2026-12-02T17:26:28+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 7319,
+      "last_at": "2026-12-03T04:59:21+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "techiin_ir": {
-      "last_id": 20913,
-      "last_at": "2026-11-30T19:38:26+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 20914,
+      "last_at": "2026-12-01T12:03:20+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "mgh_mobin": {
-      "last_id": 536,
-      "last_at": "2026-12-02T08:17:20+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 537,
+      "last_at": "2026-12-02T19:54:08+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "web3nabu": {
-      "last_id": 2218,
-      "last_at": "2026-12-02T18:10:02+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 2219,
+      "last_at": "2026-12-02T21:50:15+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "asrnovin_ir": {
       "last_id": 11590,
       "last_at": "2026-12-02T17:20:40+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "codecloude": {
       "last_id": 2641,
       "last_at": "2026-12-02T17:40:02+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "dunijet_ai": {
-      "last_id": 2664,
-      "last_at": "2026-12-02T15:35:33+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 2665,
+      "last_at": "2026-12-03T04:49:56+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "miladxtalks": {
       "last_id": 256,
       "last_at": "2026-12-02T15:32:40+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "MatinSenPaii": {
-      "last_id": 6027,
-      "last_at": "2026-12-02T11:01:51+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "last_id": 6029,
+      "last_at": "2026-12-02T21:04:52+00:00",
+      "checked_at": "2026-12-03T05:01:07.741Z"
     },
     "thenimaonAI": {
       "last_id": 646,
       "last_at": "2026-12-02T14:54:25+00:00",
-      "checked_at": "2026-12-02T19:31:30.008Z"
+      "checked_at": "2026-12-03T05:01:07.741Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-19|offer-watch:perq|https://perq.sh/",
-      "date": "2026-11-19",
-      "at": "2026-11-19T05:01:07.678Z",
-      "source": "offer-watch:perq",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/",
-      "reason": "offer_watch",
-      "slot": "2026-11-19T08:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-19|offer-watch:qoder|https://docs.qoder.com/events/100credits",
-      "date": "2026-11-19",
-      "at": "2026-11-19T05:01:07.678Z",
-      "source": "offer-watch:qoder",
-      "title": "Premium Model Discount Rates",
-      "url": "https://docs.qoder.com/events/100credits",
-      "reason": "offer_watch",
-      "slot": "2026-11-19T08:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-19|tg-asr-novin|https://t.me/asrnovin_ir/11490",
-      "date": "2026-11-19",
-      "at": "2026-11-19T05:01:07.678Z",
-      "source": "tg-asr-novin",
-      "title": "یک توسعه‌دهنده با معرفی پروژه متن‌ باز Garlic LLM موفق شده مدل هوش مصنوعی Qwen3.5-9B با",
-      "url": "https://t.me/asrnovin_ir/11490",
-      "reason": "denied_link",
-      "slot": "2026-11-19T08:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-19|tg-thenima|https://t.me/thenimaonAI/552",
       "date": "2026-11-19",
@@ -37842,16 +37917,69 @@
       "slot": "2026-12-02T20:30+03:30",
       "kind": "tool",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-03",
+      "at": "2026-12-03T05:01:07.741Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-03T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|offer-watch:free-inference|https://www.freeinference.dev/",
+      "date": "2026-12-03",
+      "at": "2026-12-03T05:01:07.741Z",
+      "source": "offer-watch:free-inference",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/",
+      "reason": "offer_watch",
+      "slot": "2026-12-03T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-dunijet-ai|https://t.me/dunijet_ai/2665",
+      "date": "2026-12-03",
+      "at": "2026-12-03T05:01:07.741Z",
+      "source": "tg-dunijet-ai",
+      "title": "شرکت Anthropic یه مقاله توی ریپوی formal-math گذاشته که ادعا می‌کنه یه اپراتور کران‌دار روی فضای",
+      "url": "https://t.me/dunijet_ai/2665",
+      "reason": "denied_link",
+      "slot": "2026-12-03T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-mgh-mobin|https://t.me/mgh_mobin/537",
+      "date": "2026-12-03",
+      "at": "2026-12-03T05:01:07.741Z",
+      "source": "tg-mgh-mobin",
+      "title": "OpenAI (@OpenAI) on X",
+      "url": "https://t.me/mgh_mobin/537",
+      "reason": "denied_link",
+      "slot": "2026-12-03T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-archive-tell|https://t.me/ArchiveTell/8713",
+      "date": "2026-12-03",
+      "at": "2026-12-03T05:01:07.741Z",
+      "source": "tg-archive-tell",
+      "title": "مدل جدید آمازون - ارگو",
+      "url": "https://t.me/ArchiveTell/8713",
+      "reason": "denied_link",
+      "slot": "2026-12-03T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-archive-tell",
-      "title": "🔁 بقا، تکنولوژی و بازسازی تمدن در یک پکیج!",
-      "url": "https://github.com/Immortal-Protocols/lastbook",
-      "slot": "2026-11-19T08:30+03:30",
-      "at": "2026-11-19T05:01:07.678Z"
-    },
     {
       "source": "tg-asr-novin",
       "title": "قدرت هوش مصنوعی توی ساخت ویدیو",
@@ -38261,10 +38389,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-02",
-    "at": "2026-12-02T05:01:03.558Z",
-    "found": 3,
-    "delivered": 3
+    "lastDate": "2026-12-03",
+    "at": "2026-12-03T05:01:07.741Z",
+    "found": 2,
+    "delivered": 2
   },
   "openOffers": {
     "blog.google": {
