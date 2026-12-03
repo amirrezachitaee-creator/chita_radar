@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T17:06:33.026Z",
+  "updatedAt": "2026-12-03T19:43:43.982Z",
   "seen": {
     "url:3dd56b9d6773980f": {
       "at": "2026-11-04T05:43:28.368Z",
@@ -23940,208 +23940,117 @@
       "slot": "2026-12-03T20:30+03:30",
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
+    },
+    "url:7987b21b8b0064ca": {
+      "at": "2026-12-03T19:31:24.549Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "🥃 ارائه روزانه توکن‌های رایگان برای مدل‌های بدون سانسور از طریق API",
+      "url": "https://t.me/ArchiveTell/8738"
+    },
+    "title:53aa6e345859cb12": {
+      "at": "2026-12-03T19:31:24.549Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "🥃 ارائه روزانه توکن‌های رایگان برای مدل‌های بدون سانسور از طریق API",
+      "url": "https://t.me/ArchiveTell/8738"
+    },
+    "url:c514e76c94ee6e3b": {
+      "at": "2026-12-03T19:31:24.879Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "میرا (@mira) دستیار هوش مصنوعی اختصاصی تلگرامه که میتونه برات سایت بسازه، عکس و ویدیو تولید",
+      "url": "https://t.me/Mohammad_zammani/7324"
+    },
+    "title:d722f7d8739d3317": {
+      "at": "2026-12-03T19:31:24.879Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "میرا (@mira) دستیار هوش مصنوعی اختصاصی تلگرامه که میتونه برات سایت بسازه، عکس و ویدیو تولید",
+      "url": "https://t.me/Mohammad_zammani/7324"
+    },
+    "url:7e749ab88d8598e6": {
+      "at": "2026-12-03T19:31:28.127Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://huggingface.co/papers/2612.02421"
+    },
+    "title:c05961f095091462": {
+      "at": "2026-12-03T19:31:28.127Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://huggingface.co/papers/2612.02421"
+    },
+    "url:77aa76cee961f8ba": {
+      "at": "2026-12-03T19:31:30.124Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "siliXon",
+      "url": "https://www.producthunt.com/products/silixon"
+    },
+    "title:10e77cf32b0ae2ef": {
+      "at": "2026-12-03T19:31:30.124Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "siliXon",
+      "url": "https://www.producthunt.com/products/silixon"
+    },
+    "url:10a8449d6c6775aa": {
+      "at": "2026-12-03T19:31:42.182Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "benchmark": false
+    },
+    "title:8d0c8f9de183064a": {
+      "at": "2026-12-03T19:31:42.182Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "benchmark": false
+    },
+    "url:4346a676d698d15a": {
+      "at": "2026-12-03T19:43:43.979Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "benchmark": false
+    },
+    "title:15938f6bdefbe6c4": {
+      "at": "2026-12-03T19:43:43.979Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-03T23:00+03:30",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:10a8449d6c6775aa": {
-      "id": "defer:url:10a8449d6c6775aa",
-      "at": "2026-12-03T10:35:56.863Z",
-      "firstAt": "2026-12-02T19:31:46.885Z",
-      "attempts": 1,
-      "reason": "qa_failed",
-      "reasons": [
-        "source_daily",
-        "qa_failed"
-      ],
-      "keys": [
-        "url:10a8449d6c6775aa",
-        "title:8d0c8f9de183064a"
-      ],
-      "canonical": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-        "link": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-        "canonical": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-        "published": "Wed, 02 Dec 2026 17:55:00 GMT",
-        "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-        "images": [
-          "http://cms.therecord.media/uploads/anton_maksimov_5642_su_Ho_Tybva3_HQI_unsplash_1_deeae52818.jpg"
-        ],
-        "ageHours": 1.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:10a8449d6c6775aa",
-          "title:8d0c8f9de183064a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:10a8449d6c6775aa",
-          "attempts": 0
-        }
-      },
-      "detail": "no_banned"
-    },
-    "defer:url:60a845487ad36ce4": {
-      "id": "defer:url:60a845487ad36ce4",
-      "at": "2026-12-03T05:01:41.563Z",
-      "firstAt": "2026-12-03T05:01:41.563Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:60a845487ad36ce4",
-        "title:b97a5180eeee97bd"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "canonical": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-        "published": "Thu, 03 Dec 2026 02:10:36 +0000",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "images": [],
-        "ageHours": 2.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:60a845487ad36ce4",
-          "title:b97a5180eeee97bd"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d9d412b2f4a912a3": {
-      "id": "defer:url:d9d412b2f4a912a3",
-      "at": "2026-12-03T05:01:41.563Z",
-      "firstAt": "2026-12-03T05:01:41.563Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d9d412b2f4a912a3",
-        "title:ec19e5a328271f68"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-        "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-        "canonical": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
-        "published": "Thu, 03 Dec 2026 01:44:59 +0000",
-        "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-        "images": [],
-        "ageHours": 3.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:d9d412b2f4a912a3",
-          "title:ec19e5a328271f68"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:200523ad9b3342c1": {
-      "id": "defer:url:200523ad9b3342c1",
-      "at": "2026-12-03T05:01:41.563Z",
-      "firstAt": "2026-12-03T05:01:41.563Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:200523ad9b3342c1",
-        "title:27ece4e92eaf2ae2"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-        "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-        "canonical": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-        "published": "Wed, 02 Dec 2026 20:46:53 +0000",
-        "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-        "images": [],
-        "ageHours": 8.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:200523ad9b3342c1",
-          "title:27ece4e92eaf2ae2"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:b29cd02dde08de01": {
       "id": "defer:url:b29cd02dde08de01",
       "at": "2026-12-03T08:03:24.839Z",
@@ -24276,150 +24185,6 @@
         "keys": [
           "url:01919f0f31ecb2da",
           "title:5055208678374599"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:29451cfad35c65c6": {
-      "id": "defer:url:29451cfad35c65c6",
-      "at": "2026-12-03T08:03:24.839Z",
-      "firstAt": "2026-12-03T08:03:24.839Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:29451cfad35c65c6",
-        "title:fcaacf93eb4af714"
-      ],
-      "canonical": "https://openai.com/business/customer-stories/godaddy",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-        "link": "https://openai.com/business/customer-stories/godaddy",
-        "canonical": "https://openai.com/business/customer-stories/godaddy",
-        "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/business/customer-stories/godaddy",
-        "images": [],
-        "ageHours": 32,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:29451cfad35c65c6",
-          "title:fcaacf93eb4af714"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f90d11dc993d2e50": {
-      "id": "defer:url:f90d11dc993d2e50",
-      "at": "2026-12-03T08:03:24.839Z",
-      "firstAt": "2026-12-03T08:03:24.839Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:f90d11dc993d2e50",
-        "title:9f1fba0c2d5b440c"
-      ],
-      "canonical": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-        "canonical": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
-        "published": "Tue, 01 Dec 2026 21:12:55 +0000",
-        "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg"
-        ],
-        "ageHours": 34.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f90d11dc993d2e50",
-          "title:9f1fba0c2d5b440c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:cb268dfcb2ffdabc": {
-      "id": "defer:url:cb268dfcb2ffdabc",
-      "at": "2026-12-03T08:03:24.839Z",
-      "firstAt": "2026-12-03T08:03:24.839Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:cb268dfcb2ffdabc",
-        "title:520b54a0f290f146"
-      ],
-      "canonical": "https://openai.com/business/customer-stories/leave-a-nest",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "link": "https://openai.com/business/customer-stories/leave-a-nest",
-        "canonical": "https://openai.com/business/customer-stories/leave-a-nest",
-        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/business/customer-stories/leave-a-nest",
-        "images": [],
-        "ageHours": 12,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:cb268dfcb2ffdabc",
-          "title:520b54a0f290f146"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25341,52 +25106,6 @@
         "keys": [
           "url:8fe571ad384ef01f",
           "title:e4829471af390c5a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:77aa76cee961f8ba": {
-      "id": "defer:url:77aa76cee961f8ba",
-      "at": "2026-12-03T13:32:50.266Z",
-      "firstAt": "2026-12-03T13:32:50.266Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:77aa76cee961f8ba",
-        "title:10e77cf32b0ae2ef"
-      ],
-      "canonical": "https://www.producthunt.com/products/silixon",
-      "title": "siliXon",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "siliXon",
-        "link": "https://www.producthunt.com/products/silixon",
-        "canonical": "https://www.producthunt.com/products/silixon",
-        "published": "2026-12-02T07:54:39-08:00",
-        "summary": "<p> Design and order circuit boards from ChatGPT or Claude </p> <p> <a href=\"https://www.producthunt.com/products/silixon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340475?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/silixon",
-        "images": [],
-        "ageHours": 21.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:77aa76cee961f8ba",
-          "title:10e77cf32b0ae2ef"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26418,6 +26137,398 @@
         "keys": [
           "url:8d911eb36001a8ea",
           "title:1e6387d0fe89f549"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:37871b3a20c29daa": {
+      "id": "defer:url:37871b3a20c29daa",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:37871b3a20c29daa",
+        "title:b649863f54ed3ec6"
+      ],
+      "canonical": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "canonical": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+        "published": "Thu, 03 Dec 2026 19:21:05 +0000",
+        "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. The article Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png"
+        ],
+        "ageHours": 0.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:37871b3a20c29daa",
+          "title:b649863f54ed3ec6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:16452e534a99b4b6": {
+      "id": "defer:url:16452e534a99b4b6",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:16452e534a99b4b6",
+        "title:c2d183e229586c4b"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+        "published": "Thu, 03 Dec 2026 17:43:50 +0000",
+        "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080-842x450.png",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_Edge-Compute-1680x945.png"
+        ],
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:16452e534a99b4b6",
+          "title:c2d183e229586c4b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f72d1d4093660015": {
+      "id": "defer:url:f72d1d4093660015",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:f72d1d4093660015",
+        "title:6a472358a27fe8ef"
+      ],
+      "canonical": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "candidate": {
+        "sourceId": "google-ai-blog",
+        "sourceName": "Google AI Blog",
+        "sourceType": "official_blog",
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "canonical": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+        "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "messageText": "",
+        "leadPostUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "images": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
+        ],
+        "ageHours": 5.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:f72d1d4093660015",
+          "title:6a472358a27fe8ef"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3d1831fb30e878ef": {
+      "id": "defer:url:3d1831fb30e878ef",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:3d1831fb30e878ef",
+        "title:64adcc864a997180"
+      ],
+      "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+        "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+        "canonical": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
+        "published": "Wed, 02 Dec 2026 20:37:49 +0000",
+        "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png"
+        ],
+        "ageHours": 22.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3d1831fb30e878ef",
+          "title:64adcc864a997180"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f273a4db72029121": {
+      "id": "defer:url:f273a4db72029121",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:f273a4db72029121",
+        "title:e990aefacb83f706"
+      ],
+      "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+        "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "canonical": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof",
+        "published": "Wed, 02 Dec 2026 18:09:49 +0000",
+        "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png"
+        ],
+        "ageHours": 25.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:f273a4db72029121",
+          "title:e990aefacb83f706"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3e66faa090f5761e": {
+      "id": "defer:url:3e66faa090f5761e",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3e66faa090f5761e",
+        "title:32b903a65c32548b"
+      ],
+      "canonical": "https://openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "link": "https://openai.com/business/customer-stories/pillsbury",
+        "canonical": "https://openai.com/business/customer-stories/pillsbury",
+        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/business/customer-stories/pillsbury",
+        "images": [],
+        "ageHours": 11.5,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3e66faa090f5761e",
+          "title:32b903a65c32548b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:945434b71ed25cba": {
+      "id": "defer:url:945434b71ed25cba",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:945434b71ed25cba",
+        "title:ea05d2dfbc7e439c"
+      ],
+      "canonical": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "How we measure alignment",
+        "link": "https://openai.com/index/how-we-measure-alignment",
+        "canonical": "https://openai.com/index/how-we-measure-alignment",
+        "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/index/how-we-measure-alignment",
+        "images": [],
+        "ageHours": 7.5,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:945434b71ed25cba",
+          "title:ea05d2dfbc7e439c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:167cc122864d48b1": {
+      "id": "defer:url:167cc122864d48b1",
+      "at": "2026-12-03T19:31:28.139Z",
+      "firstAt": "2026-12-03T19:31:28.139Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:167cc122864d48b1",
+        "title:41163ef0a955d7d5"
+      ],
+      "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "published": "Tue, 01 Dec 2026 15:50:26 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "images": [],
+        "ageHours": 51.7,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:167cc122864d48b1",
+          "title:41163ef0a955d7d5"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -31683,6 +31794,52 @@
       "cost": 0.0030802072,
       "tokens": 63941,
       "posts": []
+    },
+    "2026-12-03T23:00+03:30": {
+      "at": "2026-12-03T19:31:42.182Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "آپدیت دستورالعمل‌ها در میانه گفتگو با Gemini API",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/23-00-2",
+      "messageId": 218,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0040092975999999995,
+      "tokens": 52693,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "هشدار آمریکا درباره امنیت رمزنگاری و فشار برای مقاومت کوانتومی",
+          "category": "security",
+          "status": "sent",
+          "messageId": 217,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/23-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008891064,
+          "tokens": 23038,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-03T19:31:42.182Z"
+        },
+        {
+          "title": "آپدیت دستورالعمل‌ها در میانه گفتگو با Gemini API",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 218,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-03/23-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.00163254,
+          "tokens": 10823,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-03T19:43:43.979Z"
+        }
+      ]
     }
   },
   "published": [
@@ -35183,93 +35340,129 @@
       "sourceTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "sourceText": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.\nUntil now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems.\nVisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M . Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new standard for intelligence per parameter.\nWe will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, please email data-apps@tether.io identifying and describing both the copyrighted work and alleged infringing content to file a notice of infringement.\nBuilding on VisionPsy2, Tether Data, S.A. de C.V. (“Tether AI Research”, “we”, “our”) is working toward a basic principle: visual intelligence should live where the images are, right on the user’s own device.\nCamera feeds, screenshots, documents and IDs represent some of our most sensitive data. VisionPsy2 shows that a sub-1B model can process this information locally, without sending a single image to th",
       "at": "2026-12-03T13:33:19.238Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-03T23:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "هشدار آمریکا درباره امنیت رمزنگاری و فشار برای مقاومت کوانتومی",
+      "why": "این هشدار یعنی زیرساخت‌های حیاتی باید زودتر از موعد به استانداردهای پساکوانتومی مهاجرت کنن، وگرنه ممکنه در آینده در برابر حملات آسیب‌پذیر باشن.",
+      "dedupe_key": "nsa-cisa-oncd-quantum-cryptography-warning",
+      "post_key": "2026-12-03/23-00/1",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "sourceTitle": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker move to quantum resistance",
+      "sourceText": "Editor's note: Story updated December 3 with a joint statement from technology companies. U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,” a threat they described as coming “alongside the existing concerns about quantum computing.”\nIn their joint statement , the NSA, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director said the advances “do not present an immediate and widespread threat to that cryptography.”\nAt the same time, the NSA separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption. Shortly after the announcement on Wednesday, a group of the largest AI companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — said in a joint statement that they “strongly support” the government’s call for organizations to move to NIST’s post-quantum standards “as soon as possible.”\nThe companies did not say which of them had made the disclosures the agencies referred to, nor what those discoveries were.\nThe agency published accompanying guidance , aimed primarily at those systems and their contractors, telling operators to find and remove several encryption methods not approved for government use — including some widely used to secure websites and sign software, and in cryptocurrencies.\nThe guidance does not say those algorithms have been",
+      "at": "2026-12-03T19:31:42.182Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-03T23:00+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "آپدیت دستورالعمل‌ها در میانه گفتگو با Gemini API",
+      "why": "این قابلیت برای ایجنت‌هایی که قوانین، مجوزها یا ابزارهاشون در طول کار عوض می‌شه، خیلی کاربردیه؛ مثلاً بعد از احراز هویت، ابزارهای نوشتن رو فعال کنن و بعد برگردن به حالت فقط‌خواندنی.",
+      "dedupe_key": "google-gemini-api-mid-conversation-instructions",
+      "post_key": "2026-12-03/23-00/2",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceText": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.\nToday, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\nLong-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\nThe Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\nTo send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:\nEach system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction . Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction.\nWhen you retrieve an interaction with client.interactions.get(id=turn2.id) , each system_input step",
+      "at": "2026-12-03T19:43:43.979Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8736,
-      "last_at": "2026-12-03T16:17:39+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "last_id": 8738,
+      "last_at": "2026-12-03T18:30:39+00:00",
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "ai_farshad": {
       "last_id": 6577,
       "last_at": "2026-12-03T16:30:51+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7321,
-      "last_at": "2026-12-03T13:18:52+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "last_id": 7324,
+      "last_at": "2026-12-03T17:57:51+00:00",
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "techiin_ir": {
-      "last_id": 20919,
-      "last_at": "2026-12-01T17:05:30+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "last_id": 20920,
+      "last_at": "2026-12-01T19:53:01+00:00",
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "mgh_mobin": {
       "last_id": 542,
       "last_at": "2026-12-03T14:57:05+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "web3nabu": {
       "last_id": 2220,
       "last_at": "2026-12-03T16:23:33+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "asrnovin_ir": {
-      "last_id": 11593,
-      "last_at": "2026-12-03T16:41:55+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "last_id": 11594,
+      "last_at": "2026-12-03T18:42:10+00:00",
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "codecloude": {
       "last_id": 2643,
       "last_at": "2026-12-03T09:07:30+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "dunijet_ai": {
       "last_id": 2670,
       "last_at": "2026-12-03T12:52:09+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "miladxtalks": {
       "last_id": 258,
       "last_at": "2026-12-03T14:16:20+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "Sajadverse": {
       "last_id": 1270,
       "last_at": "2026-12-02T09:38:02+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "MatinSenPaii": {
       "last_id": 6029,
       "last_at": "2026-12-02T21:04:52+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     },
     "thenimaonAI": {
       "last_id": 652,
       "last_at": "2026-12-03T10:22:48+00:00",
-      "checked_at": "2026-12-03T17:04:18.678Z"
+      "checked_at": "2026-12-03T19:30:56.989Z"
     }
   },
   "offerReviews": [
@@ -38834,6 +39027,42 @@
       "url": "https://t.me/techiin_ir/20919",
       "reason": "denied_link",
       "slot": "2026-12-03T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-archive-tell|https://t.me/ArchiveTell/8738",
+      "date": "2026-12-03",
+      "at": "2026-12-03T19:30:56.989Z",
+      "source": "tg-archive-tell",
+      "title": "🥃 ارائه روزانه توکن‌های رایگان برای مدل‌های بدون سانسور از طریق API",
+      "url": "https://t.me/ArchiveTell/8738",
+      "reason": "denied_link",
+      "slot": "2026-12-03T23:00+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7324",
+      "date": "2026-12-03",
+      "at": "2026-12-03T19:30:56.989Z",
+      "source": "tg-mohammad-zammani",
+      "title": "میرا (@mira) دستیار هوش مصنوعی اختصاصی تلگرامه که میتونه برات سایت بسازه، عکس و ویدیو تولید",
+      "url": "https://t.me/Mohammad_zammani/7324",
+      "reason": "denied_link",
+      "slot": "2026-12-03T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-03|hf-papers|https://huggingface.co/papers/2612.02421",
+      "date": "2026-12-03",
+      "at": "2026-12-03T19:30:56.989Z",
+      "source": "hf-papers",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://huggingface.co/papers/2612.02421",
+      "reason": "research_paper",
+      "slot": "2026-12-03T23:00+03:30",
       "kind": "post",
       "mainEligible": false
     }
