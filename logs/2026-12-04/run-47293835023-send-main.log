@@ -1,0 +1,171 @@
+RUN 47293835023 | send/main | slot auto | 2026-12-04T08:01:42Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-04T11:30+03:30 | WEEK 2026-11-28 | MODE SEND
+QUOTA tools 18/31 | models 16/24 | security 6/11 | business 4/11
+DAILY 2/11
+DIVERSITY_TARGET security | slot 11:30
+DEFERRED_POOL 49
+  DEFERRED source_weekly | try 0/3 | Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+  DEFERRED source_weekly | try 0/3 | Welcome Qwen 4: Cutting-edge intelligence on-device
+  DEFERRED source_weekly | try 0/3 | Trump backs congressional investigation into Nvidia CEO Jensen Huang
+  DEFERRED source_weekly | try 0/3 | Former employee accuses Anthropic of needing OpenAI as a boogeyman
+  DEFERRED source_weekly | try 0/3 | The most important indicator in AI hasn’t turned red yet
+DEFERRED_BENCHMARK 3 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 36h | Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate
+  DEFERRED_BENCHMARK category_consecutive | expires 35h | Grounded Policy Learning for Computer Use Agents
+  DEFERRED_BENCHMARK category_consecutive | expires 35h | AfterMath: Predicting 3D World Motion from Human and Robot Actions
+SOURCE_DISCOVERY already_ran date=2026-12-04 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=208 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=118 nodate=0 nonai=1 dup=29 dup_other=0 kept=90 errors=2
+  FEED_ERROR crunchbase-news: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=324 pending=24 leads=4 nolink=0 nonai=0 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1066,review:5 delivered=1071 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE arXiv | Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours | already main: Free inference with leading models
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=dcc3f7d53e message=461
+  REVIEW_REQUIRED reason=denied_link sent=461
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-04/11-30-e821ee8a
+REVIEW_DRAFT Hugging Face Daily Papers | Fast and Adaptive Visual Memory for Video and World Models | 1025 chars
+  REVIEW_DRAFT_QA FAIL category_fresh | $0.001497
+  REVIEW_ITEM id=1c8b928d97 message=462
+  REVIEW_REQUIRED reason=research_paper sent=462
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-04/11-30-d19d78ad
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ نام ابزار برنامه‌نویسی Cursor به Grok Build تغییر کرد | 675 chars
+  REVIEW_ITEM id=3bcb86f08e message=463
+  REVIEW_REQUIRED reason=denied_link sent=463
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-04/11-30-cacee361
+RELEVANCE candidates=86 kept=55 dropped=31
+  SKIP_NOT_AI TechCrunch | T. Rowe Price raises $880M for late-stage startups
+  SKIP_NOT_AI TechCrunch | Inference startup Baseten raises $3B at $30B valuation
+  SKIP_NOT_AI TechCrunch | Vibe-coding startups look to advertising for growth, but spam risks loom
+  SKIP_NOT_AI arXiv | Introspective Features for Failure Prediction in Vision-Language-Action Models
+  SKIP_NOT_AI arXiv | Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
+  SKIP_NOT_AI arXiv | Language to Co-Design (L2D): Towards Self Evolving Robots
+  SKIP_NOT_AI KDnuggets | Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction
+  SKIP_NOT_AI Product Hunt | NotchOne
+  SKIP_NOT_AI ... +23 more
+DIVERSITY target=security queue=5 fresh=26 deferred=49 rejected=source_daily:12,source_weekly:28,source_consecutive:6,category_consecutive:2
+  DIVERSITY_QUEUE tools:Code.Cloud | کـــد کلاد | models:Google AI Blog | models:ArchiveTell | tools:Product Hunt | models:Ars Technica AI
+QUEUE_SKIPPED 67
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+  QUEUE_SKIP source_weekly | Hugging Face Blog | Welcome Qwen 4: Cutting-edge intelligence on-device
+  QUEUE_SKIP source_weekly | TechCrunch | Trump backs congressional investigation into Nvidia CEO Jensen Huang
+  QUEUE_SKIP source_weekly | The Decoder | Former employee accuses Anthropic of needing OpenAI as a boogeyman
+  QUEUE_SKIP source_weekly | TechCrunch | The most important indicator in AI hasn’t turned red yet
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+  QUEUE_SKIP source_weekly | The Decoder | Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers
+  QUEUE_SKIP source_weekly | TechCrunch | Huang explains why Nvidia banned Megaspeed in June 2025
+  QUEUE_SKIP source_weekly | Hugging Face Blog | Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+  QUEUE_SKIP ... +57 more
+QUEUE_HELD 12
+  QUEUE_HOLD source_daily | NVIDIA AI Blog | NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’
+  QUEUE_HOLD source_daily | NVIDIA AI Blog | Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid
+  QUEUE_HOLD category_consecutive | Ars Technica AI | Amazon tightens safety rules after AI toys teach kids about knives and sex
+  QUEUE_HOLD source_daily | NVIDIA AI Blog | NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench
+  QUEUE_HOLD source_consecutive | OpenAI News | The demand for frontier intelligence
+  QUEUE_HOLD source_consecutive | OpenAI News | Joint statement on transition to post-quantum cryptography
+  QUEUE_HOLD source_consecutive | OpenAI News | How GoDaddy brings OpenAI Daybreak into everyday security work
+  QUEUE_HOLD source_weekly | KDnuggets | 5 Free Zoomcamps From Data Pipelines to AI Agents
+  QUEUE_HOLD source_daily | NVIDIA AI Blog | NVIDIA Advances Wireless Networks as Platforms for Physical AI
+  QUEUE_HOLD category_consecutive | Ars Technica AI | Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing
+  QUEUE_HOLD ... +2 more
+ATTEMPT 1/5 | deferred 0/3 Code.Cloud | کـــد کلاد | اگه با Claude محتوا می‌سازی، این ۱۰ اسکیل رو ذخیره کن. از طبیعی‌تر کردن کپشن تا | 1.4h
+  TOOL_LINK candidate https://github.com/blader/humanizer | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=d6329b8437 message=464
+  REVIEW_REQUIRED reason=model_skip sent=464
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-04/11-30-2db4f7d2
+  MODEL_SKIP off_topic | این ورودی درباره یک ابزار مهارت عاملی است که متن تولیدشده توسط هوش مصنوعی را بازنویسی می‌کند تا طبیعی‌تر به نظر برسد، ام
+ATTEMPT 2/5 | deferred 0/3 Google AI Blog | 3 Gemini holiday trends — and prompts to try | 5.5h
+  TOOL_LINK candidate https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&pt=9008&mt=8&prompt_action=autosubmit&prompt_id=WWgpUO1BzNNB&utm_medium=blog&utm_source=gemini&utm_campaign=gemini-holiday-trends&campaign_id=gemini-holiday-trends&ct=gemini-holiday-trends | score 55
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&pt=9008&mt=8&prompt_action=autosubmit&prompt_id=WWgpUO1BzNNB&utm_medium=blog&utm_source=gemini&utm_campaign=gemini-holiday-trends&campaign_id=gemini-holiday-trends&ct=gemini-holiday-trends
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000810 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/11-30
+ATTEMPT 3/5 ArchiveTell | شرکت علی‌بابا وزن‌های مدل Qwen4-35B-A3B را منتشر کرده است که می‌توان آن را روی یک کارت | 0.2h
+  TOOL_LINK candidate https://huggingface.co/Qwen/Qwen4-35B-A3B | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  SLOT_GAP_WAIT 555s
+POST 2/2 status=sent category=models | QA 42/43 | $0.000922 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/11-30-2
+RESULT SENT category=models | offer=no | image=yes | QA 42/43 | cost $0.004921 | post $0.000922 | tokens 76426
+TITLE مدل جدید Qwen4-35B-A3B با پنجره ۱ میلیون توکنی منتشر شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/11-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST tools | sent | $0.000810 | گوگل ترندهای تعطیلات جمینی را منتشر کرد
+  POST models | sent | $0.000922 | مدل جدید Qwen4-35B-A3B با پنجره ۱ میلیون توکنی منتشر شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-04T08:16:38Z
+# گزارش روزانه 2026-12-04 (جمعه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 4 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 4
+
+## آمار روز
+- پست ارسال‌شده: 4 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 1
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 10
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003214
+- توکن: 81226
+- میانگین هر پست ارسال‌شده: $0.000803
+
+## سهمیه هفتگی (هفته 2026-11-28)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 19 | 31 | 12 |
+| مدل‌ها و پژوهش | 17 | 24 | 7 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 46 | 77 | 31 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000975 | 23828 | انویدیا از پیشرفت‌های رایانش کوانتومی در GTC پرده برداشت |
+| 08:30 #2 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000507 | 11157 | Intuit و OpenAI سیستم امنیتی NightFalcon را ساختند |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000810 | 22198 | گوگل ترندهای تعطیلات جمینی را منتشر کرد |
+| 11:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000922 | 24043 | مدل جدید Qwen4-35B-A3B با پنجره ۱ میلیون توکنی منتشر شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 10
+- دلایل: از رصد آفر پیدا شد 1، لینک خارجی این پست پذیرفته نشد 5، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 2، مدل این مورد را رد کرد 1
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-04.md
+SOURCE_STATUS 2026-12-04T08:16:38Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-04.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — جمعه ۱۳ آذر ۱۴۰۵
+پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 4
+صف بازبینی: 275 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47293835023
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
