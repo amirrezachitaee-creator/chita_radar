@@ -1,75 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T08:16:38.140Z",
+  "updatedAt": "2026-12-04T10:36:17.308Z",
   "seen": {
-    "url:87e56ec436dd1538": {
-      "at": "2026-11-04T08:52:20.640Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "🎧 صدای واقعی برای ویدیوهایی که با کلاود می‌سازی",
-      "url": "http://github.com/Clipwing/skills"
-    },
-    "title:06cb2592ca36ed9d": {
-      "at": "2026-11-04T08:52:20.640Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "🎧 صدای واقعی برای ویدیوهایی که با کلاود می‌سازی",
-      "url": "http://github.com/Clipwing/skills"
-    },
-    "url:954fbd2e34ab1eb9": {
-      "at": "2026-11-04T08:58:44.559Z",
-      "decision": "invalid_json",
-      "category": "",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "GitHub - Muvon/octomind: Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Run",
-      "url": "https://github.com/Muvon/octomind"
-    },
-    "title:ca17457c6da91f73": {
-      "at": "2026-11-04T08:58:44.559Z",
-      "decision": "invalid_json",
-      "category": "",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "GitHub - Muvon/octomind: Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Run",
-      "url": "https://github.com/Muvon/octomind"
-    },
-    "url:7ae7ecb0a3914f39": {
-      "at": "2026-11-04T09:02:59.893Z",
-      "decision": "qa_failed",
-      "reason": "title_words,length",
-      "category": "models",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "OpenAI says GPT-6 Astra designed a hardware device from scratch in under a week",
-      "url": "https://the-decoder.com/openai-says-gpt-6-astra-designed-a-hardware-device-from-scratch-in-under-a-week"
-    },
-    "title:7b05a3f65f3abeab": {
-      "at": "2026-11-04T09:02:59.893Z",
-      "decision": "qa_failed",
-      "reason": "title_words,length",
-      "category": "models",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "OpenAI says GPT-6 Astra designed a hardware device from scratch in under a week",
-      "url": "https://the-decoder.com/openai-says-gpt-6-astra-designed-a-hardware-device-from-scratch-in-under-a-week"
-    },
-    "url:95f772f833e5ba7f": {
-      "at": "2026-11-04T09:04:55.251Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "Rapid LLM development is outrunning the research meant to explain it, study finds",
-      "url": "https://the-decoder.com/rapid-llm-development-is-outrunning-the-research-meant-to-explain-it-study-finds"
-    },
-    "title:e312965e2d5c7f03": {
-      "at": "2026-11-04T09:04:55.251Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-04T11:30+03:30",
-      "title": "Rapid LLM development is outrunning the research meant to explain it, study finds",
-      "url": "https://the-decoder.com/rapid-llm-development-is-outrunning-the-research-meant-to-explain-it-study-finds"
-    },
     "url:812b0c1e1630a741": {
       "at": "2026-11-04T11:30:25.698Z",
       "decision": "skip",
@@ -24275,6 +24207,168 @@
       "title": "شرکت علی‌بابا وزن‌های مدل Qwen4-35B-A3B را منتشر کرده است که می‌توان آن را روی یک کارت",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "benchmark": false
+    },
+    "url:d1cc9f2c979458a3": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor"
+    },
+    "title:8b4ab608bd4ab108": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor"
+    },
+    "url:7d54d1b292dffbbb": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "🤖مدل Gemini 4 Neon در حال عرضه تو بخش جستجوی گوگل (Search) هست.",
+      "url": "https://t.me/Mohammad_zammani/7326"
+    },
+    "title:027470a4ea1a2480": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "🤖مدل Gemini 4 Neon در حال عرضه تو بخش جستجوی گوگل (Search) هست.",
+      "url": "https://t.me/Mohammad_zammani/7326"
+    },
+    "url:5e91394e5e1853ad": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "ميني‌مکس مدل M4 رو معرفی کرده؛ ۲٫۷۴ تریلیون پارامتر با کانتکست یک میلیون توکن",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    "title:fd9b52d1ad7ba8fc": {
+      "at": "2026-12-04T10:31:12.731Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "ميني‌مکس مدل M4 رو معرفی کرده؛ ۲٫۷۴ تریلیون پارامتر با کانتکست یک میلیون توکن",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    "url:42ae5ef39ccda475": {
+      "at": "2026-12-04T10:31:15.342Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "🔥 700 اعتبار برای MiniMax M4 + Kimi K3.1 Pro و موارد دیگر",
+      "url": "https://t.me/ArchiveTell/8746"
+    },
+    "title:6fe44f2d9d981c4e": {
+      "at": "2026-12-04T10:31:15.342Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "🔥 700 اعتبار برای MiniMax M4 + Kimi K3.1 Pro و موارد دیگر",
+      "url": "https://t.me/ArchiveTell/8746"
+    },
+    "url:972c724cff1b209a": {
+      "at": "2026-12-04T10:31:44.598Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322"
+    },
+    "title:4b0e615c40309f17": {
+      "at": "2026-12-04T10:31:44.598Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322"
+    },
+    "url:33c48252040effc0": {
+      "at": "2026-12-04T10:31:56.131Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "✅ رئیس جمهور: هوش مصنوعی باید از مرحله نظری به اجرا برسه",
+      "url": "https://t.me/techiin_ir/20923"
+    },
+    "title:b2501ac11bcb7443": {
+      "at": "2026-12-04T10:31:56.131Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "✅ رئیس جمهور: هوش مصنوعی باید از مرحله نظری به اجرا برسه",
+      "url": "https://t.me/techiin_ir/20923"
+    },
+    "url:7091e9af9876dd5b": {
+      "at": "2026-12-04T10:31:56.478Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "AI Lab",
+      "url": "https://eskul.ir/c/ailab-club/files"
+    },
+    "title:1694d8b4b1c4ce88": {
+      "at": "2026-12-04T10:31:56.478Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "AI Lab",
+      "url": "https://eskul.ir/c/ailab-club/files"
+    },
+    "url:0c8348161a2a4085": {
+      "at": "2026-12-04T10:31:57.863Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "پز نیست! سبک آموزشیه 😬👌",
+      "url": "https://t.me/thenimaonAI/656"
+    },
+    "title:ac1f18899799776d": {
+      "at": "2026-12-04T10:31:57.863Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "پز نیست! سبک آموزشیه 😬👌",
+      "url": "https://t.me/thenimaonAI/656"
+    },
+    "url:cd3cca152b314f77": {
+      "at": "2026-12-04T10:36:17.300Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "benchmark": false
+    },
+    "title:316ada6de65b9d47": {
+      "at": "2026-12-04T10:36:17.300Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-04T14:00+03:30",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -24333,220 +24427,6 @@
         }
       },
       "detail": "models"
-    },
-    "defer:url:e653d06373db6fb8": {
-      "id": "defer:url:e653d06373db6fb8",
-      "at": "2026-12-03T10:33:53.439Z",
-      "firstAt": "2026-12-03T10:33:53.439Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e653d06373db6fb8",
-        "title:64c5cd311d6034ff"
-      ],
-      "canonical": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
-      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-        "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-        "canonical": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
-        "published": "Thu, 03 Dec 2026 10:02:11 +0000",
-        "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later decryption. The article NSA, CISA, and ONCD warn of AI risks to current encryption systems appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png"
-        ],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e653d06373db6fb8",
-          "title:64c5cd311d6034ff"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ff3c40f080cb3b1": {
-      "id": "defer:url:5ff3c40f080cb3b1",
-      "at": "2026-12-03T10:33:53.439Z",
-      "firstAt": "2026-12-03T10:33:53.439Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:5ff3c40f080cb3b1",
-        "title:e4e99a10246f4375"
-      ],
-      "canonical": "https://ryze.ai/dots",
-      "title": "حالا می‌تونید دستیار شخصی ChatGPT رو به مدیر دیجیتال مارکتینگ کسب‌وکارتون تبدیل کنید! 🔥",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "حالا می‌تونید دستیار شخصی ChatGPT رو به مدیر دیجیتال مارکتینگ کسب‌وکارتون تبدیل کنید! 🔥",
-        "link": "https://ryze.ai/dots",
-        "canonical": "https://ryze.ai/dots",
-        "messageText": "حالا می‌تونید دستیار شخصی ChatGPT رو به مدیر دیجیتال مارکتینگ کسب‌وکارتون تبدیل کنید! 🔥\n\nبا اتصال Ryze AI به قابلیت Dots در ChatGPT، می‌تونید مدیریت تبلیغات، سئو و بهینه‌سازی حضور برندتون در موتورهای جستجوی هوش مصنوعی (GEO) رو به ایجنت بسپارید.\n\nچند نمونه از دستوراتی که می‌تونید به Dot بدید:\n\n۱. رتبه سایتم رو در گوگل و ChatGPT بهتر کن.\nصفحات مستعد رشد رو شناسایی می‌کنه و پیشنهادهای بهینه‌سازی ارائه می‌ده.\n\n۲. پنج تبلیغ جدید برای متا بساز.",
-        "leadPostUrl": "https://t.me/codecloude/2642",
-        "published": "2026-12-03T08:06:19+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://ryze.ai/dots",
-          "https://www.get-ryze.ai/",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:5ff3c40f080cb3b1",
-          "title:e4e99a10246f4375"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2642,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:ccff98609472e203": {
-      "id": "defer:url:ccff98609472e203",
-      "at": "2026-12-03T10:33:53.439Z",
-      "firstAt": "2026-12-03T10:33:53.439Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:ccff98609472e203",
-        "title:a61443f8a2dbcadb"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-        "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-        "canonical": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
-        "published": "Wed, 02 Dec 2026 21:58:18 +0000",
-        "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-842x450.jpg"
-        ],
-        "ageHours": 12.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:ccff98609472e203",
-          "title:a61443f8a2dbcadb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:6958ad6224fc4427": {
-      "id": "defer:url:6958ad6224fc4427",
-      "at": "2026-12-03T10:33:53.439Z",
-      "firstAt": "2026-12-03T10:33:53.439Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6958ad6224fc4427",
-        "title:6aed4a8ff5635e5e"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.04348v1",
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-        "link": "https://arxiv.org/abs/2612.04348v1",
-        "canonical": "https://arxiv.org/abs/2612.04348v1",
-        "published": "2026-12-02T18:59:02Z",
-        "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions, and a twelve-period forecasting horizon, considering three neural configurations: DNN- LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA. The initial predictive signal was obtained using Overall Weighted Average (OWA) selection. Performance was assessed using Global Relative Accuracy (GRA), an indicator of agreement between cumulative forecasted and observed demand volumes, together with WAPE and sMAPE. The results showed consolidated descriptive improvements in GRA and statistically significant aggregate reductions in WAPE and sMAPE, although performance varied across demand characteristics. These findings support the potential of DCA as an extensible architecture for refining multi-horizon forecasts. Its design allows predictive signals generated by different forecasting methods to be incorporated through conditioned neural mechanisms and controlled volumetric corrections.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.04348v1",
-        "images": [],
-        "ageHours": 15.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:6958ad6224fc4427",
-          "title:6aed4a8ff5635e5e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:f6962ed895d01c07": {
       "id": "defer:url:f6962ed895d01c07",
@@ -24642,56 +24522,6 @@
         "keys": [
           "url:e410f4ac82e02c00",
           "title:f15a01ea9882f1c6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5493af44cbfdd5ee": {
-      "id": "defer:url:5493af44cbfdd5ee",
-      "at": "2026-12-03T13:32:50.266Z",
-      "firstAt": "2026-12-03T13:32:50.266Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5493af44cbfdd5ee",
-        "title:bf1ebf401e551fe8"
-      ],
-      "canonical": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
-      "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-        "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-        "canonical": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
-        "published": "Wed, 02 Dec 2026 12:43:38 +0000",
-        "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg"
-        ],
-        "ageHours": 24.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5493af44cbfdd5ee",
-          "title:bf1ebf401e551fe8"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25232,159 +25062,6 @@
         "keys": [
           "url:7bbbb31517cedfc7",
           "title:b9bfaba648c24e48"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:868629a362e99bcf": {
-      "id": "defer:url:868629a362e99bcf",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:868629a362e99bcf",
-        "title:da58b9b9f3b96f63"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-        "canonical": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
-        "published": "Tue, 01 Dec 2026 10:00:31 +0000",
-        "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450.jpg"
-        ],
-        "ageHours": 55.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:868629a362e99bcf",
-          "title:da58b9b9f3b96f63"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8edc021ed3b536e5": {
-      "id": "defer:url:8edc021ed3b536e5",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:8edc021ed3b536e5",
-        "title:5657ec63d940ebe1"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-        "canonical": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-        "published": "Tue, 01 Dec 2026 10:00:47 +0000",
-        "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo-842x450.jpeg"
-        ],
-        "ageHours": 55.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8edc021ed3b536e5",
-          "title:5657ec63d940ebe1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c7ef57665e5e9d64": {
-      "id": "defer:url:c7ef57665e5e9d64",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c7ef57665e5e9d64",
-        "title:fc425a8e9ecda2a7"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-        "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-        "canonical": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-        "published": "Tue, 01 Dec 2026 10:00:26 +0000",
-        "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1-842x450.jpg"
-        ],
-        "ageHours": 55.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c7ef57665e5e9d64",
-          "title:fc425a8e9ecda2a7"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26267,58 +25944,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:cd3cca152b314f77": {
-      "id": "defer:url:cd3cca152b314f77",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:cd3cca152b314f77",
-        "title:316ada6de65b9d47"
-      ],
-      "canonical": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-        "canonical": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-        "published": "Thu, 03 Dec 2026 21:38:30 +0000",
-        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp"
-        ],
-        "ageHours": 10.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:cd3cca152b314f77",
-          "title:316ada6de65b9d47"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:cf1eed00b1ee7b21": {
       "id": "defer:url:cf1eed00b1ee7b21",
       "at": "2026-12-04T08:03:33.055Z",
@@ -26562,57 +26187,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:8a7311d1a47a0b3c": {
-      "id": "defer:url:8a7311d1a47a0b3c",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:8a7311d1a47a0b3c",
-        "title:e4c7663fe86d7450"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-        "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-        "canonical": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-        "published": "Tue, 01 Dec 2026 10:00:52 +0000",
-        "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI-842x450.jpg"
-        ],
-        "ageHours": 70,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:8a7311d1a47a0b3c",
-          "title:e4c7663fe86d7450"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:47925761b744bb10": {
       "id": "defer:url:47925761b744bb10",
       "at": "2026-12-04T08:03:33.055Z",
@@ -26753,6 +26327,487 @@
         "keys": [
           "url:8fe571ad384ef01f",
           "title:e4829471af390c5a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b8bb2411f936db36": {
+      "id": "defer:url:b8bb2411f936db36",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:b8bb2411f936db36",
+        "title:595937535bcaa88b"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06304v1",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "link": "https://arxiv.org/abs/2612.06304v1",
+        "canonical": "https://arxiv.org/abs/2612.06304v1",
+        "published": "2026-12-03T18:59:00Z",
+        "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06304v1",
+        "images": [],
+        "ageHours": 15.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:b8bb2411f936db36",
+          "title:595937535bcaa88b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:559b5c0c42eed1af": {
+      "id": "defer:url:559b5c0c42eed1af",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:559b5c0c42eed1af",
+        "title:5ed3d4d31ffeeb6a"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06302v1",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+        "link": "https://arxiv.org/abs/2612.06302v1",
+        "canonical": "https://arxiv.org/abs/2612.06302v1",
+        "published": "2026-12-03T18:58:47Z",
+        "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06302v1",
+        "images": [],
+        "ageHours": 15.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:559b5c0c42eed1af",
+          "title:5ed3d4d31ffeeb6a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:99d69a96ce7d00ca": {
+      "id": "defer:url:99d69a96ce7d00ca",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:99d69a96ce7d00ca",
+        "title:56408abdff7c3f13"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06285v1",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "FireAnt: Efficient on-device agentic phone control",
+        "link": "https://arxiv.org/abs/2612.06285v1",
+        "canonical": "https://arxiv.org/abs/2612.06285v1",
+        "published": "2026-12-03T18:54:57Z",
+        "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06285v1",
+        "images": [],
+        "ageHours": 15.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:99d69a96ce7d00ca",
+          "title:56408abdff7c3f13"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:a25b88ac27378a5a": {
+      "id": "defer:url:a25b88ac27378a5a",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:a25b88ac27378a5a",
+        "title:1291051b56229055"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06297v1",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+        "link": "https://arxiv.org/abs/2612.06297v1",
+        "canonical": "https://arxiv.org/abs/2612.06297v1",
+        "published": "2026-12-03T18:57:03Z",
+        "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06297v1",
+        "images": [],
+        "ageHours": 15.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:a25b88ac27378a5a",
+          "title:1291051b56229055"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:57b960ffda49e982": {
+      "id": "defer:url:57b960ffda49e982",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:57b960ffda49e982",
+        "title:e75a29999c2af785"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06243v1",
+      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+        "link": "https://arxiv.org/abs/2612.06243v1",
+        "canonical": "https://arxiv.org/abs/2612.06243v1",
+        "published": "2026-12-03T18:39:41Z",
+        "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.10--0.15 for self-consistency scorers. To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring. Across four watermarking schemes, five open-weight LLMs and four short-form datasets, echoed-salt generation restores the AUROC of self-consistency scorers to within 0.01 of standard sampling without a watermark and recovers most of the lost AUROC on two commercial LLMs.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06243v1",
+        "images": [],
+        "ageHours": 15.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:57b960ffda49e982",
+          "title:e75a29999c2af785"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:144745b0842a6605": {
+      "id": "defer:url:144745b0842a6605",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:144745b0842a6605",
+        "title:bc5f828fcef0c865"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.06225v1",
+      "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+        "link": "https://arxiv.org/abs/2612.06225v1",
+        "canonical": "https://arxiv.org/abs/2612.06225v1",
+        "published": "2026-12-03T18:30:10Z",
+        "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways. The global pathway aligns a neural sentence representation with candidate sentence embeddings, while the local pathway compares time-resolved neural features with contextual candidate-word embeddings, without requiring word-onset supervision or a fixed word-to-time alignment. Training combines a multi-positive contrastive objective that accounts for repeated transcripts, lightweight adaptation of frozen text features, and paired full and partially masked neural views. We evaluate GLANCE on 13 recordings from four Brain Treebank participants using temporally blocked splits. Under 100-way within-movie retrieval, GLANCE achieves subject-averaged Recall@10 of 15.13% with standard candidates and 14.20% with duration-matched candidates. Mean Recall@10 exceeds the 10% random-ranking reference in all 13 recordings under both protocols. These findings support global-local embedding alignment for retrieving heard sentences from intracranial activity during naturalistic movie viewing.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.06225v1",
+        "images": [],
+        "ageHours": 16,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:144745b0842a6605",
+          "title:bc5f828fcef0c865"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b609acd62fea2333": {
+      "id": "defer:url:b609acd62fea2333",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:b609acd62fea2333",
+        "title:52de6d251aa86b12"
+      ],
+      "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "title": "The latest AI news we announced in November 2026",
+      "candidate": {
+        "sourceId": "google-ai-blog",
+        "sourceName": "Google AI Blog",
+        "sourceType": "official_blog",
+        "title": "The latest AI news we announced in November 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+        "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+        "messageText": "",
+        "leadPostUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "images": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
+        ],
+        "ageHours": 17.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:b609acd62fea2333",
+          "title:52de6d251aa86b12"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c0c7287ee59eac7c": {
+      "id": "defer:url:c0c7287ee59eac7c",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:c0c7287ee59eac7c",
+        "title:47685dbf305bc453"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+        "published": "Wed, 02 Dec 2026 01:19:00 +0000",
+        "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-4-960x540.jpg"
+        ],
+        "ageHours": 57.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c0c7287ee59eac7c",
+          "title:47685dbf305bc453"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3fae9eb3c3040db1": {
+      "id": "defer:url:3fae9eb3c3040db1",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3fae9eb3c3040db1",
+        "title:dbae3fe3405e48f7"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+        "published": "Tue, 01 Dec 2026 23:13:57 +0000",
+        "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1-842x450.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-custom-super-intelligence-960x640.jpeg"
+        ],
+        "ageHours": 59.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3fae9eb3c3040db1",
+          "title:dbae3fe3405e48f7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:6ee8995c8d951989": {
+      "id": "defer:url:6ee8995c8d951989",
+      "at": "2026-12-04T10:31:57.883Z",
+      "firstAt": "2026-12-04T10:31:57.883Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:6ee8995c8d951989",
+        "title:c18ba9e506596753"
+      ],
+      "canonical": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "canonical": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+        "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+        "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg"
+        ],
+        "ageHours": 63.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:6ee8995c8d951989",
+          "title:c18ba9e506596753"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -32156,6 +32211,37 @@
           "at": "2026-12-04T08:16:38.136Z"
         }
       ]
+    },
+    "2026-12-04T14:00+03:30": {
+      "at": "2026-12-04T10:36:17.300Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "آمازون فروش اسباب‌بازی هوش مصنوعی را مشروط به تأیید امنیتی کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/14-00",
+      "messageId": 223,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0022971648,
+      "tokens": 42252,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "آمازون فروش اسباب‌بازی هوش مصنوعی را مشروط به تأیید امنیتی کرد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 223,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/14-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007810936,
+          "tokens": 23285,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-04T10:36:17.300Z"
+        }
+      ]
     }
   },
   "published": [
@@ -35764,108 +35850,114 @@
       "sourceTitle": "Qwen/Qwen4-35B-A3B · Hugging Face",
       "sourceText": "شرکت علی‌بابا وزن‌های مدل Qwen4-35B-A3B را منتشر کرده است که می‌توان آن را روی یک کارت گرافیک اجرا کرد.\n\nاین مدل دارای 35 میلیارد پارامتر اصلی است که از این تعداد، حدود 3 میلیارد پارامتر فعال هستند. همچنین، این مدل دارای یک حافظه زمینه (context) به میزان 1 میلیون توکن و پشتیبانی از تصاویر و ویدیو است.\n\nتوسعه‌دهندگان بر روی صرفه‌جویی در مصرف توکن‌ها، عملکرد هوش مصنوعی، برنامه‌نویسی، ایجاد وب‌سایت‌ها، مدل‌های سه‌بعدی و بازی‌ها تمرکز کرده‌اند. این موضوع از نتایج تست‌ها نیز مشخص است: این مدل جدید در 10 مورد از 12 تست، از مدل Qwen3.8-27B پیشی می‌گیرد و اغلب حتی از مدل Qwen3.8-Flash-Next با 125 میلیارد پارامتر نیز بهتر عمل می‌کند.\n\nوزن‌های این مدل تحت مجوز Apache 2.0 منتشر شده‌اند.\n\nشرکت‌های چینی قصد ندارند در مسابقه هوش مصنوعی متوقف شوند یا سرعت خود را کاهش دهند. و آن‌ها این موضوع را ثابت می‌کنند 👍\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14🫡1🗿1😎1",
       "at": "2026-12-04T08:16:38.136Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-04T14:00+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "آمازون فروش اسباب‌بازی هوش مصنوعی را مشروط به تأیید امنیتی کرد",
+      "why": "با این کار، والدین دیگر مجبور نیستند نگران حرف‌هایی باشند که عروسک هوش مصنوعی به بچه‌شان یاد می‌دهد؛ چون قبل از رسیدن به قفسه فروشگاه، باید تأیید ایمنی بگیرد.",
+      "dedupe_key": "amazon-ai-toys-safety-rules",
+      "post_key": "2026-12-04/14-00/1",
+      "sourceId": "arstechnica-ai",
+      "sourceName": "Ars Technica AI",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "sourceTitle": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "sourceText": "Chatbot-powered toys need “pre-approval,” content filtering before being sold.\nAmazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.\nAmazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.”\nThe new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes. That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.\nThe additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements , including fire extinguishers, over-the-counter medication, water heaters, electric cutting t",
+      "at": "2026-12-04T10:36:17.301Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8744,
-      "last_at": "2026-12-04T07:51:44+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 8748,
+      "last_at": "2026-12-04T10:07:18+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "ai_farshad": {
-      "last_id": 6578,
-      "last_at": "2026-12-03T19:55:21+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 6579,
+      "last_at": "2026-12-04T08:37:37+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7324,
-      "last_at": "2026-12-03T17:57:51+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 7326,
+      "last_at": "2026-12-04T09:05:53+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "techiin_ir": {
-      "last_id": 20922,
-      "last_at": "2026-12-01T19:53:23+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 20923,
+      "last_at": "2026-12-02T09:20:30+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "mgh_mobin": {
-      "last_id": 542,
-      "last_at": "2026-12-03T14:57:05+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 543,
+      "last_at": "2026-12-04T09:52:54+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "web3nabu": {
       "last_id": 2221,
       "last_at": "2026-12-03T19:40:53+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "asrnovin_ir": {
       "last_id": 11594,
       "last_at": "2026-12-03T18:42:10+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "codecloude": {
       "last_id": 2648,
       "last_at": "2026-12-03T22:17:55+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "dunijet_ai": {
       "last_id": 2670,
       "last_at": "2026-12-03T12:52:09+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "MatinSenPaii": {
-      "last_id": 6029,
-      "last_at": "2026-12-02T21:04:52+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 6031,
+      "last_at": "2026-12-04T09:11:56+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     },
     "thenimaonAI": {
-      "last_id": 655,
-      "last_at": "2026-12-04T07:34:42+00:00",
-      "checked_at": "2026-12-04T08:01:42.274Z"
+      "last_id": 658,
+      "last_at": "2026-12-04T09:17:35+00:00",
+      "checked_at": "2026-12-04T10:30:56.320Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-20|arxiv|https://arxiv.org/abs/2611.26564v1",
-      "date": "2026-11-20",
-      "at": "2026-11-20T08:01:42.827Z",
-      "source": "arxiv",
-      "title": "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
-      "url": "https://arxiv.org/abs/2611.26564v1",
-      "reason": "model_skip",
-      "slot": "2026-11-20T11:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-20|tg-ai-farshad|https://t.me/ai_farshad/6475",
       "date": "2026-11-20",
@@ -39429,6 +39521,42 @@
       "slot": "2026-12-04T11:30+03:30",
       "kind": "tool",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-04|tg-archive-tell|https://t.me/ArchiveTell/8746",
+      "date": "2026-12-04",
+      "at": "2026-12-04T10:30:56.320Z",
+      "source": "tg-archive-tell",
+      "title": "🔥 700 اعتبار برای MiniMax M4 + Kimi K3.1 Pro و موارد دیگر",
+      "url": "https://t.me/ArchiveTell/8746",
+      "reason": "denied_link",
+      "slot": "2026-12-04T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-04|hf-papers|https://huggingface.co/papers/2612.06322",
+      "date": "2026-12-04",
+      "at": "2026-12-04T10:30:56.320Z",
+      "source": "hf-papers",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "reason": "research_paper",
+      "slot": "2026-12-04T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-04|tg-techiin|https://t.me/techiin_ir/20923",
+      "date": "2026-12-04",
+      "at": "2026-12-04T10:30:56.320Z",
+      "source": "tg-techiin",
+      "title": "✅ رئیس جمهور: هوش مصنوعی باید از مرحله نظری به اجرا برسه",
+      "url": "https://t.me/techiin_ir/20923",
+      "reason": "denied_link",
+      "slot": "2026-12-04T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -39830,6 +39958,20 @@
       "url": "http://lingano.com/courses/englishwithfriendsseries?amp%3Butm_campaign=friends_free5_6azar&amp%3Butm_medium=gostarde",
       "slot": "2026-12-03T20:30+03:30",
       "at": "2026-12-03T17:04:18.678Z"
+    },
+    {
+      "source": "tg-thenima",
+      "title": "AI Lab",
+      "url": "https://eskul.ir/c/ailab-club/files",
+      "slot": "2026-12-04T14:00+03:30",
+      "at": "2026-12-04T10:30:56.320Z"
+    },
+    {
+      "source": "tg-thenima",
+      "title": "پز نیست! سبک آموزشیه 😬👌",
+      "url": "https://t.me/thenimaonAI/656",
+      "slot": "2026-12-04T14:00+03:30",
+      "at": "2026-12-04T10:30:56.320Z"
     }
   ],
   "reviewPending": {},
