@@ -1,41 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T10:36:17.308Z",
+  "updatedAt": "2026-12-04T13:32:59.351Z",
   "seen": {
-    "url:812b0c1e1630a741": {
-      "at": "2026-11-04T11:30:25.698Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-04T14:00+03:30",
-      "title": "Exit polls show AI ranked last among voter priorities in the 2026 U.S. midterms",
-      "url": "https://the-decoder.com/exit-polls-show-ai-ranked-last-among-voter-priorities-in-the-2026-u-s-midterms"
-    },
-    "title:873e838b77da171f": {
-      "at": "2026-11-04T11:30:25.698Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-04T14:00+03:30",
-      "title": "Exit polls show AI ranked last among voter priorities in the 2026 U.S. midterms",
-      "url": "https://the-decoder.com/exit-polls-show-ai-ranked-last-among-voter-priorities-in-the-2026-u-s-midterms"
-    },
-    "url:b481e902538ec1d4": {
-      "at": "2026-11-04T11:33:33.556Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-04T14:00+03:30",
-      "title": "Schools that turn off Google's AI will lose search too starting in 2027",
-      "url": "https://the-decoder.com/schools-that-turn-off-googles-ai-will-lose-search-too-starting-in-2027"
-    },
-    "title:b50465c44d7fbcdd": {
-      "at": "2026-11-04T11:33:33.556Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-04T14:00+03:30",
-      "title": "Schools that turn off Google's AI will lose search too starting in 2027",
-      "url": "https://the-decoder.com/schools-that-turn-off-googles-ai-will-lose-search-too-starting-in-2027"
-    },
     "url:db0f755307615b03": {
       "at": "2026-11-04T14:30:38.141Z",
       "decision": "education_review",
@@ -24369,262 +24335,117 @@
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
       "benchmark": false
+    },
+    "url:9e385bac3657ea82": {
+      "at": "2026-12-04T13:31:18.437Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+      "url": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python"
+    },
+    "title:de912b696dbd8476": {
+      "at": "2026-12-04T13:31:18.437Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+      "url": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python"
+    },
+    "url:c8693cc1594b21ee": {
+      "at": "2026-12-04T13:31:24.266Z",
+      "decision": "review",
+      "reason": "referral_link",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🖥️ سرور رایگان Nodaroo برای اپ و بازی",
+      "url": "https://free.nodaroo.com/invite/oxCDqNzxxIfOuvUwG0szzw"
+    },
+    "title:2e70c48ed922418a": {
+      "at": "2026-12-04T13:31:24.266Z",
+      "decision": "review",
+      "reason": "referral_link",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🖥️ سرور رایگان Nodaroo برای اپ و بازی",
+      "url": "https://free.nodaroo.com/invite/oxCDqNzxxIfOuvUwG0szzw"
+    },
+    "url:2da8ff2f616e816a": {
+      "at": "2026-12-04T13:31:36.515Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🆓💥 دسترسی به API مدل های هوش مصنوعی زیر :",
+      "url": "https://t.me/ArchiveTell/8753"
+    },
+    "title:d2a4e9598a406fb8": {
+      "at": "2026-12-04T13:31:36.515Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🆓💥 دسترسی به API مدل های هوش مصنوعی زیر :",
+      "url": "https://t.me/ArchiveTell/8753"
+    },
+    "url:d9478d21191e4f80": {
+      "at": "2026-12-04T13:31:43.841Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🚀 انویدیا و اسپیس‌ایکس هوش مصنوعی رو به خارج از زمین میبرن!",
+      "url": "https://t.me/asrnovin_ir/11596"
+    },
+    "title:2b79cd28aa8cb9bc": {
+      "at": "2026-12-04T13:31:43.841Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🚀 انویدیا و اسپیس‌ایکس هوش مصنوعی رو به خارج از زمین میبرن!",
+      "url": "https://t.me/asrnovin_ir/11596"
+    },
+    "url:72fa5f22b0bd2cfe": {
+      "at": "2026-12-04T13:31:56.710Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🎮 گوگل ابزار Pillowfort را معرفی کرد؛ ساخت بازی‌های دو بعدی و سه‌ بعدی با هوش",
+      "url": "https://t.me/asrnovin_ir/11595"
+    },
+    "title:1651529d6a976ccc": {
+      "at": "2026-12-04T13:31:56.710Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "🎮 گوگل ابزار Pillowfort را معرفی کرد؛ ساخت بازی‌های دو بعدی و سه‌ بعدی با هوش",
+      "url": "https://t.me/asrnovin_ir/11595"
+    },
+    "url:e77057f83250739d": {
+      "at": "2026-12-04T13:32:59.347Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
+      "benchmark": true
+    },
+    "title:28a15d1ce1821a08": {
+      "at": "2026-12-04T13:32:59.347Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-04T17:00+03:30",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
+      "benchmark": true
     }
   },
   "deferred": {
-    "defer:url:e77057f83250739d": {
-      "id": "defer:url:e77057f83250739d",
-      "at": "2026-12-03T13:33:43.001Z",
-      "firstAt": "2026-12-03T08:08:20.008Z",
-      "attempts": 2,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:e77057f83250739d",
-        "title:28a15d1ce1821a08"
-      ],
-      "canonical": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-        "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-        "canonical": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
-        "published": "Wed, 02 Dec 2026 19:43:05 +0000",
-        "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-        "images": [
-          "http://the-decoder.com/wp-content/uploads/2026/12/Introducing-Gemini-4-Live-and-Gemini-4-Live-Translate.mp4",
-          "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png"
-        ],
-        "ageHours": 12.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e77057f83250739d",
-          "title:28a15d1ce1821a08"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:e77057f83250739d",
-          "attempts": 1
-        }
-      },
-      "detail": "models"
-    },
-    "defer:url:f6962ed895d01c07": {
-      "id": "defer:url:f6962ed895d01c07",
-      "at": "2026-12-03T13:32:50.266Z",
-      "firstAt": "2026-12-03T13:32:50.266Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:f6962ed895d01c07",
-        "title:66df0bb0485f732d"
-      ],
-      "canonical": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
-      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-        "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-        "canonical": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
-        "published": "Wed, 02 Dec 2026 12:59:04 +0000",
-        "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerable to existing therapies. The article Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png"
-        ],
-        "ageHours": 24.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f6962ed895d01c07",
-          "title:66df0bb0485f732d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:e410f4ac82e02c00": {
-      "id": "defer:url:e410f4ac82e02c00",
-      "at": "2026-12-03T13:32:50.266Z",
-      "firstAt": "2026-12-03T13:32:50.266Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e410f4ac82e02c00",
-        "title:f15a01ea9882f1c6"
-      ],
-      "canonical": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-        "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-        "canonical": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
-        "published": "Wed, 02 Dec 2026 12:42:42 +0000",
-        "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat.png"
-        ],
-        "ageHours": 24.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e410f4ac82e02c00",
-          "title:f15a01ea9882f1c6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a65a484546ff728e": {
-      "id": "defer:url:a65a484546ff728e",
-      "at": "2026-12-03T13:34:01.030Z",
-      "firstAt": "2026-12-03T13:34:01.030Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a65a484546ff728e",
-        "title:fc653b1ffa40e4fb"
-      ],
-      "canonical": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "candidate": {
-        "sourceId": "deepmind-blog",
-        "sourceName": "Google DeepMind Blog",
-        "sourceType": "official_blog",
-        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-        "canonical": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-        "published": "Tue, 01 Dec 2026 17:01:46 +0000",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-        "images": [],
-        "ageHours": 44.5,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a65a484546ff728e",
-          "title:fc653b1ffa40e4fb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      },
-      "detail": "models"
-    },
-    "defer:url:ad90ffe38bba2a6e": {
-      "id": "defer:url:ad90ffe38bba2a6e",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:ad90ffe38bba2a6e",
-        "title:dd3f455375e2c95f"
-      ],
-      "canonical": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-        "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-        "canonical": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-        "published": "Tue, 01 Dec 2026 13:00:48 +0000",
-        "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png"
-        ],
-        "ageHours": 52.1,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:ad90ffe38bba2a6e",
-          "title:dd3f455375e2c95f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:47c21b4c33ee9ca7": {
       "id": "defer:url:47c21b4c33ee9ca7",
       "at": "2026-12-03T17:04:49.754Z",
@@ -24909,253 +24730,6 @@
         "keys": [
           "url:e8948f1df4713916",
           "title:fa51ba44c5a929f0"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ed83e6c794790b7": {
-      "id": "defer:url:5ed83e6c794790b7",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:5ed83e6c794790b7",
-        "title:f8f0d6a02f7c402a"
-      ],
-      "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-        "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "published": "Thu, 03 Dec 2026 13:00:00 +0000",
-        "summary": "Your favorite coding agent can do so much more with these 10 tools.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
-        ],
-        "ageHours": 4.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5ed83e6c794790b7",
-          "title:f8f0d6a02f7c402a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7486f92aee53bd2c": {
-      "id": "defer:url:7486f92aee53bd2c",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7486f92aee53bd2c",
-        "title:d07001f84e9387cb"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
-        "published": "Tue, 01 Dec 2026 22:23:50 +0000",
-        "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202560-1680x945.jpg"
-        ],
-        "ageHours": 42.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7486f92aee53bd2c",
-          "title:d07001f84e9387cb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7bbbb31517cedfc7": {
-      "id": "defer:url:7bbbb31517cedfc7",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7bbbb31517cedfc7",
-        "title:b9bfaba648c24e48"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-        "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-        "canonical": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
-        "published": "Tue, 01 Dec 2026 22:12:59 +0000",
-        "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36192-1680x945.jpg"
-        ],
-        "ageHours": 42.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7bbbb31517cedfc7",
-          "title:b9bfaba648c24e48"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c86dc9c84cf7f490": {
-      "id": "defer:url:c86dc9c84cf7f490",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:c86dc9c84cf7f490",
-        "title:94fb7c6c8ef5b6d6"
-      ],
-      "canonical": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "link": "https://huggingface.co/blog/allenai/molmo3",
-        "canonical": "https://huggingface.co/blog/allenai/molmo3",
-        "published": "Thu, 03 Dec 2026 15:55:32 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/allenai/molmo3",
-        "images": [],
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c86dc9c84cf7f490",
-          "title:94fb7c6c8ef5b6d6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8d911eb36001a8ea": {
-      "id": "defer:url:8d911eb36001a8ea",
-      "at": "2026-12-03T17:04:49.754Z",
-      "firstAt": "2026-12-03T17:04:49.754Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:8d911eb36001a8ea",
-        "title:1e6387d0fe89f549"
-      ],
-      "canonical": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-        "canonical": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-        "published": "Wed, 02 Dec 2026 15:06:47 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-        "images": [],
-        "ageHours": 26,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8d911eb36001a8ea",
-          "title:1e6387d0fe89f549"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26138,55 +25712,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:e886a68bfaad287a": {
-      "id": "defer:url:e886a68bfaad287a",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e886a68bfaad287a",
-        "title:bd4aea335203a07a"
-      ],
-      "canonical": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-        "link": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-        "canonical": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-        "published": "Tue, 01 Dec 2026 13:00:14 +0000",
-        "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/kdn-5-free-zoomcamps-from-data-pipelines-to-ai-agents-feature.png"
-        ],
-        "ageHours": 67,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e886a68bfaad287a",
-          "title:bd4aea335203a07a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:47925761b744bb10": {
       "id": "defer:url:47925761b744bb10",
       "at": "2026-12-04T08:03:33.055Z",
@@ -26812,6 +26337,572 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
+      }
+    },
+    "defer:url:01048bd8d003bebf": {
+      "id": "defer:url:01048bd8d003bebf",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:01048bd8d003bebf",
+        "title:13574de396616f90"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "canonical": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+        "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+        "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "images": [],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:01048bd8d003bebf",
+          "title:13574de396616f90"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ea39b8f367da4223": {
+      "id": "defer:url:ea39b8f367da4223",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:ea39b8f367da4223",
+        "title:d53c907db81d0d57"
+      ],
+      "canonical": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+        "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "canonical": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+        "published": "Fri, 04 Dec 2026 12:21:26 +0000",
+        "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition. The article Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/chrome_browser.png"
+        ],
+        "ageHours": 1.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ea39b8f367da4223",
+          "title:d53c907db81d0d57"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f201b5357e2c3b01": {
+      "id": "defer:url:f201b5357e2c3b01",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:f201b5357e2c3b01",
+        "title:d2f1abe7bd4d7c0d"
+      ],
+      "canonical": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+        "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "canonical": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+        "published": "Fri, 04 Dec 2026 11:38:39 +0000",
+        "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/instagram_ai_images.png"
+        ],
+        "ageHours": 1.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:f201b5357e2c3b01",
+          "title:d2f1abe7bd4d7c0d"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1a88ccd2cce806cf": {
+      "id": "defer:url:1a88ccd2cce806cf",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:1a88ccd2cce806cf",
+        "title:556e54bd69628382"
+      ],
+      "canonical": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography",
+      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+        "link": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+        "canonical": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography",
+        "published": "Fri, 04 Dec 2026 11:27:36 +0000",
+        "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/Anthropic-Kryptographie.png"
+        ],
+        "ageHours": 2.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:1a88ccd2cce806cf",
+          "title:556e54bd69628382"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:a61eeae73848c39f": {
+      "id": "defer:url:a61eeae73848c39f",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:a61eeae73848c39f",
+        "title:ff955868bd0ed05c"
+      ],
+      "canonical": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+        "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "canonical": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+        "published": "Fri, 04 Dec 2026 11:23:35 +0000",
+        "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png"
+        ],
+        "ageHours": 2.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:a61eeae73848c39f",
+          "title:ff955868bd0ed05c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:400ccc2bb634a1a8": {
+      "id": "defer:url:400ccc2bb634a1a8",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:400ccc2bb634a1a8",
+        "title:898084cf117666fd"
+      ],
+      "canonical": "https://www.producthunt.com/products/minimax",
+      "title": "MiniMax M4",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "MiniMax M4",
+        "link": "https://www.producthunt.com/products/minimax",
+        "canonical": "https://www.producthunt.com/products/minimax",
+        "published": "2026-12-03T17:07:34-08:00",
+        "summary": "<p> Scaling intelligence under compute constraints </p> <p> <a href=\"https://www.producthunt.com/products/minimax?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342606?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/minimax",
+        "images": [],
+        "ageHours": 12.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:400ccc2bb634a1a8",
+          "title:898084cf117666fd"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f67fce4455fb6358": {
+      "id": "defer:url:f67fce4455fb6358",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:f67fce4455fb6358",
+        "title:1c344adf61378375"
+      ],
+      "canonical": "https://www.producthunt.com/products/dots-by-openai",
+      "title": "Dots for ChatGPT Plus",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "Dots for ChatGPT Plus",
+        "link": "https://www.producthunt.com/products/dots-by-openai",
+        "canonical": "https://www.producthunt.com/products/dots-by-openai",
+        "published": "2026-12-03T08:13:35-08:00",
+        "summary": "<p> Your always-on AI agent now available on ChatGPT Plus </p> <p> <a href=\"https://www.producthunt.com/products/dots-by-openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342142?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/dots-by-openai",
+        "images": [],
+        "ageHours": 21.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:f67fce4455fb6358",
+          "title:1c344adf61378375"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ccff98609472e203": {
+      "id": "defer:url:ccff98609472e203",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ccff98609472e203",
+        "title:a61443f8a2dbcadb"
+      ],
+      "canonical": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "candidate": {
+        "sourceId": "nvidia-ai-blog",
+        "sourceName": "NVIDIA AI Blog",
+        "sourceType": "official_blog",
+        "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+        "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "canonical": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+        "published": "Wed, 02 Dec 2026 21:58:18 +0000",
+        "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+        "messageText": "",
+        "leadPostUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "images": [
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
+          "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-842x450.jpg"
+        ],
+        "ageHours": 39.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ccff98609472e203",
+          "title:a61443f8a2dbcadb"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:508ab36182ae5ff2": {
+      "id": "defer:url:508ab36182ae5ff2",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:508ab36182ae5ff2",
+        "title:d271510f8da8f398"
+      ],
+      "canonical": "https://www.producthunt.com/products/qa-tech",
+      "title": "AI Mobile Testing",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "AI Mobile Testing",
+        "link": "https://www.producthunt.com/products/qa-tech",
+        "canonical": "https://www.producthunt.com/products/qa-tech",
+        "published": "2026-12-01T06:45:19-08:00",
+        "summary": "<p> QA agents test and verify your app before every release </p> <p> <a href=\"https://www.producthunt.com/products/qa-tech?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1338738?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/qa-tech",
+        "images": [],
+        "ageHours": 70.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:508ab36182ae5ff2",
+          "title:d271510f8da8f398"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:09fde3c4cad18773": {
+      "id": "defer:url:09fde3c4cad18773",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:09fde3c4cad18773",
+        "title:a6c235339c015eba"
+      ],
+      "canonical": "https://bansos.gratis/v1",
+      "title": "اینم یدونه API ازش که اگه خواستید تست کنید ✅",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "اینم یدونه API ازش که اگه خواستید تست کنید ✅",
+        "link": "https://bansos.gratis/v1",
+        "canonical": "https://bansos.gratis/v1",
+        "messageText": "اینم یدونه API ازش که اگه خواستید تست کنید ✅\n\n📌 Base URL : \n\n📌 Keys : sk-6H1eZjXlUJb6kwQvHlqhH1ZXzMNBMTtI4RggBYlg0SfsrVCy\n\nمحدودیت 20 ریکوئست در دقیقه داره ‼️\n\nاگه پروژه ایی زدید باهاش ، کامنت کنید ببینیم کیفیتش در حد مدل های اصلی هست یا نه 🤔\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤16🔥1🫡1",
+        "leadPostUrl": "https://t.me/ArchiveTell/8754",
+        "published": "2026-12-04T13:03:34+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": false,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://bansos.gratis/v1"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:09fde3c4cad18773",
+          "title:a6c235339c015eba"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 8754,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:6f08f544b48b0ce4": {
+      "id": "defer:url:6f08f544b48b0ce4",
+      "at": "2026-12-04T13:31:56.727Z",
+      "firstAt": "2026-12-04T13:31:56.727Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:6f08f544b48b0ce4",
+        "title:41a90efe29238bc5"
+      ],
+      "canonical": "https://opencode.ai/product",
+      "title": "🔥10 میلیون توکن برای Fable 5.2، Opus 5.5 و سایر مدل‌ها",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔥10 میلیون توکن برای Fable 5.2، Opus 5.5 و سایر مدل‌ها",
+        "link": "https://opencode.ai/product",
+        "canonical": "https://opencode.ai/product",
+        "messageText": "🔥10 میلیون توکن برای Fable 5.2، Opus 5.5 و سایر مدل‌ها\n\n1. در اینجا ثبت‌نام کنید و در کانال تلگرام آن‌ها که در اعلان ظاهر می‌شود، عضو شوید.\n2. یک کلید API ایجاد کنید و آدرس (endpoint) را کپی کنید.\n3. آن را به عنوان یک ارائه دهنده سفارشی در OpenCode یا هر برنامه دیگری که برای شما مناسب است، فعال کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤18🔥1😍1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/8749",
+        "published": "2026-12-04T11:02:14+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/YMj17f8K4Vz6ckCT9ntf-zgmVzd2nA7dLmxj1IMkKkU_OFcc98o0lyFf0nh-m880mv6__3vJPvfqNvzOk655IrFL9aXIJJPcJrD5cFO8Gu9JFnn3c8NCJW_Sv013YqTX1M0aE4ZoxKqkyDeoPYGXfxfCOtaQK1A9B5pdrw0ApxFqCun7ldVgl4Pk0Ie5zjH6v4E_Pmkj4Q0c3fTcQ1UOlufxSJ6UzgPvW5-vC9vRxCYhxeaEVK5QqR963tR2pCC354d8At1gasGS2kK9hGiW0pjNm34dQIFcUbzBfy9PReqaWXN4gxXZiV9TKTdzMZEQeGBTdmcV3A-pxhSzCvK9Ig.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.5,
+        "aiHint": true,
+        "aiCentral": false,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://tooken.club/",
+          "https://opencode.ai/product"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:6f08f544b48b0ce4",
+          "title:41a90efe29238bc5"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 8749,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
       }
     }
   },
@@ -32242,6 +32333,37 @@
           "at": "2026-12-04T10:36:17.300Z"
         }
       ]
+    },
+    "2026-12-04T17:00+03:30": {
+      "at": "2026-12-04T13:32:59.347Z",
+      "status": "sent",
+      "category": "models",
+      "title": "گوگل دو مدل صوتی زنده جدید معرفی کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/17-00",
+      "messageId": 224,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0040495336,
+      "tokens": 52200,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "گوگل دو مدل صوتی زنده جدید معرفی کرد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 224,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-04/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0023637712,
+          "tokens": 23619,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-04T13:32:59.347Z"
+        }
+      ]
     }
   },
   "published": [
@@ -35868,204 +35990,114 @@
       "sourceTitle": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "sourceText": "Chatbot-powered toys need “pre-approval,” content filtering before being sold.\nAmazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.\nAmazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.”\nThe new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes. That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.\nThe additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements , including fire extinguishers, over-the-counter medication, water heaters, electric cutting t",
       "at": "2026-12-04T10:36:17.301Z"
+    },
+    {
+      "week": "2026-11-28",
+      "slot": "2026-12-04T17:00+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "گوگل دو مدل صوتی زنده جدید معرفی کرد",
+      "why": "سرعت بالاتر یعنی ترجمه زنده صوتی حالا می‌تونه در مکالمات روزمره و تماس‌ها به‌طور طبیعی‌تر جای مترجم رو پر کنه.",
+      "dedupe_key": "google-gemini4-live-launch",
+      "post_key": "2026-12-04/17-00/1",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceType": "news",
+      "benchmark": true,
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "sourceTitle": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "sourceText": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate, both faster than their predecessors.\nGoogle writes that Gemini 4 Live gets out a short first response in 0.39 seconds, more than three times faster than Gemini 3.8 Live. It supports adjustable reasoning levels, and its proactive video feature lets it speak up unprompted when the camera view or screen changes.\nArtificial Analysis scores Gemini 4 Live at 79.6 percent on the Tau-Voice 2.0 customer service benchmark. That puts it fourth, behind Phonic 1.1 (87.1 percent), LingX-Live-1 (80.7 percent), and GPT-Live-1 Astra (80.4 percent), but ahead of Grok Voice 3.0 (66.9 percent).\nGoogle says that Gemini 4 Live Translate nearly halves startup time to under two seconds for live translation across more than 70 languages. The company also says overall translation accuracy improves, even for language pairs with very different sentence structures, such as English and Hindi.\nGoogle ran its own automated tests on 1,500 speech segments across 12 language pairs from the FLORAS , ACL 60/60 , and MCIF benchmarks. Its results put the model first among the systems tested for its combination of translation quality and low latency. According to Google, it pairs the fastest startup with natural-sounding speech, the closest match to the original voice, and consistent voice output.\nAira , for example, is testing proactive video to alert blind and low-vision people to new details in the camera view without being prompted. In Google's Antigravity coding tool, developers use Gemini 4 Live to manage tasks ac",
+      "at": "2026-12-04T13:32:59.347Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8748,
-      "last_at": "2026-12-04T10:07:18+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "last_id": 8754,
+      "last_at": "2026-12-04T13:03:34+00:00",
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "pedramgholizadeh": {
       "last_id": 824,
       "last_at": "2026-11-30T06:08:06+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "ai_farshad": {
-      "last_id": 6579,
-      "last_at": "2026-12-04T08:37:37+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "last_id": 6580,
+      "last_at": "2026-12-04T11:33:13+00:00",
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "Mohammad_zammani": {
       "last_id": 7326,
       "last_at": "2026-12-04T09:05:53+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "techiin_ir": {
-      "last_id": 20923,
-      "last_at": "2026-12-02T09:20:30+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "last_id": 20924,
+      "last_at": "2026-12-02T09:20:41+00:00",
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "mgh_mobin": {
       "last_id": 543,
       "last_at": "2026-12-04T09:52:54+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "web3nabu": {
       "last_id": 2221,
       "last_at": "2026-12-03T19:40:53+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "asrnovin_ir": {
-      "last_id": 11594,
-      "last_at": "2026-12-03T18:42:10+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "last_id": 11597,
+      "last_at": "2026-12-04T11:55:13+00:00",
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "shayanode": {
       "last_id": 305,
       "last_at": "2026-12-02T12:13:43+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "codecloude": {
       "last_id": 2648,
       "last_at": "2026-12-03T22:17:55+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "dunijet_ai": {
       "last_id": 2670,
       "last_at": "2026-12-03T12:52:09+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "MatinSenPaii": {
       "last_id": 6031,
       "last_at": "2026-12-04T09:11:56+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     },
     "thenimaonAI": {
       "last_id": 658,
       "last_at": "2026-12-04T09:17:35+00:00",
-      "checked_at": "2026-12-04T10:30:56.320Z"
+      "checked_at": "2026-12-04T13:31:06.305Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-20|tg-ai-farshad|https://t.me/ai_farshad/6475",
-      "date": "2026-11-20",
-      "at": "2026-11-20T10:30:57.495Z",
-      "source": "tg-ai-farshad",
-      "title": "🔵وقتی توی پرامپت فقط می‌نویسی «سینمایی و واقع‌گرا»، انتخاب قاب، نور و حرکت دوربین رو می‌سپری",
-      "url": "https://t.me/ai_farshad/6475",
-      "reason": "denied_link",
-      "slot": "2026-11-20T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-dunijet-ai|https://github.com/punkpeye/awesome-mcp-servers",
-      "date": "2026-11-20",
-      "at": "2026-11-20T10:30:57.495Z",
-      "source": "tg-dunijet-ai",
-      "title": "GitHub - punkpeye/awesome-mcp-servers: A collection of MCP servers.",
-      "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "reason": "model_skip",
-      "slot": "2026-11-20T14:00+03:30",
-      "kind": "tool",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-asr-novin|https://quera.org/bootcamp/python-alpha?utm_source=telegram&utm_medium=paid-social&utm_campaign=qb14&utm_content=asrnovin-python",
-      "date": "2026-11-20",
-      "at": "2026-11-20T10:30:57.495Z",
-      "source": "tg-asr-novin",
-      "title": "مینی‌کمپ پایتون (Python) کوئرا با پروژه تیمی و منتورشیپ اختصاصی| کوئرا",
-      "url": "https://quera.org/bootcamp/python-alpha?utm_source=telegram&utm_medium=paid-social&utm_campaign=qb14&utm_content=asrnovin-python",
-      "reason": "source_not_official",
-      "slot": "2026-11-20T14:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-matin-senpai|https://t.me/MatinSenPaii/5928",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "tg-matin-senpai",
-      "title": "کلادفلر مدل Clairic رو منتشر کرده که خروجیش رایگانه",
-      "url": "https://t.me/MatinSenPaii/5928",
-      "reason": "denied_link",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-matin-senpai|https://t.me/MatinSenPaii/5926",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "tg-matin-senpai",
-      "title": "کلاد Fable 5.2 دو تا مسئله‌ی لاینحل و باز فیزیک مربوط به سیاه‌چاله‌ها رو حل کرده",
-      "url": "https://t.me/MatinSenPaii/5926",
-      "reason": "denied_link",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7249",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "tg-mohammad-zammani",
-      "title": "مدل Ideogram 4.6 با قابلیت ساخت تصویر 4K Native و امکان ویرایش دقیق‌تر منتشر شده. تو",
-      "url": "https://t.me/Mohammad_zammani/7249",
-      "reason": "denied_link",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|simon-willison-prompt-injection|https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "simon-willison-prompt-injection",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "reason": "source_not_official",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-mohammad-zammani|https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "tg-mohammad-zammani",
-      "title": "Nous Research partners with Microsoft to bring Hermes Agent to the enterprise",
-      "url": "https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
-      "reason": "tool_incomplete",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "tool",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-20|tg-codecloude|https://github.com/mutonby/openshorts",
-      "date": "2026-11-20",
-      "at": "2026-11-20T13:30:56.751Z",
-      "source": "tg-codecloude",
-      "title": "GitHub - mutonby/openshorts: Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
-      "url": "https://github.com/mutonby/openshorts",
-      "reason": "source_not_official",
-      "slot": "2026-11-20T17:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-20|tg-web3nabu|https://t.me/web3nabu/2182",
       "date": "2026-11-20",
@@ -39557,6 +39589,30 @@
       "slot": "2026-12-04T14:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-04|tg-archive-tell|https://free.nodaroo.com/invite/oxCDqNzxxIfOuvUwG0szzw",
+      "date": "2026-12-04",
+      "at": "2026-12-04T13:31:06.305Z",
+      "source": "tg-archive-tell",
+      "title": "🖥️ سرور رایگان Nodaroo برای اپ و بازی",
+      "url": "https://free.nodaroo.com/invite/oxCDqNzxxIfOuvUwG0szzw",
+      "reason": "referral_link",
+      "slot": "2026-12-04T17:00+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-04|tg-asr-novin|https://t.me/asrnovin_ir/11595",
+      "date": "2026-12-04",
+      "at": "2026-12-04T13:31:06.305Z",
+      "source": "tg-asr-novin",
+      "title": "🎮 گوگل ابزار Pillowfort را معرفی کرد؛ ساخت بازی‌های دو بعدی و سه‌ بعدی با هوش",
+      "url": "https://t.me/asrnovin_ir/11595",
+      "reason": "no_link",
+      "slot": "2026-12-04T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -39974,7 +40030,78 @@
       "at": "2026-12-04T10:30:56.320Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-04|tg-archive-tell|https://t.me/ArchiveTell/8753": {
+      "id": "2026-12-04|tg-archive-tell|https://t.me/ArchiveTell/8753",
+      "source": "tg-archive-tell",
+      "sourceName": "ArchiveTell",
+      "sourceType": "telegram_channel",
+      "title": "🆓💥 دسترسی به API مدل های هوش مصنوعی زیر :",
+      "url": "https://t.me/ArchiveTell/8753",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-04T17:00+03:30",
+      "at": "2026-12-04T13:31:06.305Z",
+      "publishedAt": "2026-12-04T12:17:51+00:00",
+      "keys": [
+        "url:2da8ff2f616e816a",
+        "title:d2a4e9598a406fb8"
+      ],
+      "leadPostUrl": "https://t.me/ArchiveTell/8753",
+      "messageText": "🆓💥 دسترسی به API مدل های هوش مصنوعی زیر :\n\nclaude-fable-5.2 | gpt-6.2-astra | glm-5.4 | kimi-k3.1-pro | qwen4-max | deepseek-v4.1-flash-1017 ✅\n\nبا این ربات میتونید به صورت رایگان از API مدل های بالا برخوردار شوید 600 میلیون توکن در ابتدای کار، +500 میلیون هر هفته و +100 میلیون برای هر معرفی‌کننده. ✅\n\n❗️ نکته :\n\nاین یک سرویس شخص ثالث است. رمز عبور و اطلاعات حساس خود را به آن ارسال نکنید.\n\nتمام مدل‌ها از طریق یک پل مشترک Codex با یک پرامپت پنهان ~4.9k عبور می‌کنند. GPT-6.2 Astra یک مدل تایید شده از خانواده GPT است؛ نام‌های Claude/Qwen/GLM/DeepSeek در پرامپت قرار می‌گیرند، و اصالت آن‌ها از نظر سازنده قابل اثبات نیست\n\nتست gpt-6.2-astra — 86/86 از خانواده GPT تایید شده، نسخه دقیق هنوز قابل اثبات نیست.\n\n• عملکرد (core) مدل‌های GPT، Qwen، GLM و DeepSeek برابر با 5/5 است، که نشان می‌دهد این مدل‌ها ضعیف یا بی‌کیفیت نیستند.\n\n🔗 لینک ربات\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤21👍1🔥1😎1",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n🆓💥 دسترسی به API مدل های هوش مصنوعی زیر : claude-fable-5.2 | gpt-6.2-astra | glm-5.4 | kimi-k3.1-pro | qwen4-max | deepseek-v4.1-flash-1017 ✅ با این ربات میتونید به صورت رایگان از API مدل های بالا برخوردار شوید 600 میلیون توکن در ابتدای کار، +500 میلیون هر هفته و +100 میلیون برای هر معرفی‌کننده. ✅ ❗️ نکته :\n\nکانال سرنخ: ArchiveTell\nلینک منبع: ندارد\nپست تلگرام: https://t.me/ArchiveTell/8753\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: جمعه ۱۳ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nمدل این مورد را رد کرد: این پست فقط یک بازنشر تلگرامی بدون منبع قابل بررسی است و دسترسی رایگان به API مدل‌های متعدد را با اصالت تأییدنشده وعده می‌دهد؛ ماهیت تبلیغاتی و فاقد سند رسمی دارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-04T13:31:06.305Z"
+    },
+    "2026-12-04|tg-asr-novin|https://t.me/asrnovin_ir/11596": {
+      "id": "2026-12-04|tg-asr-novin|https://t.me/asrnovin_ir/11596",
+      "source": "tg-asr-novin",
+      "sourceName": "عصر نوین | AminiYT",
+      "sourceType": "telegram_channel",
+      "title": "🚀 انویدیا و اسپیس‌ایکس هوش مصنوعی رو به خارج از زمین میبرن!",
+      "url": "https://t.me/asrnovin_ir/11596",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-04T17:00+03:30",
+      "at": "2026-12-04T13:31:06.305Z",
+      "publishedAt": "2026-12-04T11:19:52+00:00",
+      "keys": [
+        "url:d9478d21191e4f80",
+        "title:2b79cd28aa8cb9bc"
+      ],
+      "leadPostUrl": "https://t.me/asrnovin_ir/11596",
+      "messageText": "🚀 انویدیا و اسپیس‌ایکس هوش مصنوعی رو به خارج از زمین میبرن!\n\n🔘 انویدیا با همکاری اسپیس‌ایکس از زیرساخت پردازشی جدیدی به نام Kyber Galaxy رونمایی کرده که برای استفاده در دیتاسنترهای فضایی طراحی شده.\n⬅️هدف این پروژه، فراهم کردن امکان پردازش سنگین هوش مصنوعی در مدار زمین و کاهش وابستگی به دیتاسنترهای زمینیه.\nطبق برنامه اعلام‌شده، عرضه این سیستم برای سال ۲۰۲۷ در نظر گرفته شده.\n\n🖥@asrnovin_ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤10👍3👀3",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n🚀 انویدیا و اسپیس‌ایکس هوش مصنوعی رو به خارج از زمین میبرن! 🔘 انویدیا با همکاری اسپیس‌ایکس از زیرساخت پردازشی جدیدی به نام Kyber Galaxy رونمایی کرده که برای استفاده در دیتاسنترهای فضایی طراحی شده. ⬅️هدف این پروژه، فراهم کردن امکان پردازش سنگین هوش مصنوعی در مدار زمین و کاهش وابستگی به دیتاسنترهای زمینیه. طبق برنامه اعلام‌شده، عرضه این سیستم برای سال ۲۰۲۷ در نظر گرفته شده. 🖥@asrnovin_ir\n\nکانال سرنخ: عصر نوین | AminiYT\nلینک منبع: ندارد\nپست تلگرام: https://t.me/asrnovin_ir/11596\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: جمعه ۱۳ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nمدل این مورد را رد کرد: منبع فقط یک پست تلگرامی است و هیچ لینک یا منبع رسمی قابل بررسی برای این خبر وجود ندارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-04T13:31:06.305Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-04",
     "at": "2026-12-04T05:01:02.657Z",
