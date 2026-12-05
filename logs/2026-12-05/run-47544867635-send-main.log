@@ -1,0 +1,170 @@
+RUN 47544867635 | send/main | slot auto | 2026-12-05T16:56:26Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-05T20:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 2/31 | models 1/24 | security 1/11 | business 2/11
+DAILY 6/11
+DIVERSITY_TARGET tools | slot 20:30
+DEFERRED_POOL 43
+  DEFERRED category_consecutive | try 0/3 | 12 Python Libraries You Need to Try by Year End
+  DEFERRED category_consecutive | try 0/3 | Remote Agents | Google Antigravity Docs
+  DEFERRED category_daily | try 0/3 | OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption
+  DEFERRED category_consecutive | try 0/3 | In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+  DEFERRED category_consecutive | try 0/3 | OpenAI’s annualized revenue reportedly hovers at $50B
+SOURCE_DISCOVERY already_ran date=2026-12-05 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=158 nodate=0 nonai=0 dup=31 dup_other=0 kept=77 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=323 pending=40 leads=11 nolink=1 nonai=0 denied=3 promo=0 stale=0 before=0 dup=2 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1110,review:5 delivered=1115 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | 🔥مدل رایگان Tinsel Alpha در OpenCode و OpenRouter منتشر شد. | already main: 🔥مدل Hy4 Flash رایگان در OpenCode
+REVIEW_LEADS 7 separate_from_main=yes cap=none
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖گوگل داره نسخه جدید و قوی‌تری از Flow Agent رو توی ابزار ویدیوسازی Google Flow تست | 1386 chars
+  REVIEW_ITEM id=c4771462c4 message=508
+  REVIEW_REQUIRED reason=denied_link sent=508
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-467cbdca
+REVIEW_DRAFT آموزش هوش مصنوعی | ابزار و پرامپت | ☕️ از یک عکسِ پلان، یک کافه سه‌بعدی و قابل قدم‌زدن بساز! | 985 chars
+  REVIEW_ITEM id=82c063abc4 message=509
+  REVIEW_REQUIRED reason=denied_link sent=509
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-ad9ad316
+REVIEW_DRAFT ArchiveTell | ✴️ گوگل، ابزار جدید "Flow Agent" را با قابلیت پشتیبانی از ساخت ویدیوهای طولانی‌تر، آزمایش می‌کند | 501 chars
+  REVIEW_ITEM id=69424a9668 message=510
+  REVIEW_REQUIRED reason=denied_link sent=510
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-b6b6b189
+REVIEW_DRAFT ArchiveTell | ✴️ به نظر می‌رسد نسخه‌های Sonnet Next و Opus Next شرکت آنتروپیک، گام بزرگی رو به | 387 chars
+  REVIEW_ITEM id=b15db6093c message=511
+  REVIEW_REQUIRED reason=denied_link sent=511
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-29bd86c7
+REVIEW_DRAFT ArchiveTell | گوگل 🔥: نام‌های مدل‌های «جیمینی 4 کبالت» و «جیمینی 4 کریپتون» در میان نام مدل‌ها در | 479 chars
+  REVIEW_ITEM id=a392904aa5 message=512
+  REVIEW_REQUIRED reason=denied_link sent=512
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-10e1e13b
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | پلتفرم رتبه‌بندی Arena حساب کرده که اگه ماهی ۲۰۰ دلار پای اشتراک هوش مصنوعی بدین، کدوم | 1305 chars
+  REVIEW_ITEM id=c4ac9980f1 message=513
+  REVIEW_REQUIRED reason=denied_link sent=513
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-ca97c348
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ رونمایی احتمالی مدل GPT-6.2 Cyber با قابلیت‌های بی‌سابقه و مصرف توکن بهینه‌تر | 569 chars
+  REVIEW_ITEM id=50fb0f0da7 message=514
+  REVIEW_REQUIRED reason=denied_link sent=514
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-05/20-30-9b5df678
+RELEVANCE candidates=69 kept=40 dropped=29
+  SKIP_NOT_AI TechCrunch | Jensen Huang does not recall
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI TechCrunch | TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+  SKIP_NOT_AI TechCrunch | Data centers and startups face big changes with new permitting bill
+  SKIP_NOT_AI Crunchbase News | Biotech Startup Funding Hits Highest Level In Four Years
+  SKIP_NOT_AI arXiv | Introspective Features for Failure Prediction in Vision-Language-Action Models
+  SKIP_NOT_AI arXiv | Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
+  SKIP_NOT_AI ... +21 more
+DIVERSITY target=tools queue=2 fresh=9 deferred=43 rejected=source_daily:12,source_consecutive:13,category_daily:2,category_consecutive:4
+  DIVERSITY_QUEUE tools:KDnuggets | tools:Code.Cloud | کـــد کلاد
+QUEUE_SKIPPED 45
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption
+  QUEUE_SKIP source_daily | TechCrunch | In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI’s annualized revenue reportedly hovers at $50B
+  QUEUE_SKIP category_daily | Ars Technica AI | Robo-soldier startup imploding after co-founder firing, missed payrolls
+  QUEUE_SKIP source_consecutive | The Decoder | World's wealthiest investors are putting AI at the center of their riskiest future bets
+  QUEUE_SKIP source_daily | TechCrunch | Jensen Huang’s testimony has made Nvidia’s mess a lot bigger
+  QUEUE_SKIP category_consecutive | The Record | DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment
+  QUEUE_SKIP source_consecutive | The Decoder | EU and eight major corporations launch chip and industrial AI push to catch up with the US and China
+  QUEUE_SKIP category_consecutive | The Record | DoorDash says AI tools used to steal user data
+  QUEUE_SKIP source_consecutive | The Decoder | Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them
+  QUEUE_SKIP ... +35 more
+QUEUE_HELD 8
+  QUEUE_HOLD source_daily | TechCrunch | Pebble’s $75 ring puts AI agents at your fingertips
+  QUEUE_HOLD source_consecutive | The Decoder | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models
+  QUEUE_HOLD source_consecutive | The Decoder | Doordash confirms hackers used AI tools to breach customer data across four countries
+  QUEUE_HOLD source_consecutive | The Decoder | YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists
+  QUEUE_HOLD source_consecutive | The Decoder | Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast
+  QUEUE_HOLD source_consecutive | The Decoder | Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half
+  QUEUE_HOLD source_consecutive | The Decoder | Anthropic refuses to give the UK Parliament an unredacted METR safety report
+  QUEUE_HOLD category_consecutive | The Record | American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days
+ATTEMPT 1/2 | deferred 0/3 KDnuggets | 12 Python Libraries You Need to Try by Year End | 0.5h
+  TOOL_LINK candidate https://github.com/openai/openai-agents-python | score 32
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این خبر یک فهرست عمومی از کتابخانه‌های پایتون است و هوش مصنوعی فقط بخشی از آن را شامل می‌شود؛ تمرکز اصلی روی ابزارهای دا
+ATTEMPT 2/2 | deferred 0/3 Code.Cloud | کـــد کلاد | Remote Agents | Google Antigravity Docs | 2h
+  TOOL_LINK candidate https://antigravity.google/docs/browser | score 32
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://antigravity.google/docs/browser
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000458 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-05/20-30
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003435 | post $0.000458 | tokens 90575
+TITLE ایجنت‌های گوگل حالا در فضای ابری اجرا می‌شن
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-05/20-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000458 | ایجنت‌های گوگل حالا در فضای ابری اجرا می‌شن
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-05T16:58:47Z
+# گزارش روزانه 2026-12-05 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 7 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 7
+
+## آمار روز
+- پست ارسال‌شده: 7 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، کسب‌وکار و بازار 2، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 1 | بازبینی 6
+- آموزش‌های بازبینی: 3 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، کسب‌وکار و بازار 2، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.007330
+- توکن: 126133
+- میانگین هر پست ارسال‌شده: $0.001047
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 3 | 31 | 28 |
+| مدل‌ها و پژوهش | 1 | 24 | 23 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 7 | 77 | 70 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.001205 | 27020 | مدل رباتیک Ash با نصف اندازه، عملکرد بهتری دارد |
+| 08:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000946 | 23034 | دو استارتاپ هوش مصنوعی هر کدام ۳ میلیارد دلار جذب کردند |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 48/48 | $0.000386 | 10521 | دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد |
+| 11:30 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.002173 | 23572 | آپولو می‌گه دسترسی اوپن‌ای‌آی به ارزیاب‌های مستقل محدوده |
+| 14:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.001844 | 20831 | یوتیوب درآمد قطعات کاملا هوش مصنوعی را از اشتراک حذف می‌کند |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000318 | 10060 | تحقیق محرمانه OpenAI و Anthropic باعث هشدار رمزنگاری آمریکا شد |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000458 | 11095 | ایجنت‌های گوگل حالا در فضای ابری اجرا می‌شن |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 31
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 21، لینک قابل استفاده ندارد 4، مدل این مورد را رد کرد 1، منبع رسمی شرکت نیست 2
+- آموزش‌های بازبینی امروز: 3 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 48
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-05.md
+SOURCE_STATUS 2026-12-05T16:58:47Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-05.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۱۴ آذر ۱۴۰۵
+پست امروز: 7 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 7
+صف بازبینی: 319 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 48
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47544867635
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
