@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T16:57:52.301Z",
+  "updatedAt": "2026-12-06T17:04:40.265Z",
   "seen": {
     "url:b0671b3fa0f50f91": {
       "at": "2026-11-06T17:01:36.226Z",
@@ -25774,18 +25774,18 @@
       "url": "https://t.me/ArchiveTell/8823"
     },
     "url:db6fc9bbdf5ca8d5": {
-      "at": "2026-12-06T16:56:05.069Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-06T17:01:13.838Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
       "slot": "2026-12-06T20:30+03:30",
       "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
       "url": "https://t.me/codecloude/2653"
     },
     "title:973e7cde52c483f9": {
-      "at": "2026-12-06T16:56:05.069Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-06T17:01:13.838Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
       "slot": "2026-12-06T20:30+03:30",
       "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
@@ -25862,6 +25862,60 @@
       "slot": "2026-12-06T20:30+03:30",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+    },
+    "url:722c47849f341748": {
+      "at": "2026-12-06T17:02:47.099Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows"
+    },
+    "title:566ed5c5f1bbfc98": {
+      "at": "2026-12-06T17:02:47.099Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows"
+    },
+    "url:559b5c0c42eed1af": {
+      "at": "2026-12-06T17:02:52.562Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "url": "https://arxiv.org/abs/2612.06302v1"
+    },
+    "title:5ed3d4d31ffeeb6a": {
+      "at": "2026-12-06T17:02:52.562Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "url": "https://arxiv.org/abs/2612.06302v1"
+    },
+    "url:8dce7fe41f4d36ee": {
+      "at": "2026-12-06T17:04:40.260Z",
+      "decision": "skip",
+      "reason": "stale",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers"
+    },
+    "title:6dcfc0bd449ee93c": {
+      "at": "2026-12-06T17:04:40.260Z",
+      "decision": "skip",
+      "reason": "stale",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers"
     }
   },
   "deferred": {
@@ -25922,52 +25976,6 @@
         }
       },
       "detail": "business"
-    },
-    "defer:url:559b5c0c42eed1af": {
-      "id": "defer:url:559b5c0c42eed1af",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:559b5c0c42eed1af",
-        "title:5ed3d4d31ffeeb6a"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06302v1",
-      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-        "link": "https://arxiv.org/abs/2612.06302v1",
-        "canonical": "https://arxiv.org/abs/2612.06302v1",
-        "published": "2026-12-03T18:58:47Z",
-        "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06302v1",
-        "images": [],
-        "ageHours": 15.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:559b5c0c42eed1af",
-          "title:5ed3d4d31ffeeb6a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:99d69a96ce7d00ca": {
       "id": "defer:url:99d69a96ce7d00ca",
@@ -26147,55 +26155,6 @@
         "keys": [
           "url:144745b0842a6605",
           "title:bc5f828fcef0c865"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b609acd62fea2333": {
-      "id": "defer:url:b609acd62fea2333",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:b609acd62fea2333",
-        "title:52de6d251aa86b12"
-      ],
-      "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "title": "The latest AI news we announced in November 2026",
-      "candidate": {
-        "sourceId": "google-ai-blog",
-        "sourceName": "Google AI Blog",
-        "sourceType": "official_blog",
-        "title": "The latest AI news we announced in November 2026",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-        "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-        "published": "Thu, 03 Dec 2026 17:00:00 +0000",
-        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
-        "messageText": "",
-        "leadPostUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-        "images": [
-          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
-        ],
-        "ageHours": 17.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:b609acd62fea2333",
-          "title:52de6d251aa86b12"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26565,55 +26524,6 @@
         "keys": [
           "url:ac753fd99d531d2f",
           "title:2cf7c666712d4cb8"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:722c47849f341748": {
-      "id": "defer:url:722c47849f341748",
-      "at": "2026-12-04T19:31:22.832Z",
-      "firstAt": "2026-12-04T19:31:22.832Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:722c47849f341748",
-        "title:566ed5c5f1bbfc98"
-      ],
-      "canonical": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-        "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-        "canonical": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-        "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-        "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/kdn-5-useful-python-scripts-to-automate-your-local-llm-workflows-feature.webp"
-        ],
-        "ageHours": 6.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:722c47849f341748",
-          "title:566ed5c5f1bbfc98"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -34064,8 +33974,8 @@
       "at": "2026-12-06T16:57:52.296Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.0033724376000000005,
-      "tokens": 72778,
+      "cost": 0.002255568,
+      "tokens": 58954,
       "posts": []
     }
   },
@@ -37987,126 +37897,90 @@
     "ArchiveTell": {
       "last_id": 8823,
       "last_at": "2026-12-06T15:18:14+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "ai_farshad": {
       "last_id": 6594,
       "last_at": "2026-12-06T15:04:25+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "Mohammad_zammani": {
       "last_id": 7339,
       "last_at": "2026-12-06T08:37:43+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "techiin_ir": {
-      "last_id": 20949,
-      "last_at": "2026-12-04T20:01:58+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "last_id": 20950,
+      "last_at": "2026-12-05T09:46:58+00:00",
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "web3nabu": {
       "last_id": 2228,
       "last_at": "2026-12-05T21:57:59+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "asrnovin_ir": {
       "last_id": 11610,
       "last_at": "2026-12-06T09:40:32+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "shayanode": {
-      "last_id": 307,
-      "last_at": "2026-12-06T15:59:40+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "last_id": 308,
+      "last_at": "2026-12-06T15:59:47+00:00",
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "codecloude": {
       "last_id": 2656,
       "last_at": "2026-12-06T15:45:50+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "dunijet_ai": {
       "last_id": 2680,
       "last_at": "2026-12-06T15:17:56+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "MatinSenPaii": {
       "last_id": 6042,
       "last_at": "2026-12-06T10:20:19+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     },
     "thenimaonAI": {
       "last_id": 666,
       "last_at": "2026-12-05T16:08:29+00:00",
-      "checked_at": "2026-12-06T16:55:28.419Z"
+      "checked_at": "2026-12-06T17:01:13.119Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-22|tg-asr-novin|https://t.me/asrnovin_ir/11512",
-      "date": "2026-11-22",
-      "at": "2026-11-22T17:01:05.149Z",
-      "source": "tg-asr-novin",
-      "title": "دیگه برای ساخت انیمیشن با هوش مصنوعی هزینه پرداخت نکن | رایگان انیمیشن حرفه ای بساز",
-      "url": "https://t.me/asrnovin_ir/11512",
-      "reason": "denied_link",
-      "slot": "2026-11-22T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-22|tg-shayanode|https://t.me/shayanode/266",
-      "date": "2026-11-22",
-      "at": "2026-11-22T17:01:05.149Z",
-      "source": "tg-shayanode",
-      "title": "یه چیزی پیدا کردم دیگه پول به اشتراک هوش مصنوعی نمیدین",
-      "url": "https://t.me/shayanode/266",
-      "reason": "link_missing",
-      "slot": "2026-11-22T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-22|tg-marketing-aida|https://t.me/marketing_aida/112",
-      "date": "2026-11-22",
-      "at": "2026-11-22T17:01:05.149Z",
-      "source": "tg-marketing-aida",
-      "title": "AI in public | Hamza Khalid | Substack",
-      "url": "https://t.me/marketing_aida/112",
-      "reason": "denied_link",
-      "slot": "2026-11-22T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-22|tg-techiin|https://t.me/techiin_ir/20829",
       "date": "2026-11-22",
@@ -41766,6 +41640,18 @@
       "slot": "2026-12-06T20:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2653",
+      "date": "2026-12-06",
+      "at": "2026-12-06T17:01:13.119Z",
+      "source": "tg-codecloude",
+      "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
+      "url": "https://t.me/codecloude/2653",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -42155,51 +42041,7 @@
       "at": "2026-12-06T10:31:05.714Z"
     }
   ],
-  "reviewPending": {
-    "2026-12-06|tg-codecloude|https://t.me/codecloude/2653": {
-      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2653",
-      "source": "tg-codecloude",
-      "sourceName": "Code.Cloud | کـــد کلاد",
-      "sourceType": "telegram_channel",
-      "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
-      "url": "https://t.me/codecloude/2653",
-      "reason": "denied_link",
-      "kind": "post",
-      "mainEligible": false,
-      "needsLinkApproval": false,
-      "slot": "2026-12-06T20:30+03:30",
-      "at": "2026-12-06T16:55:28.419Z",
-      "publishedAt": "2026-12-06T14:44:10+00:00",
-      "keys": [
-        "url:db6fc9bbdf5ca8d5",
-        "title:973e7cde52c483f9"
-      ],
-      "leadPostUrl": "https://t.me/codecloude/2653",
-      "messageText": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥\n\nطبق گزارش جدید TestingCatalog، دستیار شخصی Grok Bot حالا می‌تونه وظایف برنامه‌نویسی رو به‌صورت خودکار به ایجنت‌های Grok Build واگذار کنه. یعنی کافیه به دستیار هوش مصنوعی خودتون بگید چه قابلیتی به پروژه اضافه کنه تا:\n\n🟡 وظایف برنامه‌نویسی رو به ایجنت‌های ابری بسپاره.\n🟡 کد موردنیاز رو تولید و اصلاح کنه.\n🟡 روی مخازن گیت‌هاب کار کنه.\n🟡 وضعیت پیشرفت ایجنت‌ها رو پیگیری کنه.\n🟡 اPull Request ایجاد کنه.\n🟡 لینک خروجی رو مستقیماً براتون ارسال کنه.\n\nهمه این‌ها بدون نیاز به حضور مداوم شما پشت کامپیوتر! این قابلیت برای کاربران منتقل‌شده به سیستم اشتراک جدید گزارش شده. از طرفی، شایعات به معرفی مدل Grok 4.8 در تاریخ ۹ دسامبر اشاره دارن؛ البته تاریخ عرضه هنوز رسماً تأیید نشده.\n\n🔗 \n\nگوگل با Antigravity، آنتروپیک با Claude Code، اوپن‌ای‌آی با Codex و حالا گراک با Grok Build!\n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥4❤1👌1",
-      "relatedLinks": [
-        "https://grok.com/",
-        "http://www.codecloude.ir/",
-        "https://x.com/codecloude",
-        "https://instagram.com/code.cloude"
-      ],
-      "images": [
-        "https://cdn4.telesco.pe/file/dYwRHQKOmKK2qXL9xddhLv9f1-1mXP7nqsKsK0L8gMe3fiw9xn9qZHbw0aGyTOXb7rwLoJfRTM4R4ouePkEaqLVx6T8WRE-cZkMGGn0NwUu3G5p8klnO85uMTDVlIGDBXX_UZSLLZgXrYRNCdsDT5AZ75sP4N4cEPg9t37Zr91MWKWSOYB4c9t-1hJtcBRVA__P2iMP7BrPA2iJP4_pd-7O1bbN7saNSVhdHIIeSjUV2bfKe6z59_cVZAg_nfMy7SPXQwJt1h_welM0R7QyB0rif2w_dqN-wHv44VHOCRJWX8agBiZd3KEFmZ9_kmXQ-GfT6x17x03aGhGTptGtFQg.jpg",
-        "https://cdn4.telesco.pe/file/hqmiJNxgQhLaJbv-XPewoHI7hkHGkINh6wqWRrS5uyJlHdapdjOlawXbIMxyRMeBSP_4IIzcPsoRJ4VkkimgRjfVuxNo2omCA_pjALYPk0_t2j_zRzfQYoUojXfvKA6JJXFc_xF3sii2wX9cavsnbK8hJoL9ysB5KBXLLZZIzyjGKgKi8fHszAo4YsRkra8KveSG055Oo1Sh5oP8cK2gsEFup5Yx_4KouQlCOiykwxBdBRjaqSJsSRzCdOSWhZrI4Trt5kdAr7Dz25F2FFi7WiUQzFjsYwDMkBQSlPm_IXES7_RueXIIW6ilyMQW6815XxQZ5FfRlfZearjuyZqaaQ.jpg"
-      ],
-      "imageUrl": "",
-      "benchmark": false,
-      "toolHint": false,
-      "offerHint": false,
-      "rumorHint": true,
-      "policy": false,
-      "post": null,
-      "expiry": null,
-      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nگراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥 طبق گزارش جدید TestingCatalog، دستیار شخصی Grok Bot حالا می‌تونه وظایف برنامه‌نویسی رو به‌صورت خودکار به ایجنت‌های Grok Build واگذار کنه. یعنی کافیه به دستیار هوش مصنوعی خودتون بگید چه قابلیتی به پروژه اضافه کنه تا: 🟡 وظایف برنامه‌نویسی رو به ایجنت‌های ابری بسپاره.\n\nکانال سرنخ: Code.Cloud | کـــد کلاد\nلینک منبع: ندارد\nپست تلگرام: https://t.me/codecloude/2653\nلینک داخل پست: https://grok.com/\nلینک داخل پست: http://www.codecloude.ir/\nلینک داخل پست: https://x.com/codecloude\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: یکشنبه ۱۵ آذر ۱۴۰۵\n\n⚠️ این خبر تأییدنشده است.\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• این خبر تأییدنشده است؛ تا انتشار رسمی صبر کن یا به‌عنوان خبر قطعی نفرست.\n\nمدل این مورد را رد کرد: ورودی فقط بازنشر یک پست تلگرامی بدون منبع قابل بررسی است و ادعای اصلی آن به TestingCatalog ارجاع داده شده اما لینک یا متن اصلی منبع در دسترس نیست.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
-      "html": "",
-      "attempts": 1,
-      "queuedAt": "2026-12-06T16:55:28.419Z"
-    }
-  },
+  "reviewPending": {},
   "offerWatch": {
     "lastDate": "2026-12-06",
     "at": "2026-12-06T05:01:02.322Z",
