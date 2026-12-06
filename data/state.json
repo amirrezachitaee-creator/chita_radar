@@ -1,23 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T14:03:40.431Z",
+  "updatedAt": "2026-12-06T16:57:52.301Z",
   "seen": {
-    "url:13e4c95dcbaa6d34": {
-      "at": "2026-11-06T13:31:50.004Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-06T17:00+03:30",
-      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva"
-    },
-    "title:dfd4f4b1a6c34171": {
-      "at": "2026-11-06T13:31:50.004Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-06T17:00+03:30",
-      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva"
-    },
     "url:b0671b3fa0f50f91": {
       "at": "2026-11-06T17:01:36.226Z",
       "decision": "qa_failed",
@@ -25680,61 +25664,207 @@
       "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
       "url": "https://therecord.media/artificial-intelligence-doj-regulation",
       "benchmark": false
+    },
+    "url:c8965f9fc3a845c3": {
+      "at": "2026-12-06T16:55:43.094Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+    },
+    "title:507941ba4f5d82ca": {
+      "at": "2026-12-06T16:55:43.094Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+    },
+    "url:fbec2b95ae93ceb4": {
+      "at": "2026-12-06T16:55:43.095Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"
+    },
+    "title:0fdeca25da7efc12": {
+      "at": "2026-12-06T16:55:43.095Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"
+    },
+    "url:4f74d0be62886077": {
+      "at": "2026-12-06T16:55:43.095Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    "title:e4757fbc7d060601": {
+      "at": "2026-12-06T16:55:43.095Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    "url:b328434f025f6707": {
+      "at": "2026-12-06T16:55:43.713Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "صحبت های دمیس حسابیس، مدیرعامل Google DeepMind درباره سوال خبرنگار که آیا هوش مصنوعی می‌تونه اینشتین",
+      "url": "https://t.me/codecloude/2656"
+    },
+    "title:026c139f5379bedc": {
+      "at": "2026-12-06T16:55:43.713Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "صحبت های دمیس حسابیس، مدیرعامل Google DeepMind درباره سوال خبرنگار که آیا هوش مصنوعی می‌تونه اینشتین",
+      "url": "https://t.me/codecloude/2656"
+    },
+    "url:52156a8c21cf6a42": {
+      "at": "2026-12-06T16:55:50.631Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🔥اگه هر روز صبح بیدار میشی و نمی‌دونی امروز برای اینستاگرامت چی بسازی، وقتشه Claude رو",
+      "url": "https://t.me/codecloude/2655"
+    },
+    "title:c2e1ca2ef05bab3a": {
+      "at": "2026-12-06T16:55:50.631Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🔥اگه هر روز صبح بیدار میشی و نمی‌دونی امروز برای اینستاگرامت چی بسازی، وقتشه Claude رو",
+      "url": "https://t.me/codecloude/2655"
+    },
+    "url:c859bdc795c5bd5c": {
+      "at": "2026-12-06T16:55:54.339Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🤖هوش مصنوعی پرقدرت گوگل با کمترین قیمت",
+      "url": "https://t.me/ArchiveTell/8823"
+    },
+    "title:530a60e2b2336042": {
+      "at": "2026-12-06T16:55:54.339Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🤖هوش مصنوعی پرقدرت گوگل با کمترین قیمت",
+      "url": "https://t.me/ArchiveTell/8823"
+    },
+    "url:db6fc9bbdf5ca8d5": {
+      "at": "2026-12-06T16:56:05.069Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
+      "url": "https://t.me/codecloude/2653"
+    },
+    "title:973e7cde52c483f9": {
+      "at": "2026-12-06T16:56:05.069Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
+      "url": "https://t.me/codecloude/2653"
+    },
+    "url:edf7c77496958d16": {
+      "at": "2026-12-06T16:56:22.164Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🎬 استودیوی Gogul برای ساخت ویدیوی سینمایی با هوش مصنوعی",
+      "url": "https://t.me/ArchiveTell/8821"
+    },
+    "title:fcda19b9f320a844": {
+      "at": "2026-12-06T16:56:22.164Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "🎬 استودیوی Gogul برای ساخت ویدیوی سینمایی با هوش مصنوعی",
+      "url": "https://t.me/ArchiveTell/8821"
+    },
+    "url:25160c425d5f6b0a": {
+      "at": "2026-12-06T16:56:22.390Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "✅ معرفی مدل جدید مایکروسافت با امکان تبدیل سریع صوت به متن",
+      "url": "https://t.me/techiin_ir/20949"
+    },
+    "title:7249ab01f82c66e4": {
+      "at": "2026-12-06T16:56:22.390Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "✅ معرفی مدل جدید مایکروسافت با امکان تبدیل سریع صوت به متن",
+      "url": "https://t.me/techiin_ir/20949"
+    },
+    "url:afc0295254ad1389": {
+      "at": "2026-12-06T16:56:28.116Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever"
+    },
+    "title:eb3e5967815ff648": {
+      "at": "2026-12-06T16:56:28.116Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever"
+    },
+    "url:36e724c1e0046a5f": {
+      "at": "2026-12-06T16:57:52.296Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+    },
+    "title:743215370fdd3d42": {
+      "at": "2026-12-06T16:57:52.296Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-06T20:30+03:30",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
     }
   },
   "deferred": {
-    "defer:url:36e724c1e0046a5f": {
-      "id": "defer:url:36e724c1e0046a5f",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:36e724c1e0046a5f",
-        "title:743215370fdd3d42"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-        "published": "Thu, 03 Dec 2026 23:53:06 +0000",
-        "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-960x540.jpg"
-        ],
-        "ageHours": 8.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:36e724c1e0046a5f",
-          "title:743215370fdd3d42"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:47925761b744bb10": {
       "id": "defer:url:47925761b744bb10",
       "at": "2026-12-05T19:31:55.835Z",
@@ -26170,52 +26300,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:f67fce4455fb6358": {
-      "id": "defer:url:f67fce4455fb6358",
-      "at": "2026-12-04T13:31:56.727Z",
-      "firstAt": "2026-12-04T13:31:56.727Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f67fce4455fb6358",
-        "title:1c344adf61378375"
-      ],
-      "canonical": "https://www.producthunt.com/products/dots-by-openai",
-      "title": "Dots for ChatGPT Plus",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Dots for ChatGPT Plus",
-        "link": "https://www.producthunt.com/products/dots-by-openai",
-        "canonical": "https://www.producthunt.com/products/dots-by-openai",
-        "published": "2026-12-03T08:13:35-08:00",
-        "summary": "<p> Your always-on AI agent now available on ChatGPT Plus </p> <p> <a href=\"https://www.producthunt.com/products/dots-by-openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342142?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/dots-by-openai",
-        "images": [],
-        "ageHours": 21.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:f67fce4455fb6358",
-          "title:1c344adf61378375"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:0414407830a8c39b": {
       "id": "defer:url:0414407830a8c39b",
       "at": "2026-12-04T17:01:56.748Z",
@@ -26338,53 +26422,6 @@
         }
       },
       "detail": "tools"
-    },
-    "defer:url:c86dc9c84cf7f490": {
-      "id": "defer:url:c86dc9c84cf7f490",
-      "at": "2026-12-04T17:01:56.748Z",
-      "firstAt": "2026-12-04T17:01:56.748Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:c86dc9c84cf7f490",
-        "title:94fb7c6c8ef5b6d6"
-      ],
-      "canonical": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "link": "https://huggingface.co/blog/allenai/molmo3",
-        "canonical": "https://huggingface.co/blog/allenai/molmo3",
-        "published": "Thu, 03 Dec 2026 15:55:32 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/allenai/molmo3",
-        "images": [],
-        "ageHours": 25.1,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c86dc9c84cf7f490",
-          "title:94fb7c6c8ef5b6d6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:2d71eb979ce153dd": {
       "id": "defer:url:2d71eb979ce153dd",
@@ -26533,61 +26570,6 @@
         "webEducation": false,
         "leadKind": ""
       }
-    },
-    "defer:url:afc0295254ad1389": {
-      "id": "defer:url:afc0295254ad1389",
-      "at": "2026-12-06T10:32:15.360Z",
-      "firstAt": "2026-12-04T19:31:22.832Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "source_weekly",
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:afc0295254ad1389",
-        "title:eb3e5967815ff648"
-      ],
-      "canonical": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-        "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-        "canonical": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-        "published": "Fri, 04 Dec 2026 15:00:00 +0000",
-        "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/awan_forget_llms_nextconcept_modeling_could_change_ai_forever_3.png"
-        ],
-        "ageHours": 4.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:afc0295254ad1389",
-          "title:eb3e5967815ff648"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:afc0295254ad1389",
-          "attempts": 0
-        }
-      },
-      "detail": "tools"
     },
     "defer:url:722c47849f341748": {
       "id": "defer:url:722c47849f341748",
@@ -27371,53 +27353,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:4f74d0be62886077": {
-      "id": "defer:url:4f74d0be62886077",
-      "at": "2026-12-05T19:31:27.347Z",
-      "firstAt": "2026-12-05T19:31:27.347Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:4f74d0be62886077",
-        "title:e4757fbc7d060601"
-      ],
-      "canonical": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "canonical": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "images": [],
-        "ageHours": 10.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:4f74d0be62886077",
-          "title:e4757fbc7d060601"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:09824f11674c20af": {
       "id": "defer:url:09824f11674c20af",
       "at": "2026-12-06T08:01:44.925Z",
@@ -27458,104 +27393,6 @@
         "keys": [
           "url:09824f11674c20af",
           "title:d46272bb16ce485f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c8965f9fc3a845c3": {
-      "id": "defer:url:c8965f9fc3a845c3",
-      "at": "2026-12-06T08:01:44.925Z",
-      "firstAt": "2026-12-06T08:01:44.925Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c8965f9fc3a845c3",
-        "title:507941ba4f5d82ca"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "canonical": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-        "published": "Sat, 05 Dec 2026 20:22:40 +0000",
-        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "images": [],
-        "ageHours": 11.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c8965f9fc3a845c3",
-          "title:507941ba4f5d82ca"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:fbec2b95ae93ceb4": {
-      "id": "defer:url:fbec2b95ae93ceb4",
-      "at": "2026-12-06T08:01:44.925Z",
-      "firstAt": "2026-12-06T08:01:44.925Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:fbec2b95ae93ceb4",
-        "title:0fdeca25da7efc12"
-      ],
-      "canonical": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
-      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-        "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-        "canonical": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
-        "published": "Sat, 05 Dec 2026 20:04:56 +0000",
-        "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png"
-        ],
-        "ageHours": 11.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:fbec2b95ae93ceb4",
-          "title:0fdeca25da7efc12"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28204,6 +28041,150 @@
         "keys": [
           "url:ee3d52cda64276dd",
           "title:eab81e79b27c12a2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4a2e47593504bf01": {
+      "id": "defer:url:4a2e47593504bf01",
+      "at": "2026-12-06T16:56:22.410Z",
+      "firstAt": "2026-12-06T16:56:22.410Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:4a2e47593504bf01",
+        "title:cacff3e499ea6dc7"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "canonical": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "images": [],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:4a2e47593504bf01",
+          "title:cacff3e499ea6dc7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:9c1dad6382d78742": {
+      "id": "defer:url:9c1dad6382d78742",
+      "at": "2026-12-06T16:56:22.410Z",
+      "firstAt": "2026-12-06T16:56:22.410Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:9c1dad6382d78742",
+        "title:81aa0b39732dbda2"
+      ],
+      "canonical": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Less news coverage pushed Claude users to seek more voting guidance",
+        "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "canonical": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+        "published": "Sun, 06 Dec 2026 14:01:43 +0000",
+        "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png"
+        ],
+        "ageHours": 2.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:9c1dad6382d78742",
+          "title:81aa0b39732dbda2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:bca1cbf98923deb0": {
+      "id": "defer:url:bca1cbf98923deb0",
+      "at": "2026-12-06T16:56:22.410Z",
+      "firstAt": "2026-12-06T16:56:22.410Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:bca1cbf98923deb0",
+        "title:90711a8475479070"
+      ],
+      "canonical": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "candidate": {
+        "sourceId": "simon-willison-prompt-injection",
+        "sourceName": "Simon Willison - Prompt Injection",
+        "sourceType": "blog_tag",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "canonical": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+        "published": "2026-12-05T23:57:34+00:00",
+        "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p> <p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p> <p><lite-youtube videoid=\"K3cf-0cBg9A\" js-api=\"js-api\" title=\"Datasette Agent - an AI assistant for analyzing data in SQLite\" playlabel=\"Play: Datasette Agent - an AI assistant for analyzing data in SQLite\" > </lite-youtube></p> <p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p> <p><img alt=\"The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.\" src=\"https://static.simonwillison.net/static/2026/datasette-advent.webp\" /> <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
+        "messageText": "",
+        "leadPostUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "images": [],
+        "ageHours": 17,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:bca1cbf98923deb0",
+          "title:90711a8475479070"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -34078,6 +34059,14 @@
           "at": "2026-12-06T13:43:59.063Z"
         }
       ]
+    },
+    "2026-12-06T20:30+03:30": {
+      "at": "2026-12-06T16:57:52.296Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0033724376000000005,
+      "tokens": 72778,
+      "posts": []
     }
   },
   "published": [
@@ -37996,89 +37985,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8820,
-      "last_at": "2026-12-06T13:14:54+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 8823,
+      "last_at": "2026-12-06T15:18:14+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "ai_farshad": {
-      "last_id": 6592,
-      "last_at": "2026-12-06T10:35:02+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 6594,
+      "last_at": "2026-12-06T15:04:25+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "Mohammad_zammani": {
       "last_id": 7339,
       "last_at": "2026-12-06T08:37:43+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "techiin_ir": {
-      "last_id": 20944,
-      "last_at": "2026-12-04T17:31:02+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 20949,
+      "last_at": "2026-12-04T20:01:58+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "web3nabu": {
       "last_id": 2228,
       "last_at": "2026-12-05T21:57:59+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "asrnovin_ir": {
       "last_id": 11610,
       "last_at": "2026-12-06T09:40:32+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "shayanode": {
-      "last_id": 306,
-      "last_at": "2026-12-04T16:05:56+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 307,
+      "last_at": "2026-12-06T15:59:40+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "codecloude": {
-      "last_id": 2652,
-      "last_at": "2026-12-05T18:57:29+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 2656,
+      "last_at": "2026-12-06T15:45:50+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "dunijet_ai": {
-      "last_id": 2678,
-      "last_at": "2026-12-06T10:37:39+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "last_id": 2680,
+      "last_at": "2026-12-06T15:17:56+00:00",
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "MatinSenPaii": {
       "last_id": 6042,
       "last_at": "2026-12-06T10:20:19+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     },
     "thenimaonAI": {
       "last_id": 666,
       "last_at": "2026-12-05T16:08:29+00:00",
-      "checked_at": "2026-12-06T13:31:00.253Z"
+      "checked_at": "2026-12-06T16:55:28.419Z"
     }
   },
   "offerReviews": [
@@ -41717,6 +41706,66 @@
       "slot": "2026-12-06T17:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2656",
+      "date": "2026-12-06",
+      "at": "2026-12-06T16:55:28.419Z",
+      "source": "tg-codecloude",
+      "title": "صحبت های دمیس حسابیس، مدیرعامل Google DeepMind درباره سوال خبرنگار که آیا هوش مصنوعی می‌تونه اینشتین",
+      "url": "https://t.me/codecloude/2656",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2655",
+      "date": "2026-12-06",
+      "at": "2026-12-06T16:55:28.419Z",
+      "source": "tg-codecloude",
+      "title": "🔥اگه هر روز صبح بیدار میشی و نمی‌دونی امروز برای اینستاگرامت چی بسازی، وقتشه Claude رو",
+      "url": "https://t.me/codecloude/2655",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-archive-tell|https://t.me/ArchiveTell/8823",
+      "date": "2026-12-06",
+      "at": "2026-12-06T16:55:28.419Z",
+      "source": "tg-archive-tell",
+      "title": "🤖هوش مصنوعی پرقدرت گوگل با کمترین قیمت",
+      "url": "https://t.me/ArchiveTell/8823",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-archive-tell|https://t.me/ArchiveTell/8821",
+      "date": "2026-12-06",
+      "at": "2026-12-06T16:55:28.419Z",
+      "source": "tg-archive-tell",
+      "title": "🎬 استودیوی Gogul برای ساخت ویدیوی سینمایی با هوش مصنوعی",
+      "url": "https://t.me/ArchiveTell/8821",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-techiin|https://t.me/techiin_ir/20949",
+      "date": "2026-12-06",
+      "at": "2026-12-06T16:55:28.419Z",
+      "source": "tg-techiin",
+      "title": "✅ معرفی مدل جدید مایکروسافت با امکان تبدیل سریع صوت به متن",
+      "url": "https://t.me/techiin_ir/20949",
+      "reason": "denied_link",
+      "slot": "2026-12-06T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -42106,7 +42155,51 @@
       "at": "2026-12-06T10:31:05.714Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-06|tg-codecloude|https://t.me/codecloude/2653": {
+      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2653",
+      "source": "tg-codecloude",
+      "sourceName": "Code.Cloud | کـــد کلاد",
+      "sourceType": "telegram_channel",
+      "title": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥",
+      "url": "https://t.me/codecloude/2653",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-06T20:30+03:30",
+      "at": "2026-12-06T16:55:28.419Z",
+      "publishedAt": "2026-12-06T14:44:10+00:00",
+      "keys": [
+        "url:db6fc9bbdf5ca8d5",
+        "title:973e7cde52c483f9"
+      ],
+      "leadPostUrl": "https://t.me/codecloude/2653",
+      "messageText": "گراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥\n\nطبق گزارش جدید TestingCatalog، دستیار شخصی Grok Bot حالا می‌تونه وظایف برنامه‌نویسی رو به‌صورت خودکار به ایجنت‌های Grok Build واگذار کنه. یعنی کافیه به دستیار هوش مصنوعی خودتون بگید چه قابلیتی به پروژه اضافه کنه تا:\n\n🟡 وظایف برنامه‌نویسی رو به ایجنت‌های ابری بسپاره.\n🟡 کد موردنیاز رو تولید و اصلاح کنه.\n🟡 روی مخازن گیت‌هاب کار کنه.\n🟡 وضعیت پیشرفت ایجنت‌ها رو پیگیری کنه.\n🟡 اPull Request ایجاد کنه.\n🟡 لینک خروجی رو مستقیماً براتون ارسال کنه.\n\nهمه این‌ها بدون نیاز به حضور مداوم شما پشت کامپیوتر! این قابلیت برای کاربران منتقل‌شده به سیستم اشتراک جدید گزارش شده. از طرفی، شایعات به معرفی مدل Grok 4.8 در تاریخ ۹ دسامبر اشاره دارن؛ البته تاریخ عرضه هنوز رسماً تأیید نشده.\n\n🔗 \n\nگوگل با Antigravity، آنتروپیک با Claude Code، اوپن‌ای‌آی با Codex و حالا گراک با Grok Build!\n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥4❤1👌1",
+      "relatedLinks": [
+        "https://grok.com/",
+        "http://www.codecloude.ir/",
+        "https://x.com/codecloude",
+        "https://instagram.com/code.cloude"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/dYwRHQKOmKK2qXL9xddhLv9f1-1mXP7nqsKsK0L8gMe3fiw9xn9qZHbw0aGyTOXb7rwLoJfRTM4R4ouePkEaqLVx6T8WRE-cZkMGGn0NwUu3G5p8klnO85uMTDVlIGDBXX_UZSLLZgXrYRNCdsDT5AZ75sP4N4cEPg9t37Zr91MWKWSOYB4c9t-1hJtcBRVA__P2iMP7BrPA2iJP4_pd-7O1bbN7saNSVhdHIIeSjUV2bfKe6z59_cVZAg_nfMy7SPXQwJt1h_welM0R7QyB0rif2w_dqN-wHv44VHOCRJWX8agBiZd3KEFmZ9_kmXQ-GfT6x17x03aGhGTptGtFQg.jpg",
+        "https://cdn4.telesco.pe/file/hqmiJNxgQhLaJbv-XPewoHI7hkHGkINh6wqWRrS5uyJlHdapdjOlawXbIMxyRMeBSP_4IIzcPsoRJ4VkkimgRjfVuxNo2omCA_pjALYPk0_t2j_zRzfQYoUojXfvKA6JJXFc_xF3sii2wX9cavsnbK8hJoL9ysB5KBXLLZZIzyjGKgKi8fHszAo4YsRkra8KveSG055Oo1Sh5oP8cK2gsEFup5Yx_4KouQlCOiykwxBdBRjaqSJsSRzCdOSWhZrI4Trt5kdAr7Dz25F2FFi7WiUQzFjsYwDMkBQSlPm_IXES7_RueXIIW6ilyMQW6815XxQZ5FfRlfZearjuyZqaaQ.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": true,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nگراک هم وارد رقابت ساخت تیم‌های توسعه نرم‌افزار با ایجنت‌های هوش مصنوعی شد! 🔥 طبق گزارش جدید TestingCatalog، دستیار شخصی Grok Bot حالا می‌تونه وظایف برنامه‌نویسی رو به‌صورت خودکار به ایجنت‌های Grok Build واگذار کنه. یعنی کافیه به دستیار هوش مصنوعی خودتون بگید چه قابلیتی به پروژه اضافه کنه تا: 🟡 وظایف برنامه‌نویسی رو به ایجنت‌های ابری بسپاره.\n\nکانال سرنخ: Code.Cloud | کـــد کلاد\nلینک منبع: ندارد\nپست تلگرام: https://t.me/codecloude/2653\nلینک داخل پست: https://grok.com/\nلینک داخل پست: http://www.codecloude.ir/\nلینک داخل پست: https://x.com/codecloude\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: یکشنبه ۱۵ آذر ۱۴۰۵\n\n⚠️ این خبر تأییدنشده است.\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• این خبر تأییدنشده است؛ تا انتشار رسمی صبر کن یا به‌عنوان خبر قطعی نفرست.\n\nمدل این مورد را رد کرد: ورودی فقط بازنشر یک پست تلگرامی بدون منبع قابل بررسی است و ادعای اصلی آن به TestingCatalog ارجاع داده شده اما لینک یا متن اصلی منبع در دسترس نیست.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-06T16:55:28.419Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-06",
     "at": "2026-12-06T05:01:02.322Z",
