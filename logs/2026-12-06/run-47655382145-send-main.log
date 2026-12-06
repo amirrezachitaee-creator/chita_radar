@@ -1,0 +1,148 @@
+RUN 47655382145 | send/main | slot auto | 2026-12-06T13:31:00Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-06T17:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 5/31 | models 2/24 | security 2/11 | business 2/11
+DAILY 3/11
+DIVERSITY_TARGET security | slot 17:00
+DEFERRED_POOL 48
+  DEFERRED source_consecutive | try 0/3 | An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up
+  DEFERRED source_consecutive | try 0/3 | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web
+  DEFERRED category_consecutive | try 0/3 | AI Fluency: Framework and foundations · Claude Academy
+  DEFERRED category_consecutive | try 0/3 | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️
+  DEFERRED category_consecutive | try 0/3 | 🎙یک جایگزین رایگان برای ElevenLabs پیدا شد
+SOURCE_DISCOVERY already_ran date=2026-12-06 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=198 nodate=0 nonai=0 dup=22 dup_other=0 kept=64 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=319 pending=26 leads=4 nolink=1 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1129,review:5 delivered=1134 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | 😠 دسترسی رایگان به Claude opus 5.5 و بسیاری از مدل‌های دیگه | already main: 😃 دسترسی رایگان به Fable 5.2 و بسیاری از مدل‌های دیگه
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | 🎥 مدیر عامل انویدیا: | 464 chars
+  REVIEW_ITEM id=6f04c90ac8 message=533
+  REVIEW_REQUIRED reason=denied_link sent=533
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/17-00-27624cf3
+RELEVANCE candidates=62 kept=38 dropped=24
+  SKIP_NOT_AI TechCrunch | Jensen Huang does not recall
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI TechCrunch | TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+  SKIP_NOT_AI Crunchbase News | Biotech Startup Funding Hits Highest Level In Four Years
+  SKIP_NOT_AI Product Hunt | Google Pillowfort
+  SKIP_NOT_AI Product Hunt | Qwen4-35B-A3B
+  SKIP_NOT_AI arXiv | Introspective Features for Failure Prediction in Vision-Language-Action Models
+  SKIP_NOT_AI ... +16 more
+DIVERSITY target=security queue=2 fresh=6 deferred=48 rejected=source_consecutive:16,category_consecutive:10
+  DIVERSITY_QUEUE security:Simon Willison - Prompt Injection | security:The Record
+QUEUE_SKIPPED 44
+  QUEUE_SKIP source_consecutive | The Decoder | An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up
+  QUEUE_SKIP source_consecutive | The Decoder | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web
+  QUEUE_SKIP category_consecutive | M G H M O B I N | AI Fluency: Framework and foundations · Claude Academy
+  QUEUE_SKIP category_consecutive | عصر نوین | AminiYT | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️
+  QUEUE_SKIP category_consecutive | ArchiveTell | 🎙یک جایگزین رایگان برای ElevenLabs پیدا شد
+  QUEUE_SKIP category_consecutive | هوش مصنوعی | محمد زمانی | هر وقت بحث کار با چت‌بات‌ها و سرویس‌های هوش مصنوعی میشه، سریع پای «IP تمیز» میاد
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade
+  QUEUE_SKIP source_consecutive | The Decoder | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models
+  QUEUE_SKIP source_consecutive | The Decoder | YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists
+  QUEUE_SKIP source_consecutive | The Decoder | Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast
+  QUEUE_SKIP ... +34 more
+QUEUE_HELD 5
+  QUEUE_HOLD source_consecutive | The Decoder | Pangram's own CEO says people trust the AI detector more than they should
+  QUEUE_HOLD source_consecutive | The Decoder | AI models may be building Plato's vision of one shared factual world
+  QUEUE_HOLD category_consecutive | ArchiveTell | 🔜 احتمالاً نسخه جدید WAN 4.0 بهتر از Seedance 2.5 خواهد بود.
+  QUEUE_HOLD category_consecutive | دانیجت | Dunijet | مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی
+  QUEUE_HOLD source_consecutive | The Decoder | Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it
+ATTEMPT 1/2 | deferred 1/3 Simon Willison - Prompt Injection | Quoting Joint statement from OpenAI and Anthropic | 1.3h
+  TOOL_LINK candidate https://openai.com/index/joint-statement-recent-advances-cryptography/ | score 16
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+POST 1/2 status=sent category=security | QA 43/43 | $0.001474 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00
+ATTEMPT 2/2 | deferred 0/3 The Record | DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment | 2h
+  TOOL_LINK candidate https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance | score 16
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  IMAGE_SET_BY_POLICY
+  QA_FAILED verification_source,title_words | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  SLOT_GAP_WAIT 699s
+POST 2/2 status=sent category=business | QA 42/43 | $0.000785 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00-2
+RESULT SENT category=business | offer=no | image=yes | QA 42/43 | cost $0.003589 | post $0.000785 | tokens 41608
+TITLE وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST security | sent | $0.001474 | محققان OpenAI و Anthropic نقصی در رمزنگاری اینترنت پیدا کردند
+  POST business | sent | $0.000785 | وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-06T13:43:59Z
+# گزارش روزانه 2026-12-06 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 5 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 5، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 5 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 12
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.007014
+- توکن: 105180
+- میانگین هر پست ارسال‌شده: $0.001403
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 3 | 11 | 8 |
+| مجموع | 13 | 77 | 64 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000376 | 10539 | کتابخانه رابط کاربری برای ایجنت‌های هوش مصنوعی منتشر شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000588 | 11915 | بنچمارک OS-Omni منتشر شد؛ Claude Opus 5.5 در صدر |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000321 | 10069 | اینستاگرام محتوای هوش مصنوعی بدون برچسب را از پیشنهادها حذف می‌کند |
+| 14:00 |  | خالی | — | $0.003468 | 40398 |  |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.001474 | 9876 | محققان OpenAI و Anthropic نقصی در رمزنگاری اینترنت پیدا کردند |
+| 17:00 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000785 | 22383 | وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 12
+- دلایل: از رصد آفر پیدا شد 4، لینک خارجی این پست پذیرفته نشد 6، لینک قابل استفاده ندارد 2
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 49
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-06.md
+SOURCE_STATUS 2026-12-06T13:43:59Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-06.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۱۵ آذر ۱۴۰۵
+پست امروز: 5 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 5
+صف بازبینی: 336 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 49
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47655382145
+STATUS_CARD_END
+STATUS_SKIP reason=before_22

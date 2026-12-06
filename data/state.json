@@ -1,23 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T10:32:15.383Z",
+  "updatedAt": "2026-12-06T13:43:59.068Z",
   "seen": {
-    "url:e12ad59c369bd96f": {
-      "at": "2026-11-06T10:31:28.040Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-06T14:00+03:30",
-      "title": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
-      "url": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable"
-    },
-    "title:dae32787caab074b": {
-      "at": "2026-11-06T10:31:28.040Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-06T14:00+03:30",
-      "title": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
-      "url": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable"
-    },
     "url:13e4c95dcbaa6d34": {
       "at": "2026-11-06T13:31:50.004Z",
       "decision": "publish",
@@ -25624,6 +25608,78 @@
       "slot": "2026-12-06T14:00+03:30",
       "title": "✴️ نسخه نامحدود CLAUDE FABLE 5.2 در مرورگر یا از طریق MCP",
       "url": "https://app.infinall.ai/home"
+    },
+    "url:ac4245b34c5d3cd3": {
+      "at": "2026-12-06T13:31:13.461Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "😠 دسترسی رایگان به Claude opus 5.5 و بسیاری از مدل‌های دیگه",
+      "url": "https://t.me/ArchiveTell/8818"
+    },
+    "title:a2abac74bf344c0b": {
+      "at": "2026-12-06T13:31:13.461Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "😠 دسترسی رایگان به Claude opus 5.5 و بسیاری از مدل‌های دیگه",
+      "url": "https://t.me/ArchiveTell/8818"
+    },
+    "url:27624cf35b9175c0": {
+      "at": "2026-12-06T13:31:45.893Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "🎥 مدیر عامل انویدیا:",
+      "url": "https://t.me/techiin_ir/20944"
+    },
+    "title:f8c48d8fab69926b": {
+      "at": "2026-12-06T13:31:45.893Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "🎥 مدیر عامل انویدیا:",
+      "url": "https://t.me/techiin_ir/20944"
+    },
+    "url:ef9424ed817adb68": {
+      "at": "2026-12-06T13:31:57.956Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "benchmark": false
+    },
+    "title:93b9e378d62328cb": {
+      "at": "2026-12-06T13:31:57.956Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "benchmark": false
+    },
+    "url:5bbff2bc93b6c3f0": {
+      "at": "2026-12-06T13:43:59.064Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "benchmark": false
+    },
+    "title:e3820eb95269d73e": {
+      "at": "2026-12-06T13:43:59.064Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-06T17:00+03:30",
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -25673,110 +25729,6 @@
         "keys": [
           "url:36e724c1e0046a5f",
           "title:743215370fdd3d42"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8dce7fe41f4d36ee": {
-      "id": "defer:url:8dce7fe41f4d36ee",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:8dce7fe41f4d36ee",
-        "title:6dcfc0bd449ee93c"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-        "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
-        "canonical": "https://blogs.nvidia.com/blog/grid-data-centers",
-        "published": "Thu, 03 Dec 2026 23:41:53 +0000",
-        "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450.jpg"
-        ],
-        "ageHours": 8.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8dce7fe41f4d36ee",
-          "title:6dcfc0bd449ee93c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:cf1eed00b1ee7b21": {
-      "id": "defer:url:cf1eed00b1ee7b21",
-      "at": "2026-12-04T08:03:33.055Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:cf1eed00b1ee7b21",
-        "title:2ddfdc39c92ff220"
-      ],
-      "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "candidate": {
-        "sourceId": "nvidia-ai-blog",
-        "sourceName": "NVIDIA AI Blog",
-        "sourceType": "official_blog",
-        "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-        "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-        "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-        "published": "Thu, 03 Dec 2026 16:00:33 +0000",
-        "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-        "messageText": "",
-        "leadPostUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-        "images": [
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-842x450.jpg",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4",
-          "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03408-1680x945.jpg"
-        ],
-        "ageHours": 16,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:cf1eed00b1ee7b21",
-          "title:2ddfdc39c92ff220"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26532,55 +26484,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:5bbff2bc93b6c3f0": {
-      "id": "defer:url:5bbff2bc93b6c3f0",
-      "at": "2026-12-04T19:31:22.831Z",
-      "firstAt": "2026-12-04T19:31:22.831Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5bbff2bc93b6c3f0",
-        "title:e3820eb95269d73e"
-      ],
-      "canonical": "https://therecord.media/artificial-intelligence-doj-regulation",
-      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-        "link": "https://therecord.media/artificial-intelligence-doj-regulation",
-        "canonical": "https://therecord.media/artificial-intelligence-doj-regulation",
-        "published": "Fri, 04 Dec 2026 17:30:00 GMT",
-        "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/artificial-intelligence-doj-regulation",
-        "images": [
-          "http://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png"
-        ],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:5bbff2bc93b6c3f0",
-          "title:e3820eb95269d73e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ac753fd99d531d2f": {
       "id": "defer:url:ac753fd99d531d2f",
       "at": "2026-12-04T19:31:22.832Z",
@@ -26775,102 +26678,6 @@
         "keys": [
           "url:5b67530e82a7c3d8",
           "title:1045104f69be8560"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5ed83e6c794790b7": {
-      "id": "defer:url:5ed83e6c794790b7",
-      "at": "2026-12-04T19:31:22.832Z",
-      "firstAt": "2026-12-04T19:31:22.832Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5ed83e6c794790b7",
-        "title:f8f0d6a02f7c402a"
-      ],
-      "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-        "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "canonical": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "published": "Thu, 03 Dec 2026 13:00:00 +0000",
-        "summary": "Your favorite coding agent can do so much more with these 10 tools.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
-        ],
-        "ageHours": 30.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5ed83e6c794790b7",
-          "title:f8f0d6a02f7c402a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:945434b71ed25cba": {
-      "id": "defer:url:945434b71ed25cba",
-      "at": "2026-12-04T19:31:22.832Z",
-      "firstAt": "2026-12-04T19:31:22.832Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:945434b71ed25cba",
-        "title:ea05d2dfbc7e439c"
-      ],
-      "canonical": "https://openai.com/index/how-we-measure-alignment",
-      "title": "How we measure alignment",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "How we measure alignment",
-        "link": "https://openai.com/index/how-we-measure-alignment",
-        "canonical": "https://openai.com/index/how-we-measure-alignment",
-        "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/how-we-measure-alignment",
-        "images": [],
-        "ageHours": 31.5,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:945434b71ed25cba",
-          "title:ea05d2dfbc7e439c"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27611,53 +27418,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:ef9424ed817adb68": {
-      "id": "defer:url:ef9424ed817adb68",
-      "at": "2026-12-05T19:33:03.514Z",
-      "firstAt": "2026-12-05T19:33:03.514Z",
-      "attempts": 1,
-      "reason": "category_daily_cap",
-      "reasons": [
-        "category_daily_cap"
-      ],
-      "keys": [
-        "url:ef9424ed817adb68",
-        "title:93b9e378d62328cb"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Quoting Joint statement from OpenAI and Anthropic",
-        "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-        "canonical": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-        "published": "2026-12-05T18:13:53+00:00",
-        "summary": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p> <p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call⁠</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography⁠</a>.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">Joint statement from OpenAI and Anthropic</a>, on recent advances in cryptography</p> <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/cryptography\">cryptography</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-        "images": [],
-        "ageHours": 1.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:ef9424ed817adb68",
-          "title:93b9e378d62328cb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      },
-      "detail": "security"
-    },
     "defer:url:09824f11674c20af": {
       "id": "defer:url:09824f11674c20af",
       "at": "2026-12-06T08:01:44.925Z",
@@ -28164,6 +27924,286 @@
         "keys": [
           "url:5568f32dd94880c9",
           "title:51f6abedb8773af8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:71158a8df04aef18": {
+      "id": "defer:url:71158a8df04aef18",
+      "at": "2026-12-06T13:31:45.906Z",
+      "firstAt": "2026-12-06T13:31:45.906Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:71158a8df04aef18",
+        "title:c7476fe5580ed4bc"
+      ],
+      "canonical": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should",
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Pangram's own CEO says people trust the AI detector more than they should",
+        "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "canonical": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should",
+        "published": "Sun, 06 Dec 2026 11:44:43 +0000",
+        "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png"
+        ],
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:71158a8df04aef18",
+          "title:c7476fe5580ed4bc"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2f29d46b82f2663b": {
+      "id": "defer:url:2f29d46b82f2663b",
+      "at": "2026-12-06T13:31:45.906Z",
+      "firstAt": "2026-12-06T13:31:45.906Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:2f29d46b82f2663b",
+        "title:2bace61744417323"
+      ],
+      "canonical": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "AI models may be building Plato's vision of one shared factual world",
+        "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "canonical": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+        "published": "Sun, 06 Dec 2026 11:10:17 +0000",
+        "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png"
+        ],
+        "ageHours": 2.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:2f29d46b82f2663b",
+          "title:2bace61744417323"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:979c79351f8ab94d": {
+      "id": "defer:url:979c79351f8ab94d",
+      "at": "2026-12-06T13:31:45.906Z",
+      "firstAt": "2026-12-06T13:31:45.906Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:979c79351f8ab94d",
+        "title:d0f6f30876618c94"
+      ],
+      "canonical": "https://higgsfield.ai/arena/video",
+      "title": "🔜 احتمالاً نسخه جدید WAN 4.0 بهتر از Seedance 2.5 خواهد بود.",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔜 احتمالاً نسخه جدید WAN 4.0 بهتر از Seedance 2.5 خواهد بود.",
+        "link": "https://higgsfield.ai/arena/video",
+        "canonical": "https://higgsfield.ai/arena/video",
+        "messageText": "🔜 احتمالاً نسخه جدید WAN 4.0 بهتر از Seedance 2.5 خواهد بود.\n\nکیفیت صدا چندان خوب نیست و دارای ایرادهای زیادی است.\n\nاما:\n\nمی‌توانید صدا را با استفاده از Seed Audio 1.5 دوباره ضبط کنید 🙂\n\nاما تصاویر بسیار جذاب و سینمایی هستند و دوربین به خوبی کار می‌کند 😉\n\nمی‌توانید 8D WAN 4.0 را در Higgsfield Arena مشاهده کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤13🔥1🤯1",
+        "leadPostUrl": "https://t.me/ArchiveTell/8813",
+        "published": "2026-12-06T10:54:24+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://higgsfield.ai/arena/video"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:979c79351f8ab94d",
+          "title:d0f6f30876618c94"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 8813,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:c8d8c2626741ae6e": {
+      "id": "defer:url:c8d8c2626741ae6e",
+      "at": "2026-12-06T13:31:45.906Z",
+      "firstAt": "2026-12-06T13:31:45.906Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:c8d8c2626741ae6e",
+        "title:1020d6cac96762b1"
+      ],
+      "canonical": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
+      "candidate": {
+        "sourceId": "tg-dunijet-ai",
+        "sourceName": "دانیجت | Dunijet",
+        "sourceType": "telegram_channel",
+        "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
+        "link": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "canonical": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "messageText": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی\n\nشرکت OpenAI شش نسخه از مقاله‌ش رو با تاریخ ۴ دسامبر منتشر کرده. حدس اصلی پوانکاره مال ۱۹۰۴ بود و یکی از مسائل جایزه هزاره‌ست که پرلمان حلش کرد؛ حالا این کار آخرین حالت بازش رو هدف گرفته.\n\nهنوز داوری مستقل تموم نشده. ریاضی‌دانی از هامبورگ به Nature گفته یکی از دو استدلال تیم تو Lean تأیید شده، و ریاضی‌دان استنفورد می‌گه کارشون ایده‌های تازه هم داره. یه محقق از Anthropic هم نتایج مشابهی گرفته ولی هنوز منتشرش نکرده.\n\ngithub.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\n\n@dunijet_ai\n\n❤4",
+        "leadPostUrl": "https://t.me/dunijet_ai/2678",
+        "published": "2026-12-06T10:37:39+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/LD0PieCS_bQn36dpPX4jdjUMUpVruuMYNIDfUNgnW7RuTnxXWNc35peCsivShFJgtp7yTCUnLwF_t-Zay2pmKF8VbzLLjaqstwWtenbdt8cDbsBUFZpqFxsp_IU2sC4LjNCykY9I6pzl5wibm8LecbsaxVVq0wsPhH_sQROCfvEENROmfUgnRKi8apfFHV-H3S2uYzpmhPKgVbi8JteCaOngrWRCjgdnBchAuLerJwdc5J74ZisLncwBJF7FGzxc7ayhJzOklVg79E1uiH2MKmE103ST84y49WY5X0r7qPJyOg57waJdlNAL5sxTFWPMByOHVQJ8snlDE1B3WkJmkQ.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models",
+          "security",
+          "business"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:c8d8c2626741ae6e",
+          "title:1020d6cac96762b1"
+        ],
+        "leadSource": "dunijet_ai",
+        "leadMessageId": 2678,
+        "leadChannelUrl": "https://t.me/dunijet_ai",
+        "sourceFocus": "news",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:ee3d52cda64276dd": {
+      "id": "defer:url:ee3d52cda64276dd",
+      "at": "2026-12-06T13:31:45.906Z",
+      "firstAt": "2026-12-06T13:31:45.906Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:ee3d52cda64276dd",
+        "title:eab81e79b27c12a2"
+      ],
+      "canonical": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+        "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "canonical": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+        "published": "Sun, 06 Dec 2026 13:00:23 +0000",
+        "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png"
+        ],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:ee3d52cda64276dd",
+          "title:eab81e79b27c12a2"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -33992,6 +34032,52 @@
       "cost": 0.0034682424,
       "tokens": 40398,
       "posts": []
+    },
+    "2026-12-06T17:00+03:30": {
+      "at": "2026-12-06T13:31:57.956Z",
+      "status": "sent",
+      "category": "business",
+      "title": "وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00-2",
+      "messageId": 239,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0035889896,
+      "tokens": 41608,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "محققان OpenAI و Anthropic نقصی در رمزنگاری اینترنت پیدا کردند",
+          "category": "security",
+          "status": "sent",
+          "messageId": 238,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.00147448,
+          "tokens": 9876,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-06T13:31:57.956Z"
+        },
+        {
+          "title": "وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد",
+          "category": "business",
+          "status": "sent",
+          "messageId": 239,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-06/17-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007854896,
+          "tokens": 22383,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-06T13:43:59.063Z"
+        }
+      ]
     }
   },
   "published": [
@@ -37870,120 +37956,132 @@
       "sourceTitle": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
       "sourceText": "Meta is blocking unlabeled, realistic AI content on Instagram from recommendations and expanding its labeling requirement to photorealistic images. Previously, the rule only applied to video and audio. The move is a response to AI influencers and misinformation that are becoming harder to spot. Lightly edited content or cartoons don't need a label, according to Meta.\nCreators have to label their own posts. If the label is missing, Instagram limits the post's reach. Repeat offenders get their entire profile and all its content cut from recommendations. On Facebook, Meta is also replacing the \"AI creator\" tag with \"AI-generated Page\" and throttling the reach of unlabeled pages that feature AI-generated people.\nTo detect AI content, Meta uses technical standards like C2PA and IPTC, provenance and metadata information embedded in the files themselves. Instagram can mislabel real photos as AI-generated or miss actual AI content . Meta acknowledges the technology is error-prone and says Instagram and the Edits app will soon warn creators in advance when the system picks up AI signals. Ad Ad\nEvery week, our editors pick the AI news that matters. No hype, no spam.",
       "at": "2026-12-06T08:01:56.934Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-06T17:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "محققان OpenAI و Anthropic نقصی در رمزنگاری اینترنت پیدا کردند",
+      "why": "پیدا شدن این نقص‌ها توسط دو شرکت بزرگ، فشار رو برای کنار گذاشتن سریع‌تر رمزنگاری فعلی و حرکت به سمت استانداردهای مقاوم در برابر کامپیوترهای کوانتومی بیشتر می‌کنه.",
+      "dedupe_key": "openai-anthropic-cryptography-weakness",
+      "post_key": "2026-12-06/17-00/1",
+      "sourceId": "simon-willison-prompt-injection",
+      "sourceName": "Simon Willison - Prompt Injection",
+      "sourceType": "blog_tag",
+      "benchmark": false,
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "sourceTitle": "A quote from Joint statement from OpenAI and Anthropic",
+      "sourceText": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ .\n— Joint statement from OpenAI and Anthropic , on recent advances in cryptography\nThis is a quotation collected by Simon Willison, posted on 5th December 2026 .",
+      "at": "2026-12-06T13:31:57.956Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-06T17:00+03:30",
+      "category": "business",
+      "kind": "news",
+      "title": "وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد",
+      "why": "این سند به شرکت‌ها اطمینان می‌دهد که نوآوری محدود نمی‌شود، اما در عین حال روشن می‌کند که بی‌توجهی به ریسک‌ها می‌تواند عواقب قانونی داشته باشد.",
+      "dedupe_key": "doj-ai-guidance",
+      "post_key": "2026-12-06/17-00/2",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "sourceTitle": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of its deployment",
+      "sourceText": "The Department of Justice on Thursday issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.\nThe guidance appeared intended to remind industry of its obligations under current law and comes at a time when the Trump administration is facing backlash from the public and some Republican lawmakers over its hands-off stance on regulating AI.\nDespite repeatedly emphasizing that the DOJ will not create a new legal regime to govern AI compliance and prosecution, the nine-page memo underscored that federal law enforcement will “investigate and prosecute SI [artificial intelligence] misconduct to protect our citizens and U.S. interests.”\nThe memo noted that while the DOJ encourages companies to continue innovating with AI, industry should remain on alert given the powerful technology can “introduce new ways in which criminal conduct can occur.”\nThe memo cited existing guidance from the White House Accord on Super Intelligence that was released in September and states that industry should have rigorous internal controls to make sure their technology operates as planned and that they quickly detect problems and fix them.\nFirms should be prepared to explain to prosecutors what tools they use to track and mitigate risks, what their AI is authorized to do and how management stays aware of and responds to incidents.\n“Today’s guidance is intended to encourage companies to safely adopt Super Intelligence and to provide predictab",
+      "at": "2026-12-06T13:43:59.064Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8812,
-      "last_at": "2026-12-06T09:08:37+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "last_id": 8820,
+      "last_at": "2026-12-06T13:14:54+00:00",
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "ai_farshad": {
-      "last_id": 6591,
-      "last_at": "2026-12-06T09:49:55+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "last_id": 6592,
+      "last_at": "2026-12-06T10:35:02+00:00",
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "Mohammad_zammani": {
       "last_id": 7339,
       "last_at": "2026-12-06T08:37:43+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "techiin_ir": {
-      "last_id": 20942,
-      "last_at": "2026-12-04T17:30:02+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "last_id": 20944,
+      "last_at": "2026-12-04T17:31:02+00:00",
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "web3nabu": {
       "last_id": 2228,
       "last_at": "2026-12-05T21:57:59+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "asrnovin_ir": {
       "last_id": 11610,
       "last_at": "2026-12-06T09:40:32+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "shayanode": {
       "last_id": 306,
       "last_at": "2026-12-04T16:05:56+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "codecloude": {
       "last_id": 2652,
       "last_at": "2026-12-05T18:57:29+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "dunijet_ai": {
-      "last_id": 2677,
-      "last_at": "2026-12-06T08:06:31+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "last_id": 2678,
+      "last_at": "2026-12-06T10:37:39+00:00",
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "MatinSenPaii": {
       "last_id": 6042,
       "last_at": "2026-12-06T10:20:19+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     },
     "thenimaonAI": {
       "last_id": 666,
       "last_at": "2026-12-05T16:08:29+00:00",
-      "checked_at": "2026-12-06T10:31:05.714Z"
+      "checked_at": "2026-12-06T13:31:00.253Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-22|tg-techiin|https://t.me/techiin_ir/20825",
-      "date": "2026-11-22",
-      "at": "2026-11-22T11:11:08.047Z",
-      "source": "tg-techiin",
-      "title": "✅ حل مشهورترین مسئله تاریخ ریاضی با کمک هوش مصنوعی کلاد",
-      "url": "https://t.me/techiin_ir/20825",
-      "reason": "denied_link",
-      "slot": "2026-11-22T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-22|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7262",
-      "date": "2026-11-22",
-      "at": "2026-11-22T13:30:51.269Z",
-      "source": "tg-mohammad-zammani",
-      "title": "​پشتیبانی از اشتراک‌های جمنای به‌زودی به پلتفرم Hermes اضافه می‌شه. در حال حاضر، برای استفاده از",
-      "url": "https://t.me/Mohammad_zammani/7262",
-      "reason": "denied_link",
-      "slot": "2026-11-22T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-22|tg-asr-novin|https://t.me/asrnovin_ir/11512",
       "date": "2026-11-22",
@@ -41607,23 +41705,21 @@
       "slot": "2026-12-06T14:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-techiin|https://t.me/techiin_ir/20944",
+      "date": "2026-12-06",
+      "at": "2026-12-06T13:31:00.253Z",
+      "source": "tg-techiin",
+      "title": "🎥 مدیر عامل انویدیا:",
+      "url": "https://t.me/techiin_ir/20944",
+      "reason": "denied_link",
+      "slot": "2026-12-06T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-shayanode",
-      "title": "🎧 یوتیوب رو با دوبله فارسی ببین!",
-      "url": "https://aistudio.google.com/",
-      "slot": "2026-11-22T17:00+03:30",
-      "at": "2026-11-22T13:30:51.269Z"
-    },
-    {
-      "source": "tg-archive-tell",
-      "title": "🎙 حذف نویز از میکروفون با استفاده از هوش مصنوعی با Inworld Voice Isolator",
-      "url": "https://github.com/inworld-ai/voice-isolator",
-      "slot": "2026-11-22T17:00+03:30",
-      "at": "2026-11-22T13:30:51.269Z"
-    },
     {
       "source": "tg-thenima",
       "title": "یک ویدیوی ۹ دقیقه‌ای از دن مارتل ؛ کارآفرین و مشاوری که سال‌ها به فاندرها در",
@@ -42037,7 +42133,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-06T05:01:02.322Z",
+      "lastCheck": "2026-12-06T13:31:00.253Z",
       "status": "active",
       "misses": 0
     }
