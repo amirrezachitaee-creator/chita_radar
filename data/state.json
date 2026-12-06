@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T17:04:40.265Z",
+  "updatedAt": "2026-12-06T19:31:26.056Z",
   "seen": {
-    "url:b0671b3fa0f50f91": {
-      "at": "2026-11-06T17:01:36.226Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,dedupe_key,category_fresh",
-      "category": "tools",
-      "slot": "2026-11-06T20:30+03:30",
-      "title": "datasette-agent 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/3/datasette-agent"
-    },
-    "title:0d6274f2273a5cc4": {
-      "at": "2026-11-06T17:01:36.226Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,dedupe_key,category_fresh",
-      "category": "tools",
-      "slot": "2026-11-06T20:30+03:30",
-      "title": "datasette-agent 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/3/datasette-agent"
-    },
-    "url:b7aa5d4fa5c79c45": {
-      "at": "2026-11-06T17:45:03.721Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-06T20:30+03:30",
-      "title": "Quoting Nilay Patel",
-      "url": "https://simonwillison.net/2026/Nov/6/nilay-patel"
-    },
-    "title:a6ba913ff7c30d6c": {
-      "at": "2026-11-06T17:45:03.721Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-06T20:30+03:30",
-      "title": "Quoting Nilay Patel",
-      "url": "https://simonwillison.net/2026/Nov/6/nilay-patel"
-    },
-    "url:cedbfcb0a00e30b9": {
-      "at": "2026-11-06T19:30:53.100Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-06T23:00+03:30",
-      "title": "اگه خاطرتون باشه اون زمانی که deepseek اومده بود بحث بحث ریاضیات بود، یه جور کل",
-      "url": "http://the-decoder.com/openais-gpt-6-cyber-can-both-break-into-systems-and-propose-how-to-fix-them"
-    },
-    "title:109f31433b7d765e": {
-      "at": "2026-11-06T19:30:53.100Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-06T23:00+03:30",
-      "title": "اگه خاطرتون باشه اون زمانی که deepseek اومده بود بحث بحث ریاضیات بود، یه جور کل",
-      "url": "http://the-decoder.com/openais-gpt-6-cyber-can-both-break-into-systems-and-propose-how-to-fix-them"
-    },
     "url:0b47ae94b8dc6c92": {
       "at": "2026-11-06T19:31:25.698Z",
       "decision": "publish",
@@ -25916,251 +25862,99 @@
       "slot": "2026-12-06T20:30+03:30",
       "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers"
+    },
+    "url:8c8e585131b9fde7": {
+      "at": "2026-12-06T19:31:10.943Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp · Hugging Face",
+      "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp"
+    },
+    "title:d58ded30284bf145": {
+      "at": "2026-12-06T19:31:10.943Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp · Hugging Face",
+      "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp"
+    },
+    "url:4d2e7e360fe64417": {
+      "at": "2026-12-06T19:31:17.158Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "🗣 ساخت اپلیکیشن در ویندوز ۱۱ بدون نیاز به برنامه‌نویسی با هوش مصنوعی مایکروسافت!",
+      "url": "https://t.me/asrnovin_ir/11612"
+    },
+    "title:a6cf55ea9c2145eb": {
+      "at": "2026-12-06T19:31:17.158Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "🗣 ساخت اپلیکیشن در ویندوز ۱۱ بدون نیاز به برنامه‌نویسی با هوش مصنوعی مایکروسافت!",
+      "url": "https://t.me/asrnovin_ir/11612"
+    },
+    "url:9efdbbf5444b4a5d": {
+      "at": "2026-12-06T19:31:20.947Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "ظاهراً Alibaba داره مدل ویدیوساز جدید خودش یعنی Wan 4.0 رو خیلی بی‌سروصدا و با اسم",
+      "url": "https://t.me/Mohammad_zammani/7341"
+    },
+    "title:521b92b7b1536c1e": {
+      "at": "2026-12-06T19:31:20.947Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "ظاهراً Alibaba داره مدل ویدیوساز جدید خودش یعنی Wan 4.0 رو خیلی بی‌سروصدا و با اسم",
+      "url": "https://t.me/Mohammad_zammani/7341"
+    },
+    "url:9cb2258c7e9f2ade": {
+      "at": "2026-12-06T19:31:21.242Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "💡 4 مدرک رسمی و رایگان هوش مصنوعی که می‌تونی به رزومه‌ات اضافه کنی!",
+      "url": "https://t.me/ai_farshad/6595"
+    },
+    "title:e1a4a6932e8b4116": {
+      "at": "2026-12-06T19:31:21.242Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "💡 4 مدرک رسمی و رایگان هوش مصنوعی که می‌تونی به رزومه‌ات اضافه کنی!",
+      "url": "https://t.me/ai_farshad/6595"
+    },
+    "url:822a35a3701774be": {
+      "at": "2026-12-06T19:31:21.623Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "AI Fluency: Framework and foundations · Claude Academy",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations"
+    },
+    "title:e320e8e13f7dfc3d": {
+      "at": "2026-12-06T19:31:21.623Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-06T23:00+03:30",
+      "title": "AI Fluency: Framework and foundations · Claude Academy",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations"
     }
   },
   "deferred": {
-    "defer:url:47925761b744bb10": {
-      "id": "defer:url:47925761b744bb10",
-      "at": "2026-12-05T19:31:55.835Z",
-      "firstAt": "2026-12-04T08:03:33.055Z",
-      "attempts": 1,
-      "reason": "category_daily_cap",
-      "reasons": [
-        "category_consecutive",
-        "category_daily_cap"
-      ],
-      "keys": [
-        "url:47925761b744bb10",
-        "title:e80b4b6344b0db82"
-      ],
-      "canonical": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-        "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-        "canonical": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
-        "published": "Thu, 03 Dec 2026 18:39:06 +0000",
-        "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-500x500-1796320629.jpg"
-        ],
-        "ageHours": 13.4,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:47925761b744bb10",
-          "title:e80b4b6344b0db82"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:47925761b744bb10",
-          "attempts": 0
-        }
-      },
-      "detail": "business"
-    },
-    "defer:url:99d69a96ce7d00ca": {
-      "id": "defer:url:99d69a96ce7d00ca",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:99d69a96ce7d00ca",
-        "title:56408abdff7c3f13"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06285v1",
-      "title": "FireAnt: Efficient on-device agentic phone control",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "FireAnt: Efficient on-device agentic phone control",
-        "link": "https://arxiv.org/abs/2612.06285v1",
-        "canonical": "https://arxiv.org/abs/2612.06285v1",
-        "published": "2026-12-03T18:54:57Z",
-        "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06285v1",
-        "images": [],
-        "ageHours": 15.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:99d69a96ce7d00ca",
-          "title:56408abdff7c3f13"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a25b88ac27378a5a": {
-      "id": "defer:url:a25b88ac27378a5a",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a25b88ac27378a5a",
-        "title:1291051b56229055"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06297v1",
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-        "link": "https://arxiv.org/abs/2612.06297v1",
-        "canonical": "https://arxiv.org/abs/2612.06297v1",
-        "published": "2026-12-03T18:57:03Z",
-        "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06297v1",
-        "images": [],
-        "ageHours": 15.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a25b88ac27378a5a",
-          "title:1291051b56229055"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:57b960ffda49e982": {
-      "id": "defer:url:57b960ffda49e982",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:57b960ffda49e982",
-        "title:e75a29999c2af785"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06243v1",
-      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-        "link": "https://arxiv.org/abs/2612.06243v1",
-        "canonical": "https://arxiv.org/abs/2612.06243v1",
-        "published": "2026-12-03T18:39:41Z",
-        "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.10--0.15 for self-consistency scorers. To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring. Across four watermarking schemes, five open-weight LLMs and four short-form datasets, echoed-salt generation restores the AUROC of self-consistency scorers to within 0.01 of standard sampling without a watermark and recovers most of the lost AUROC on two commercial LLMs.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06243v1",
-        "images": [],
-        "ageHours": 15.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:57b960ffda49e982",
-          "title:e75a29999c2af785"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:144745b0842a6605": {
-      "id": "defer:url:144745b0842a6605",
-      "at": "2026-12-04T10:31:57.883Z",
-      "firstAt": "2026-12-04T10:31:57.883Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:144745b0842a6605",
-        "title:bc5f828fcef0c865"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06225v1",
-      "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
-        "link": "https://arxiv.org/abs/2612.06225v1",
-        "canonical": "https://arxiv.org/abs/2612.06225v1",
-        "published": "2026-12-03T18:30:10Z",
-        "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways. The global pathway aligns a neural sentence representation with candidate sentence embeddings, while the local pathway compares time-resolved neural features with contextual candidate-word embeddings, without requiring word-onset supervision or a fixed word-to-time alignment. Training combines a multi-positive contrastive objective that accounts for repeated transcripts, lightweight adaptation of frozen text features, and paired full and partially masked neural views. We evaluate GLANCE on 13 recordings from four Brain Treebank participants using temporally blocked splits. Under 100-way within-movie retrieval, GLANCE achieves subject-averaged Recall@10 of 15.13% with standard candidates and 14.20% with duration-matched candidates. Mean Recall@10 exceeds the 10% random-ranking reference in all 13 recordings under both protocols. These findings support global-local embedding alignment for retrieving heard sentences from intracranial activity during naturalistic movie viewing.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06225v1",
-        "images": [],
-        "ageHours": 16,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:144745b0842a6605",
-          "title:bc5f828fcef0c865"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:01048bd8d003bebf": {
       "id": "defer:url:01048bd8d003bebf",
       "at": "2026-12-04T13:31:56.727Z",
@@ -26524,52 +26318,6 @@
         "keys": [
           "url:ac753fd99d531d2f",
           "title:2cf7c666712d4cb8"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5b67530e82a7c3d8": {
-      "id": "defer:url:5b67530e82a7c3d8",
-      "at": "2026-12-04T19:31:22.832Z",
-      "firstAt": "2026-12-04T19:31:22.832Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:5b67530e82a7c3d8",
-        "title:1045104f69be8560"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.06318v1",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "link": "https://arxiv.org/abs/2612.06318v1",
-        "canonical": "https://arxiv.org/abs/2612.06318v1",
-        "published": "2026-12-03T18:59:52Z",
-        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.06318v1",
-        "images": [],
-        "ageHours": 24.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5b67530e82a7c3d8",
-          "title:1045104f69be8560"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27309,71 +27057,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:822a35a3701774be": {
-      "id": "defer:url:822a35a3701774be",
-      "at": "2026-12-06T10:31:34.288Z",
-      "firstAt": "2026-12-06T10:31:34.288Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:822a35a3701774be",
-        "title:e320e8e13f7dfc3d"
-      ],
-      "canonical": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
-      "title": "AI Fluency: Framework and foundations · Claude Academy",
-      "candidate": {
-        "sourceId": "tg-mgh-mobin",
-        "sourceName": "M G H M O B I N",
-        "sourceType": "telegram_channel",
-        "title": "AI Fluency: Framework and foundations · Claude Academy",
-        "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
-        "canonical": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
-        "messageText": "🎓 ۳ دورهٔ هوش مصنوعی که می‌تونی به رزومه‌ت اضافه کنی\n\n۱. دوره AI Fluency از Anthropic\nیه دورهٔ رایگانِ حدوداً ۴ ساعته برای اینکه یاد بگیری چه کارهایی رو به هوش مصنوعی بسپری، چطور ازش درخواست کنی و چطور جوابش رو ارزیابی کنی. با قبولی توی آزمون آخر، نشان پایان دوره می‌گیری.\nورود به دورهٔ Anthropic\n\n۲.دوره AI Foundations از OpenAI\nبرای شروع و یاد گرفتن کاربردهای روزمرهٔ هوش مصنوعی. اگه توی آزمون حداقل ۸۰٪ بگیری، نشانی می‌گیری که می‌تونی به لینکدینت اضافه کنی.\nورود به دورهٔ OpenAI\n\n۳.دوره AI Creation: First Steps از Higgsfield\nبرای ساخت ویدیو با هوش مصنوعی، از اولین کلیپ تا انتخاب زاویه و حرکت دوربین. دیدن درس‌ها رایگانه و تمرین‌های لازم برای گرفتن گواهی به اشتراک فعال و اعتبار نیاز دارن.\nورود به دورهٔ Higgsfield\n\n📌 این پیام رو ذخیره کن تا لینک‌ها موقع شروع دم دستت باشن.\n\n@mgh_mobin",
-        "leadPostUrl": "https://t.me/mgh_mobin/553",
-        "published": "2026-12-06T09:42:51+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://academy.claude.com/courses/ai-fluency-framework-foundations",
-          "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
-          "https://higgsfield.ai/academy"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:822a35a3701774be",
-          "title:e320e8e13f7dfc3d"
-        ],
-        "leadSource": "mgh_mobin",
-        "leadMessageId": 553,
-        "leadChannelUrl": "https://t.me/mgh_mobin",
-        "sourceFocus": "education",
-        "leadKind": "official_course",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": true
-      }
-    },
     "defer:url:08e8fb347424a1de": {
       "id": "defer:url:08e8fb347424a1de",
       "at": "2026-12-06T10:31:34.288Z",
@@ -28095,6 +27778,104 @@
         "keys": [
           "url:bca1cbf98923deb0",
           "title:90711a8475479070"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:68f2cfa2cde2f208": {
+      "id": "defer:url:68f2cfa2cde2f208",
+      "at": "2026-12-06T19:31:21.262Z",
+      "firstAt": "2026-12-06T19:31:21.262Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:68f2cfa2cde2f208",
+        "title:17b2d5c086f60e68"
+      ],
+      "canonical": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley",
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+        "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+        "canonical": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley",
+        "published": "Sun, 06 Dec 2026 17:34:57 +0000",
+        "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png"
+        ],
+        "ageHours": 1.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:68f2cfa2cde2f208",
+          "title:17b2d5c086f60e68"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e1b226ceba425f04": {
+      "id": "defer:url:e1b226ceba425f04",
+      "at": "2026-12-06T19:31:21.262Z",
+      "firstAt": "2026-12-06T19:31:21.262Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:e1b226ceba425f04",
+        "title:3ca7e70581144d69"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "canonical": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+        "published": "Sun, 06 Dec 2026 17:05:00 +0000",
+        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "images": [],
+        "ageHours": 2.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:e1b226ceba425f04",
+          "title:3ca7e70581144d69"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -33977,6 +33758,14 @@
       "cost": 0.002255568,
       "tokens": 58954,
       "posts": []
+    },
+    "2026-12-06T23:00+03:30": {
+      "at": "2026-12-06T19:31:26.052Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0015575112,
+      "tokens": 19318,
+      "posts": []
     }
   },
   "published": [
@@ -37897,87 +37686,87 @@
     "ArchiveTell": {
       "last_id": 8823,
       "last_at": "2026-12-06T15:18:14+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "ai_farshad": {
-      "last_id": 6594,
-      "last_at": "2026-12-06T15:04:25+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 6595,
+      "last_at": "2026-12-06T19:17:52+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7339,
-      "last_at": "2026-12-06T08:37:43+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 7341,
+      "last_at": "2026-12-06T17:20:02+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "techiin_ir": {
-      "last_id": 20950,
-      "last_at": "2026-12-05T09:46:58+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 20951,
+      "last_at": "2026-12-05T09:47:14+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "web3nabu": {
       "last_id": 2228,
       "last_at": "2026-12-05T21:57:59+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "asrnovin_ir": {
-      "last_id": 11610,
-      "last_at": "2026-12-06T09:40:32+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 11612,
+      "last_at": "2026-12-06T18:38:00+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "shayanode": {
-      "last_id": 308,
-      "last_at": "2026-12-06T15:59:47+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 309,
+      "last_at": "2026-12-06T16:05:13+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "codecloude": {
-      "last_id": 2656,
-      "last_at": "2026-12-06T15:45:50+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "last_id": 2658,
+      "last_at": "2026-12-06T18:24:06+00:00",
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "dunijet_ai": {
       "last_id": 2680,
       "last_at": "2026-12-06T15:17:56+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "MatinSenPaii": {
       "last_id": 6042,
       "last_at": "2026-12-06T10:20:19+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     },
     "thenimaonAI": {
       "last_id": 666,
       "last_at": "2026-12-05T16:08:29+00:00",
-      "checked_at": "2026-12-06T17:01:13.119Z"
+      "checked_at": "2026-12-06T19:30:55.575Z"
     }
   },
   "offerReviews": [
@@ -41652,6 +41441,42 @@
       "slot": "2026-12-06T20:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-asr-novin|https://t.me/asrnovin_ir/11612",
+      "date": "2026-12-06",
+      "at": "2026-12-06T19:30:55.575Z",
+      "source": "tg-asr-novin",
+      "title": "🗣 ساخت اپلیکیشن در ویندوز ۱۱ بدون نیاز به برنامه‌نویسی با هوش مصنوعی مایکروسافت!",
+      "url": "https://t.me/asrnovin_ir/11612",
+      "reason": "denied_link",
+      "slot": "2026-12-06T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7341",
+      "date": "2026-12-06",
+      "at": "2026-12-06T19:30:55.575Z",
+      "source": "tg-mohammad-zammani",
+      "title": "ظاهراً Alibaba داره مدل ویدیوساز جدید خودش یعنی Wan 4.0 رو خیلی بی‌سروصدا و با اسم",
+      "url": "https://t.me/Mohammad_zammani/7341",
+      "reason": "denied_link",
+      "slot": "2026-12-06T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-06|tg-mgh-mobin|https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "date": "2026-12-06",
+      "at": "2026-12-06T19:30:55.575Z",
+      "source": "tg-mgh-mobin",
+      "title": "AI Fluency: Framework and foundations · Claude Academy",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "reason": "source_not_official",
+      "slot": "2026-12-06T23:00+03:30",
+      "kind": "offer",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -42039,6 +41864,13 @@
       "url": "https://t.me/mgh_mobin/550",
       "slot": "2026-12-06T14:00+03:30",
       "at": "2026-12-06T10:31:05.714Z"
+    },
+    {
+      "source": "tg-ai-farshad",
+      "title": "💡 4 مدرک رسمی و رایگان هوش مصنوعی که می‌تونی به رزومه‌ات اضافه کنی!",
+      "url": "https://t.me/ai_farshad/6595",
+      "slot": "2026-12-06T23:00+03:30",
+      "at": "2026-12-06T19:30:55.575Z"
     }
   ],
   "reviewPending": {},

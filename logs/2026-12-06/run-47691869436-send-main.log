@@ -1,0 +1,141 @@
+RUN 47691869436 | send/main | slot auto | 2026-12-06T19:30:55Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-06T23:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 5/31 | models 2/24 | security 3/11 | business 3/11
+DAILY 5/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 36
+  DEFERRED category_consecutive | try 0/3 | Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+  DEFERRED source_daily | try 0/3 | Less news coverage pushed Claude users to seek more voting guidance
+  DEFERRED source_consecutive | try 0/3 | Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it
+  DEFERRED source_consecutive | try 0/3 | Pangram's own CEO says people trust the AI detector more than they should
+  DEFERRED source_consecutive | try 0/3 | AI models may be building Plato's vision of one shared factual world
+SOURCE_DISCOVERY already_ran date=2026-12-06 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=223 nodate=0 nonai=0 dup=19 dup_other=0 kept=42 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=317 pending=34 leads=4 nolink=1 nonai=0 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1138,review:5 delivered=1143 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE Code.Cloud | کـــد کلاد | mlx-community/Qwen4-35B-A3B-oQ4e-mtp · Hugging Face | already main: مدل جدید Qwen4-35B-A3B با پنجره ۱ میلیون توکنی منتشر شد
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT عصر نوین | AminiYT | 🗣 ساخت اپلیکیشن در ویندوز ۱۱ بدون نیاز به برنامه‌نویسی با هوش مصنوعی مایکروسافت! | 638 chars
+  REVIEW_ITEM id=9618625351 message=540
+  REVIEW_REQUIRED reason=denied_link sent=540
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/23-00-4d2e7e36
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | ظاهراً Alibaba داره مدل ویدیوساز جدید خودش یعنی Wan 4.0 رو خیلی بی‌سروصدا و با اسم | 1463 chars
+  REVIEW_ITEM id=63e97b6ea0 message=541
+  REVIEW_REQUIRED reason=denied_link sent=541
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/23-00-9efdbbf5
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD ai_farshad | education | 💡 4 مدرک رسمی و رایگان هوش مصنوعی که می‌تونی به رزومه‌ات اضافه کنی!
+  EDU_REVIEW leads=1 sent=1 ids=542 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/23-00-education/education.txt
+RELEVANCE candidates=38 kept=20 dropped=18
+  SKIP_NOT_AI TechCrunch | Jensen Huang does not recall
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI Crunchbase News | Biotech Startup Funding Hits Highest Level In Four Years
+  SKIP_NOT_AI TechCrunch | Done obsessing over Spotify Wrapped? Meet the copycats
+  SKIP_NOT_AI Product Hunt | Spyfolio
+  SKIP_NOT_AI TechCrunch | XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package
+  SKIP_NOT_AI TechCrunch | 8 more iPhone Duo apps that put its foldable screen to good use
+  SKIP_NOT_AI ... +10 more
+DIVERSITY target=tools queue=2 fresh=2 deferred=36 rejected=source_daily:19,source_consecutive:1,category_consecutive:9
+  DIVERSITY_QUEUE tools:M G H M O B I N | tools:عصر نوین | AminiYT
+QUEUE_SKIPPED 31
+  QUEUE_SKIP category_consecutive | TechCrunch | Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+  QUEUE_SKIP source_daily | The Decoder | Less news coverage pushed Claude users to seek more voting guidance
+  QUEUE_SKIP source_daily | The Decoder | Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it
+  QUEUE_SKIP source_daily | The Decoder | Pangram's own CEO says people trust the AI detector more than they should
+  QUEUE_SKIP source_daily | The Decoder | AI models may be building Plato's vision of one shared factual world
+  QUEUE_SKIP source_daily | The Decoder | An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up
+  QUEUE_SKIP source_daily | The Decoder | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | datasette-llm 0.2a0
+  QUEUE_SKIP category_consecutive | TechCrunch | YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+  QUEUE_SKIP ... +21 more
+QUEUE_HELD 2
+  QUEUE_HOLD source_daily | The Decoder | Why you shouldn't blindly trust AI predictions from Silicon Valley
+  QUEUE_HOLD category_consecutive | TechCrunch | TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
+ATTEMPT 1/2 | deferred 0/3 M G H M O B I N | AI Fluency: Framework and foundations · Claude Academy | 0.8h
+  REVIEW_ITEM id=d2d2991c11 message=543
+  REVIEW_REQUIRED reason=source_not_official sent=543
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/23-00-822a35a3
+  OFFER_REVIEW source_not_official
+ATTEMPT 2/2 | deferred 0/3 عصر نوین | AminiYT | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️ | 0.8h
+  GATE_STALE 36627.2h/72h
+RESULT EMPTY attempts=4 reviews=3 deferred=37 | cost $0.001558 | tokens 19318
+  EMPTY_ATTEMPT review reason=denied_link | 🗣 ساخت اپلیکیشن در ویندوز ۱۱ بدون نیاز به برنامه‌نویسی با هوش مصنوعی مایکروسافت!
+  EMPTY_ATTEMPT review reason=denied_link | ظاهراً Alibaba داره مدل ویدیوساز جدید خودش یعنی Wan 4.0 رو خیلی بی‌سروصدا و با اسم
+  EMPTY_ATTEMPT review reason=source_not_official | AI Fluency: Framework and foundations · Claude Academy
+  EMPTY_ATTEMPT gate_stale | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-06T19:31:26Z
+# گزارش روزانه 2026-12-06 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 5 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 5، خالی 3
+
+## آمار روز
+- پست ارسال‌شده: 5 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 3 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 20
+- اسلات‌های خالی: 3
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.010827
+- توکن: 183452
+- میانگین هر پست ارسال‌شده: $0.002165
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 3 | 11 | 8 |
+| مجموع | 13 | 77 | 64 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000376 | 10539 | کتابخانه رابط کاربری برای ایجنت‌های هوش مصنوعی منتشر شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000588 | 11915 | بنچمارک OS-Omni منتشر شد؛ Claude Opus 5.5 در صدر |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000321 | 10069 | اینستاگرام محتوای هوش مصنوعی بدون برچسب را از پیشنهادها حذف می‌کند |
+| 14:00 |  | خالی | — | $0.003468 | 40398 |  |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.001474 | 9876 | محققان OpenAI و Anthropic نقصی در رمزنگاری اینترنت پیدا کردند |
+| 17:00 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000785 | 22383 | وزارت دادگستری آمریکا راهنمای هوش مصنوعی شرکت‌ها را منتشر کرد |
+| 20:30 |  | خالی | — | $0.002256 | 58954 |  |
+| 23:00 |  | خالی | — | $0.001558 | 19318 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 21
+- دلایل: از رصد آفر پیدا شد 4، لینک خارجی این پست پذیرفته نشد 14، لینک قابل استفاده ندارد 2، منبع رسمی شرکت نیست 1
+- آموزش‌های بازبینی امروز: 3 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 37
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-06.md
+SOURCE_STATUS 2026-12-06T19:31:26Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-06.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۱۵ آذر ۱۴۰۵
+پست امروز: 5 | کپی بازبینی: 0 | اسلات خالی: 3 | کل امروز: 5
+صف بازبینی: 345 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 37
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47691869436
+STATUS_CARD_END
+STATUS_SKIP reason=already_sent
