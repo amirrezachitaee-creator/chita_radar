@@ -1,0 +1,157 @@
+RUN 47638807545 | send/main | slot auto | 2026-12-06T10:31:05Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-06T14:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 5/31 | models 2/24 | security 2/11 | business 2/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 14:00
+DEFERRED_POOL 46
+  DEFERRED category_consecutive | try 0/3 | datasette-llm 0.2a0
+  DEFERRED category_consecutive | try 0/3 | OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+  DEFERRED category_consecutive | try 0/3 | OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade
+  DEFERRED source_daily | try 0/3 | YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+  DEFERRED category_daily_cap | try 1/3 | Quoting Joint statement from OpenAI and Anthropic
+SOURCE_DISCOVERY already_ran date=2026-12-06 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=195 nodate=0 nonai=0 dup=26 dup_other=0 kept=71 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=323 pending=34 leads=10 nolink=0 nonai=1 denied=2 promo=0 stale=0 before=0 dup=2 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1127,review:5 delivered=1132 window=30d
+TELEGRAM_EDU_DUPLICATES 1 skipped=worked_story
+  EDU_DUPLICATE mgh_mobin | کتاب ساخت وب‌سایت فارسی با هوش مصنوعی | از ایده تا انتشار - M G H | already main: 🚀 میزبان کلود رسماً شروع به کار کرد!
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | 🔥دسترسی رایگان به Opus 5.5 ، GPT-6.2 Sol ، Gemini 4 Neon، Carbon، Argon و بسیاری | already main: 😃 دسترسی رایگان به Fable 5.2 و بسیاری از مدل‌های دیگه
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=5db3fbb8ac message=529
+  REVIEW_REQUIRED reason=no_link sent=529
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/14-00-8a9d0340
+REVIEW_DRAFT M G H M O B I N | 📕 ساخت وب‌سایت فارسی با هوش مصنوعی | از ایده تا انتشار احتمالاً ویدیوهایی رو دیدی | 1496 chars
+  REVIEW_ITEM id=fb3ff348f0 message=530
+  REVIEW_REQUIRED reason=no_link sent=530
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/14-00-fea24d22
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ ساخت بازی‌های دوبعدی و سه‌بعدی با هوش مصنوعی جدید Pillowfort | 403 chars
+  REVIEW_ITEM id=bb7e06d034 message=531
+  REVIEW_REQUIRED reason=denied_link sent=531
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/14-00-1fb318cc
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD mgh_mobin | education | یه خبر خیلی خوب دارم 🔥
+  EDU_REVIEW leads=1 sent=1 ids=532 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-06/14-00-education/education.txt
+TELEGRAM_OFFICIAL_COURSES 1 news_eligible=yes
+  COURSE_LEAD mgh_mobin | official | AI Fluency: Framework and foundations · Claude Academy
+RELEVANCE candidates=65 kept=42 dropped=23
+  SKIP_NOT_AI TechCrunch | Jensen Huang does not recall
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI TechCrunch | TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+  SKIP_NOT_AI Crunchbase News | Biotech Startup Funding Hits Highest Level In Four Years
+  SKIP_NOT_AI Product Hunt | Google Pillowfort
+  SKIP_NOT_AI arXiv | Introspective Features for Failure Prediction in Vision-Language-Action Models
+  SKIP_NOT_AI arXiv | Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
+  SKIP_NOT_AI ... +15 more
+DIVERSITY target=tools queue=2 fresh=7 deferred=46 rejected=source_consecutive:14,category_consecutive:9
+  DIVERSITY_QUEUE models:ArchiveTell | models:KDnuggets
+QUEUE_SKIPPED 42
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade
+  QUEUE_SKIP source_consecutive | The Decoder | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models
+  QUEUE_SKIP source_consecutive | The Decoder | YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists
+  QUEUE_SKIP source_consecutive | The Decoder | Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast
+  QUEUE_SKIP source_consecutive | The Decoder | Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption
+  QUEUE_SKIP source_consecutive | The Decoder | Anthropic refuses to give the UK Parliament an unredacted METR safety report
+  QUEUE_SKIP source_consecutive | The Decoder | World's wealthiest investors are putting AI at the center of their riskiest future bets
+  QUEUE_SKIP source_consecutive | The Decoder | EU and eight major corporations launch chip and industrial AI push to catch up with the US and China
+  QUEUE_SKIP source_consecutive | The Decoder | Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them
+  QUEUE_SKIP ... +32 more
+QUEUE_HELD 6
+  QUEUE_HOLD category_consecutive | M G H M O B I N | AI Fluency: Framework and foundations · Claude Academy
+  QUEUE_HOLD category_consecutive | ArchiveTell | 🎙یک جایگزین رایگان برای ElevenLabs پیدا شد
+  QUEUE_HOLD category_consecutive | هوش مصنوعی | محمد زمانی | هر وقت بحث کار با چت‌بات‌ها و سرویس‌های هوش مصنوعی میشه، سریع پای «IP تمیز» میاد
+  QUEUE_HOLD category_consecutive | عصر نوین | AminiYT | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️
+  QUEUE_HOLD source_consecutive | The Decoder | An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up
+  QUEUE_HOLD source_consecutive | The Decoder | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web
+ATTEMPT 1/2 | deferred 0/3 ArchiveTell | ✴️ نسخه نامحدود CLAUDE FABLE 5.2 در مرورگر یا از طریق MCP | 2.4h
+  CONTENT_SUPPLEMENT +378 chars telegram
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image telegram_media
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP promo | ورودی یک پست تبلیغاتی برای دسترسی به یک مدل است و هیچ خبر مشخصی ندارد.
+ATTEMPT 2/2 | deferred 0/3 KDnuggets | Forget LLMs: Next-Concept Modeling Could Change AI Forever | 4.5h
+  TOOL_LINK candidate https://github.com/vllm-project/vllm | score 26
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://github.com/vllm-project/vllm
+  DIVERSITY_CATEGORY_CONSECUTIVE tools
+  DEFERRED category_consecutive | try 1/3
+RESULT EMPTY attempts=5 reviews=3 deferred=50 | cost $0.003468 | tokens 40398
+  EMPTY_ATTEMPT review reason=no_link | با ویدئوی دیپ‌سیک هارنس معرفیش می‌کنم
+  EMPTY_ATTEMPT review reason=no_link | 📕 ساخت وب‌سایت فارسی با هوش مصنوعی | از ایده تا انتشار احتمالاً ویدیوهایی رو دیدی
+  EMPTY_ATTEMPT review reason=denied_link | ✅ ساخت بازی‌های دوبعدی و سه‌بعدی با هوش مصنوعی جدید Pillowfort
+  EMPTY_ATTEMPT model_skip reason=ورودی یک پست تبلیغاتی برای دسترسی به یک مدل است و هیچ خبر مشخصی ندارد. | ✴️ نسخه نامحدود CLAUDE FABLE 5.2 در مرورگر یا از طریق MCP
+  EMPTY_ATTEMPT deferred reason=category_consecutive | Forget LLMs: Next-Concept Modeling Could Change AI Forever
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-06T10:32:15Z
+# گزارش روزانه 2026-12-06 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 10
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.004754
+- توکن: 72921
+- میانگین هر پست ارسال‌شده: $0.001585
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 11 | 77 | 66 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000376 | 10539 | کتابخانه رابط کاربری برای ایجنت‌های هوش مصنوعی منتشر شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000588 | 11915 | بنچمارک OS-Omni منتشر شد؛ Claude Opus 5.5 در صدر |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000321 | 10069 | اینستاگرام محتوای هوش مصنوعی بدون برچسب را از پیشنهادها حذف می‌کند |
+| 14:00 |  | خالی | — | $0.003468 | 40398 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 11
+- دلایل: از رصد آفر پیدا شد 4، لینک خارجی این پست پذیرفته نشد 5، لینک قابل استفاده ندارد 2
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-06.md
+SOURCE_STATUS 2026-12-06T10:32:15Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-06.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۱۵ آذر ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 3
+صف بازبینی: 335 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47638807545
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
