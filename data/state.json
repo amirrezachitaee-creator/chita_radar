@@ -1,41 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T19:31:26.056Z",
+  "updatedAt": "2026-12-07T05:02:37.865Z",
   "seen": {
-    "url:0b47ae94b8dc6c92": {
-      "at": "2026-11-06T19:31:25.698Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-06T23:00+03:30",
-      "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web"
-    },
-    "title:b6bedf6e7df3868e": {
-      "at": "2026-11-06T19:31:25.698Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-06T23:00+03:30",
-      "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web"
-    },
-    "url:52694b8b1d142449": {
-      "at": "2026-11-07T05:00:59.614Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-11-07T08:30+03:30",
-      "title": "Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout",
-      "url": "https://huggingface.co/papers/2611.08376"
-    },
-    "title:97b5d0faaaee18b4": {
-      "at": "2026-11-07T05:00:59.614Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-11-07T08:30+03:30",
-      "title": "Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout",
-      "url": "https://huggingface.co/papers/2611.08376"
-    },
     "url:2ba86ede56413468": {
       "at": "2026-11-07T05:03:20.189Z",
       "decision": "qa_failed",
@@ -25952,6 +25918,177 @@
       "slot": "2026-12-06T23:00+03:30",
       "title": "AI Fluency: Framework and foundations · Claude Academy",
       "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations"
+    },
+    "offerwatch:1cd6ad7a729bda16": {
+      "at": "2026-12-07T05:01:10.832Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits"
+    },
+    "offerwatch:5b04604fbc2458c7": {
+      "at": "2026-12-07T05:01:11.008Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "offerwatch:4cfad1e6de681838": {
+      "at": "2026-12-07T05:01:11.184Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/"
+    },
+    "url:0a6ad48ae8f00641": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🎧 دریافت رایگان 10 یورو اعتبار برای API مدل DeepSeek V4.1 Flash (بدون سانسور)",
+      "url": "https://t.me/ArchiveTell/8828"
+    },
+    "title:431bfe78ef56bf86": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🎧 دریافت رایگان 10 یورو اعتبار برای API مدل DeepSeek V4.1 Flash (بدون سانسور)",
+      "url": "https://t.me/ArchiveTell/8828"
+    },
+    "url:ee61b64a3cb1eee8": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🧠 مدل SubQ Savant 1.4 با پنجرهٔ ۴٫۱۹ میلیون توکنی ⠀ مدل استدلالی Subquadratic پنجرهٔ متنی",
+      "url": "https://t.me/ArchiveTell/8825"
+    },
+    "title:fdfd88f2ffd047d3": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🧠 مدل SubQ Savant 1.4 با پنجرهٔ ۴٫۱۹ میلیون توکنی ⠀ مدل استدلالی Subquadratic پنجرهٔ متنی",
+      "url": "https://t.me/ArchiveTell/8825"
+    },
+    "url:b2250057912dffea": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "url": "https://arxiv.org/abs/2612.07456v1"
+    },
+    "title:3a5766167f9fccfa": {
+      "at": "2026-12-07T05:01:24.013Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "url": "https://arxiv.org/abs/2612.07456v1"
+    },
+    "url:757b1d8e0ca11546": {
+      "at": "2026-12-07T05:01:30.506Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "✅ معاون اجرایی رئیس‌جمهور، در بازدید از نمایشگاه ملی هوش مصنوعی این فناوری رو ابزاری برای",
+      "url": "https://t.me/techiin_ir/20953"
+    },
+    "title:302ffe0794945af0": {
+      "at": "2026-12-07T05:01:30.506Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "✅ معاون اجرایی رئیس‌جمهور، در بازدید از نمایشگاه ملی هوش مصنوعی این فناوری رو ابزاری برای",
+      "url": "https://t.me/techiin_ir/20953"
+    },
+    "url:2d71eb979ce153dd": {
+      "at": "2026-12-07T05:01:43.629Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets"
+    },
+    "title:b89251558f9fb74e": {
+      "at": "2026-12-07T05:01:43.629Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets"
+    },
+    "url:4a2e47593504bf01": {
+      "at": "2026-12-07T05:01:47.565Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+    },
+    "title:cacff3e499ea6dc7": {
+      "at": "2026-12-07T05:01:47.565Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+    },
+    "url:beb3035c3538eae0": {
+      "at": "2026-12-07T05:01:51.020Z",
+      "decision": "review",
+      "reason": "model_skip",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🌐 با توضیح ایده‌ات، سایت بساز!",
+      "url": "https://www.webild.io/%E2%81%A0"
+    },
+    "title:0415e12a8df30d69": {
+      "at": "2026-12-07T05:01:51.020Z",
+      "decision": "review",
+      "reason": "model_skip",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "🌐 با توضیح ایده‌ات، سایت بساز!",
+      "url": "https://www.webild.io/%E2%81%A0"
+    },
+    "url:71c114a1eb5455c6": {
+      "at": "2026-12-07T05:02:37.860Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "url": "https://arxiv.org/abs/2612.07530v1"
+    },
+    "title:666d599d18ba5497": {
+      "at": "2026-12-07T05:02:37.860Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-07T08:30+03:30",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "url": "https://arxiv.org/abs/2612.07530v1"
     }
   },
   "deferred": {
@@ -26176,56 +26313,6 @@
       },
       "detail": "tools"
     },
-    "defer:url:2d71eb979ce153dd": {
-      "id": "defer:url:2d71eb979ce153dd",
-      "at": "2026-12-04T19:31:22.831Z",
-      "firstAt": "2026-12-04T19:31:22.831Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:2d71eb979ce153dd",
-        "title:b89251558f9fb74e"
-      ],
-      "canonical": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets",
-      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-        "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-        "canonical": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets",
-        "published": "Fri, 04 Dec 2026 19:11:44 +0000",
-        "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png"
-        ],
-        "ageHours": 0.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:2d71eb979ce153dd",
-          "title:b89251558f9fb74e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:0924b22abc76a465": {
       "id": "defer:url:0924b22abc76a465",
       "at": "2026-12-04T19:31:22.831Z",
@@ -26420,53 +26507,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:5eca8860eaebf67e": {
-      "id": "defer:url:5eca8860eaebf67e",
-      "at": "2026-12-05T08:01:46.607Z",
-      "firstAt": "2026-12-05T08:01:46.607Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:5eca8860eaebf67e",
-        "title:d210c83a72bdb4c2"
-      ],
-      "canonical": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "link": "https://huggingface.co/blog/qwen4",
-        "canonical": "https://huggingface.co/blog/qwen4",
-        "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/qwen4",
-        "images": [],
-        "ageHours": 32,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:5eca8860eaebf67e",
-          "title:d210c83a72bdb4c2"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ba04b21d92e02397": {
       "id": "defer:url:ba04b21d92e02397",
       "at": "2026-12-05T08:01:46.607Z",
@@ -26513,53 +26553,6 @@
         "keys": [
           "url:ba04b21d92e02397",
           "title:dfb7959dab27228d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d5586bff1aad9fb6": {
-      "id": "defer:url:d5586bff1aad9fb6",
-      "at": "2026-12-05T10:32:05.143Z",
-      "firstAt": "2026-12-05T10:32:05.143Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:d5586bff1aad9fb6",
-        "title:b2d3231d0a28e6cb"
-      ],
-      "canonical": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "Sierra completes 3 months of work in 2 days with Codex",
-        "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "canonical": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-        "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "images": [],
-        "ageHours": 34.5,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:d5586bff1aad9fb6",
-          "title:b2d3231d0a28e6cb"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27634,54 +27627,6 @@
         "keys": [
           "url:ee3d52cda64276dd",
           "title:eab81e79b27c12a2"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:4a2e47593504bf01": {
-      "id": "defer:url:4a2e47593504bf01",
-      "at": "2026-12-06T16:56:22.410Z",
-      "firstAt": "2026-12-06T16:56:22.410Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:4a2e47593504bf01",
-        "title:cacff3e499ea6dc7"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-        "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-        "canonical": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-        "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-        "images": [],
-        "ageHours": 0.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:4a2e47593504bf01",
-          "title:cacff3e499ea6dc7"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -33766,6 +33711,14 @@
       "cost": 0.0015575112,
       "tokens": 19318,
       "posts": []
+    },
+    "2026-12-07T08:30+03:30": {
+      "at": "2026-12-07T05:02:37.860Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0021689248,
+      "tokens": 48699,
+      "posts": []
     }
   },
   "published": [
@@ -37684,152 +37637,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8823,
-      "last_at": "2026-12-06T15:18:14+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 8833,
+      "last_at": "2026-12-06T22:21:24+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "ai_farshad": {
       "last_id": 6595,
       "last_at": "2026-12-06T19:17:52+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "Mohammad_zammani": {
       "last_id": 7341,
       "last_at": "2026-12-06T17:20:02+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "techiin_ir": {
-      "last_id": 20951,
-      "last_at": "2026-12-05T09:47:14+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 20953,
+      "last_at": "2026-12-05T16:01:08+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "web3nabu": {
-      "last_id": 2228,
-      "last_at": "2026-12-05T21:57:59+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 2232,
+      "last_at": "2026-12-06T22:47:13+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "asrnovin_ir": {
       "last_id": 11612,
       "last_at": "2026-12-06T18:38:00+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "shayanode": {
-      "last_id": 309,
-      "last_at": "2026-12-06T16:05:13+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 310,
+      "last_at": "2026-12-06T16:08:26+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "codecloude": {
-      "last_id": 2658,
-      "last_at": "2026-12-06T18:24:06+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 2659,
+      "last_at": "2026-12-06T22:12:09+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "dunijet_ai": {
       "last_id": 2680,
       "last_at": "2026-12-06T15:17:56+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "MatinSenPaii": {
-      "last_id": 6042,
-      "last_at": "2026-12-06T10:20:19+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "last_id": 6043,
+      "last_at": "2026-12-06T20:23:21+00:00",
+      "checked_at": "2026-12-07T05:01:03.033Z"
     },
     "thenimaonAI": {
       "last_id": 666,
       "last_at": "2026-12-05T16:08:29+00:00",
-      "checked_at": "2026-12-06T19:30:55.575Z"
+      "checked_at": "2026-12-07T05:01:03.033Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-22|tg-techiin|https://t.me/techiin_ir/20829",
-      "date": "2026-11-22",
-      "at": "2026-11-22T20:15:44.713Z",
-      "source": "tg-techiin",
-      "title": "✅ سهام شرکت آنتروپیک، مالک مدل هوش مصنوعی کلاد، پس از عرضه اولیه 25 درصد سقوط",
-      "url": "https://t.me/techiin_ir/20829",
-      "reason": "denied_link",
-      "slot": "2026-11-22T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|offer-watch:ai-free|https://aifree.dev/free-api-credits",
-      "date": "2026-11-23",
-      "at": "2026-11-23T05:01:00.428Z",
-      "source": "offer-watch:ai-free",
-      "title": "Free API access falls into three groups.",
-      "url": "https://aifree.dev/free-api-credits",
-      "reason": "offer_watch",
-      "slot": "2026-11-23T08:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|offer-watch:perq|https://perq.sh/",
-      "date": "2026-11-23",
-      "at": "2026-11-23T05:01:00.428Z",
-      "source": "offer-watch:perq",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/",
-      "reason": "offer_watch",
-      "slot": "2026-11-23T08:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-matin-senpai|https://t.me/MatinSenPaii/5957",
-      "date": "2026-11-23",
-      "at": "2026-11-23T05:01:00.428Z",
-      "source": "tg-matin-senpai",
-      "title": "۱. مجسمه (Seedream 5.5، نسبت 3:4، کیفیت 2K)",
-      "url": "https://t.me/MatinSenPaii/5957",
-      "reason": "denied_link",
-      "slot": "2026-11-23T08:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-matin-senpai|https://t.me/MatinSenPaii/5958",
-      "date": "2026-11-23",
-      "at": "2026-11-23T05:01:00.428Z",
-      "source": "tg-matin-senpai",
-      "title": "ویدئوهای AI رو دیگه نمیشه از واقعیت تشخیص داد | Seedance 2.5 4K",
-      "url": "https://t.me/MatinSenPaii/5958",
-      "reason": "denied_link",
-      "slot": "2026-11-23T08:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-23|tg-archive-tell|https://t.me/ArchiveTell/8529",
       "date": "2026-11-23",
@@ -41477,6 +41370,66 @@
       "slot": "2026-12-06T23:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|offer-watch:ai-free|https://aifree.dev/free-api-credits",
+      "date": "2026-12-07",
+      "at": "2026-12-07T05:01:03.033Z",
+      "source": "offer-watch:ai-free",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits",
+      "reason": "offer_watch",
+      "slot": "2026-12-07T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-07",
+      "at": "2026-12-07T05:01:03.033Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-07T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|offer-watch:free-inference|https://www.freeinference.dev/",
+      "date": "2026-12-07",
+      "at": "2026-12-07T05:01:03.033Z",
+      "source": "offer-watch:free-inference",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/",
+      "reason": "offer_watch",
+      "slot": "2026-12-07T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-techiin|https://t.me/techiin_ir/20953",
+      "date": "2026-12-07",
+      "at": "2026-12-07T05:01:03.033Z",
+      "source": "tg-techiin",
+      "title": "✅ معاون اجرایی رئیس‌جمهور، در بازدید از نمایشگاه ملی هوش مصنوعی این فناوری رو ابزاری برای",
+      "url": "https://t.me/techiin_ir/20953",
+      "reason": "denied_link",
+      "slot": "2026-12-07T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-shayanode|https://www.webild.io/⁠",
+      "date": "2026-12-07",
+      "at": "2026-12-07T05:01:03.033Z",
+      "source": "tg-shayanode",
+      "title": "🌐 با توضیح ایده‌ات، سایت بساز!",
+      "url": "https://www.webild.io/⁠",
+      "reason": "model_skip",
+      "slot": "2026-12-07T08:30+03:30",
+      "kind": "tool",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -41875,10 +41828,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-06",
-    "at": "2026-12-06T05:01:02.322Z",
-    "found": 4,
-    "delivered": 4
+    "lastDate": "2026-12-07",
+    "at": "2026-12-07T05:01:03.033Z",
+    "found": 3,
+    "delivered": 3
   },
   "openOffers": {
     "blog.google": {
@@ -41900,7 +41853,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-06T13:31:00.253Z",
+      "lastCheck": "2026-12-07T05:01:03.033Z",
       "status": "active",
       "misses": 0
     }
