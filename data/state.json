@@ -1,23 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T13:32:32.060Z",
+  "updatedAt": "2026-12-07T17:02:54.931Z",
   "seen": {
-    "url:5a90caffb2c87d2e": {
-      "at": "2026-11-07T13:31:10.360Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-07T17:00+03:30",
-      "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-      "url": "https://huggingface.co/blog/allenai/toyblocks"
-    },
-    "title:d1f0e8057ebfb3f3": {
-      "at": "2026-11-07T13:31:10.360Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-07T17:00+03:30",
-      "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-      "url": "https://huggingface.co/blog/allenai/toyblocks"
-    },
     "offerwatch:e6d61feed88ab758": {
       "at": "2026-11-07T19:30:44.034Z",
       "decision": "review",
@@ -26345,132 +26329,189 @@
       "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
       "benchmark": false
+    },
+    "url:09ce535891bbbbe6": {
+      "at": "2026-12-07T17:01:32.863Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS",
+      "url": "https://pyimagesearch.com/2026/12/07/building-a-multimodal-rag-chatbot-with-qwen3-embedding-and-faiss"
+    },
+    "title:c06636817af22252": {
+      "at": "2026-12-07T17:01:32.863Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS",
+      "url": "https://pyimagesearch.com/2026/12/07/building-a-multimodal-rag-chatbot-with-qwen3-embedding-and-faiss"
+    },
+    "url:09f91c3723f4850b": {
+      "at": "2026-12-07T17:01:38.966Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "⚡ BingoVPN | اول تست کن، بعد بخر!",
+      "url": "https://t.me/ArchiveTell/8844"
+    },
+    "title:f2c642e597914c94": {
+      "at": "2026-12-07T17:01:38.966Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "⚡ BingoVPN | اول تست کن، بعد بخر!",
+      "url": "https://t.me/ArchiveTell/8844"
+    },
+    "url:cde2e28edbc7f9e5": {
+      "at": "2026-12-07T17:01:45.308Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "Ⓜ️متا بالاخره از اولین گجت اختصاصی خودش برای دستیار هوش مصنوعی‌ش یعنی Muse رونمایی کرد؛ دستگاهی",
+      "url": "https://t.me/Mohammad_zammani/7347"
+    },
+    "title:d092bcb25648a2e6": {
+      "at": "2026-12-07T17:01:45.308Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "Ⓜ️متا بالاخره از اولین گجت اختصاصی خودش برای دستیار هوش مصنوعی‌ش یعنی Muse رونمایی کرد؛ دستگاهی",
+      "url": "https://t.me/Mohammad_zammani/7347"
+    },
+    "url:a276b8f63a6e3698": {
+      "at": "2026-12-07T17:02:01.291Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "گوگل ظاهراً همین الان داره به صورت مخفیانه مدل‌های جدیدش رو داخل پلتفرم Antigravity تست میکنه",
+      "url": "https://t.me/Mohammad_zammani/7346"
+    },
+    "title:470b24aff91a96d5": {
+      "at": "2026-12-07T17:02:01.291Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "گوگل ظاهراً همین الان داره به صورت مخفیانه مدل‌های جدیدش رو داخل پلتفرم Antigravity تست میکنه",
+      "url": "https://t.me/Mohammad_zammani/7346"
+    },
+    "url:c0038420b5f1aca6": {
+      "at": "2026-12-07T17:02:10.348Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "🔥علی‌بابا QwenWork 2.0 رو منتشر کرد و الان میتونید رو سیستمتون نصب کنید",
+      "url": "https://t.me/codecloude/2663"
+    },
+    "title:1dbd608f1f231cbc": {
+      "at": "2026-12-07T17:02:10.348Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "🔥علی‌بابا QwenWork 2.0 رو منتشر کرد و الان میتونید رو سیستمتون نصب کنید",
+      "url": "https://t.me/codecloude/2663"
+    },
+    "url:235347ad4504e90c": {
+      "at": "2026-12-07T17:02:10.658Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "تا چند روزه آینده دوره ی آفلاین ادیت با هوش مصنوعی هم آماده میشه که یک",
+      "url": "https://t.me/miladxtalks/263"
+    },
+    "title:008c970a749f12a8": {
+      "at": "2026-12-07T17:02:10.658Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "تا چند روزه آینده دوره ی آفلاین ادیت با هوش مصنوعی هم آماده میشه که یک",
+      "url": "https://t.me/miladxtalks/263"
+    },
+    "url:af39b35df4023a1b": {
+      "at": "2026-12-07T17:02:12.470Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "خبر خووووب 🔻️",
+      "url": "https://stan.store/shabnamhsn/p/socialmedia-ymzgrf4b"
+    },
+    "title:f8eae354db174327": {
+      "at": "2026-12-07T17:02:12.470Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "خبر خووووب 🔻️",
+      "url": "https://stan.store/shabnamhsn/p/socialmedia-ymzgrf4b"
+    },
+    "url:5b5ba828e8323092": {
+      "at": "2026-12-07T17:02:13.816Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "آموزش امشب خیلی خفنه ها...",
+      "url": "https://t.me/asrnovin_ir/11617"
+    },
+    "title:86da411839ecee73": {
+      "at": "2026-12-07T17:02:13.816Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "آموزش امشب خیلی خفنه ها...",
+      "url": "https://t.me/asrnovin_ir/11617"
+    },
+    "url:462a53bc5f010fa4": {
+      "at": "2026-12-07T17:02:19.101Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "✅ بالاخره صدور گواهینامه موتورسیکلت بانوان وارد فاز اجرایی شد",
+      "url": "http://helixworld.ai/"
+    },
+    "title:713b3d22c4d9fdb4": {
+      "at": "2026-12-07T17:02:19.101Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "✅ بالاخره صدور گواهینامه موتورسیکلت بانوان وارد فاز اجرایی شد",
+      "url": "http://helixworld.ai/"
+    },
+    "url:18005d83dd696c2e": {
+      "at": "2026-12-07T17:02:54.926Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
+      "url": "http://github.com/openai/mcpfs",
+      "benchmark": false
+    },
+    "title:8e5dcfada6b58168": {
+      "at": "2026-12-07T17:02:54.926Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-07T20:30+03:30",
+      "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
+      "url": "http://github.com/openai/mcpfs",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:0414407830a8c39b": {
-      "id": "defer:url:0414407830a8c39b",
-      "at": "2026-12-04T17:01:56.748Z",
-      "firstAt": "2026-12-04T17:01:56.748Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:0414407830a8c39b",
-        "title:da66e076224dcce3"
-      ],
-      "canonical": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
-      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-        "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-        "canonical": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
-        "published": "Fri, 04 Dec 2026 15:18:53 +0000",
-        "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave.png"
-        ],
-        "ageHours": 1.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:0414407830a8c39b",
-          "title:da66e076224dcce3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:26e0a4302b79cbe2": {
-      "id": "defer:url:26e0a4302b79cbe2",
-      "at": "2026-12-06T08:02:12.770Z",
-      "firstAt": "2026-12-04T17:01:56.748Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "source_daily",
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:26e0a4302b79cbe2",
-        "title:454df16d278dfddd"
-      ],
-      "canonical": "https://anymodel.org/en/authenticity",
-      "title": "🔥10 میلیون توکن برای Fable 5.2 و GPT-6.2",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "🔥10 میلیون توکن برای Fable 5.2 و GPT-6.2",
-        "link": "https://anymodel.org/en/authenticity",
-        "canonical": "https://anymodel.org/en/authenticity",
-        "messageText": "🔥10 میلیون توکن برای Fable 5.2 و GPT-6.2\n\nدر AnyModel، مدل‌های Fable 5.2، GPT-6.2 Astra و Sol اضافه شده‌اند. همه این سه مدل را می‌توان از طریق یک کلید API به ویرایشگر خود متصل کرد.\n\n🟢نحوه دریافت توکن‌ها\n> در وب‌سایت ثبت‌نام کنید – 5 میلیون توکن دریافت خواهید کرد.\n> حساب Telegram خود را به آن متصل کنید – 5 میلیون توکن دیگر دریافت خواهید کرد.\n> یک کلید API ایجاد کنید و آن را در تنظیمات IDE/CLI خود وارد کنید.\n\nBase URL: \n\nاین سرویس شناخته‌شده است و حتی آزمون‌هایی هم برای تایید اصالت مدل‌هایش وجود دارد.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤19🙏1🫡1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/8755",
-        "published": "2026-12-04T13:33:50+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn1.telesco.pe/file/Nd02p3jrSRs4qK4YpIOm9nN1Ze9XVVp8H2xXTFJZqU1HKIFJZyD7V3YWQimgTdiFw6h_n3UX8c9k6V5er8b9dJPvTmk1Eei68f0bJrN44NhimOnL1zg5o6KWE6q_f3P-eSFzWn-8-ZZjy5ln7h5wJ4AyoJIl8PWFtyD0CNS90iwsZbnXlauxNI01YLbMy3rjOY5AWB3xint0HF-Cu_pEScSJ2JdyLFzHvGJ6re_fhs_W8wgo3FmlCFJc-Yp0mkS4LZn1IZwFLidyNRmgVbVKB-YOOSq0uTlziUG2l5eu7OqfTb9rmIWvjoIhM0SEQByUwAz4YD8Er65Tn1gMWWvYfg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://anymodel.org/",
-          "https://anymodel.org/en/authenticity",
-          "https://anymodel.org/v1"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:26e0a4302b79cbe2",
-          "title:454df16d278dfddd"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 8755,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false,
-        "deferred": {
-          "id": "defer:url:26e0a4302b79cbe2",
-          "attempts": 0
-        }
-      },
-      "detail": "tools"
-    },
     "defer:url:0924b22abc76a465": {
       "id": "defer:url:0924b22abc76a465",
       "at": "2026-12-04T19:31:22.831Z",
@@ -27721,73 +27762,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:18005d83dd696c2e": {
-      "id": "defer:url:18005d83dd696c2e",
-      "at": "2026-12-07T10:31:17.681Z",
-      "firstAt": "2026-12-07T10:31:17.681Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:18005d83dd696c2e",
-        "title:8e5dcfada6b58168"
-      ],
-      "canonical": "http://github.com/openai/mcpfs",
-      "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
-      "candidate": {
-        "sourceId": "tg-dunijet-ai",
-        "sourceName": "دانیجت | Dunijet",
-        "sourceType": "telegram_channel",
-        "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
-        "link": "http://github.com/openai/mcpfs",
-        "canonical": "http://github.com/openai/mcpfs",
-        "messageText": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل می‌کنه به یه فولدر معمولی؛ ایجنت می‌تونه محتویاتش رو مثل فایل بخونه، توش سرچ کنه و ابزارهاش رو مثل دستورات ترمینال اجرا کنه.\n\nیعنی به جای اینکه همه ابزارهای MCP از اول بریزن توی Context ایجنت، هر ابزاری که لازم داشت رو پیدا و استفاده می‌کنه.\n\ngithub.com/openai/mcpfs\n\n@dunijet_ai\n\n❤1",
-        "leadPostUrl": "https://t.me/dunijet_ai/2682",
-        "published": "2026-12-07T09:42:40+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/bSU2kTriK3y6w8eVdVCy4mWA0bFY4dYoHMg_hbCByjNFEYm-axyu3kLBZBYutbbr1aeA45sjF6bJtYuikUPfUwIowU2AKBP7str9_stpPisgnRn2aIgCLF1osk24WWkfYMM4VCWOHVoYbC55tZ_PF6tWN-BAQx4qC1Rc31Qf7LjQRG3qysO9R_WDHwmG0_i9_epZVw_AGDuCeoJXHZ_OVs9gCnN35Eg_dqh3KA9e9dhlR8aEtmS46EjoYrlKWH6WZ2ui2WPs6rM5j8SraG61QmKFutngDTB7U4y30CvXELfxst6Dbskf86MvXX7vuEavdTuTkXTYrupTmqaph4kzzw.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://github.com/openai/mcpfs"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "security",
-          "business"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:18005d83dd696c2e",
-          "title:8e5dcfada6b58168"
-        ],
-        "leadSource": "dunijet_ai",
-        "leadMessageId": 2682,
-        "leadChannelUrl": "https://t.me/dunijet_ai",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:0e97997b1c2eba4b": {
       "id": "defer:url:0e97997b1c2eba4b",
       "at": "2026-12-07T10:31:17.681Z",
@@ -28162,6 +28136,206 @@
         "keys": [
           "url:506897dade422ccd",
           "title:c5548b3640732d1a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:eb4d73a9601e10c9": {
+      "id": "defer:url:eb4d73a9601e10c9",
+      "at": "2026-12-07T17:02:19.122Z",
+      "firstAt": "2026-12-07T17:02:19.122Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:eb4d73a9601e10c9",
+        "title:606ea2090e30d030"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+        "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "canonical": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules",
+        "published": "Mon, 07 Dec 2026 16:09:36 +0000",
+        "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:eb4d73a9601e10c9",
+          "title:606ea2090e30d030"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:82cf5b14455a2aed": {
+      "id": "defer:url:82cf5b14455a2aed",
+      "at": "2026-12-07T17:02:19.122Z",
+      "firstAt": "2026-12-07T17:02:19.122Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:82cf5b14455a2aed",
+        "title:bc63e196e200e506"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+        "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "canonical": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+        "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+        "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "images": [],
+        "ageHours": 1.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:82cf5b14455a2aed",
+          "title:bc63e196e200e506"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1b7216e1499600c0": {
+      "id": "defer:url:1b7216e1499600c0",
+      "at": "2026-12-07T17:02:19.122Z",
+      "firstAt": "2026-12-07T17:02:19.122Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:1b7216e1499600c0",
+        "title:a2bfe680cff1c6d4"
+      ],
+      "canonical": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+        "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+        "canonical": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
+        "published": "Mon, 07 Dec 2026 15:37:59 +0000",
+        "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg"
+        ],
+        "ageHours": 1.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:1b7216e1499600c0",
+          "title:a2bfe680cff1c6d4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f39f160e0a7e374c": {
+      "id": "defer:url:f39f160e0a7e374c",
+      "at": "2026-12-07T17:02:19.122Z",
+      "firstAt": "2026-12-07T17:02:19.122Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:f39f160e0a7e374c",
+        "title:f3d6b2bf74eef5ae"
+      ],
+      "canonical": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+        "canonical": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
+        "published": "Mon, 07 Dec 2026 14:27:44 +0000",
+        "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-500x500.jpg"
+        ],
+        "ageHours": 2.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:f39f160e0a7e374c",
+          "title:f3d6b2bf74eef5ae"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -34183,6 +34357,37 @@
           "at": "2026-12-07T13:32:32.055Z"
         }
       ]
+    },
+    "2026-12-07T20:30+03:30": {
+      "at": "2026-12-07T17:02:54.926Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "OpenAI ابزار MCP Filesystem را منتشر کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/20-30",
+      "messageId": 245,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0023068135999999998,
+      "tokens": 40772,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "OpenAI ابزار MCP Filesystem را منتشر کرد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 245,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/20-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0006213312,
+          "tokens": 12146,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-07T17:02:54.926Z"
+        }
+      ]
     }
   },
   "published": [
@@ -38187,156 +38392,114 @@
       "sourceTitle": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
       "sourceText": "The website for the American Bar Association (ABA) has been down for more than a week due to a barrage of threats fueled by artificial intelligence, the organization said.\nThe website has been disabled since November 24, the organization said in an emailed statement Friday.\n“The ABA website is currently unavailable as we experience a high volume of AI-powered malicious activity,” the website landing page said. “Until remediation efforts and testing are completed, we will not have a definitive time frame for reintroduction of the website.”\nThe organization sought to normalize its woes, emphasizing in the website statement that in recent weeks other sites across the globe have confronted similar incidents.\nThe ABA is indeed the latest organization to suffer what has become a wave of AI-powered outages, a group that includes the U.K. Department for Work and Pensions and the government of Canada.\nThe association — which serves 150,000 paying members and is the largest voluntary legal group in the country — has said the website is used to renew memberships, leading to a suspension of that service until it is restored.\nA spokesperson for the ABA declined to address whether sensitive information was breached and subject to a ransom demand.\nOn December 1, another major bar organization, the Texas Bar, took down its website while it probed “suspicious activity.” That site, first pulled offline November 22, was restored Thursday.\nThe Texas bar had previously shared a hack of its continuing education website impacted about 3,400 clients' information.\nIncreasing attacks on the legal se",
       "at": "2026-12-07T13:32:32.056Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-07T20:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "OpenAI ابزار MCP Filesystem را منتشر کرد",
+      "why": "این ابزار به توسعه‌دهنده‌ها اجازه می‌ده تا با ابزارهای آشنا و ساده، مستقیم با سرورهای MCP کار کنن و نیازی به نوشتن کد اختصاصی نباشه.",
+      "dedupe_key": "openai-mcpfs-filesystem-tools",
+      "post_key": "2026-12-07/20-30/1",
+      "sourceId": "tg-dunijet-ai",
+      "sourceName": "دانیجت | Dunijet",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://github.com/openai/mcpfs",
+      "sourceTitle": "GitHub - openai/mcpfs: MCP Filesystem Tools",
+      "sourceText": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل می‌کنه به یه فولدر معمولی؛ ایجنت می‌تونه محتویاتش رو مثل فایل بخونه، توش سرچ کنه و ابزارهاش رو مثل دستورات ترمینال اجرا کنه.\n\nیعنی به جای اینکه همه ابزارهای MCP از اول بریزن توی Context ایجنت، هر ابزاری که لازم داشت رو پیدا و استفاده می‌کنه.\n\ngithub.com/openai/mcpfs\n\n@dunijet_ai\n\n❤1",
+      "at": "2026-12-07T17:02:54.927Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8840,
-      "last_at": "2026-12-07T11:15:53+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 8844,
+      "last_at": "2026-12-07T16:30:02+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "ai_farshad": {
-      "last_id": 6597,
-      "last_at": "2026-12-07T11:47:50+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 6599,
+      "last_at": "2026-12-07T16:37:38+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7345,
-      "last_at": "2026-12-07T10:41:02+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 7347,
+      "last_at": "2026-12-07T15:44:40+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "techiin_ir": {
-      "last_id": 20959,
-      "last_at": "2026-12-06T09:25:20+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 20960,
+      "last_at": "2026-12-06T09:25:37+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "web3nabu": {
       "last_id": 2232,
       "last_at": "2026-12-06T22:47:13+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "asrnovin_ir": {
-      "last_id": 11616,
-      "last_at": "2026-12-07T11:55:02+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 11618,
+      "last_at": "2026-12-07T14:32:03+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "shayanode": {
-      "last_id": 313,
-      "last_at": "2026-12-06T16:18:47+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 314,
+      "last_at": "2026-12-06T16:19:13+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "codecloude": {
-      "last_id": 2662,
-      "last_at": "2026-12-07T12:50:27+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 2663,
+      "last_at": "2026-12-07T14:33:05+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "dunijet_ai": {
-      "last_id": 2683,
-      "last_at": "2026-12-07T10:46:26+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 2684,
+      "last_at": "2026-12-07T15:37:57+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "miladxtalks": {
-      "last_id": 261,
-      "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 263,
+      "last_at": "2026-12-07T15:05:13+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "MatinSenPaii": {
-      "last_id": 6048,
-      "last_at": "2026-12-07T10:41:58+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "last_id": 6049,
+      "last_at": "2026-12-07T16:22:55+00:00",
+      "checked_at": "2026-12-07T17:01:22.236Z"
     },
     "thenimaonAI": {
       "last_id": 674,
       "last_at": "2026-12-07T11:14:00+00:00",
-      "checked_at": "2026-12-07T13:31:01.830Z"
+      "checked_at": "2026-12-07T17:01:22.236Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-23|tg-matin-senpai|https://t.me/MatinSenPaii/5964",
-      "date": "2026-11-23",
-      "at": "2026-11-23T17:01:07.458Z",
-      "source": "tg-matin-senpai",
-      "title": "جنسن هوآنگ دوباره به سمت مدیر عاملی انویدیا منصوب شد😳",
-      "url": "https://t.me/MatinSenPaii/5964",
-      "reason": "denied_link",
-      "slot": "2026-11-23T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-archive-tell|https://t.me/ArchiveTell/8543",
-      "date": "2026-11-23",
-      "at": "2026-11-23T17:01:07.458Z",
-      "source": "tg-archive-tell",
-      "title": "یک نمایش جذاب از سوی شرکت انویدیا😂",
-      "url": "https://t.me/ArchiveTell/8543",
-      "reason": "denied_link",
-      "slot": "2026-11-23T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7264",
-      "date": "2026-11-23",
-      "at": "2026-11-23T17:01:07.458Z",
-      "source": "tg-mohammad-zammani",
-      "title": "فقط ۱۲ روز بعد از اینکه جنسن هوانگ از انویدیا کناره‌گیری کرد، دوباره رسماً به شرکتی",
-      "url": "https://t.me/Mohammad_zammani/7264",
-      "reason": "denied_link",
-      "slot": "2026-11-23T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-techiin|https://t.me/techiin_ir/20835",
-      "date": "2026-11-23",
-      "at": "2026-11-23T17:01:07.458Z",
-      "source": "tg-techiin",
-      "title": "✅ امکان اتصال به api هوش‌مصنوعی‌ها در درگاه توسعه‌دهندگان هلیکس‌ورلد",
-      "url": "https://t.me/techiin_ir/20835",
-      "reason": "denied_link",
-      "slot": "2026-11-23T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|kdnuggets|https://www.kdnuggets.com/5-lightweight-alternatives-to-mcp-for-giving-ai-agents-tools",
-      "date": "2026-11-23",
-      "at": "2026-11-23T17:01:07.458Z",
-      "source": "kdnuggets",
-      "title": "5 Lightweight Alternatives to MCP for Giving AI Agents Tools - KDnuggets",
-      "url": "https://www.kdnuggets.com/5-lightweight-alternatives-to-mcp-for-giving-ai-agents-tools",
-      "reason": "qa_failed",
-      "slot": "2026-11-23T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-23|tg-pedram-gholizadeh|https://t.me/pedramgholizadeh/817",
       "date": "2026-11-23",
@@ -41996,16 +42159,57 @@
       "slot": "2026-12-07T17:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-archive-tell|https://t.me/ArchiveTell/8844",
+      "date": "2026-12-07",
+      "at": "2026-12-07T17:01:22.236Z",
+      "source": "tg-archive-tell",
+      "title": "⚡ BingoVPN | اول تست کن، بعد بخر!",
+      "url": "https://t.me/ArchiveTell/8844",
+      "reason": "denied_link",
+      "slot": "2026-12-07T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7347",
+      "date": "2026-12-07",
+      "at": "2026-12-07T17:01:22.236Z",
+      "source": "tg-mohammad-zammani",
+      "title": "Ⓜ️متا بالاخره از اولین گجت اختصاصی خودش برای دستیار هوش مصنوعی‌ش یعنی Muse رونمایی کرد؛ دستگاهی",
+      "url": "https://t.me/Mohammad_zammani/7347",
+      "reason": "denied_link",
+      "slot": "2026-12-07T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7346",
+      "date": "2026-12-07",
+      "at": "2026-12-07T17:01:22.236Z",
+      "source": "tg-mohammad-zammani",
+      "title": "گوگل ظاهراً همین الان داره به صورت مخفیانه مدل‌های جدیدش رو داخل پلتفرم Antigravity تست میکنه",
+      "url": "https://t.me/Mohammad_zammani/7346",
+      "reason": "denied_link",
+      "slot": "2026-12-07T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-codecloude|https://t.me/codecloude/2663",
+      "date": "2026-12-07",
+      "at": "2026-12-07T17:01:22.236Z",
+      "source": "tg-codecloude",
+      "title": "🔥علی‌بابا QwenWork 2.0 رو منتشر کرد و الان میتونید رو سیستمتون نصب کنید",
+      "url": "https://t.me/codecloude/2663",
+      "reason": "denied_link",
+      "slot": "2026-12-07T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-asr-novin",
-      "title": "🚀 بدون دانش برنامه‌نویسی، از صفر تا صد یه وبسایت رو بساز!",
-      "url": "https://quera.org/r/85kil",
-      "slot": "2026-11-23T20:30+03:30",
-      "at": "2026-11-23T17:01:07.458Z"
-    },
     {
       "source": "tg-codecloude",
       "title": "۸ کتابخانه Ui که هر دولوپری باید بشناسه",
@@ -42369,6 +42573,34 @@
       "url": "https://t.me/ai_farshad/6595",
       "slot": "2026-12-06T23:00+03:30",
       "at": "2026-12-06T19:30:55.575Z"
+    },
+    {
+      "source": "tg-miladxtalks",
+      "title": "تا چند روزه آینده دوره ی آفلاین ادیت با هوش مصنوعی هم آماده میشه که یک",
+      "url": "https://t.me/miladxtalks/263",
+      "slot": "2026-12-07T20:30+03:30",
+      "at": "2026-12-07T17:01:22.236Z"
+    },
+    {
+      "source": "tg-miladxtalks",
+      "title": "خبر خووووب 🔻️",
+      "url": "https://stan.store/shabnamhsn/p/socialmedia-ymzgrf4b",
+      "slot": "2026-12-07T20:30+03:30",
+      "at": "2026-12-07T17:01:22.236Z"
+    },
+    {
+      "source": "tg-asr-novin",
+      "title": "آموزش امشب خیلی خفنه ها...",
+      "url": "https://t.me/asrnovin_ir/11617",
+      "slot": "2026-12-07T20:30+03:30",
+      "at": "2026-12-07T17:01:22.236Z"
+    },
+    {
+      "source": "tg-techiin",
+      "title": "✅ بالاخره صدور گواهینامه موتورسیکلت بانوان وارد فاز اجرایی شد",
+      "url": "http://helixworld.ai/",
+      "slot": "2026-12-07T20:30+03:30",
+      "at": "2026-12-07T17:01:22.236Z"
     }
   ],
   "reviewPending": {},

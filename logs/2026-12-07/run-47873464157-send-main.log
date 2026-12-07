@@ -1,0 +1,172 @@
+RUN 47873464157 | send/main | slot auto | 2026-12-07T17:01:22Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-07T20:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 6/31 | models 3/24 | security 5/11 | business 4/11
+DAILY 5/11
+DIVERSITY_TARGET models | slot 20:30
+DEFERRED_POOL 33
+  DEFERRED source_daily | try 0/3 | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident
+  DEFERRED source_daily | try 0/3 | Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out
+  DEFERRED category_consecutive | try 0/3 | شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل
+  DEFERRED category_consecutive | try 0/3 | HippO
+  DEFERRED source_consecutive | try 0/3 | LLM UI Smells & How to Avoid Them
+SOURCE_DISCOVERY already_ran date=2026-12-07 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=208 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=206 nodate=0 nonai=0 dup=9 dup_other=0 kept=64 errors=2
+  FEED_ERROR kdnuggets: HTTP 403 <!DOCTYPE html><title>Checking your browser...</title><noscript><p>Javascript required</p></noscript><meta content="widt
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=322 pending=44 leads=9 nolink=2 nonai=3 denied=1 promo=1 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1155,review:5 delivered=1160 window=30d
+  EDU_LANG_SKIP PyImageSearch | persian=0 latin=374 | Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+REVIEW_LEADS 4 separate_from_main=yes cap=none
+  REVIEW_ITEM id=5738a2a651 message=560
+  REVIEW_REQUIRED reason=denied_link sent=560
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/20-30-09f91c37
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | Ⓜ️متا بالاخره از اولین گجت اختصاصی خودش برای دستیار هوش مصنوعی‌ش یعنی Muse رونمایی کرد؛ دستگاهی | 858 chars
+  REVIEW_ITEM id=85a7cac3a8 message=561
+  REVIEW_REQUIRED reason=denied_link sent=561
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/20-30-cde2e28e
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | گوگل ظاهراً همین الان داره به صورت مخفیانه مدل‌های جدیدش رو داخل پلتفرم Antigravity تست میکنه | 1035 chars
+  REVIEW_ITEM id=07cdbb5632 message=562
+  REVIEW_REQUIRED reason=denied_link sent=562
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/20-30-a276b8f6
+REVIEW_DRAFT Code.Cloud | کـــد کلاد | 🔥علی‌بابا QwenWork 2.0 رو منتشر کرد و الان میتونید رو سیستمتون نصب کنید | 420 chars
+  REVIEW_ITEM id=4036ae8b1c message=563
+  REVIEW_REQUIRED reason=denied_link sent=563
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/20-30-c0038420
+TELEGRAM_EDU_LEADS 4 selected=4 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD miladxtalks | education | تا چند روزه آینده دوره ی آفلاین ادیت با هوش مصنوعی هم آماده میشه که یک
+  EDU_LEAD miladxtalks | education | خبر خووووب 🔻️
+  EDU_LEAD asrnovin_ir | education | آموزش امشب خیلی خفنه ها...
+  EDU_LEAD techiin_ir | education | ✅ بالاخره صدور گواهینامه موتورسیکلت بانوان وارد فاز اجرایی شد
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=4 sent=4 ids=564,565,566,567 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/20-30-education/education.txt
+RELEVANCE candidates=55 kept=29 dropped=26
+  SKIP_NOT_AI TechCrunch | Cohere updates its open-source transcription model, launches a nano version
+  SKIP_NOT_AI Product Hunt | Ante
+  SKIP_NOT_AI Product Hunt | Opaline
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI arXiv | Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
+  SKIP_NOT_AI arXiv | General-purpose language models predict variant effects across molecular systems
+  SKIP_NOT_AI TechCrunch | Reddit tightens teens’ access to chat, mature content, and more
+  SKIP_NOT_AI ... +18 more
+DIVERSITY target=models queue=4 fresh=18 deferred=33 rejected=source_daily:29
+  DIVERSITY_QUEUE tools:عصر نوین | AminiYT | tools:دانیجت | Dunijet | models:Hugging Face Blog | models:arXiv
+QUEUE_SKIPPED 44
+  QUEUE_SKIP source_daily | The Decoder | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident
+  QUEUE_SKIP source_daily | The Decoder | Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | LLM UI Smells & How to Avoid Them
+  QUEUE_SKIP source_daily | TechCrunch | Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+  QUEUE_SKIP source_daily | TechCrunch | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
+  QUEUE_SKIP source_daily | The Decoder | Why you shouldn't blindly trust AI predictions from Silicon Valley
+  QUEUE_SKIP source_daily | TechCrunch | TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
+  QUEUE_SKIP source_daily | The Decoder | Less news coverage pushed Claude users to seek more voting guidance
+  QUEUE_SKIP source_daily | The Decoder | Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it
+  QUEUE_SKIP source_daily | The Decoder | Pangram's own CEO says people trust the AI detector more than they should
+  QUEUE_SKIP ... +34 more
+QUEUE_HELD 4
+  QUEUE_HOLD source_daily | The Decoder | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules
+  QUEUE_HOLD source_daily | TechCrunch | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations
+  QUEUE_HOLD source_daily | The Decoder | Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check
+  QUEUE_HOLD source_daily | Ars Technica AI | Tidal is getting rid of 29 million AI songs nobody asked for
+ATTEMPT 1/4 | deferred 0/3 عصر نوین | AminiYT | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️ | 0.8h
+  GATE_STALE 36648.7h/72h
+ATTEMPT 2/4 | deferred 0/3 دانیجت | Dunijet | شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل | 0.8h
+  TOOL_LINK candidate https://github.com/openai/mcpfs | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK applied https://github.com/openai/mcpfs
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000621 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/20-30
+ATTEMPT 3/4 Hugging Face Blog | Harness Adapters for All, Now! | 17h
+  TOOL_LINK candidate https://huggingface.co/spaces/trl-lib/trl-recipes/blob/ba85e769d60bd7ebf90c95698c4c22e7cfc5d9a1/recipes/harness-adapters/LFM3-1.7B/eval_hf_jobs.sh | score 41
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED ai_relevance | score 42/43
+ATTEMPT 4/4 arXiv | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | 70.5h
+  TOOL_LINK candidate https://github.com/Xinyu-XC/underpar | score 28
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED category_fresh | one repair retry
+  REPAIR_QA FAIL | score 40/43 | problems category_fresh | warnings why,numbers_grounded
+  QA_FAILED category_fresh | score 40/43
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.004100 | post $0.000621 | tokens 77402
+TITLE OpenAI ابزار MCP Filesystem را منتشر کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/20-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000621 | OpenAI ابزار MCP Filesystem را منتشر کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-07T17:03:53Z
+# گزارش روزانه 2026-12-07 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 6 از 11
+- وضعیت اسلات‌ها: خالی 1، ارسال‌شده 6
+
+## آمار روز
+- پست ارسال‌شده: 6 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 2، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 4 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 2، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.009638
+- توکن: 172543
+- میانگین هر پست ارسال‌شده: $0.001606
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 7 | 31 | 24 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 19 | 77 | 58 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.002169 | 48699 |  |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001867 | 20921 | OpenAI می‌گوید مدلش حدس پوانکاره را رد کرده |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000567 | 20374 | دستور جدید datasette llm به Datasette اضافه شد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002727 | 25368 | هزینه محاسبات، مانع اصلی گسترش ایجنت‌های خطرناک |
+| 14:00 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000878 | 23001 | استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.000808 | 22034 | سایت کانون وکلای آمریکا ۱۰ روز است پایین است |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000621 | 12146 | OpenAI ابزار MCP Filesystem را منتشر کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 20
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 15، مدل این مورد را رد کرد 1، لینک قابل استفاده ندارد 1
+- آموزش‌های بازبینی امروز: 4 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 36
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-07.md
+SOURCE_STATUS 2026-12-07T17:03:53Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-07.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۱۶ آذر ۱۴۰۵
+پست امروز: 6 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 6
+صف بازبینی: 215 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 36
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47873464157
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
