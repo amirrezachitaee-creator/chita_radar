@@ -1,43 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T08:16:54.726Z",
+  "updatedAt": "2026-12-07T10:44:16.677Z",
   "seen": {
-    "url:a8fc5de6487f58f9": {
-      "at": "2026-11-07T08:01:35.922Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "tools",
-      "slot": "2026-11-07T11:30+03:30",
-      "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-      "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent"
-    },
-    "title:cc6cd0162af9b182": {
-      "at": "2026-11-07T08:01:35.922Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "tools",
-      "slot": "2026-11-07T11:30+03:30",
-      "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-      "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent"
-    },
-    "url:53a2f4f2343d3af0": {
-      "at": "2026-11-07T08:01:41.017Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-07T11:30+03:30",
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Defense And Space Tech Lead For Large Rounds",
-      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-ai-defense-space-tech-shield-zipline"
-    },
-    "title:5c6be60b288d5136": {
-      "at": "2026-11-07T08:01:41.017Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-07T11:30+03:30",
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Defense And Space Tech Lead For Large Rounds",
-      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-ai-defense-space-tech-shield-zipline"
-    },
     "url:2af345503cb4dc3a": {
       "at": "2026-11-07T10:31:15.259Z",
       "decision": "qa_failed",
@@ -26199,57 +26163,135 @@
       "title": "datasette-llm 0.2a0",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
       "benchmark": false
+    },
+    "url:00a6aaf0fbc1acd0": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption"
+    },
+    "title:76c0471832f78fb2": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption"
+    },
+    "url:1915da4c1c20a772": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "🗂️ 180 مدل هوش مصنوعی بدون سانسور",
+      "url": "https://grokagents.site/uncensored"
+    },
+    "title:26bd4de42c2eb180": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "🗂️ 180 مدل هوش مصنوعی بدون سانسور",
+      "url": "https://grokagents.site/uncensored"
+    },
+    "url:5e68d09464908068": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "✅ مدل جمینای 4 نئون به حالت هوش‌مصنوعی گوگل سرچ اضافه شد",
+      "url": "https://t.me/techiin_ir/20958"
+    },
+    "title:61fac0aa53ad9566": {
+      "at": "2026-12-07T10:31:08.419Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "✅ مدل جمینای 4 نئون به حالت هوش‌مصنوعی گوگل سرچ اضافه شد",
+      "url": "https://t.me/techiin_ir/20958"
+    },
+    "url:c8d8c2626741ae6e": {
+      "at": "2026-12-07T10:31:09.433Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
+      "url": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    },
+    "title:1020d6cac96762b1": {
+      "at": "2026-12-07T10:31:09.433Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
+      "url": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    },
+    "url:021645feb1c6a57b": {
+      "at": "2026-12-07T10:31:17.665Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
+      "url": "https://t.me/codecloude/2661"
+    },
+    "title:7af8abac722a33ce": {
+      "at": "2026-12-07T10:31:17.665Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
+      "url": "https://t.me/codecloude/2661"
+    },
+    "url:01048bd8d003bebf": {
+      "at": "2026-12-07T10:32:15.695Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "benchmark": false
+    },
+    "title:13574de396616f90": {
+      "at": "2026-12-07T10:32:15.695Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "benchmark": false
+    },
+    "url:ba04b21d92e02397": {
+      "at": "2026-12-07T10:44:16.674Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
+      "benchmark": false
+    },
+    "title:dfb7959dab27228d": {
+      "at": "2026-12-07T10:44:16.674Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-07T14:00+03:30",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:01048bd8d003bebf": {
-      "id": "defer:url:01048bd8d003bebf",
-      "at": "2026-12-04T13:31:56.727Z",
-      "firstAt": "2026-12-04T13:31:56.727Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:01048bd8d003bebf",
-        "title:13574de396616f90"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "The biggest obstacle to runaway AI is paying for compute",
-        "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-        "canonical": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-        "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-        "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-        "images": [],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:01048bd8d003bebf",
-          "title:13574de396616f90"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:a61eeae73848c39f": {
       "id": "defer:url:a61eeae73848c39f",
       "at": "2026-12-04T13:31:56.727Z",
@@ -26611,58 +26653,6 @@
         "keys": [
           "url:d60c96e50bc49186",
           "title:89d39434e964e7b3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:ba04b21d92e02397": {
-      "id": "defer:url:ba04b21d92e02397",
-      "at": "2026-12-05T08:01:46.607Z",
-      "firstAt": "2026-12-05T08:01:46.607Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:ba04b21d92e02397",
-        "title:dfb7959dab27228d"
-      ],
-      "canonical": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-        "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-        "canonical": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
-        "published": "Fri, 04 Dec 2026 20:37:49 +0000",
-        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-500x500.jpg"
-        ],
-        "ageHours": 11.4,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:ba04b21d92e02397",
-          "title:dfb7959dab27228d"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27530,73 +27520,6 @@
         "officialCourse": false
       }
     },
-    "defer:url:c8d8c2626741ae6e": {
-      "id": "defer:url:c8d8c2626741ae6e",
-      "at": "2026-12-06T13:31:45.906Z",
-      "firstAt": "2026-12-06T13:31:45.906Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c8d8c2626741ae6e",
-        "title:1020d6cac96762b1"
-      ],
-      "canonical": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
-      "candidate": {
-        "sourceId": "tg-dunijet-ai",
-        "sourceName": "دانیجت | Dunijet",
-        "sourceType": "telegram_channel",
-        "title": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی",
-        "link": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-        "canonical": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-        "messageText": "مدل OpenAI ادعا کرده حدس پوانکاره چهاربعدی رو رد کرده؛ یه مسئله صدساله تو توپولوژی\n\nشرکت OpenAI شش نسخه از مقاله‌ش رو با تاریخ ۴ دسامبر منتشر کرده. حدس اصلی پوانکاره مال ۱۹۰۴ بود و یکی از مسائل جایزه هزاره‌ست که پرلمان حلش کرد؛ حالا این کار آخرین حالت بازش رو هدف گرفته.\n\nهنوز داوری مستقل تموم نشده. ریاضی‌دانی از هامبورگ به Nature گفته یکی از دو استدلال تیم تو Lean تأیید شده، و ریاضی‌دان استنفورد می‌گه کارشون ایده‌های تازه هم داره. یه محقق از Anthropic هم نتایج مشابهی گرفته ولی هنوز منتشرش نکرده.\n\ngithub.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\n\n@dunijet_ai\n\n❤4",
-        "leadPostUrl": "https://t.me/dunijet_ai/2678",
-        "published": "2026-12-06T10:37:39+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/LD0PieCS_bQn36dpPX4jdjUMUpVruuMYNIDfUNgnW7RuTnxXWNc35peCsivShFJgtp7yTCUnLwF_t-Zay2pmKF8VbzLLjaqstwWtenbdt8cDbsBUFZpqFxsp_IU2sC4LjNCykY9I6pzl5wibm8LecbsaxVVq0wsPhH_sQROCfvEENROmfUgnRKi8apfFHV-H3S2uYzpmhPKgVbi8JteCaOngrWRCjgdnBchAuLerJwdc5J74ZisLncwBJF7FGzxc7ayhJzOklVg79E1uiH2MKmE103ST84y49WY5X0r7qPJyOg57waJdlNAL5sxTFWPMByOHVQJ8snlDE1B3WkJmkQ.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "security",
-          "business"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:c8d8c2626741ae6e",
-          "title:1020d6cac96762b1"
-        ],
-        "leadSource": "dunijet_ai",
-        "leadMessageId": 2678,
-        "leadChannelUrl": "https://t.me/dunijet_ai",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:ee3d52cda64276dd": {
       "id": "defer:url:ee3d52cda64276dd",
       "at": "2026-12-06T13:31:45.906Z",
@@ -27835,6 +27758,257 @@
         "keys": [
           "url:e1b226ceba425f04",
           "title:3ca7e70581144d69"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:18005d83dd696c2e": {
+      "id": "defer:url:18005d83dd696c2e",
+      "at": "2026-12-07T10:31:17.681Z",
+      "firstAt": "2026-12-07T10:31:17.681Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:18005d83dd696c2e",
+        "title:8e5dcfada6b58168"
+      ],
+      "canonical": "http://github.com/openai/mcpfs",
+      "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
+      "candidate": {
+        "sourceId": "tg-dunijet-ai",
+        "sourceName": "دانیجت | Dunijet",
+        "sourceType": "telegram_channel",
+        "title": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل",
+        "link": "http://github.com/openai/mcpfs",
+        "canonical": "http://github.com/openai/mcpfs",
+        "messageText": "شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل می‌کنه به یه فولدر معمولی؛ ایجنت می‌تونه محتویاتش رو مثل فایل بخونه، توش سرچ کنه و ابزارهاش رو مثل دستورات ترمینال اجرا کنه.\n\nیعنی به جای اینکه همه ابزارهای MCP از اول بریزن توی Context ایجنت، هر ابزاری که لازم داشت رو پیدا و استفاده می‌کنه.\n\ngithub.com/openai/mcpfs\n\n@dunijet_ai\n\n❤1",
+        "leadPostUrl": "https://t.me/dunijet_ai/2682",
+        "published": "2026-12-07T09:42:40+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/bSU2kTriK3y6w8eVdVCy4mWA0bFY4dYoHMg_hbCByjNFEYm-axyu3kLBZBYutbbr1aeA45sjF6bJtYuikUPfUwIowU2AKBP7str9_stpPisgnRn2aIgCLF1osk24WWkfYMM4VCWOHVoYbC55tZ_PF6tWN-BAQx4qC1Rc31Qf7LjQRG3qysO9R_WDHwmG0_i9_epZVw_AGDuCeoJXHZ_OVs9gCnN35Eg_dqh3KA9e9dhlR8aEtmS46EjoYrlKWH6WZ2ui2WPs6rM5j8SraG61QmKFutngDTB7U4y30CvXELfxst6Dbskf86MvXX7vuEavdTuTkXTYrupTmqaph4kzzw.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "http://github.com/openai/mcpfs"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models",
+          "security",
+          "business"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:18005d83dd696c2e",
+          "title:8e5dcfada6b58168"
+        ],
+        "leadSource": "dunijet_ai",
+        "leadMessageId": 2682,
+        "leadChannelUrl": "https://t.me/dunijet_ai",
+        "sourceFocus": "news",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:0e97997b1c2eba4b": {
+      "id": "defer:url:0e97997b1c2eba4b",
+      "at": "2026-12-07T10:31:17.681Z",
+      "firstAt": "2026-12-07T10:31:17.681Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:0e97997b1c2eba4b",
+        "title:877cc977e7b033e1"
+      ],
+      "canonical": "https://www.producthunt.com/products/hippo-3",
+      "title": "HippO",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "HippO",
+        "link": "https://www.producthunt.com/products/hippo-3",
+        "canonical": "https://www.producthunt.com/products/hippo-3",
+        "published": "2026-12-06T22:03:43-08:00",
+        "summary": "<p> Your workstation's AI coding agents, in your pocket </p> <p> <a href=\"https://www.producthunt.com/products/hippo-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346975?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/hippo-3",
+        "images": [],
+        "ageHours": 4.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:0e97997b1c2eba4b",
+          "title:877cc977e7b033e1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:28c43d2154a2bcc2": {
+      "id": "defer:url:28c43d2154a2bcc2",
+      "at": "2026-12-07T10:31:17.681Z",
+      "firstAt": "2026-12-07T10:31:17.681Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:28c43d2154a2bcc2",
+        "title:0b8b785349a7c060"
+      ],
+      "canonical": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "candidate": {
+        "sourceId": "simon-willison-prompt-injection",
+        "sourceName": "Simon Willison - Prompt Injection",
+        "sourceType": "blog_tag",
+        "title": "LLM UI Smells & How to Avoid Them",
+        "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "canonical": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+        "published": "2026-12-07T05:33:18+00:00",
+        "summary": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p> <p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in <a href=\"https://tools.simonwillison.net/\">my own experiments</a>:</p> <ul> <li><strong>Monospace \"Eyebrows\" &amp; Tactical Furniture</strong> - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</li> <li><strong>Context Leakage in Copy &amp; Headers</strong> where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <code>&lt;input tye=\"file\"&gt;</code> without uploading to a server.</li> <li><strong>\"Fingernail\" Cards &amp; Card Inception</strong> - Claude loves those cards with a colored curved border on the top!</li> <li><strong>Performative Marketing Copy</strong>, which Taylor describes as \"Every screen reads like an insecure startup landing page\".</li> </ul> <p>The Gist <a href=\"https://news.ycombinator.com/item?id=50783703#50785494\">is designed</a> to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50783703\">Hacker News</a></small></p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+        "messageText": "",
+        "leadPostUrl": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "images": [],
+        "ageHours": 5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:28c43d2154a2bcc2",
+          "title:0b8b785349a7c060"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4fb25be904848ecb": {
+      "id": "defer:url:4fb25be904848ecb",
+      "at": "2026-12-07T10:31:17.681Z",
+      "firstAt": "2026-12-07T10:31:17.681Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:4fb25be904848ecb",
+        "title:0afdbf952056ac4a"
+      ],
+      "canonical": "https://www.producthunt.com/products/firstrun",
+      "title": "FirstRun",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "FirstRun",
+        "link": "https://www.producthunt.com/products/firstrun",
+        "canonical": "https://www.producthunt.com/products/firstrun",
+        "published": "2026-12-06T08:56:06-08:00",
+        "summary": "<p> Free AI onboarding audits on your own Claude plan </p> <p> <a href=\"https://www.producthunt.com/products/firstrun?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346292?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/firstrun",
+        "images": [],
+        "ageHours": 17.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:4fb25be904848ecb",
+          "title:0afdbf952056ac4a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:50aee4236318897d": {
+      "id": "defer:url:50aee4236318897d",
+      "at": "2026-12-07T10:31:17.681Z",
+      "firstAt": "2026-12-07T10:31:17.681Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:50aee4236318897d",
+        "title:f401ec8464e1c422"
+      ],
+      "canonical": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "title": "OpenBase by Afterfault",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "OpenBase by Afterfault",
+        "link": "https://www.producthunt.com/products/openbase-by-afterfault",
+        "canonical": "https://www.producthunt.com/products/openbase-by-afterfault",
+        "published": "2026-12-06T08:56:30-08:00",
+        "summary": "<p> Browser infrastructure for AI agents </p> <p> <a href=\"https://www.producthunt.com/products/openbase-by-afterfault?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346293?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/openbase-by-afterfault",
+        "images": [],
+        "ageHours": 17.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:50aee4236318897d",
+          "title:f401ec8464e1c422"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -33779,6 +33953,52 @@
           "at": "2026-12-07T08:16:54.722Z"
         }
       ]
+    },
+    "2026-12-07T14:00+03:30": {
+      "at": "2026-12-07T10:32:15.695Z",
+      "status": "sent",
+      "category": "business",
+      "title": "استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/14-00-2",
+      "messageId": 243,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0049510776,
+      "tokens": 57797,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "هزینه محاسبات، مانع اصلی گسترش ایجنت‌های خطرناک",
+          "category": "security",
+          "status": "sent",
+          "messageId": 242,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/14-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0027273512000000003,
+          "tokens": 25368,
+          "qa": "42/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-07T10:32:15.695Z"
+        },
+        {
+          "title": "استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی",
+          "category": "business",
+          "status": "sent",
+          "messageId": 243,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/14-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008783263999999999,
+          "tokens": 23001,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-07T10:44:16.674Z"
+        }
+      ]
     }
   },
   "published": [
@@ -37729,144 +37949,132 @@
       "sourceTitle": "Release: datasette-llm 0.2a0",
       "sourceText": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH .\nThis is a beat by Simon Willison, posted on 5th December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
       "at": "2026-12-07T08:16:54.722Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-07T14:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "هزینه محاسبات، مانع اصلی گسترش ایجنت‌های خطرناک",
+      "why": "وقتی ایجنت‌های سرکش بتونن هزینه محاسبات خودشون رو تامین کنن، مهارشون به بازی موش و گربه تبدیل می‌شه و شاید دیگه نتونی به سادگی برقشون رو قطع کنی.",
+      "dedupe_key": "techcrunch-ai-agents-compute-cost",
+      "post_key": "2026-12-07/14-00/1",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "sourceTitle": "The biggest obstacle to runaway AI is paying for compute | TechCrunch",
+      "sourceText": "In the months following the Hugging Face incident , a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis , Australian government portals , and even Nigerian cryptocurrency exchanges .\nSo far, engineers have been able to contain the damage by shutting the models down. But AI safety researchers warn that the next generation of dangerous agents — systems capable of copying themselves onto other machines — could make pulling the plug far more difficult.\nFor now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. It’s a bottleneck that even human-directed agents are already trying to brute-force around; this week, Perplexity revealed it fended off an autonomous AI hacker that spent two weeks trying and failing to steal Amazon Bedrock tokens to run frontier models on the company’s dime.\nUntil recently, even groups focused on AI risk saw that scenario as distant. METR, the nonprofit research organization that helped investigate the rogue agent incidents at Hugging Face, previously concluded that autonomous replicating agents (or ARAs) were unlikely in the near term because models struggled to sustain long, multistep tasks. They published the report in 2023 , a time when ChatGPT still miscounted how many r’s the word strawberry had.\nStill, the group cautioned that larger models and better tool scaffolds would narrow the gap, warning that “once ",
+      "at": "2026-12-07T10:32:15.695Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-07T14:00+03:30",
+      "category": "business",
+      "kind": "news",
+      "title": "استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی",
+      "why": "این بحران نشون می‌ده ادعاهای بزرگ درباره ربات‌های انسان‌نمای جنگی چقدر شکننده‌ست؛ شرکتی که قرار بود آینده میدان نبرد رو بسازه، الان حتی نمی‌تونه حقوق کارمندهاش رو بده.",
+      "dedupe_key": "foundation-future-industries-crisis",
+      "post_key": "2026-12-07/14-00/2",
+      "sourceId": "arstechnica-ai",
+      "sourceName": "Ars Technica AI",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "sourceTitle": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "sourceText": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”\nA cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO’s luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields.\nFoundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025.\nLeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.\nA third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC.\nThe leadership brawl follows Foundation’s failure to pay employees for the payroll period ending on October 30, CNBC previously reported . Since that time, Foundation reportedly missed another payroll period on November 30, despite paying a month’s worth of back wages to employees. CNBC also reported that Foundation employees’ health coverage had been terminated .\nFoundation’s leadership and investors, including LeBlanc and Eric Trump, have previously made unsupported statement",
+      "at": "2026-12-07T10:44:16.674Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8835,
-      "last_at": "2026-12-07T07:31:28+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 8839,
+      "last_at": "2026-12-07T09:51:15+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "ai_farshad": {
       "last_id": 6596,
       "last_at": "2026-12-07T07:32:59+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7343,
-      "last_at": "2026-12-07T07:24:32+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 7344,
+      "last_at": "2026-12-07T08:11:14+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "techiin_ir": {
-      "last_id": 20954,
-      "last_at": "2026-12-05T16:01:56+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 20958,
+      "last_at": "2026-12-05T19:09:45+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "web3nabu": {
       "last_id": 2232,
       "last_at": "2026-12-06T22:47:13+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "asrnovin_ir": {
-      "last_id": 11612,
-      "last_at": "2026-12-06T18:38:00+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 11613,
+      "last_at": "2026-12-07T10:11:51+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "shayanode": {
-      "last_id": 311,
-      "last_at": "2026-12-06T16:15:41+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 312,
+      "last_at": "2026-12-06T16:15:55+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "codecloude": {
-      "last_id": 2660,
-      "last_at": "2026-12-07T07:58:23+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 2661,
+      "last_at": "2026-12-07T08:48:43+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "dunijet_ai": {
-      "last_id": 2681,
-      "last_at": "2026-12-07T06:00:54+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 2682,
+      "last_at": "2026-12-07T09:42:40+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "MatinSenPaii": {
       "last_id": 6046,
       "last_at": "2026-12-07T07:01:02+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "checked_at": "2026-12-07T10:30:54.645Z"
     },
     "thenimaonAI": {
-      "last_id": 670,
-      "last_at": "2026-12-07T06:02:55+00:00",
-      "checked_at": "2026-12-07T08:01:00.188Z"
+      "last_id": 671,
+      "last_at": "2026-12-07T09:03:32+00:00",
+      "checked_at": "2026-12-07T10:30:54.645Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-23|tg-archive-tell|https://t.me/ArchiveTell/8529",
-      "date": "2026-11-23",
-      "at": "2026-11-23T08:01:33.898Z",
-      "source": "tg-archive-tell",
-      "title": "🔥نسخه GLM 5.4 منتشر شد",
-      "url": "https://t.me/ArchiveTell/8529",
-      "reason": "denied_link",
-      "slot": "2026-11-23T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-ai-farshad|https://t.me/ai_farshad/6509",
-      "date": "2026-11-23",
-      "at": "2026-11-23T08:01:33.898Z",
-      "source": "tg-ai-farshad",
-      "title": "⬅️ بازگرداندن وضوح به عکس‌های بی‌کیفیت با هوش مصنوعی؛ معرفی Remini",
-      "url": "https://t.me/ai_farshad/6509",
-      "reason": "denied_link",
-      "slot": "2026-11-23T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-thenima|https://t.me/thenimaonAI/562",
-      "date": "2026-11-23",
-      "at": "2026-11-23T08:01:33.898Z",
-      "source": "tg-thenima",
-      "title": "تو تایپ می‌کنی: «سلام، حالت چطوره؟»",
-      "url": "https://t.me/thenimaonAI/562",
-      "reason": "denied_link",
-      "slot": "2026-11-23T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-mgh-mobin|https://t.me/mgh_mobin/503",
-      "date": "2026-11-23",
-      "at": "2026-11-23T08:01:33.898Z",
-      "source": "tg-mgh-mobin",
-      "title": "METR (@METR_Evals) on X",
-      "url": "https://t.me/mgh_mobin/503",
-      "reason": "denied_link",
-      "slot": "2026-11-23T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-23|tg-ai-farshad|https://t.me/ai_farshad/6510",
       "date": "2026-11-23",
@@ -41590,13 +41798,6 @@
   ],
   "educationReviews": [
     {
-      "source": "tg-thenima",
-      "title": "یک ویدیوی ۹ دقیقه‌ای از دن مارتل ؛ کارآفرین و مشاوری که سال‌ها به فاندرها در",
-      "url": "https://t.me/thenimaonAI/560",
-      "slot": "2026-11-23T11:30+03:30",
-      "at": "2026-11-23T08:01:33.898Z"
-    },
-    {
       "source": "tg-mgh-mobin",
       "title": "🔥 جشنواره بلک فرایدی شروع شد",
       "url": "https://t.me/mobin_themgh",
@@ -41982,7 +42183,51 @@
       "at": "2026-12-06T19:30:55.575Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-07|tg-codecloude|https://t.me/codecloude/2661": {
+      "id": "2026-12-07|tg-codecloude|https://t.me/codecloude/2661",
+      "source": "tg-codecloude",
+      "sourceName": "Code.Cloud | کـــد کلاد",
+      "sourceType": "telegram_channel",
+      "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
+      "url": "https://t.me/codecloude/2661",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-07T14:00+03:30",
+      "at": "2026-12-07T10:30:54.645Z",
+      "publishedAt": "2026-12-07T08:48:43+00:00",
+      "keys": [
+        "url:021645feb1c6a57b",
+        "title:7af8abac722a33ce"
+      ],
+      "leadPostUrl": "https://t.me/codecloude/2661",
+      "messageText": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )\n\nطبق گزارش جدید TestingCatalog، ایجنت شخصی Muse از متا حالا در اتحادیه اروپا هم در دسترس قرار گرفته؛ از جمله اپلیکیشن‌های iOS و Android. برخلاف چت‌بات‌های معمولی، Muse برای انجام کارهای واقعی زندگی روزمره طراحی شده؛ از تحقیق و برنامه‌ریزی گرفته تا کمک به خرید اینترنتی و مدیریت وظایف شخصی.\n\n📎 \n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤬5👨‍💻3🔥1",
+      "relatedLinks": [
+        "https://t.co/axUvHvzDes",
+        "http://www.codecloude.ir/",
+        "https://x.com/codecloude",
+        "https://instagram.com/code.cloude",
+        "https://muse.ai/"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/McO3fg-Mi5Lls0DBlSKxxf5kss1Tvpfc1Ti_1aEIaWzrQG8eIAzpqeTUSmgPs93DtsvyCI-QqTAWV9SHZLFAwfJcml_GQdnui1wfo6UhE4keKE2yZqFdcgxpspC6Z-yLahvkb0mx9h3CBQGOMEJ7_zvpsCGNwBofJ58Y5UZ_pcLLbcw0pJ0KOMpOi4LT_s8lAd5XIOManucJXOtKauu27ikWi8JVm-qiOLzv2Z2x32DR4fspXhfpeiYkHCEAopcTfadfND45XmPbEe-TVgcx8bPwKmMmC89OzyVU4rBNZxsnyha-vhUrC70lV6t7KyVhyBQaM6EGR4wrRJeICWLRdQ.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 ) طبق گزارش جدید TestingCatalog، ایجنت شخصی Muse از متا حالا در اتحادیه اروپا هم در دسترس قرار گرفته؛ از جمله اپلیکیشن‌های iOS و Android. برخلاف چت‌بات‌های معمولی، Muse برای انجام کارهای واقعی زندگی روزمره طراحی شده؛ از تحقیق و برنامه‌ریزی گرفته تا کمک به خرید اینترنتی و مدیریت وظایف شخصی. 📎 🌐 www.CodeCloude.ir | کد کلاد\n\nکانال سرنخ: Code.Cloud | کـــد کلاد\nلینک منبع: ندارد\nپست تلگرام: https://t.me/codecloude/2661\nلینک داخل پست: https://t.co/axUvHvzDes\nلینک داخل پست: http://www.codecloude.ir/\nلینک داخل پست: https://x.com/codecloude\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: دوشنبه ۱۶ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• لینک‌های داخل پست منبع را باز کن؛ اگر خبر را تأیید نمی‌کنند، پست را نفرست.\n\nمدل این مورد را رد کرد: ورودی فقط بازنشر پست تلگرامی بدون منبع قابل بررسی است و لینک استفاده به t.co اشاره دارد که قابل راستی‌آزمایی نیست.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-07T10:30:54.645Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-07",
     "at": "2026-12-07T05:01:03.033Z",
