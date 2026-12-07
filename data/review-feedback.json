@@ -10509,6 +10509,186 @@
       "previousMessageIds": [],
       "lastActionAt": "",
       "sentAt": ""
+    },
+    "4b62c33249": {
+      "id": "4b62c33249",
+      "messageId": 568,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-07T23:00+03:30",
+      "reason": "denied_link",
+      "kind": "post",
+      "source": "tg-matin-senpai",
+      "sourceName": "MatinSenPaii",
+      "sourceType": "telegram_channel",
+      "title": "یه ویدئوی تکامل که هر فریمش با Claude Code کشیده شده، بدون مدل ویدئویی",
+      "url": "https://t.me/MatinSenPaii/6050",
+      "leadPostUrl": "https://t.me/MatinSenPaii/6050",
+      "messageText": "یه ویدئوی تکامل که هر فریمش با Claude Code کشیده شده، بدون مدل ویدئویی\n\nیه ویدئوی کوتاه درباره تکامل توی ردیت گذاشته شده که هیچ مدل ویدئویی توش به کار نرفته؛ کلاد کد یه صحنه سه‌بعدی معمولی Three.js ساخته و فریم‌به‌فریم رندرش کرده. داستانش یه حوضچه‌ست و چهار تا شنا:\nهر دور شناگر یه حیوون جلوتره، از ماهی باله‌گوشتی تا Tiktaalik و Ichthyostega و Whatcheeria، و هر بار یه کم بیشتر از آب بیرون میاد؛ در مجموع حدود ۵۰ میلیون سال.\n\nمدل‌های حیوون‌ها از Tripo، صداها از ElevenLabs و موزیک از Suno اومده. هر فریم حدود ۱۴ ثانیه رندر می‌گرفته و موج‌ها دقیقا هر ۴۸ ثانیه تکرار می‌شن. نویسنده می‌گه پنج نسخه ساخته تا پاشش آب شبیه آب بشه، نه یخ و برف؛ بیشتر توکن‌ها هم سر همین بازبینی فریم‌ها رفته.\n\n🔗 منبع\n✉️ t.me/MatinSenPaii\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤53👍8💯1🆒1",
+      "relatedLinks": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1yenrrl/i_made_this_video_with_claude_code_no_video"
+      ],
+      "images": [],
+      "imageUrl": "",
+      "publishedAt": "2026-12-07T18:02:45+00:00",
+      "keys": [
+        "url:26de403f0a2d12ee",
+        "title:9fc1b205dc0e7ab1"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": {
+        "decision": "publish",
+        "reason_code": "ok",
+        "category": "tools",
+        "post_type": "standard",
+        "importance": 3,
+        "title": "ویدئوی تکامل که هر فریمش با Claude Code کشیده شده",
+        "body": "یه ویدئوی کوتاه درباره تکامل توی ردیت منتشر شده که هیچ مدل ویدئویی توش به کار نرفته؛ کلاد کد یه صحنه سه‌بعدی معمولی Three.js ساخته و فریم‌به‌فریم رندرش کرده. داستانش یه حوضچه‌ست و چهار تا شنا: هر دور شناگر یه حیوون جلوتره، از ماهی باله‌گوشتی تا Tiktaalik و Ichthyostega و Whatcheeria، و هر بار یه کم بیشتر از آب بیرون میاد؛ در مجموع حدود ۵۰ میلیون سال.\n\nاین کار نشون می‌ده که با Claude Code و ابزارهای کمکی می‌شه بدون هیچ مدل ویدئویی، ویدئوی انیمیشنی ساخت و فقط با کدنویسی و بازبینی فریم‌ها نتیجه رو به دست آورد.",
+        "quote": "مدل‌های حیوون‌ها از Tripo، صداها از ElevenLabs و موزیک از Suno اومده. هر فریم حدود ۱۴ ثانیه رندر می‌گرفته و موج‌ها دقیقا هر ۴۸ ثانیه تکرار می‌شن. نویسنده می‌گه پنج نسخه ساخته تا پاشش آب شبیه آب بشه، نه یخ و برف؛ بیشتر توکن‌ها هم سر همین بازبینی فریم‌ها رفته.",
+        "key_facts": [
+          "ویدئو با Claude Code و Three.js ساخته شده",
+          "هیچ مدل ویدئویی استفاده نشده",
+          "مدل‌ها از Tripo، صدا از ElevenLabs و موزیک از Suno"
+        ],
+        "numbers": [
+          {
+            "label": "مدت زمان هر فریم",
+            "value": "14",
+            "unit": "ثانیه"
+          },
+          {
+            "label": "بازه تکرار موج‌ها",
+            "value": "48",
+            "unit": "ثانیه"
+          },
+          {
+            "label": "بازه زمانی داستان",
+            "value": "50",
+            "unit": "میلیون سال"
+          }
+        ],
+        "entities": {
+          "companies": [
+            "Anthropic",
+            "Tripo",
+            "ElevenLabs",
+            "Suno"
+          ],
+          "models": [
+            "Claude Code"
+          ],
+          "people": []
+        },
+        "verification": "unverified",
+        "source_url": "https://t.me/MatinSenPaii/6050",
+        "image_url": "",
+        "dedupe_key": "claude-code-evolution-video"
+      },
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-07T19:45:22.485Z",
+      "updatedAt": "2026-12-07T19:45:22.485Z",
+      "lastActionAt": "",
+      "sentAt": ""
+    },
+    "f3bb0d7292": {
+      "id": "f3bb0d7292",
+      "messageId": 569,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-07T23:00+03:30",
+      "reason": "denied_link",
+      "kind": "post",
+      "source": "tg-codecloude",
+      "sourceName": "Code.Cloud | کـــد کلاد",
+      "sourceType": "telegram_channel",
+      "title": "💢افت ۴۰ درصدی ترافیک اینترنت ایران روی کلودفلر",
+      "url": "https://t.me/codecloude/2664",
+      "leadPostUrl": "https://t.me/codecloude/2664",
+      "messageText": "💢افت ۴۰ درصدی ترافیک اینترنت ایران روی کلودفلر\n\n🔸گزارش‌ها از کاهش ۴۰ درصدی ترافیک اینترنت ایران در شبکه کلودفلر حکایت دارند و نگرانی‌ها درباره افت کیفیت و اختلال اینترنت را افزایش داده‌اند.\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤬18",
+      "relatedLinks": [],
+      "images": [
+        "https://cdn4.telesco.pe/file/X84F7AHCA7d62XbTj2p4rcDJUdqa-A6Ax4e71yR2q5MIWfn8rqZbrqlvXIpyE4h_-orwAizOdaj9vFqDXIGf6RGMey-PMkFxI96Ln6pnWMPuRXacdoWl4YXts6CBQ0d79ZQ_LrEj5jTdxQbxPrvI9E9vojjb5Fkycy-9rFVExhuPetCa7hVNlr50ImBedPho9F05PHQG4q1bHGCe4XbejJwCde2tvPmvJ6ZNMmYCiBw2W1xSdcVXV-84_KV58RIrDq332PDp_M6fPFy2sVllHtsvDM-cYUvCV8iO2SI4yj5g2xt6DMfgBj4iuWclgUhcnI6yfH3Oan0EMDUAoAKgqA.jpg"
+      ],
+      "imageUrl": "",
+      "publishedAt": "2026-12-07T17:32:50+00:00",
+      "keys": [
+        "url:3af51629f6b2664a",
+        "title:de132dce93c89b57"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": null,
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-07T19:45:22.485Z",
+      "updatedAt": "2026-12-07T19:45:22.485Z",
+      "lastActionAt": "",
+      "sentAt": ""
+    },
+    "b131a60ab1": {
+      "id": "b131a60ab1",
+      "messageId": 570,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-07T23:00+03:30",
+      "reason": "no_link",
+      "kind": "post",
+      "source": "tg-shayanode",
+      "sourceName": "Shayanode",
+      "sourceType": "telegram_channel",
+      "title": "برای تمااامی هوش مصنوعی ها قابل استفادست",
+      "url": "https://t.me/shayanode/317",
+      "leadPostUrl": "https://t.me/shayanode/317",
+      "messageText": "برای تمااامی هوش مصنوعی ها قابل استفادست",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "",
+      "publishedAt": "2026-12-06T16:26:36+00:00",
+      "keys": [
+        "url:e71c73c2bddfe27d",
+        "title:265ff451853f6908"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": null,
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-07T19:45:22.485Z",
+      "updatedAt": "2026-12-07T19:45:22.485Z",
+      "lastActionAt": "",
+      "sentAt": ""
     }
   },
   "actions": [

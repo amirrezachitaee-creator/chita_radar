@@ -1,0 +1,163 @@
+RUN 47902831203 | send/main | slot auto | 2026-12-07T19:45:22Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-07T23:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 7/31 | models 3/24 | security 5/11 | business 4/11
+DAILY 6/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 34
+  DEFERRED source_daily | try 0/3 | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules
+  DEFERRED source_daily | try 0/3 | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations
+  DEFERRED source_daily | try 0/3 | Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check
+  DEFERRED source_daily | try 0/3 | Tidal is getting rid of 29 million AI songs nobody asked for
+  DEFERRED source_daily | try 0/3 | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident
+SOURCE_DISCOVERY already_ran date=2026-12-07 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=226 nodate=0 nonai=0 dup=10 dup_other=0 kept=48 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=323 pending=40 leads=4 nolink=5 nonai=1 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1153,review:5 delivered=1158 window=30d
+  EDU_LANG_SKIP KDnuggets | persian=0 latin=180 | Scrape Images, PDFs, and Videos with Python in 2 Lines
+  EDU_LANG_SKIP Machine Learning Mastery | persian=0 latin=203 | Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM
+TELEGRAM_EDU_LANG_SKIPPED 2 skipped=not_persian min_persian=10
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT MatinSenPaii | یه ویدئوی تکامل که هر فریمش با Claude Code کشیده شده، بدون مدل ویدئویی | 787 chars
+  REVIEW_DRAFT_QA FAIL source | $0.001513
+  REVIEW_ITEM id=4b62c33249 message=568
+  REVIEW_REQUIRED reason=denied_link sent=568
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/23-00-26de403f
+  REVIEW_ITEM id=f3bb0d7292 message=569
+  REVIEW_REQUIRED reason=denied_link sent=569
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/23-00-3af51629
+  REVIEW_ITEM id=b131a60ab1 message=570
+  REVIEW_REQUIRED reason=no_link sent=570
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/23-00-e71c73c2
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | آموزش کامل ساخت پنل dns برای عبور از تحریم ها و کاهش پینگ بازی ها با
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=571 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/23-00-education/education.txt
+RELEVANCE candidates=42 kept=20 dropped=22
+  SKIP_NOT_AI TechCrunch | Cohere updates its open source transcription model, launches a nano version
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI TechCrunch | Wing and DoorDash ramp up as drone delivery goes mainstream
+  SKIP_NOT_AI TechCrunch | Reddit tightens teens’ access to chat, mature content, and more
+  SKIP_NOT_AI TechCrunch | The plummeting price of bitcoin has put Trump Media in a difficult spot
+  SKIP_NOT_AI TechCrunch | Kindle books are getting their own version of a director’s commentary with ‘Author Notes’
+  SKIP_NOT_AI The Record | UN Refugee Agency says 660,000 impacted by data breach
+  SKIP_NOT_AI ... +14 more
+DIVERSITY target=tools queue=2 fresh=7 deferred=34 rejected=source_daily:32,category_consecutive:7
+  DIVERSITY_QUEUE models:Google AI Blog | models:Hugging Face Blog
+QUEUE_SKIPPED 39
+  QUEUE_SKIP source_daily | The Decoder | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations
+  QUEUE_SKIP source_daily | The Decoder | Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check
+  QUEUE_SKIP source_daily | Ars Technica AI | Tidal is getting rid of 29 million AI songs nobody asked for
+  QUEUE_SKIP source_daily | The Decoder | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident
+  QUEUE_SKIP source_daily | The Decoder | Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out
+  QUEUE_SKIP category_consecutive | Product Hunt | HippO
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | LLM UI Smells & How to Avoid Them
+  QUEUE_SKIP source_daily | TechCrunch | Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+  QUEUE_SKIP source_daily | TechCrunch | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
+  QUEUE_SKIP ... +29 more
+QUEUE_HELD 5
+  QUEUE_HOLD source_daily | TechCrunch | Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street
+  QUEUE_HOLD source_daily | The Decoder | More US companies are blaming AI for layoffs, though economic conditions remain the top driver
+  QUEUE_HOLD source_daily | Ars Technica AI | Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious
+  QUEUE_HOLD source_daily | The Decoder | Cohere's Transcribe 2 tops open-weight speech recognition benchmarks
+  QUEUE_HOLD source_daily | Ars Technica AI | Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz
+ATTEMPT 1/2 Google AI Blog | Join Google and Kaggle’s new AI Evaluation Intensive | 1.8h
+  OFFER eligible | open-ended (no expiry) | vendor blog.google
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK none | source line kept
+OPEN_OFFER recorded blog.google | window 14d | no announcement on end
+POST 1/2 status=sent category=tools | QA 48/48 | $0.000335 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/23-00
+ATTEMPT 2/2 Hugging Face Blog | Harness Adapters for All, Now! | 19.8h
+  TOOL_LINK candidate https://huggingface.co/spaces/trl-lib/trl-recipes/blob/ba85e769d60bd7ebf90c95698c4c22e7cfc5d9a1/recipes/harness-adapters/LFM3-1.7B/eval_hf_jobs.sh | score 41
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
+  BODY_TRIM
+  QUOTE_TRIM
+  TYPE_STANDARDIZED_FOR_IMAGE
+  TOOL_LINK applied https://huggingface.co/spaces/trl-lib/trl-recipes/blob/ba85e769d60bd7ebf90c95698c4c22e7cfc5d9a1/recipes/harness-adapters/LFM3-1.7B/eval_hf_jobs.sh
+  DIVERSITY_CATEGORY_CONSECUTIVE tools
+  DEFERRED category_consecutive | try 1/3
+RESULT SENT category=tools | offer=yes | image=yes | QA 48/48 | cost $0.002823 | post $0.000335 | tokens 34965
+TITLE دوره رایگان ۵ روزه گوگل و کگل برای ارزیابی ایجنت‌ها
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/23-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000335 | دوره رایگان ۵ روزه گوگل و کگل برای ارزیابی ایجنت‌ها
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-07T19:46:18Z
+# گزارش روزانه 2026-12-07 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 7 از 11
+- وضعیت اسلات‌ها: خالی 1، ارسال‌شده 7
+
+## آمار روز
+- پست ارسال‌شده: 7 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 3، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 1 | بازبینی 3
+- آموزش‌های بازبینی: 5 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 3، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.009973
+- توکن: 182760
+- میانگین هر پست ارسال‌شده: $0.001425
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 8 | 31 | 23 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 20 | 77 | 57 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.002169 | 48699 |  |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001867 | 20921 | OpenAI می‌گوید مدلش حدس پوانکاره را رد کرده |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000567 | 20374 | دستور جدید datasette llm به Datasette اضافه شد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002727 | 25368 | هزینه محاسبات، مانع اصلی گسترش ایجنت‌های خطرناک |
+| 14:00 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000878 | 23001 | استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.000808 | 22034 | سایت کانون وکلای آمریکا ۱۰ روز است پایین است |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000621 | 12146 | OpenAI ابزار MCP Filesystem را منتشر کرد |
+| 23:00 | ابزارها و محصولات | ارسال‌شده | 48/48 | $0.000335 | 10217 | دوره رایگان ۵ روزه گوگل و کگل برای ارزیابی ایجنت‌ها |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 23
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 17، مدل این مورد را رد کرد 1، لینک قابل استفاده ندارد 2
+- آموزش‌های بازبینی امروز: 5 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 40
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-07.md
+SOURCE_STATUS 2026-12-07T19:46:18Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-07.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۱۶ آذر ۱۴۰۵
+پست امروز: 7 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 7
+صف بازبینی: 218 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 40
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47902831203
+STATUS_CARD_END
+STATUS_SENT message_id=386 target=report
