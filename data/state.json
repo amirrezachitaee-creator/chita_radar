@@ -1,59 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T10:44:16.677Z",
+  "updatedAt": "2026-12-07T13:32:32.060Z",
   "seen": {
-    "url:2af345503cb4dc3a": {
-      "at": "2026-11-07T10:31:15.259Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,verification_source,body_paragraphs",
-      "category": "business",
-      "slot": "2026-11-07T14:00+03:30",
-      "title": "Crusoe sells troubled Wyoming data center project to Google",
-      "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google"
-    },
-    "title:bae754a30dc73b0a": {
-      "at": "2026-11-07T10:31:15.259Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,verification_source,body_paragraphs",
-      "category": "business",
-      "slot": "2026-11-07T14:00+03:30",
-      "title": "Crusoe sells troubled Wyoming data center project to Google",
-      "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google"
-    },
-    "url:ba641420a32ec637": {
-      "at": "2026-11-07T10:32:50.424Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-07T14:00+03:30",
-      "title": "CEO-spoofing scammers used AI to help steal more than $100 million, feds say",
-      "url": "https://therecord.media/ceo-spoofing-scammers-charged"
-    },
-    "title:40dd430a936bf78e": {
-      "at": "2026-11-07T10:32:50.424Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-07T14:00+03:30",
-      "title": "CEO-spoofing scammers used AI to help steal more than $100 million, feds say",
-      "url": "https://therecord.media/ceo-spoofing-scammers-charged"
-    },
-    "url:4184a0eb69091e47": {
-      "at": "2026-11-07T13:30:47.997Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-07T17:00+03:30",
-      "title": "🤖 قابلیت جدید Gemini؛ ساخت و شخصی‌سازی بیش از ۲۰۰۰ نوع صدا با هوش مصنوعی!",
-      "url": "https://ai.google.dev/gemini-api/docs/voice-remixing"
-    },
-    "title:38804f892fa72d83": {
-      "at": "2026-11-07T13:30:47.997Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-07T17:00+03:30",
-      "title": "🤖 قابلیت جدید Gemini؛ ساخت و شخصی‌سازی بیش از ۲۰۰۰ نوع صدا با هوش مصنوعی!",
-      "url": "https://ai.google.dev/gemini-api/docs/voice-remixing"
-    },
     "url:5a90caffb2c87d2e": {
       "at": "2026-11-07T13:31:10.360Z",
       "decision": "publish",
@@ -26237,20 +26185,20 @@
       "url": "http://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
     },
     "url:021645feb1c6a57b": {
-      "at": "2026-12-07T10:31:17.665Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-07T13:31:02.638Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
-      "slot": "2026-12-07T14:00+03:30",
+      "slot": "2026-12-07T17:00+03:30",
       "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
       "url": "https://t.me/codecloude/2661"
     },
     "title:7af8abac722a33ce": {
-      "at": "2026-12-07T10:31:17.665Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-07T13:31:02.638Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
-      "slot": "2026-12-07T14:00+03:30",
+      "slot": "2026-12-07T17:00+03:30",
       "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
       "url": "https://t.me/codecloude/2661"
     },
@@ -26289,59 +26237,117 @@
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
       "benchmark": false
+    },
+    "url:cb9fdecf7bda285b": {
+      "at": "2026-12-07T13:31:26.680Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "🎬 ۷ پرامپت کاربردی برای ادیت حرفه‌ای ویدیو با Google Omni",
+      "url": "https://t.me/ai_farshad/6597"
+    },
+    "title:51e48447b4e8347a": {
+      "at": "2026-12-07T13:31:26.680Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "🎬 ۷ پرامپت کاربردی برای ادیت حرفه‌ای ویدیو با Google Omni",
+      "url": "https://t.me/ai_farshad/6597"
+    },
+    "url:cad277a9da6290d8": {
+      "at": "2026-12-07T13:31:32.358Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "🧠 ایجنت شخصی Today AI؛ دستیار پیش‌دست شما",
+      "url": "https://t.me/ArchiveTell/8840"
+    },
+    "title:d37c7d12ef7dc4ba": {
+      "at": "2026-12-07T13:31:32.358Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "🧠 ایجنت شخصی Today AI؛ دستیار پیش‌دست شما",
+      "url": "https://t.me/ArchiveTell/8840"
+    },
+    "url:38032bb338424ed7": {
+      "at": "2026-12-07T13:31:39.105Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "سم آلتمن توی مصاحبه‌ی چند ساعت پیشش گفته بشریت وارد عصر «تکینگی» (Singularity) شده. عصری که",
+      "url": "https://t.me/thenimaonAI/674"
+    },
+    "title:ae7b9f2c5a867718": {
+      "at": "2026-12-07T13:31:39.105Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "سم آلتمن توی مصاحبه‌ی چند ساعت پیشش گفته بشریت وارد عصر «تکینگی» (Singularity) شده. عصری که",
+      "url": "https://t.me/thenimaonAI/674"
+    },
+    "url:8bf090c623afb69e": {
+      "at": "2026-12-07T13:31:48.039Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "یه چیزی که کدنویسی با ایجنت رو همیشه به آدم وابسته می‌کرد این بود که باید",
+      "url": "https://t.me/thenimaonAI/672"
+    },
+    "title:6d493d8f5972ca07": {
+      "at": "2026-12-07T13:31:48.039Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "یه چیزی که کدنویسی با ایجنت رو همیشه به آدم وابسته می‌کرد این بود که باید",
+      "url": "https://t.me/thenimaonAI/672"
+    },
+    "url:96d9f086f0d94d8c": {
+      "at": "2026-12-07T13:31:59.290Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "✅ مجلس از بازار 5.5 همتی هوش مصنوعی ایران گزارش داد",
+      "url": "https://t.me/techiin_ir/20959"
+    },
+    "title:a3da1f831037b6b5": {
+      "at": "2026-12-07T13:31:59.290Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "✅ مجلس از بازار 5.5 همتی هوش مصنوعی ایران گزارش داد",
+      "url": "https://t.me/techiin_ir/20959"
+    },
+    "url:f9d22bbd0a96111e": {
+      "at": "2026-12-07T13:32:32.056Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "benchmark": false
+    },
+    "title:3844b360282c3c6e": {
+      "at": "2026-12-07T13:32:32.056Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-07T17:00+03:30",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:a61eeae73848c39f": {
-      "id": "defer:url:a61eeae73848c39f",
-      "at": "2026-12-04T13:31:56.727Z",
-      "firstAt": "2026-12-04T13:31:56.727Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:a61eeae73848c39f",
-        "title:ff955868bd0ed05c"
-      ],
-      "canonical": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-        "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-        "canonical": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
-        "published": "Fri, 04 Dec 2026 11:23:35 +0000",
-        "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png"
-        ],
-        "ageHours": 2.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:a61eeae73848c39f",
-          "title:ff955868bd0ed05c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:0414407830a8c39b": {
       "id": "defer:url:0414407830a8c39b",
       "at": "2026-12-04T17:01:56.748Z",
@@ -27001,55 +27007,6 @@
         "keys": [
           "url:d3fd9b8e681621b1",
           "title:692bcf02da989190"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f9d22bbd0a96111e": {
-      "id": "defer:url:f9d22bbd0a96111e",
-      "at": "2026-12-05T16:58:01.650Z",
-      "firstAt": "2026-12-05T16:58:01.650Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f9d22bbd0a96111e",
-        "title:3844b360282c3c6e"
-      ],
-      "canonical": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-        "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-        "canonical": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-        "published": "Fri, 04 Dec 2026 21:00:00 GMT",
-        "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-        "images": [
-          "http://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg"
-        ],
-        "ageHours": 19.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:f9d22bbd0a96111e",
-          "title:3844b360282c3c6e"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28009,6 +27966,202 @@
         "keys": [
           "url:50aee4236318897d",
           "title:f401ec8464e1c422"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:15248a0f3a3eb95e": {
+      "id": "defer:url:15248a0f3a3eb95e",
+      "at": "2026-12-07T13:31:59.923Z",
+      "firstAt": "2026-12-07T13:31:59.923Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:15248a0f3a3eb95e",
+        "title:e0725770d02441b5"
+      ],
+      "canonical": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident",
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+        "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "canonical": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident",
+        "published": "Mon, 07 Dec 2026 12:04:44 +0000",
+        "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub. The article G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg"
+        ],
+        "ageHours": 1.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:15248a0f3a3eb95e",
+          "title:e0725770d02441b5"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:deee64575c5099d6": {
+      "id": "defer:url:deee64575c5099d6",
+      "at": "2026-12-07T13:31:59.923Z",
+      "firstAt": "2026-12-07T13:31:59.923Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:deee64575c5099d6",
+        "title:77e1c047845c9761"
+      ],
+      "canonical": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out",
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+        "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+        "canonical": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out",
+        "published": "Mon, 07 Dec 2026 11:30:28 +0000",
+        "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewable energy mandate. The article Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg"
+        ],
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:deee64575c5099d6",
+          "title:77e1c047845c9761"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ada9c56cad5a09a2": {
+      "id": "defer:url:ada9c56cad5a09a2",
+      "at": "2026-12-07T13:31:59.923Z",
+      "firstAt": "2026-12-07T13:31:59.923Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ada9c56cad5a09a2",
+        "title:b0a278866f454827"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "canonical": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "images": [],
+        "ageHours": 15.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:ada9c56cad5a09a2",
+          "title:b0a278866f454827"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:506897dade422ccd": {
+      "id": "defer:url:506897dade422ccd",
+      "at": "2026-12-07T13:31:59.923Z",
+      "firstAt": "2026-12-07T13:31:59.923Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:506897dade422ccd",
+        "title:c5548b3640732d1a"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "canonical": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+        "published": "Sun, 06 Dec 2026 20:29:22 +0000",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "images": [],
+        "ageHours": 17,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:506897dade422ccd",
+          "title:c5548b3640732d1a"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -33999,6 +34152,37 @@
           "at": "2026-12-07T10:44:16.674Z"
         }
       ]
+    },
+    "2026-12-07T17:00+03:30": {
+      "at": "2026-12-07T13:32:32.056Z",
+      "status": "sent",
+      "category": "security",
+      "title": "سایت کانون وکلای آمریکا ۱۰ روز است پایین است",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/17-00",
+      "messageId": 244,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0029455775999999998,
+      "tokens": 70199,
+      "qa": "41/43",
+      "posts": [
+        {
+          "title": "سایت کانون وکلای آمریکا ۱۰ روز است پایین است",
+          "category": "security",
+          "status": "sent",
+          "messageId": 244,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008080127999999999,
+          "tokens": 22034,
+          "qa": "41/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-07T13:32:32.055Z"
+        }
+      ]
     }
   },
   "published": [
@@ -37985,168 +38169,114 @@
       "sourceTitle": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "sourceText": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”\nA cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO’s luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields.\nFoundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025.\nLeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.\nA third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC.\nThe leadership brawl follows Foundation’s failure to pay employees for the payroll period ending on October 30, CNBC previously reported . Since that time, Foundation reportedly missed another payroll period on November 30, despite paying a month’s worth of back wages to employees. CNBC also reported that Foundation employees’ health coverage had been terminated .\nFoundation’s leadership and investors, including LeBlanc and Eric Trump, have previously made unsupported statement",
       "at": "2026-12-07T10:44:16.674Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-07T17:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "سایت کانون وکلای آمریکا ۱۰ روز است پایین است",
+      "why": "این حملات به بخش حقوقی زنگ خطر جدی برای کارشناسان امنیتی زده، چون خیلی از شرکت‌های حقوقی به خاطر افشای اطلاعات محرمانه مشتری‌ها در هک‌ها تحت پیگرد قرار گرفته‌اند.",
+      "dedupe_key": "american-bar-association-website-outage-ai-attacks",
+      "post_key": "2026-12-07/17-00/1",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "sourceTitle": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "sourceText": "The website for the American Bar Association (ABA) has been down for more than a week due to a barrage of threats fueled by artificial intelligence, the organization said.\nThe website has been disabled since November 24, the organization said in an emailed statement Friday.\n“The ABA website is currently unavailable as we experience a high volume of AI-powered malicious activity,” the website landing page said. “Until remediation efforts and testing are completed, we will not have a definitive time frame for reintroduction of the website.”\nThe organization sought to normalize its woes, emphasizing in the website statement that in recent weeks other sites across the globe have confronted similar incidents.\nThe ABA is indeed the latest organization to suffer what has become a wave of AI-powered outages, a group that includes the U.K. Department for Work and Pensions and the government of Canada.\nThe association — which serves 150,000 paying members and is the largest voluntary legal group in the country — has said the website is used to renew memberships, leading to a suspension of that service until it is restored.\nA spokesperson for the ABA declined to address whether sensitive information was breached and subject to a ransom demand.\nOn December 1, another major bar organization, the Texas Bar, took down its website while it probed “suspicious activity.” That site, first pulled offline November 22, was restored Thursday.\nThe Texas bar had previously shared a hack of its continuing education website impacted about 3,400 clients' information.\nIncreasing attacks on the legal se",
+      "at": "2026-12-07T13:32:32.056Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8839,
-      "last_at": "2026-12-07T09:51:15+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 8840,
+      "last_at": "2026-12-07T11:15:53+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "ai_farshad": {
-      "last_id": 6596,
-      "last_at": "2026-12-07T07:32:59+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 6597,
+      "last_at": "2026-12-07T11:47:50+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7344,
-      "last_at": "2026-12-07T08:11:14+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 7345,
+      "last_at": "2026-12-07T10:41:02+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "techiin_ir": {
-      "last_id": 20958,
-      "last_at": "2026-12-05T19:09:45+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 20959,
+      "last_at": "2026-12-06T09:25:20+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "mgh_mobin": {
       "last_id": 553,
       "last_at": "2026-12-06T09:42:51+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "web3nabu": {
       "last_id": 2232,
       "last_at": "2026-12-06T22:47:13+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "asrnovin_ir": {
-      "last_id": 11613,
-      "last_at": "2026-12-07T10:11:51+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 11616,
+      "last_at": "2026-12-07T11:55:02+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "shayanode": {
-      "last_id": 312,
-      "last_at": "2026-12-06T16:15:55+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 313,
+      "last_at": "2026-12-06T16:18:47+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "codecloude": {
-      "last_id": 2661,
-      "last_at": "2026-12-07T08:48:43+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 2662,
+      "last_at": "2026-12-07T12:50:27+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "dunijet_ai": {
-      "last_id": 2682,
-      "last_at": "2026-12-07T09:42:40+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 2683,
+      "last_at": "2026-12-07T10:46:26+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "miladxtalks": {
       "last_id": 261,
       "last_at": "2026-12-03T21:24:01+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "MatinSenPaii": {
-      "last_id": 6046,
-      "last_at": "2026-12-07T07:01:02+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 6048,
+      "last_at": "2026-12-07T10:41:58+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     },
     "thenimaonAI": {
-      "last_id": 671,
-      "last_at": "2026-12-07T09:03:32+00:00",
-      "checked_at": "2026-12-07T10:30:54.645Z"
+      "last_id": 674,
+      "last_at": "2026-12-07T11:14:00+00:00",
+      "checked_at": "2026-12-07T13:31:01.830Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-23|tg-ai-farshad|https://t.me/ai_farshad/6510",
-      "date": "2026-11-23",
-      "at": "2026-11-23T10:30:55.563Z",
-      "source": "tg-ai-farshad",
-      "title": "واسه یه اشتراک GPT Go انقدر تقلب واسه چیه؟! :|",
-      "url": "https://t.me/ai_farshad/6510",
-      "reason": "no_link",
-      "slot": "2026-11-23T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-thenima|https://t.me/thenimaonAI/564",
-      "date": "2026-11-23",
-      "at": "2026-11-23T10:30:55.563Z",
-      "source": "tg-thenima",
-      "title": "پیشنهاد میکنم این متنو بخونی اگر هنوز نمیدونی هوش مصنوعی میتونه برات چیکار کنه و چجوری",
-      "url": "https://t.me/thenimaonAI/564",
-      "reason": "no_link",
-      "slot": "2026-11-23T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-techiin|https://t.me/techiin_ir/20833",
-      "date": "2026-11-23",
-      "at": "2026-11-23T10:30:55.563Z",
-      "source": "tg-techiin",
-      "title": "✅ دستیار شخصی ChatGPT Dots برای کاربران پلاس عرضه خواهد شد",
-      "url": "https://t.me/techiin_ir/20833",
-      "reason": "denied_link",
-      "slot": "2026-11-23T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-matin-senpai|https://t.me/MatinSenPaii/5963",
-      "date": "2026-11-23",
-      "at": "2026-11-23T13:30:55.643Z",
-      "source": "tg-matin-senpai",
-      "title": "مدیریت Claude Code و Codex با Herdr | همه ایجنت‌ها یک‌جا",
-      "url": "https://t.me/MatinSenPaii/5963",
-      "reason": "denied_link",
-      "slot": "2026-11-23T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-archive-tell|https://t.me/ArchiveTell/8541",
-      "date": "2026-11-23",
-      "at": "2026-11-23T13:30:55.643Z",
-      "source": "tg-archive-tell",
-      "title": "🤖 هوش مصنوعی بدون سانسور روی کامپیوتر خودت",
-      "url": "https://t.me/ArchiveTell/8541",
-      "reason": "denied_link",
-      "slot": "2026-11-23T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-23|tg-techiin|https://t.me/techiin_ir/20834",
-      "date": "2026-11-23",
-      "at": "2026-11-23T13:30:55.643Z",
-      "source": "tg-techiin",
-      "title": "✅ فحاشی به هوش مصنوعی احتمال دریافت پاسخ‌های مفید رو کاهش می‌ده",
-      "url": "https://t.me/techiin_ir/20834",
-      "reason": "denied_link",
-      "slot": "2026-11-23T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-23|tg-matin-senpai|https://t.me/MatinSenPaii/5964",
       "date": "2026-11-23",
@@ -41794,23 +41924,81 @@
       "slot": "2026-12-07T11:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-codecloude|https://t.me/codecloude/2661",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-codecloude",
+      "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
+      "url": "https://t.me/codecloude/2661",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-ai-farshad|https://t.me/ai_farshad/6597",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-ai-farshad",
+      "title": "🎬 ۷ پرامپت کاربردی برای ادیت حرفه‌ای ویدیو با Google Omni",
+      "url": "https://t.me/ai_farshad/6597",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-archive-tell|https://t.me/ArchiveTell/8840",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-archive-tell",
+      "title": "🧠 ایجنت شخصی Today AI؛ دستیار پیش‌دست شما",
+      "url": "https://t.me/ArchiveTell/8840",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-thenima|https://t.me/thenimaonAI/674",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-thenima",
+      "title": "سم آلتمن توی مصاحبه‌ی چند ساعت پیشش گفته بشریت وارد عصر «تکینگی» (Singularity) شده. عصری که",
+      "url": "https://t.me/thenimaonAI/674",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-thenima|https://t.me/thenimaonAI/672",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-thenima",
+      "title": "یه چیزی که کدنویسی با ایجنت رو همیشه به آدم وابسته می‌کرد این بود که باید",
+      "url": "https://t.me/thenimaonAI/672",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-07|tg-techiin|https://t.me/techiin_ir/20959",
+      "date": "2026-12-07",
+      "at": "2026-12-07T13:31:01.830Z",
+      "source": "tg-techiin",
+      "title": "✅ مجلس از بازار 5.5 همتی هوش مصنوعی ایران گزارش داد",
+      "url": "https://t.me/techiin_ir/20959",
+      "reason": "denied_link",
+      "slot": "2026-12-07T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-mgh-mobin",
-      "title": "🔥 جشنواره بلک فرایدی شروع شد",
-      "url": "https://t.me/mobin_themgh",
-      "slot": "2026-11-23T14:00+03:30",
-      "at": "2026-11-23T10:30:55.563Z"
-    },
-    {
-      "source": "tg-thenima",
-      "title": "۳ پروژه عملی هوش مصنوعی — آموزش گام‌به‌گام",
-      "url": "https://claude.ai/public/artifacts/ce67e6a2-4942-4161-9ca2-1e1bc744fd95",
-      "slot": "2026-11-23T17:00+03:30",
-      "at": "2026-11-23T13:30:55.643Z"
-    },
     {
       "source": "tg-asr-novin",
       "title": "🚀 بدون دانش برنامه‌نویسی، از صفر تا صد یه وبسایت رو بساز!",
@@ -42183,51 +42371,7 @@
       "at": "2026-12-06T19:30:55.575Z"
     }
   ],
-  "reviewPending": {
-    "2026-12-07|tg-codecloude|https://t.me/codecloude/2661": {
-      "id": "2026-12-07|tg-codecloude|https://t.me/codecloude/2661",
-      "source": "tg-codecloude",
-      "sourceName": "Code.Cloud | کـــد کلاد",
-      "sourceType": "telegram_channel",
-      "title": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )",
-      "url": "https://t.me/codecloude/2661",
-      "reason": "denied_link",
-      "kind": "post",
-      "mainEligible": false,
-      "needsLinkApproval": false,
-      "slot": "2026-12-07T14:00+03:30",
-      "at": "2026-12-07T10:30:54.645Z",
-      "publishedAt": "2026-12-07T08:48:43+00:00",
-      "keys": [
-        "url:021645feb1c6a57b",
-        "title:7af8abac722a33ce"
-      ],
-      "leadPostUrl": "https://t.me/codecloude/2661",
-      "messageText": "⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 )\n\nطبق گزارش جدید TestingCatalog، ایجنت شخصی Muse از متا حالا در اتحادیه اروپا هم در دسترس قرار گرفته؛ از جمله اپلیکیشن‌های iOS و Android. برخلاف چت‌بات‌های معمولی، Muse برای انجام کارهای واقعی زندگی روزمره طراحی شده؛ از تحقیق و برنامه‌ریزی گرفته تا کمک به خرید اینترنتی و مدیریت وظایف شخصی.\n\n📎 \n\n🌐 www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤬5👨‍💻3🔥1",
-      "relatedLinks": [
-        "https://t.co/axUvHvzDes",
-        "http://www.codecloude.ir/",
-        "https://x.com/codecloude",
-        "https://instagram.com/code.cloude",
-        "https://muse.ai/"
-      ],
-      "images": [
-        "https://cdn4.telesco.pe/file/McO3fg-Mi5Lls0DBlSKxxf5kss1Tvpfc1Ti_1aEIaWzrQG8eIAzpqeTUSmgPs93DtsvyCI-QqTAWV9SHZLFAwfJcml_GQdnui1wfo6UhE4keKE2yZqFdcgxpspC6Z-yLahvkb0mx9h3CBQGOMEJ7_zvpsCGNwBofJ58Y5UZ_pcLLbcw0pJ0KOMpOi4LT_s8lAd5XIOManucJXOtKauu27ikWi8JVm-qiOLzv2Z2x32DR4fspXhfpeiYkHCEAopcTfadfND45XmPbEe-TVgcx8bPwKmMmC89OzyVU4rBNZxsnyha-vhUrC70lV6t7KyVhyBQaM6EGR4wrRJeICWLRdQ.jpg"
-      ],
-      "imageUrl": "",
-      "benchmark": false,
-      "toolHint": false,
-      "offerHint": false,
-      "rumorHint": false,
-      "policy": false,
-      "post": null,
-      "expiry": null,
-      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n⚠️دستیار Muse حالا تو اروپا هم در دسترسه ( بختت و ایرانی 😞 ) طبق گزارش جدید TestingCatalog، ایجنت شخصی Muse از متا حالا در اتحادیه اروپا هم در دسترس قرار گرفته؛ از جمله اپلیکیشن‌های iOS و Android. برخلاف چت‌بات‌های معمولی، Muse برای انجام کارهای واقعی زندگی روزمره طراحی شده؛ از تحقیق و برنامه‌ریزی گرفته تا کمک به خرید اینترنتی و مدیریت وظایف شخصی. 📎 🌐 www.CodeCloude.ir | کد کلاد\n\nکانال سرنخ: Code.Cloud | کـــد کلاد\nلینک منبع: ندارد\nپست تلگرام: https://t.me/codecloude/2661\nلینک داخل پست: https://t.co/axUvHvzDes\nلینک داخل پست: http://www.codecloude.ir/\nلینک داخل پست: https://x.com/codecloude\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: دوشنبه ۱۶ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• لینک‌های داخل پست منبع را باز کن؛ اگر خبر را تأیید نمی‌کنند، پست را نفرست.\n\nمدل این مورد را رد کرد: ورودی فقط بازنشر پست تلگرامی بدون منبع قابل بررسی است و لینک استفاده به t.co اشاره دارد که قابل راستی‌آزمایی نیست.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
-      "html": "",
-      "attempts": 1,
-      "queuedAt": "2026-12-07T10:30:54.645Z"
-    }
-  },
+  "reviewPending": {},
   "offerWatch": {
     "lastDate": "2026-12-07",
     "at": "2026-12-07T05:01:03.033Z",
@@ -42254,7 +42398,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-07T05:01:03.033Z",
+      "lastCheck": "2026-12-07T13:31:01.830Z",
       "status": "active",
       "misses": 0
     }

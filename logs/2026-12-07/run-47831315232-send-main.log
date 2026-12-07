@@ -1,0 +1,171 @@
+RUN 47831315232 | send/main | slot auto | 2026-12-07T13:31:01Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-07T17:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 6/31 | models 3/24 | security 4/11 | business 4/11
+DAILY 4/11
+DIVERSITY_TARGET security | slot 17:00
+DEFERRED_POOL 32
+  DEFERRED category_consecutive | try 0/3 | شرکت OpenAI یه پروژه متن‌باز به اسم mcpfs منتشر کرده که هر MCP Server رو تبدیل
+  DEFERRED category_consecutive | try 0/3 | HippO
+  DEFERRED source_consecutive | try 0/3 | LLM UI Smells & How to Avoid Them
+  DEFERRED source_daily | try 0/3 | Why you shouldn't blindly trust AI predictions from Silicon Valley
+  DEFERRED category_consecutive | try 0/3 | TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
+REVIEW_PENDING pool=1
+  REVIEW_ITEM id=f19d873773 message=554
+  REVIEW_FLUSHED reason=denied_link sent=554
+SOURCE_DISCOVERY already_ran date=2026-12-07 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=210 nodate=0 nonai=0 dup=17 dup_other=0 kept=60 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=321 pending=41 leads=7 nolink=3 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1150,review:5 delivered=1155 window=30d
+REVIEW_LEADS 5 separate_from_main=yes cap=none
+REVIEW_DRAFT آموزش هوش مصنوعی | ابزار و پرامپت | 🎬 ۷ پرامپت کاربردی برای ادیت حرفه‌ای ویدیو با Google Omni | 854 chars
+  REVIEW_ITEM id=425c5fccd2 message=555
+  REVIEW_REQUIRED reason=denied_link sent=555
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-cb9fdecf
+REVIEW_DRAFT ArchiveTell | 🧠 ایجنت شخصی Today AI؛ دستیار پیش‌دست شما | 843 chars
+  REVIEW_ITEM id=c4cbf62b27 message=556
+  REVIEW_REQUIRED reason=denied_link sent=556
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-cad277a9
+REVIEW_DRAFT Thenima.one | سم آلتمن توی مصاحبه‌ی چند ساعت پیشش گفته بشریت وارد عصر «تکینگی» (Singularity) شده. عصری که | 937 chars
+  REVIEW_ITEM id=f5f0bc9215 message=557
+  REVIEW_REQUIRED reason=denied_link sent=557
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-38032bb3
+REVIEW_DRAFT Thenima.one | یه چیزی که کدنویسی با ایجنت رو همیشه به آدم وابسته می‌کرد این بود که باید | 749 chars
+  REVIEW_DRAFT_QA FAIL title_words,source,length | $0.000283
+  REVIEW_ITEM id=c29927c18b message=558
+  REVIEW_REQUIRED reason=denied_link sent=558
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-8bf090c6
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ مجلس از بازار 5.5 همتی هوش مصنوعی ایران گزارش داد | 599 chars
+  REVIEW_ITEM id=b87ad8e858 message=559
+  REVIEW_REQUIRED reason=denied_link sent=559
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-96d9f086
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | آموزش ساخت skill اختصاصی هوش مصنوعی
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=0 mode=send file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-07/17-00-education/education.txt
+  EDU_REVIEW_SEND_FAILED TELEGRAM_REQUEST_FAILED
+RELEVANCE candidates=54 kept=29 dropped=25
+  SKIP_NOT_AI Product Hunt | HelpRange
+  SKIP_NOT_AI TechCrunch | Jensen Huang does not recall
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Talk Python: Hello Python 3.15, now we can use 3.11
+  SKIP_NOT_AI arXiv | Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
+  SKIP_NOT_AI arXiv | General-purpose language models predict variant effects across molecular systems
+  SKIP_NOT_AI Product Hunt | numen
+  SKIP_NOT_AI KDnuggets | Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines
+  SKIP_NOT_AI ... +17 more
+DIVERSITY target=security queue=3 fresh=17 deferred=32 rejected=source_daily:26
+  DIVERSITY_QUEUE security:The Record | tools:عصر نوین | AminiYT | models:arXiv
+QUEUE_SKIPPED 42
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | LLM UI Smells & How to Avoid Them
+  QUEUE_SKIP source_daily | The Decoder | Why you shouldn't blindly trust AI predictions from Silicon Valley
+  QUEUE_SKIP source_daily | TechCrunch | TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
+  QUEUE_SKIP source_daily | The Decoder | Less news coverage pushed Claude users to seek more voting guidance
+  QUEUE_SKIP source_daily | The Decoder | Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it
+  QUEUE_SKIP source_daily | The Decoder | Pangram's own CEO says people trust the AI detector more than they should
+  QUEUE_SKIP source_daily | The Decoder | AI models may be building Plato's vision of one shared factual world
+  QUEUE_SKIP source_daily | The Decoder | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web
+  QUEUE_SKIP source_daily | Simon Willison - Prompt Injection | Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+  QUEUE_SKIP source_daily | TechCrunch | YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+  QUEUE_SKIP ... +32 more
+QUEUE_HELD 4
+  QUEUE_HOLD source_daily | The Decoder | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident
+  QUEUE_HOLD source_daily | The Decoder | Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out
+  QUEUE_HOLD source_daily | TechCrunch | Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+  QUEUE_HOLD source_daily | TechCrunch | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
+ATTEMPT 1/3 | deferred 0/3 The Record | American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days | 19.9h
+  TOOL_LINK candidate https://www.americanbar.org/about_the_aba/?utm_medium=sem&utm_source=google&utm_campaign=mk25adsa&promo=mk25gacbr&gad_source=1&gclid=CjwKCAjwvr--BhB5EiwAd5YbXtcC2u7CUCCdQ20IMdgM25iqKKJOjJGMNhlvTIEV5xcFP4bmRx90xhoCgiMQAvD_BwE | score 10
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 41/43 | problems none | warnings why,numbers_grounded
+POST 1/2 status=sent category=security | QA 41/43 | $0.000808 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/17-00
+ATTEMPT 2/3 | deferred 0/3 عصر نوین | AminiYT | الان سرور بگیر، بعدا 6 قسطه پرداخت کن ✔️ | 0.8h
+  GATE_STALE 36645.2h/72h
+ATTEMPT 3/3 arXiv | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | 67h
+  TOOL_LINK candidate https://github.com/Xinyu-XC/underpar | score 28
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED category_fresh | one repair retry
+  REPAIR_QA FAIL | score 40/43 | problems category_fresh | warnings why,numbers_grounded | kept original
+  QA_FAILED category_fresh | score 40/43
+RESULT SENT category=security | offer=no | image=no | QA 41/43 | cost $0.003658 | post $0.000808 | tokens 91784
+TITLE سایت کانون وکلای آمریکا ۱۰ روز است پایین است
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-07/17-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST security | sent | $0.000808 | سایت کانون وکلای آمریکا ۱۰ روز است پایین است
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-07T13:33:34Z
+# گزارش روزانه 2026-12-07 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 5 از 11
+- وضعیت اسلات‌ها: خالی 1، ارسال‌شده 5
+
+## آمار روز
+- پست ارسال‌شده: 5 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.009017
+- توکن: 160397
+- میانگین هر پست ارسال‌شده: $0.001803
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 6 | 31 | 25 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 18 | 77 | 59 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.002169 | 48699 |  |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001867 | 20921 | OpenAI می‌گوید مدلش حدس پوانکاره را رد کرده |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000567 | 20374 | دستور جدید datasette llm به Datasette اضافه شد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002727 | 25368 | هزینه محاسبات، مانع اصلی گسترش ایجنت‌های خطرناک |
+| 14:00 #2 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000878 | 23001 | استارتاپ ربات‌های سرباز Foundation در آستانه فروپاشی |
+| 17:00 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.000808 | 22034 | سایت کانون وکلای آمریکا ۱۰ روز است پایین است |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 16
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 11، مدل این مورد را رد کرد 1، لینک قابل استفاده ندارد 1
+
+## صف تعویق
+- در انتظار: 35
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-07.md
+SOURCE_STATUS 2026-12-07T13:33:34Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-07.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۱۶ آذر ۱۴۰۵
+پست امروز: 5 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 5
+صف بازبینی: 211 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 35
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47831315232
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
