@@ -1,0 +1,184 @@
+RUN 47990884135 | send/main | slot auto | 2026-12-08T05:01:04Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER window_closed blog.google
+OPEN_OFFER active openai.com
+SLOT 2026-12-08T08:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 8/31 | models 3/24 | security 5/11 | business 4/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 08:30
+DEFERRED_POOL 38
+  DEFERRED source_daily | try 0/3 | Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz
+  DEFERRED source_daily | try 0/3 | Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street
+  DEFERRED source_daily | try 0/3 | More US companies are blaming AI for layoffs, though economic conditions remain the top driver
+  DEFERRED source_daily | try 0/3 | Cohere's Transcribe 2 tops open-weight speech recognition benchmarks
+  DEFERRED source_daily | try 0/3 | Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official expiry=2027-01-31
+  CHANGE ai-free new_lines=392
+  OFFER ai-free status=seen reason=already_reported
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=seen reason=already_reported
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=94
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  CHANGE nvidia-build new_lines=39
+  OFFER nvidia-build status=seen reason=already_reported
+  CHANGE qoder new_lines=148
+  OFFER qoder status=review reason=expiry_missing
+  WATCH cline unchanged
+  WATCH elevenlabs unchanged
+  CHANGE ollama new_lines=10
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=9 baseline=0 offers=0 reviews=2
+  REVIEW_ITEM id=49d1aa71c7 message=572
+  REVIEW_REQUIRED reason=offer_watch sent=572
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-e63417ff
+  REVIEW_ITEM id=32b33cc4c6 message=573
+  REVIEW_REQUIRED reason=offer_watch sent=573
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-abf9d839
+SOURCE_DISCOVERY candidates=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=208 nodate=0 nonai=0 dup=11 dup_other=0 kept=69 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=319 pending=46 leads=8 nolink=2 nonai=1 denied=7 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1153,review:5 delivered=1158 window=30d
+  EDU_LANG_SKIP NVIDIA AI Blog | persian=0 latin=347 | American Manufacturing Needs You, NVIDIA’s Suppliers Say
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | ✴️ نسخه نامحدود CLAUDE FABLE 5.2 در مرورگر یا از طریق MCP نحوه دسترسی: 1. به | already main: 🔥مدل Claude Fable 5.2 به مدت 2 روز رایگان
+  STORY_DUPLICATE Simon Willison - Prompt Injection | datasette-llm 0.3a0 | already main: دستور جدید datasette llm به Datasette اضافه شد
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT ArchiveTell | ؛ ALIBABA 🔥: مدل جدید تولید ویدیو به نام HappyWan معرفی شد! | 775 chars
+  retry in 5s (status 0 fetch failed)
+  REVIEW_ITEM id=ff634d7ba8 message=574
+  REVIEW_REQUIRED reason=denied_link sent=574
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-e88c59b0
+REVIEW_DRAFT ArchiveTell | اخبار فوری 🔥: Neon Banana به Antigravity می‌آید! | 519 chars
+  REVIEW_ITEM id=b10ecba33a message=575
+  REVIEW_REQUIRED reason=denied_link sent=575
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-617acb3a
+REVIEW_DRAFT ArchiveTell | متا احتمال تولید یک گوشی موبایل را رد نمی‌کند، با استفاده از هوش مصنوعی Muse در | 390 chars
+  REVIEW_ITEM id=f8baf30ff5 message=576
+  REVIEW_REQUIRED reason=denied_link sent=576
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-e6bd6925
+TELEGRAM_EDU_LEADS 2 selected=2 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD ArchiveTell | education | دوره های پیشرفته هوش مصنوعی در دسترس همگان - ماس، دانشگاه رایگان Grok را راه اندازی
+  EDU_LEAD ArchiveTell | education | رازهای ارزشمند (یک دوره آموزشی فشرده در زمینه رمزنگاری)
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=2 sent=2 ids=577,578 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-08/08-30-education/education.txt
+RELEVANCE candidates=61 kept=36 dropped=25
+  SKIP_NOT_AI Product Hunt | Opaline
+  SKIP_NOT_AI arXiv | Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems
+  SKIP_NOT_AI arXiv | How Few Labels Suffice for Prompt Alignment? An SNR Analysis with Legal Domain Validation
+  SKIP_NOT_AI arXiv | Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting
+  SKIP_NOT_AI arXiv | Past the Plateau: Offline Optimization of Already-Strong Prompts
+  SKIP_NOT_AI Product Hunt | HelpRange
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Quoting Lawrence Lessig
+  SKIP_NOT_AI ArchiveTell | 📦 افزونه LinkUnzip برای دانلود بخشی از فایل زیپ
+  SKIP_NOT_AI ... +17 more
+DIVERSITY target=models queue=5 fresh=18 deferred=38 rejected=none
+  DIVERSITY_QUEUE models:The Decoder | models:Hugging Face Blog | models:Simon Willison - Prompt Injection | models:NVIDIA AI Blog | models:arXiv
+QUEUE_SKIPPED 45
+  QUEUE_SKIP source_duplicate | The Decoder | Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models
+  QUEUE_SKIP source_duplicate | The Decoder | Cohere's Transcribe 2 tops open-weight speech recognition benchmarks
+  QUEUE_SKIP source_duplicate | The Decoder | More US companies are blaming AI for layoffs, though economic conditions remain the top driver
+  QUEUE_SKIP source_duplicate | The Decoder | Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check
+  QUEUE_SKIP source_duplicate | The Decoder | Pangram's own CEO says people trust the AI detector more than they should
+  QUEUE_SKIP source_duplicate | The Decoder | Why you shouldn't blindly trust AI predictions from Silicon Valley
+  QUEUE_SKIP source_duplicate | The Decoder | AI models may be building Plato's vision of one shared factual world
+  QUEUE_SKIP source_duplicate | The Decoder | Less news coverage pushed Claude users to seek more voting guidance
+  QUEUE_SKIP source_duplicate | The Decoder | Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast
+  QUEUE_SKIP source_duplicate | The Decoder | Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half
+  QUEUE_SKIP ... +35 more
+ATTEMPT 1/5 | deferred 0/3 The Decoder | A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web | 0.7h
+  TOOL_LINK candidate https://huggingface.co/allenai/DR-Tulu2-4B | score 18
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings numbers_grounded
+POST 1/2 status=sent category=models | QA 42/43 | $0.000927 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-08/08-30
+ATTEMPT 2/5 | deferred 1/3 Hugging Face Blog | Harness Adapters for All, Now! | 19.8h
+  TOOL_LINK candidate https://huggingface.co/spaces/trl-lib/trl-recipes/blob/ba85e769d60bd7ebf90c95698c4c22e7cfc5d9a1/recipes/harness-adapters/LFM3-1.7B/eval_hf_jobs.sh | score 41
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
+  BODY_TRIM
+  TOOL_LINK applied https://huggingface.co/spaces/trl-lib/trl-recipes/blob/ba85e769d60bd7ebf90c95698c4c22e7cfc5d9a1/recipes/harness-adapters/LFM3-1.7B/eval_hf_jobs.sh
+  SLOT_GAP_WAIT 702s
+POST 2/2 status=sent category=tools | QA 43/43 | $0.000963 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-08/08-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003511 | post $0.000963 | tokens 66108
+TITLE آداپتورهای Harness برای مدل‌های اوپن سورس منتشر شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-08/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.000927 | مدل پژوهشی که با اینترنت جعلی ۱۷ دلاری آموزش دید
+  POST tools | sent | $0.000963 | آداپتورهای Harness برای مدل‌های اوپن سورس منتشر شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-08T05:14:23Z
+# گزارش روزانه 2026-12-08 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 2
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 4
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.001890
+- توکن: 37925
+- میانگین هر پست ارسال‌شده: $0.000945
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 9 | 31 | 22 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 22 | 77 | 55 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000927 | 23336 | مدل پژوهشی که با اینترنت جعلی ۱۷ دلاری آموزش دید |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000963 | 14589 | آداپتورهای Harness برای مدل‌های اوپن سورس منتشر شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 5
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 3
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 36
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-08.md
+SOURCE_STATUS 2026-12-08T05:14:23Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-08.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۱۷ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 223 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 36
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/47990884135
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
