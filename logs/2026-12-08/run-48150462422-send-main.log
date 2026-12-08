@@ -1,0 +1,85 @@
+RUN 48150462422 | send/main | slot auto | 2026-12-08T20:09:55Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-08T23:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 11/31 | models 6/24 | security 6/11 | business 6/11
+DAILY 9/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 50
+  DEFERRED source_daily | try 0/3 | NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories
+  DEFERRED source_daily | try 0/3 | Google takes aim at Photoshop with its new Nano Banana 3 image model
+  DEFERRED source_daily | try 0/3 | Quoting Anthropic
+  DEFERRED source_daily | try 0/3 | Quiver debuts a newsreader that uses AI to organize articles by topic
+  DEFERRED source_daily | try 0/3 | Canva launches Cora, a new AI assistant, after layoffs and slowing growth
+DEFERRED_BENCHMARK 2 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 47h | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
+  DEFERRED_BENCHMARK category_consecutive | expires 47h | The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture
+SLOT_ALREADY_DONE 2026-12-08T23:00+03:30 status=sent
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-08T20:09:55Z
+# گزارش روزانه 2026-12-08 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 9 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 9
+
+## آمار روز
+- پست ارسال‌شده: 9 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، کسب‌وکار و بازار 2، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 7
+- آموزش‌های بازبینی: 6 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 37
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، کسب‌وکار و بازار 2، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.007334
+- توکن: 179222
+- میانگین هر پست ارسال‌شده: $0.000815
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 11 | 31 | 20 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 6 | 11 | 5 |
+| مجموع | 29 | 77 | 48 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000927 | 23336 | مدل پژوهشی که با اینترنت جعلی ۱۷ دلاری آموزش دید |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000963 | 14589 | آداپتورهای Harness برای مدل‌های اوپن سورس منتشر شد |
+| 11:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000477 | 10980 | Tidal ۲۹ میلیون آهنگ هوش مصنوعی را حذف می‌کند |
+| 11:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000886 | 22804 | مدل‌های گفتار به متن کوهیر با مجوز Apache 2.0 منتشر شد |
+| 14:00 | کسب‌وکار و بازار | ارسال‌شده | 43/43 | $0.000672 | 21177 | یوتیوب درآمد آهنگ‌های کاملاً هوش مصنوعی را قطع می‌کند |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000884 | 24506 | ۵ اسکریپت پایتون برای خودکارسازی فراخوانی ابزار در LLM |
+| 20:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001334 | 29041 | برترین مدل‌های هوش مصنوعی در کارهای اداری مرورگر به ۹۸٪ رسیدند |
+| 20:30 #2 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.000913 | 22880 | کالیفرنیا سقف توان پردازشی مدل‌های خودتکامل‌دهنده را قانونی می‌کند |
+| 23:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000278 | 9909 | Nano Banana 3 با قابلیت ویرایش تصویر وارد جستجوی گوگل شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 31
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 21، مدل این مورد را رد کرد 2، لینک معتبر برای این آفر پیدا نشد 1، لینک قابل استفاده ندارد 2، منبع رسمی شرکت نیست 2، مقاله پژوهشی منتخب 1
+- آموزش‌های بازبینی امروز: 6 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-08.md
+SOURCE_STATUS 2026-12-08T20:09:56Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-08.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۱۷ آذر ۱۴۰۵
+پست امروز: 9 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 9
+صف بازبینی: 249 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48150462422
+STATUS_CARD_END
+STATUS_SKIP reason=already_sent
