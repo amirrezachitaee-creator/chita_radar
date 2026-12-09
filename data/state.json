@@ -1,77 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T20:09:55.922Z",
+  "updatedAt": "2026-12-09T05:13:43.471Z",
   "seen": {
-    "url:0676c12db8f0f583": {
-      "at": "2026-11-08T19:31:24.056Z",
-      "decision": "qa_failed",
-      "reason": "category_fresh",
-      "category": "tools",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-      "url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks"
-    },
-    "title:ae155eabee9cc12b": {
-      "at": "2026-11-08T19:31:24.056Z",
-      "decision": "qa_failed",
-      "reason": "category_fresh",
-      "category": "tools",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-      "url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks"
-    },
-    "url:02eab667df448997": {
-      "at": "2026-11-08T19:31:38.910Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "GitHub - anthropics/claude-plugins-official: Official, Anthropic-managed directory of high quality Claude Code",
-      "url": "https://github.com/anthropics/claude-plugins-official"
-    },
-    "title:529bd69aae02cd98": {
-      "at": "2026-11-08T19:31:38.910Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "GitHub - anthropics/claude-plugins-official: Official, Anthropic-managed directory of high quality Claude Code",
-      "url": "https://github.com/anthropics/claude-plugins-official"
-    },
-    "url:04829a55a37ffa6d": {
-      "at": "2026-11-08T19:31:43.355Z",
-      "decision": "review",
-      "reason": "model_skip",
-      "category": "",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
-      "url": "https://labs.google/fx/tools/flow"
-    },
-    "title:2064b4eca357e986": {
-      "at": "2026-11-08T19:31:43.355Z",
-      "decision": "review",
-      "reason": "model_skip",
-      "category": "",
-      "slot": "2026-11-08T23:00+03:30",
-      "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
-      "url": "https://labs.google/fx/tools/flow"
-    },
-    "offerwatch:084744b86e79ead6": {
-      "at": "2026-11-09T05:00:54.189Z",
-      "decision": "review",
-      "reason": "offer_watch",
-      "category": "",
-      "slot": "2026-11-09T08:30+03:30",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/"
-    },
-    "offerwatch:4f73f307360b08da": {
-      "at": "2026-11-09T05:00:54.380Z",
-      "decision": "review",
-      "reason": "offer_watch",
-      "category": "",
-      "slot": "2026-11-09T08:30+03:30",
-      "title": "Free Inference You Can Build With",
-      "url": "https://www.freeinference.dev/"
-    },
     "url:f90a81bc16775efb": {
       "at": "2026-11-09T05:01:08.655Z",
       "decision": "story_duplicate",
@@ -26219,6 +26149,159 @@
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
       "benchmark": false
+    },
+    "offerwatch:e6e7609774ff8053": {
+      "at": "2026-12-09T05:01:09.108Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits"
+    },
+    "offerwatch:f70b5a6eadf520ae": {
+      "at": "2026-12-09T05:01:09.397Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "offerwatch:f34696c9176284de": {
+      "at": "2026-12-09T05:01:09.609Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/"
+    },
+    "url:0b5396463f90bfc7": {
+      "at": "2026-12-09T05:01:27.162Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "url": "https://arxiv.org/abs/2612.12909v1"
+    },
+    "title:f5aa2a5cbc0358be": {
+      "at": "2026-12-09T05:01:27.162Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "url": "https://arxiv.org/abs/2612.12909v1"
+    },
+    "url:61e840ad6a578caa": {
+      "at": "2026-12-09T05:01:27.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "گوگل دیپ‌مایند Nano Banana 3 رو معرفی کرد؛ دقیق‌ترین مدل تصویری‌شون تا به حال.",
+      "url": "https://t.me/MatinSenPaii/6056"
+    },
+    "title:b8ebef75f3a40444": {
+      "at": "2026-12-09T05:01:27.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "گوگل دیپ‌مایند Nano Banana 3 رو معرفی کرد؛ دقیق‌ترین مدل تصویری‌شون تا به حال.",
+      "url": "https://t.me/MatinSenPaii/6056"
+    },
+    "url:7bf182a7c57873d1": {
+      "at": "2026-12-09T05:01:27.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+    },
+    "title:3f3a7086fd26c44b": {
+      "at": "2026-12-09T05:01:27.163Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+    },
+    "url:fa9071178aab36a1": {
+      "at": "2026-12-09T05:01:35.179Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://huggingface.co/papers/2612.10884"
+    },
+    "title:6f1bf293b4c28f92": {
+      "at": "2026-12-09T05:01:35.179Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://huggingface.co/papers/2612.10884"
+    },
+    "url:0b9d43594c102791": {
+      "at": "2026-12-09T05:01:42.129Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "benchmark": false
+    },
+    "title:c5ad9300b104d89b": {
+      "at": "2026-12-09T05:01:42.129Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "benchmark": false
+    },
+    "url:47882b96788b5101": {
+      "at": "2026-12-09T05:01:42.505Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz"
+    },
+    "title:e1c237b04c209b18": {
+      "at": "2026-12-09T05:01:42.505Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz"
+    },
+    "url:65949432abcb606c": {
+      "at": "2026-12-09T05:13:43.465Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "benchmark": false
+    },
+    "title:94f4bde9600fce47": {
+      "at": "2026-12-09T05:13:43.465Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-09T08:30+03:30",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -26417,58 +26500,6 @@
         "keys": [
           "url:61218741aca4ae44",
           "title:4c8889621b9030f3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:47882b96788b5101": {
-      "id": "defer:url:47882b96788b5101",
-      "at": "2026-12-07T19:45:55.567Z",
-      "firstAt": "2026-12-07T19:45:55.567Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:47882b96788b5101",
-        "title:e1c237b04c209b18"
-      ],
-      "canonical": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-        "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-        "canonical": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
-        "published": "Mon, 07 Dec 2026 19:02:43 +0000",
-        "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-500x500.jpg"
-        ],
-        "ageHours": 0.7,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:47882b96788b5101",
-          "title:e1c237b04c209b18"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28213,54 +28244,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:d8b919d25b6982d0": {
-      "id": "defer:url:d8b919d25b6982d0",
-      "at": "2026-12-08T17:03:24.220Z",
-      "firstAt": "2026-12-08T17:03:24.220Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:d8b919d25b6982d0",
-        "title:3f3a7086fd26c44b"
-      ],
-      "canonical": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "candidate": {
-        "sourceId": "deepmind-blog",
-        "sourceName": "Google DeepMind Blog",
-        "sourceType": "official_blog",
-        "title": "Nano Banana 3 brings precise creative control to your images",
-        "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "canonical": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-        "published": "Tue, 08 Dec 2026 14:20:38 +0000",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "images": [],
-        "ageHours": 2.7,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d8b919d25b6982d0",
-          "title:3f3a7086fd26c44b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      },
-      "detail": "models"
-    },
     "defer:url:350212382b110585": {
       "id": "defer:url:350212382b110585",
       "at": "2026-12-08T19:31:33.297Z",
@@ -28307,52 +28290,6 @@
         "keys": [
           "url:350212382b110585",
           "title:b437160e51e4359d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0b9d43594c102791": {
-      "id": "defer:url:0b9d43594c102791",
-      "at": "2026-12-08T19:31:33.297Z",
-      "firstAt": "2026-12-08T19:31:33.297Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:0b9d43594c102791",
-        "title:c5ad9300b104d89b"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/8/anthropic",
-      "title": "Quoting Anthropic",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Quoting Anthropic",
-        "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-        "canonical": "https://simonwillison.net/2026/Dec/8/anthropic",
-        "published": "2026-12-08T19:17:25+00:00",
-        "summary": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p> <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/cryptography\">cryptography</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/8/anthropic/",
-        "images": [],
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:0b9d43594c102791",
-          "title:c5ad9300b104d89b"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28605,52 +28542,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:bca1cbf98923deb0": {
-      "id": "defer:url:bca1cbf98923deb0",
-      "at": "2026-12-08T19:31:33.297Z",
-      "firstAt": "2026-12-08T19:31:33.297Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:bca1cbf98923deb0",
-        "title:d19e2b2580765aaf"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-        "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-        "canonical": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-        "published": "2026-12-05T23:57:34+00:00",
-        "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p> <p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p> <p><lite-youtube videoid=\"K3cf-0cBg9A\" js-api=\"js-api\" title=\"Datasette Agent - an AI assistant for analyzing data in SQLite\" playlabel=\"Play: Datasette Agent - an AI assistant for analyzing data in SQLite\" > </lite-youtube></p> <p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p> <p><img alt=\"The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.\" src=\"https://static.simonwillison.net/static/2026/datasette-advent.webp\"> <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-        "images": [],
-        "ageHours": 67.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:bca1cbf98923deb0",
-          "title:d19e2b2580765aaf"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:257a8f4fce35eee6": {
       "id": "defer:url:257a8f4fce35eee6",
       "at": "2026-12-08T19:31:33.297Z",
@@ -28695,6 +28586,56 @@
         "keys": [
           "url:257a8f4fce35eee6",
           "title:af65151928e69f54"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7e119c2ff660f6e5": {
+      "id": "defer:url:7e119c2ff660f6e5",
+      "at": "2026-12-09T05:01:35.203Z",
+      "firstAt": "2026-12-09T05:01:35.203Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:7e119c2ff660f6e5",
+        "title:94e0a4b2ae0651a5"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+        "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "canonical": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+        "published": "Tue, 08 Dec 2026 21:03:07 +0000",
+        "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png"
+        ],
+        "ageHours": 8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:7e119c2ff660f6e5",
+          "title:94e0a4b2ae0651a5"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -35009,6 +34950,52 @@
           "at": "2026-12-08T19:31:49.164Z"
         }
       ]
+    },
+    "2026-12-09T08:30+03:30": {
+      "at": "2026-12-09T05:01:42.129Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "Ask Advisor گوگل آنالیتیکس، تحلیل سالانه را گفتگو محور کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-09/08-30-2",
+      "messageId": 257,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0021004872,
+      "tokens": 39495,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "آنتروپیک استفاده از کلود برای شکستن رمزنگاری را ممنوع کرد",
+          "category": "security",
+          "status": "sent",
+          "messageId": 256,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-09/08-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0002219112,
+          "tokens": 9607,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-09T05:01:42.129Z"
+        },
+        {
+          "title": "Ask Advisor گوگل آنالیتیکس، تحلیل سالانه را گفتگو محور کرد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 257,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-09/08-30-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.000533176,
+          "tokens": 20457,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-09T05:13:43.465Z"
+        }
+      ]
     }
   },
   "published": [
@@ -39211,93 +39198,129 @@
       "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "sourceText": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1\nNano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search.\nTo get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode ) to upload an image and make edits, or select the Create option in Google Lens.\nFrom mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life.\nImage creation and editing in Search is available to signed-in users 18 or older, in all supported AI Mode locations and languages .",
       "at": "2026-12-08T19:31:49.165Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-09T08:30+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "آنتروپیک استفاده از کلود برای شکستن رمزنگاری را ممنوع کرد",
+      "why": "با این کار، آنتروپیک می‌خواد جلوی استفاده از مدل‌هاش رو برای تضعیف امنیت سامانه‌های رمزنگاری رایج بگیره و مطمئن بشه که پیشرفت در این حوزه با مسئولیت‌پذیری همراهه.",
+      "dedupe_key": "anthropic-claude-cryptanalysis-policy",
+      "post_key": "2026-12-09/08-30/1",
+      "sourceId": "simon-willison-prompt-injection",
+      "sourceName": "Simon Willison - Prompt Injection",
+      "sourceType": "blog_tag",
+      "benchmark": false,
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "sourceTitle": "A quote from Anthropic",
+      "sourceText": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n— Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis\nThis is a quotation collected by Simon Willison, posted on 8th December 2026 .",
+      "at": "2026-12-09T05:01:42.130Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-09T08:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "Ask Advisor گوگل آنالیتیکس، تحلیل سالانه را گفتگو محور کرد",
+      "why": "این ابزار برای بازاریاب‌ها مثل یک دستیار تحلیل عمل می‌کند تا با پرسش‌های پی‌درپی، بینش عمیق‌تری از عملکرد سالانه‌شان به دست بیاورند.",
+      "dedupe_key": "google-analytics-ask-advisor-beta",
+      "post_key": "2026-12-09/08-30/2",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "sourceText": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.\nFor example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more.\nIf you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\".\nAsk Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center.",
+      "at": "2026-12-09T05:13:43.466Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8891,
-      "last_at": "2026-12-08T19:16:20+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 8898,
+      "last_at": "2026-12-08T22:30:01+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "pedramgholizadeh": {
       "last_id": 825,
       "last_at": "2026-12-04T19:34:04+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "ai_farshad": {
-      "last_id": 6604,
-      "last_at": "2026-12-08T18:28:24+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 6605,
+      "last_at": "2026-12-08T20:02:26+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "Mohammad_zammani": {
       "last_id": 7352,
       "last_at": "2026-12-08T15:59:38+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "techiin_ir": {
-      "last_id": 20972,
-      "last_at": "2026-12-06T20:03:24+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 20974,
+      "last_at": "2026-12-07T09:25:32+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "mgh_mobin": {
       "last_id": 557,
       "last_at": "2026-12-08T11:57:44+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "web3nabu": {
-      "last_id": 2243,
-      "last_at": "2026-12-08T18:35:40+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 2244,
+      "last_at": "2026-12-08T19:47:25+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "asrnovin_ir": {
       "last_id": 11625,
       "last_at": "2026-12-08T18:47:33+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "shayanode": {
-      "last_id": 323,
-      "last_at": "2026-12-06T21:32:47+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 324,
+      "last_at": "2026-12-06T21:33:46+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "codecloude": {
       "last_id": 2669,
       "last_at": "2026-12-08T12:09:50+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "dunijet_ai": {
-      "last_id": 2689,
-      "last_at": "2026-12-08T19:29:42+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 2690,
+      "last_at": "2026-12-09T04:33:02+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "miladxtalks": {
       "last_id": 266,
       "last_at": "2026-12-08T18:24:42+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "MatinSenPaii": {
-      "last_id": 6054,
-      "last_at": "2026-12-08T11:50:19+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "last_id": 6056,
+      "last_at": "2026-12-08T21:54:56+00:00",
+      "checked_at": "2026-12-09T05:01:03.032Z"
     },
     "thenimaonAI": {
       "last_id": 676,
       "last_at": "2026-12-08T06:26:05+00:00",
-      "checked_at": "2026-12-08T19:30:59.808Z"
+      "checked_at": "2026-12-09T05:01:03.032Z"
     }
   },
   "offerReviews": [
@@ -43128,6 +43151,54 @@
       "slot": "2026-12-08T23:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-09|offer-watch:ai-free|https://aifree.dev/free-api-credits",
+      "date": "2026-12-09",
+      "at": "2026-12-09T05:01:03.032Z",
+      "source": "offer-watch:ai-free",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits",
+      "reason": "offer_watch",
+      "slot": "2026-12-09T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-09|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-09",
+      "at": "2026-12-09T05:01:03.032Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-09T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-09|offer-watch:free-inference|https://www.freeinference.dev/",
+      "date": "2026-12-09",
+      "at": "2026-12-09T05:01:03.032Z",
+      "source": "offer-watch:free-inference",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/",
+      "reason": "offer_watch",
+      "slot": "2026-12-09T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-09|hf-papers|https://huggingface.co/papers/2612.10884",
+      "date": "2026-12-09",
+      "at": "2026-12-09T05:01:03.032Z",
+      "source": "hf-papers",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://huggingface.co/papers/2612.10884",
+      "reason": "research_paper",
+      "slot": "2026-12-09T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -43540,10 +43611,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-08",
-    "at": "2026-12-08T05:01:04.925Z",
-    "found": 2,
-    "delivered": 2
+    "lastDate": "2026-12-09",
+    "at": "2026-12-09T05:01:03.032Z",
+    "found": 3,
+    "delivered": 3
   },
   "openOffers": {
     "blog.google": {
@@ -43565,7 +43636,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-08T20:09:55.661Z",
+      "lastCheck": "2026-12-09T05:01:03.032Z",
       "status": "active",
       "misses": 0
     }
