@@ -1,0 +1,201 @@
+RUN 48476248224 | send/main | slot auto | 2026-12-10T05:01:28Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+SLOT 2026-12-10T08:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 14/31 | models 6/24 | security 8/11 | business 8/11
+DAILY 0/11
+DIVERSITY_TARGET tools | slot 08:30
+DEFERRED_POOL 49
+  DEFERRED source_weekly | try 0/3 | The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time
+  DEFERRED source_daily | try 0/3 | Claude’s new explore page will let you find artifacts created by your colleagues
+  DEFERRED source_weekly | try 0/3 | OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"
+  DEFERRED source_consecutive | try 0/3 | بالاخره بعد از مدتها اولین تلاش‌ها برای بستن masque-h2 رو شاهد هستیم، برخی sni ها از
+  DEFERRED source_weekly | try 0/3 | Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates
+DEFERRED_EXHAUSTED 1
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official
+  CHANGE ai-free new_lines=390
+  OFFER ai-free status=seen reason=already_reported
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=94
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  CHANGE nvidia-build new_lines=39
+  OFFER nvidia-build status=seen reason=already_reported
+  CHANGE qoder new_lines=151
+  OFFER qoder status=seen reason=already_reported
+  WATCH cline unchanged
+  CHANGE elevenlabs new_lines=210
+  CHANGE ollama new_lines=10
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=10 baseline=0 offers=0 reviews=2
+  REVIEW_ITEM id=662d520bf6 message=635
+  REVIEW_REQUIRED reason=offer_watch sent=635
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-e63417ff
+  REVIEW_ITEM id=ca6df4f641 message=636
+  REVIEW_REQUIRED reason=offer_watch sent=636
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=230 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=146 nodate=0 nonai=2 dup=29 dup_other=0 kept=92 errors=0
+TELEGRAM channels=17 posts=327 pending=34 leads=3 nolink=1 nonai=0 denied=1 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1118,review:5 delivered=1123 window=30d
+STORY_DUPLICATES 5 skipped=worked_story
+  STORY_DUPLICATE Simon Willison - Prompt Injection | datasette-llama-server-mac 1.1.1a0 | already main: پلاگین جدید Datasette با نقشه برداری MapLibre
+  STORY_DUPLICATE Simon Willison - Prompt Injection | datasette-llama-server 0.1a0 | already main: پلاگین جدید Datasette با نقشه برداری MapLibre
+  STORY_DUPLICATE TechCrunch | AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z | already main: AI agent startup LangChain hits $3B valuation
+  STORY_DUPLICATE OpenAI News | OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | already main: OpenAI و سیسکو Shirudo را برای محافظت از لینوکس منتشر کردند
+  STORY_DUPLICATE Hugging Face Daily Papers | DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer | already main: Attention Variants and Memory Efficiency
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+  REVIEW_ITEM id=6aa17217c1 message=637
+  REVIEW_REQUIRED reason=denied_link sent=637
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-6694881e
+RELEVANCE candidates=86 kept=59 dropped=27
+  SKIP_NOT_AI TechCrunch | Former product chief at X launches trust infrastructure startup called Foil
+  SKIP_NOT_AI TechCrunch | Senator Hawley introduces a data center moratorium bill, the first from a Republican
+  SKIP_NOT_AI arXiv | LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4
+  SKIP_NOT_AI arXiv | Predictive Initialization of Finite-State Controllers for POMDPs
+  SKIP_NOT_AI arXiv | Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening
+  SKIP_NOT_AI Simon Willison - Prompt Injection | dbshare.town publishes SQLite databases via AT Protocol and Bluesky
+  SKIP_NOT_AI Artificial Analysis Articles | Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters
+  SKIP_NOT_AI Product Hunt | Termi
+  SKIP_NOT_AI ... +19 more
+DIVERSITY target=tools queue=5 fresh=29 deferred=49 rejected=source_weekly:35
+  DIVERSITY_QUEUE tools:MatinSenPaii | tools:ArchiveTell | tools:arXiv | tools:تِک‌این | آموزش و فناوری | models:Import AI
+QUEUE_SKIPPED 63
+  QUEUE_SKIP source_weekly | The Decoder | The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time
+  QUEUE_SKIP source_weekly | TechCrunch | Claude’s new explore page will let you find artifacts created by your colleagues
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"
+  QUEUE_SKIP source_weekly | The Decoder | Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates
+  QUEUE_SKIP source_weekly | TechCrunch | As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger
+  QUEUE_SKIP source_weekly | TechCrunch | ChatGPT is once again Apple’s most downloaded free iPhone app in the US
+  QUEUE_SKIP source_weekly | The Decoder | Gemini 4 Carbon nears human practice gains on Earthborne Rangers
+  QUEUE_SKIP source_weekly | TechCrunch | Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals
+  QUEUE_SKIP source_weekly | TechCrunch | Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
+  QUEUE_SKIP source_weekly | TechCrunch | AgentPhone raises $4.5M to give AI agents their own phone numbers
+  QUEUE_SKIP ... +53 more
+QUEUE_HELD 9
+  QUEUE_HOLD source_weekly | TechCrunch | Nothing plans to be more than a challenger in AI wearables, says Carl Pei
+  QUEUE_HOLD source_weekly | TechCrunch | Nvidia just issued a slew of new warnings about problems with its business
+  QUEUE_HOLD source_weekly | Simon Willison - Prompt Injection | Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
+  QUEUE_HOLD source_weekly | TechCrunch | Nvidia has reduced CEO Jensen Huang’s salary to $1
+  QUEUE_HOLD source_weekly | TechCrunch | World Mechanics launches with $30 million to peer inside the AI that powers robots
+  QUEUE_HOLD source_weekly | The Decoder | OpenAI's ChatGPT text watermark is too unreliable for everyday use
+  QUEUE_HOLD source_weekly | TechCrunch | AI’s Jevons paradox may be losing steam
+  QUEUE_HOLD source_weekly | The Decoder | Anthropic tells companies to check whether simple code will do before building an AI agent
+  QUEUE_HOLD source_weekly | The Decoder | AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive
+ATTEMPT 1/5 | deferred 0/3 MatinSenPaii | بالاخره بعد از مدتها اولین تلاش‌ها برای بستن masque-h2 رو شاهد هستیم، برخی sni ها از | 1.2h
+  CONTENT_SUPPLEMENT +1522 chars telegram
+  TOOL_LINK candidate https://github.com/patterniha/PattNG | score 37
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=fe037eaa23 message=638
+  REVIEW_REQUIRED reason=model_skip sent=638
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-44eaf20d
+  MODEL_SKIP no_source | ورودی فقط بازنشر پست تلگرامی است و منبع اصلی قابل بررسی ندارد.
+ATTEMPT 2/5 | deferred 0/3 ArchiveTell | 🤖ایجنت‌های Minis و Gemini به Google Workspace آمدند | 1.8h
+  TOOL_LINK candidate https://workspace.google.com/products/docs/ | score 22
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK applied https://workspace.google.com/products/docs/
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000552 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-10/08-30
+ATTEMPT 3/5 arXiv | Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play | 11.7h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=56153a74ff message=639
+  REVIEW_REQUIRED reason=model_skip sent=639
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-1859486b
+  MODEL_SKIP off_topic | این خبر درباره چارچوب arXivLabs است و هیچ اشاره‌ای به هوش مصنوعی ندارد.
+ATTEMPT 4/5 تِک‌این | آموزش و فناوری | جی‌پی‌تی، کلاد یا جمینای؟ با یه حساب آتنا، هر سه رو توی یه چت داری. | 34.4h
+  FETCH_FAILED fetch failed
+  FETCH_TEXT_FALLBACK 496 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image telegram_media
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=8bd24e753d message=640
+  REVIEW_REQUIRED reason=model_skip sent=640
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/08-30-afc24a11
+  MODEL_SKIP promo | این ورودی یک تبلیغ برای سرویس آتنا است و خبر مشخصی ندارد.
+ATTEMPT 5/5 Import AI | Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI | 63h
+  TOOL_LINK candidate https://huggingface.co/google/cellgemma-e4b | score 24
+  MODEL DeepSeek-V4-Flash | image too_small
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED category_fresh | one repair retry
+  REPAIR_QA FAIL | score 41/43 | problems category_fresh | warnings why
+  QA_FAILED category_fresh | score 41/43
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003325 | post $0.000552 | tokens 66857
+TITLE عامل Gemini و مینی‌ها به گوگل ورک‌اسپیس اضافه شدند
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-10/08-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000552 | عامل Gemini و مینی‌ها به گوگل ورک‌اسپیس اضافه شدند
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-10T05:02:39Z
+# گزارش روزانه 2026-12-10 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 1 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 1
+
+## آمار روز
+- پست ارسال‌شده: 1 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 10
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.000552
+- توکن: 11697
+- میانگین هر پست ارسال‌شده: $0.000552
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 15 | 31 | 16 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 8 | 11 | 3 |
+| کسب‌وکار و بازار | 8 | 11 | 3 |
+| مجموع | 37 | 77 | 40 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000552 | 11697 | عامل Gemini و مینی‌ها به گوگل ورک‌اسپیس اضافه شدند |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 6
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 1، مدل این مورد را رد کرد 3
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-10.md
+SOURCE_STATUS 2026-12-10T05:02:39Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-10.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۱۹ آذر ۱۴۰۵
+پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 1
+صف بازبینی: 279 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48476248224
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
