@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T08:32:54.528Z",
+  "updatedAt": "2026-12-10T10:44:00.214Z",
   "seen": {
     "url:9fbaf812b26d34ed": {
       "at": "2026-11-10T10:31:02.131Z",
@@ -25609,6 +25609,78 @@
       "slot": "2026-12-10T11:30+03:30",
       "title": "On the science of autonomous research and discovery I",
       "url": "https://arxiv.org/abs/2612.15488v1"
+    },
+    "url:1c061bf422ab0c22": {
+      "at": "2026-12-10T10:31:22.064Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "شرکت OpenAI ادعا کرده نیمی از مسئله «شکاف جرم یانگ-میلز» رو حل کرده؛ یکی از هفت",
+      "url": "https://t.me/dunijet_ai/2691"
+    },
+    "title:b6d36c7a7fd9b2bd": {
+      "at": "2026-12-10T10:31:22.064Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "شرکت OpenAI ادعا کرده نیمی از مسئله «شکاف جرم یانگ-میلز» رو حل کرده؛ یکی از هفت",
+      "url": "https://t.me/dunijet_ai/2691"
+    },
+    "url:b1dcbcc2f60c3f56": {
+      "at": "2026-12-10T10:31:26.256Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+    },
+    "title:386bafc1930b85c3": {
+      "at": "2026-12-10T10:31:26.256Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+    },
+    "url:ed1489c8631c87b3": {
+      "at": "2026-12-10T10:31:58.747Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "benchmark": false
+    },
+    "title:9f42ab7deca88c62": {
+      "at": "2026-12-10T10:31:58.747Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "benchmark": false
+    },
+    "url:e472e806ce2378d4": {
+      "at": "2026-12-10T10:44:00.208Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "benchmark": false
+    },
+    "title:3617c6864d3867c5": {
+      "at": "2026-12-10T10:44:00.208Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-10T14:00+03:30",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -25719,56 +25791,6 @@
       },
       "detail": "business"
     },
-    "defer:url:ac5c4a6d082e644b": {
-      "id": "defer:url:ac5c4a6d082e644b",
-      "at": "2026-12-09T10:31:14.497Z",
-      "firstAt": "2026-12-09T10:31:14.497Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:ac5c4a6d082e644b",
-        "title:5652f5ecbded86c3"
-      ],
-      "canonical": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds",
-      "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-        "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-        "canonical": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds",
-        "published": "Wed, 09 Dec 2026 09:49:28 +0000",
-        "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. The article Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png"
-        ],
-        "ageHours": 0.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:ac5c4a6d082e644b",
-          "title:5652f5ecbded86c3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:0a78c5030344a034": {
       "id": "defer:url:0a78c5030344a034",
       "at": "2026-12-09T13:31:35.581Z",
@@ -25875,169 +25897,6 @@
         "leadMessageId": 559,
         "leadChannelUrl": "https://t.me/mgh_mobin",
         "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:7e757af485340b51": {
-      "id": "defer:url:7e757af485340b51",
-      "at": "2026-12-09T13:31:35.581Z",
-      "firstAt": "2026-12-09T13:31:35.581Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7e757af485340b51",
-        "title:18b7f5dd83ce6f4e"
-      ],
-      "canonical": "https://www.producthunt.com/products/canva",
-      "title": "Canva Cora",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Canva Cora",
-        "link": "https://www.producthunt.com/products/canva",
-        "canonical": "https://www.producthunt.com/products/canva",
-        "published": "2026-12-08T13:09:47-08:00",
-        "summary": "<p> Canva's AI agent that builds whole projects, fully editable </p> <p> <a href=\"https://www.producthunt.com/products/canva?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1350952?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/canva",
-        "images": [],
-        "ageHours": 16.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:7e757af485340b51",
-          "title:18b7f5dd83ce6f4e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b1dcbcc2f60c3f56": {
-      "id": "defer:url:b1dcbcc2f60c3f56",
-      "at": "2026-12-09T13:31:35.581Z",
-      "firstAt": "2026-12-09T13:31:35.581Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:b1dcbcc2f60c3f56",
-        "title:386bafc1930b85c3"
-      ],
-      "canonical": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-        "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-        "canonical": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
-        "published": "Mon, 07 Dec 2026 17:52:54 +0000",
-        "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-500x500-1796664327.jpg"
-        ],
-        "ageHours": 43.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:b1dcbcc2f60c3f56",
-          "title:386bafc1930b85c3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:067e38b19a4c32ad": {
-      "id": "defer:url:067e38b19a4c32ad",
-      "at": "2026-12-09T13:31:35.581Z",
-      "firstAt": "2026-12-09T13:31:35.581Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:067e38b19a4c32ad",
-        "title:bfd5342ff6aaadfa"
-      ],
-      "canonical": "https://nothing.tech/products/ear-note",
-      "title": "شرکت Nothing، هدفون \"Ear (note)\" را معرفی کرد: هدفونی با قاب ضبط صدا که از هوش",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "شرکت Nothing، هدفون \"Ear (note)\" را معرفی کرد: هدفونی با قاب ضبط صدا که از هوش",
-        "link": "https://nothing.tech/products/ear-note",
-        "canonical": "https://nothing.tech/products/ear-note",
-        "messageText": "شرکت Nothing، هدفون \"Ear (note)\" را معرفی کرد: هدفونی با قاب ضبط صدا که از هوش مصنوعی برای خلاصه‌سازی جلسات شما استفاده می‌کند.\n\nاین قاب دارای یک دکمه ضبط و یک میکروفون است که صداها را تا فاصله 5 متری ضبط می‌کند. اپلیکیشن Essential این صداها را به خلاصه‌ها و وظایف تبدیل می‌کند. این محصول در تاریخ 15 دسامبر با قیمت 199 دلار عرضه خواهد شد.\n\nبه امید روزی که این چیزا واسه مردم ایران حسرت نباشه 🫶\n\n→ \n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤22🫡2❤‍🔥1🔥1",
-        "leadPostUrl": "https://t.me/ArchiveTell/8905",
-        "published": "2026-12-09T11:06:06+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn1.telesco.pe/file/a-pR37N6MCM3MwcJEf76Pg8hu7nGG1dEIVIO_kAHC6LaC4B4ifr0FK3CDfZosBJYm8iJC089iqgRKJ944Zf5Q9i33zsi8D5ngRlD_V1zXfnJv8EjJEmKyJW7JTcd9qpcqKtxyfdQo78bKdI-74sc15T6FfaAdJUepQ8FmVg2ghbEpJ97UjYG7asxMZbxVtjT0oYvaoeqDvenl_lF4o5ZM7EJtotgdf5OKB5wMKXzqG-jGVleTzgzes49DN96cIW9RU7KJXyOoerYPBwyZ8n7kJrDr7GOJMpAVotIzd0f80RRAAMzOw6Tl1WfiPnz3kj_o3btLYO_0ooNCDqJy8PbKg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.4,
-        "aiHint": true,
-        "aiCentral": false,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://nothing.tech/products/ear-note"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:067e38b19a4c32ad",
-          "title:bfd5342ff6aaadfa"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 8905,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
         "leadKind": "tool_lead",
         "educationHint": false,
         "webEducation": false,
@@ -27065,9 +26924,9 @@
     },
     "defer:url:12209bdd0e40eb45": {
       "id": "defer:url:12209bdd0e40eb45",
-      "at": "2026-12-10T08:31:48.649Z",
+      "at": "2026-12-10T10:31:38.740Z",
       "firstAt": "2026-12-09T19:32:51.547Z",
-      "attempts": 2,
+      "attempts": 3,
       "reason": "category_consecutive",
       "reasons": [
         "category_consecutive"
@@ -27111,7 +26970,7 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:12209bdd0e40eb45",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "detail": "tools"
@@ -28103,6 +27962,218 @@
         "keys": [
           "url:7e119c2ff660f6e5",
           "title:94e0a4b2ae0651a5"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:39815727c2cbec01": {
+      "id": "defer:url:39815727c2cbec01",
+      "at": "2026-12-10T10:31:22.085Z",
+      "firstAt": "2026-12-10T10:31:22.085Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:39815727c2cbec01",
+        "title:bd284e103fa656fb"
+      ],
+      "canonical": "https://kitani.ai/signup",
+      "title": "✴️ API مدل‌های Qwen بدون سانسور از KITANI",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "✴️ API مدل‌های Qwen بدون سانسور از KITANI",
+        "link": "https://kitani.ai/signup",
+        "canonical": "https://kitani.ai/signup",
+        "messageText": "✴️ API مدل‌های Qwen بدون سانسور از KITANI\n⠀\n💡 به گفتهٔ سازنده، اگه دنبال API رایگان برای مدل‌های Qwen هستی، KITANI بدون کارت بانکی ۲۰۰ درخواست در روز می‌ده.\n⠀\n🔑 فقط با ثبت‌نام و تأیید ایمیل کلید می‌گیری و کارتی نمی‌خواد\n📊 سقف رایگان ۲۰۰ درخواست در روز و ۲۰ درخواست در دقیقه‌ست\n⚡️ از خانوادهٔ Qwen چهار مدل بدون سانسور داره که بزرگ‌ترینش نسخهٔ 35B A3Bـه\n🖥️ با API سازگار با OpenAI کار می‌کنه؛ آدرس پایه‌ش \n⠀\nبه درد توسعه‌دهنده‌هایی می‌خوره که می‌خوان بدون هزینه API مدل‌های Qwen رو تست کنن. این مدل‌ها بدون سانسورن، یعنی فیلتر محتوایی معمول رو ندارن. کاربران رایگان توی یه استخر روزانهٔ ۱ میلیارد توکنی شریکن، پس سقف واقعی ممکنه زودتر پر بشه؛ سهمیه هم هر روز ساعت ۰۰:۰۰ UTC ریست می‌شه.\n⠀\n🔗 ثبت‌نام در KITANI\n⠀\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤15🔥1🗿1",
+        "leadPostUrl": "https://t.me/ArchiveTell/8935",
+        "published": "2026-12-10T09:19:43+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/Z_S5_4DWwWpW_9XQHbXB0YUVAm2W0HqUnw-ExVwAdxJPvHpqf0q-CVjy3FS7rHmm4hwMtQ93Oq1YmNU3VS41EInvI7bhDIF4mD1-ln4GfPdlmm2UQ-Pso5taftSJNf4jsEDyZGlQRwUONroZpw-Z8BnaUN9kEmT8TTvVrHauG8rW_fyN72o0cIcDDv96B9X9bPIa363YYJ70OV5Emcf1Z4OpL0Y-KEvNBV5y73P1WBzy1dbfrIqP2Ty2KcQxmu0Q5pwkCUDmu7JIJrlUALeXW14KyuhikQRlzjV4322tdZ7zEnmZHow-EKMHZZ-oct5Yyd0IKCHhmrvSL_Ih3xoIyA.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 1.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://kitani.ai/signup",
+          "https://api.kitani.ai/v1%D9%80%D9%87"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:39815727c2cbec01",
+          "title:bd284e103fa656fb"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 8935,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:fad7d03993797c55": {
+      "id": "defer:url:fad7d03993797c55",
+      "at": "2026-12-10T10:31:22.085Z",
+      "firstAt": "2026-12-10T10:31:22.085Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:fad7d03993797c55",
+        "title:44f4ee6c8d8a5f7c"
+      ],
+      "canonical": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+        "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "canonical": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
+        "published": "Thu, 10 Dec 2026 09:27:12 +0000",
+        "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png"
+        ],
+        "ageHours": 1.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:fad7d03993797c55",
+          "title:44f4ee6c8d8a5f7c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2a3974d51ab1fda6": {
+      "id": "defer:url:2a3974d51ab1fda6",
+      "at": "2026-12-10T10:31:22.085Z",
+      "firstAt": "2026-12-10T10:31:22.085Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:2a3974d51ab1fda6",
+        "title:1d717b79b1d9a79d"
+      ],
+      "canonical": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Meta brings the foundation model approach behind modern AI to brain research",
+        "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "canonical": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research",
+        "published": "Thu, 10 Dec 2026 08:32:45 +0000",
+        "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-world medical diagnoses, though. The article Meta brings the foundation model approach behind modern AI to brain research appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg"
+        ],
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:2a3974d51ab1fda6",
+          "title:1d717b79b1d9a79d"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:29e0219dff6a168c": {
+      "id": "defer:url:29e0219dff6a168c",
+      "at": "2026-12-10T10:31:22.086Z",
+      "firstAt": "2026-12-10T10:31:22.086Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:29e0219dff6a168c",
+        "title:9e3823428cb02fa4"
+      ],
+      "canonical": "https://www.producthunt.com/products/arena-5",
+      "title": "AI Race 2026",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "AI Race 2026",
+        "link": "https://www.producthunt.com/products/arena-5",
+        "canonical": "https://www.producthunt.com/products/arena-5",
+        "published": "2026-12-08T10:31:52-08:00",
+        "summary": "<p> Relive AI evolving in 2026 & call the winner for 2027 </p> <p> <a href=\"https://www.producthunt.com/products/arena-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1350730?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/arena-5",
+        "images": [],
+        "ageHours": 40,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:29e0219dff6a168c",
+          "title:9e3823428cb02fa4"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -34649,6 +34720,52 @@
       "cost": 0.0010934896,
       "tokens": 49229,
       "posts": []
+    },
+    "2026-12-10T14:00+03:30": {
+      "at": "2026-12-10T10:31:58.746Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "پلن Google AI Ultra به ابزارهای کدنویسی شخص ثالث وصل شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-10/14-00-2",
+      "messageId": 265,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0032219935999999996,
+      "tokens": 64224,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "OpenAI با Codex یک آسیب‌پذیری جدی در سرورهای مایکروسافت پیدا کرد",
+          "category": "security",
+          "status": "sent",
+          "messageId": 264,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-10/14-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008637664,
+          "tokens": 23028,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-10T10:31:58.746Z"
+        },
+        {
+          "title": "پلن Google AI Ultra به ابزارهای کدنویسی شخص ثالث وصل شد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 265,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-10/14-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0003549112,
+          "tokens": 10358,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-10T10:44:00.208Z"
+        }
+      ]
     }
   },
   "published": [
@@ -38995,93 +39112,129 @@
       "sourceTitle": "New Gemini agent integrated in Google Workspace apps | Google Workspace Blog",
       "sourceText": "🤖ایجنت‌های Minis و Gemini به Google Workspace آمدند\n⠀\n💡 گوگل ایجنت‌های تخصصی Minis و یک ایجنت سراسری Gemini را به Workspace اضافه کرده است.\n⠀\n🤖 ایجنت Gemini در Gmail و Docs و Chat و Calendar کار می‌کند\n👥 ایجنت‌های Minis برای یک نقش یا پروژه‌ی مشخص ساخته می‌شوند؛ خصوصی یا مشترک با تیم\n🚀 عرضه در پیش‌نمایش شروع شده و ابتدا minis تیمی در دسترس قرار می‌گیرند\n⏳ نسخه‌ی شخصی Minis و همکاری چندکاربره در هفته‌های آینده اضافه می‌شود\n⠀\n⚠️ به درد کاربران Google Workspace می‌خورد؛ فعلاً در مرحله‌ی پیش‌نمایش است و دسترسی به Workspace برای کاربران ایرانی محدود است.\n⠀\n📌اعلامیه رسمی گوگل در وبلاگ Workspace\n⠀\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤15🤯2🔥1",
       "at": "2026-12-10T05:02:09.798Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-10T14:00+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "OpenAI با Codex یک آسیب‌پذیری جدی در سرورهای مایکروسافت پیدا کرد",
+      "why": "با این کار، تیم‌های امنیتی کوچک هم می‌تونن باگ‌های جدی نرم‌افزارهای پرکاربرد رو پیدا کنن و قبل از حمله، پچ کنن.",
+      "dedupe_key": "openai-nemesiis-microsoft-exchange-vulnerability",
+      "post_key": "2026-12-10/14-00/1",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "sourceTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "sourceText": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers.\nWe want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it.\nSome of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them.\nWe’re continuing to coordinate ⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.\nRecently, Adam Kues of Searchlight Cyber’s research team ⁠ (opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak ⁠ models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers.\nThe vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because t",
+      "at": "2026-12-10T10:31:58.747Z"
+    },
+    {
+      "week": "2026-12-05",
+      "slot": "2026-12-10T14:00+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "پلن Google AI Ultra به ابزارهای کدنویسی شخص ثالث وصل شد",
+      "why": "با این کار، توسعه‌دهنده‌هایی که پلن Ultra دارن می‌تونن مدل‌های جدید گوگل رو توی همون ابزاری که روزمره باهاش کار می‌کنن تست کنن، بدون اینکه سهمیه اصلی‌شون مصرف بشه.",
+      "dedupe_key": "google-ai-ultra-coding-agents-pilot",
+      "post_key": "2026-12-10/14-00/2",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "sourceText": "Starting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\nWe're launching a new pilot that lets Google AI Ultra subscribers use Gemini 4 models directly inside eligible third-party coding agents like Amp, OpenCode, and Pi. This gives you a dedicated monthly allowance to build with our latest models without affecting your Google Antigravity usage limits. To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan.\nToday, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp , fx from Vercel, Hermes Agent , omp , OpenClaw , OpenCode , and Pi , through January 9, 2027.\nUltra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio.\nFor heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration. If you use up your monthly third-party allowance, you can connect a Gemini API key at any time to continue, and claim the monthly API credits included in your personal Ultra subscription.\nInside an eligible coding agent's model provider settings, select Google AI Ultra plan. This opens your system browser, whe",
+      "at": "2026-12-10T10:44:00.209Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8933,
-      "last_at": "2026-12-10T07:58:10+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "last_id": 8936,
+      "last_at": "2026-12-10T09:39:54+00:00",
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "pedramgholizadeh": {
       "last_id": 827,
       "last_at": "2026-12-09T11:25:16+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "ai_farshad": {
       "last_id": 6612,
       "last_at": "2026-12-10T07:32:29+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "Mohammad_zammani": {
       "last_id": 7362,
       "last_at": "2026-12-10T06:57:01+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "techiin_ir": {
-      "last_id": 20993,
-      "last_at": "2026-12-08T19:33:36+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "last_id": 20995,
+      "last_at": "2026-12-09T09:50:19+00:00",
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "mgh_mobin": {
       "last_id": 560,
       "last_at": "2026-12-09T16:30:36+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "web3nabu": {
       "last_id": 2245,
       "last_at": "2026-12-09T18:38:35+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "asrnovin_ir": {
-      "last_id": 11631,
-      "last_at": "2026-12-09T18:34:02+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "last_id": 11632,
+      "last_at": "2026-12-10T08:47:13+00:00",
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "shayanode": {
-      "last_id": 334,
-      "last_at": "2026-12-09T15:34:49+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "last_id": 335,
+      "last_at": "2026-12-09T15:36:10+00:00",
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "codecloude": {
       "last_id": 2673,
       "last_at": "2026-12-09T20:58:51+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "dunijet_ai": {
-      "last_id": 2690,
-      "last_at": "2026-12-09T04:33:02+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "last_id": 2691,
+      "last_at": "2026-12-10T10:27:13+00:00",
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "MatinSenPaii": {
       "last_id": 6062,
       "last_at": "2026-12-10T03:45:09+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     },
     "thenimaonAI": {
       "last_id": 681,
       "last_at": "2026-12-09T09:27:40+00:00",
-      "checked_at": "2026-12-10T08:29:04.731Z"
+      "checked_at": "2026-12-10T10:31:01.054Z"
     }
   },
   "offerReviews": [
@@ -43366,7 +43519,43 @@
       "at": "2026-12-09T19:31:02.568Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-10|tg-dunijet-ai|https://t.me/dunijet_ai/2691": {
+      "id": "2026-12-10|tg-dunijet-ai|https://t.me/dunijet_ai/2691",
+      "source": "tg-dunijet-ai",
+      "sourceName": "دانیجت | Dunijet",
+      "sourceType": "telegram_channel",
+      "title": "شرکت OpenAI ادعا کرده نیمی از مسئله «شکاف جرم یانگ-میلز» رو حل کرده؛ یکی از هفت",
+      "url": "https://t.me/dunijet_ai/2691",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-10T14:00+03:30",
+      "at": "2026-12-10T10:31:01.054Z",
+      "publishedAt": "2026-12-10T10:27:13+00:00",
+      "keys": [
+        "url:1c061bf422ab0c22",
+        "title:b6d36c7a7fd9b2bd"
+      ],
+      "leadPostUrl": "https://t.me/dunijet_ai/2691",
+      "messageText": "شرکت OpenAI ادعا کرده نیمی از مسئله «شکاف جرم یانگ-میلز» رو حل کرده؛ یکی از هفت مسئله هزار دلاری جایزه Clay!\n\nدست‌نوشته‌ای ۱,۱۴۷ صفحه‌ای ارائه شده که همراه با اثبات تأییدشده در Lean هست. الان یه گروه مستقل از متخصص‌ها دارن بررسی می‌کنن که تعریف‌های توی کد با مسئله واقعی جور درمیاد یا نه.\n\n@dunijet_ai\n\n❤1",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nشرکت OpenAI ادعا کرده نیمی از مسئله «شکاف جرم یانگ-میلز» رو حل کرده؛ یکی از هفت مسئله هزار دلاری جایزه Clay! دست‌نوشته‌ای ۱,۱۴۷ صفحه‌ای ارائه شده که همراه با اثبات تأییدشده در Lean هست. الان یه گروه مستقل از متخصص‌ها دارن بررسی می‌کنن که تعریف‌های توی کد با مسئله واقعی جور درمیاد یا نه. ❤1\n\nکانال سرنخ: دانیجت | Dunijet\nلینک منبع: ندارد\nپست تلگرام: https://t.me/dunijet_ai/2691\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: پنجشنبه ۱۹ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nلینک این سرنخ ارجاعی یا تبلیغی است و پیش از انتشار باید بررسی شود.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-10T10:31:01.054Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-10",
     "at": "2026-12-10T05:01:28.797Z",
