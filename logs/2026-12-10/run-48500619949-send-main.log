@@ -1,0 +1,166 @@
+RUN 48500619949 | send/main | slot auto | 2026-12-10T08:01:00Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-10T11:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 15/31 | models 6/24 | security 8/11 | business 8/11
+DAILY 1/11
+DIVERSITY_TARGET models | slot 11:30
+DEFERRED_POOL 49
+  DEFERRED source_weekly | try 0/3 | Nothing plans to be more than a challenger in AI wearables, says Carl Pei
+  DEFERRED source_weekly | try 0/3 | Nvidia just issued a slew of new warnings about problems with its business
+  DEFERRED source_weekly | try 0/3 | Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
+  DEFERRED source_weekly | try 0/3 | Nvidia has reduced CEO Jensen Huang’s salary to $1
+  DEFERRED source_weekly | try 0/3 | World Mechanics launches with $30 million to peer inside the AI that powers robots
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-10 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=133 nodate=0 nonai=2 dup=31 dup_other=0 kept=92 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=327 pending=33 leads=7 nolink=0 nonai=0 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1115,review:5 delivered=1120 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | گوگل در یک طرح آزمایشی جدید به مشترکین اشتراک Google AI Ultra اجازه میده که مستقیماً | already main: گوگل از مدل‌های Gemini 4 Live رونمایی کرد
+  STORY_DUPLICATE arXiv | Proof or Hack? Hacks are Contagious, Intelligence is Less So | already main: اثبات فرضیه ریمان با کمک هوش مصنوعی تأیید شد
+REVIEW_LEADS 5 separate_from_main=yes cap=none
+  REVIEW_ITEM id=fb1dfe4e81 message=641
+  REVIEW_REQUIRED reason=denied_link sent=641
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/11-30-ae53ca6b
+REVIEW_DRAFT ArchiveTell | 🎁سی روز کلاد و GPT رایگان با AWS Quick | 879 chars
+  REVIEW_ITEM id=312a61fe0e message=642
+  REVIEW_REQUIRED reason=denied_link sent=642
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/11-30-74766f2e
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖گوگل یه فیچر باحال رو به سرویس Gemini Notebook اضافه کرده که به یوزرها اجازه می‌ده | 1381 chars
+  REVIEW_ITEM id=48cb0712ab message=643
+  REVIEW_REQUIRED reason=denied_link sent=643
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/11-30-efaa59bd
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ‌✅ نسخه Rust فریموُرک لاراول با رابطی مشابه نسخه PHP منتشر شد | 695 chars
+  REVIEW_DRAFT_QA FAIL source | $0.000273
+  REVIEW_ITEM id=eafb14fd82 message=644
+  REVIEW_REQUIRED reason=denied_link sent=644
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/11-30-4a5258f8
+REVIEW_DRAFT Hugging Face Daily Papers | Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions | 1237 chars
+  REVIEW_ITEM id=f56de6baff message=645
+  REVIEW_REQUIRED reason=research_paper sent=645
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-10/11-30-92005db5
+RELEVANCE candidates=85 kept=58 dropped=27
+  SKIP_NOT_AI TechCrunch | Former product chief at X launches trust infrastructure startup called Foil
+  SKIP_NOT_AI TechCrunch | Senator Hawley introduces a data center moratorium bill, the first from a Republican
+  SKIP_NOT_AI arXiv | Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+  SKIP_NOT_AI arXiv | Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization
+  SKIP_NOT_AI Simon Willison - Prompt Injection | dbshare.town publishes SQLite databases via AT Protocol and Bluesky
+  SKIP_NOT_AI Artificial Analysis Articles | Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters
+  SKIP_NOT_AI Simon Willison - Prompt Injection | PSF Fundraiser campaign for 2026
+  SKIP_NOT_AI TechCrunch | Oura faces U.S. patent setback in smart ring battle with Ultrahuman
+  SKIP_NOT_AI ... +19 more
+DIVERSITY target=models queue=3 fresh=22 deferred=49 rejected=source_weekly:32,source_consecutive:4,category_consecutive:5
+  DIVERSITY_QUEUE models:Google AI Blog | models:Hugging Face Blog | models:arXiv
+QUEUE_SKIPPED 63
+  QUEUE_SKIP source_weekly | TechCrunch | Nothing plans to be more than a challenger in AI wearables, says Carl Pei
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia just issued a slew of new warnings about problems with its business
+  QUEUE_SKIP source_weekly | Simon Willison - Prompt Injection | Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia has reduced CEO Jensen Huang’s salary to $1
+  QUEUE_SKIP source_weekly | TechCrunch | World Mechanics launches with $30 million to peer inside the AI that powers robots
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI's ChatGPT text watermark is too unreliable for everyday use
+  QUEUE_SKIP source_weekly | TechCrunch | AI’s Jevons paradox may be losing steam
+  QUEUE_SKIP source_weekly | The Decoder | The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time
+  QUEUE_SKIP source_weekly | TechCrunch | Claude’s new explore page will let you find artifacts created by your colleagues
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"
+  QUEUE_SKIP ... +53 more
+QUEUE_HELD 5
+  QUEUE_HOLD source_consecutive | ArchiveTell | 🔥۲۱ مدل هوش مصنوعی رایگان با یک API از Clodex
+  QUEUE_HOLD source_consecutive | ArchiveTell | 🎁 ۲ ویدیوی رایگان با HappyWan، مدل جدید علی‌بابا
+  QUEUE_HOLD category_consecutive | arXiv | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail
+  QUEUE_HOLD source_weekly | Simon Willison - Prompt Injection | Quoting Claude Model 4
+  QUEUE_HOLD source_weekly | The Decoder | Google takes aim at Photoshop with its new Nano Banana 3 image model
+ATTEMPT 1/3 | deferred 0/3 Google AI Blog | We’re co-designing an AI research assistant for policymakers. | 0h
+  TOOL_LINK candidate https://research.google/research-areas/google-earth-ai/ | score 10
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://research.google/research-areas/google-earth-ai/
+  DIVERSITY_CATEGORY_CONSECUTIVE tools
+  DEFERRED category_consecutive | try 1/3
+ATTEMPT 2/3 | deferred 0/3 Hugging Face Blog | Agents That Wake Up: How CUGA Listens, Acts and Reports Back | 2.4h
+  TOOL_LINK candidate https://huggingface.co/spaces/ibm-research/cuga-policy-playground | score 36
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED ai_relevance,title_words | score 41/43
+ATTEMPT 3/3 arXiv | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim | 13h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | متن ورودی فقط توضیح عمومی درباره arXivLabs است و هیچ جزئیاتی درباره مدل AHa-3D ارائه نمی‌دهد.
+RESULT EMPTY attempts=8 reviews=5 deferred=50 | cost $0.002991 | tokens 69718
+  EMPTY_ATTEMPT review reason=denied_link | 🔥 یه جعبه‌ابزار هوش مصنوعی که باید بوکمارکش کنی!
+  EMPTY_ATTEMPT review reason=denied_link | 🎁سی روز کلاد و GPT رایگان با AWS Quick
+  EMPTY_ATTEMPT review reason=denied_link | 🤖گوگل یه فیچر باحال رو به سرویس Gemini Notebook اضافه کرده که به یوزرها اجازه می‌ده
+  EMPTY_ATTEMPT review reason=denied_link | ‌✅ نسخه Rust فریموُرک لاراول با رابطی مشابه نسخه PHP منتشر شد
+  EMPTY_ATTEMPT review reason=research_paper | Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions
+  EMPTY_ATTEMPT deferred reason=category_consecutive | We’re co-designing an AI research assistant for policymakers.
+  EMPTY_ATTEMPT qa_failed | Agents That Wake Up: How CUGA Listens, Acts and Reports Back
+  EMPTY_ATTEMPT model_skip reason=متن ورودی فقط توضیح عمومی درباره arXivLabs است و هیچ جزئیاتی درباره مدل AHa-3D ارائه نمی‌دهد. | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-10T08:03:13Z
+# گزارش روزانه 2026-12-10 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 1 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 1، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 1 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 6
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003543
+- توکن: 81415
+- میانگین هر پست ارسال‌شده: $0.003543
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 15 | 31 | 16 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 8 | 11 | 3 |
+| کسب‌وکار و بازار | 8 | 11 | 3 |
+| مجموع | 37 | 77 | 40 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000552 | 11697 | عامل Gemini و مینی‌ها به گوگل ورک‌اسپیس اضافه شدند |
+| 11:30 |  | خالی | — | $0.002991 | 69718 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 11
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 5، مدل این مورد را رد کرد 3، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-10.md
+SOURCE_STATUS 2026-12-10T08:03:14Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-10.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۱۹ آذر ۱۴۰۵
+پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 1
+صف بازبینی: 284 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48500619949
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
