@@ -1,0 +1,163 @@
+RUN 48741041425 | send/main | slot auto | 2026-12-11T08:01:07Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-11T11:30+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 17/31 | models 9/24 | security 10/11 | business 10/11
+DAILY 1/11
+DIVERSITY_TARGET security | slot 11:30
+DEFERRED_POOL 51
+  DEFERRED source_weekly | try 0/3 | Nvidia’s stock gives back its Huang bump entirely
+  DEFERRED source_weekly | try 0/3 | Here is Jensen Huang’s plan to stop Nvidia chip diversion
+  DEFERRED source_weekly | try 0/3 | Google engineer resigns over ‘reckless pace of AI development’
+  DEFERRED source_weekly | try 0/3 | AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise
+  DEFERRED category_consecutive | try 1/3 | Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 61h | Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors
+SOURCE_DISCOVERY already_ran date=2026-12-11 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=112 nodate=0 nonai=2 dup=37 dup_other=0 kept=98 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=318 pending=25 leads=1 nolink=1 nonai=0 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1113,review:5 delivered=1118 window=30d
+STORY_DUPLICATES 4 skipped=worked_story
+  STORY_DUPLICATE The Decoder | Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors | already main: ✴️ معرفی مدل‌های Gemini Transcribe Live 1 و Gemini Transcribe 1
+  STORY_DUPLICATE arXiv | Agentic Video Motion Editing with Point Tracks | already main: VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation
+  STORY_DUPLICATE arXiv | Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts | already main: The Complete Guide to LLM Evaluation
+  STORY_DUPLICATE Google Models & Research | Accurate, robust transcription for real-world audio | already main: ✴️ معرفی مدل‌های Gemini Transcribe Live 1 و Gemini Transcribe 1
+DEFERRED_STORY_DUPLICATES 2 skipped=worked_story
+  DEFERRED_DUPLICATE The Decoder | Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors | already main: ✴️ معرفی مدل‌های Gemini Transcribe Live 1 و Gemini Transcribe 1
+  DEFERRED_DUPLICATE Google Models & Research | Accurate, robust transcription for real-world audio | already main: ✴️ معرفی مدل‌های Gemini Transcribe Live 1 و Gemini Transcribe 1
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ ایجنت هوش مصنوعی Dots حالا می‌تونن آدرس ایمیل اختصاصی دریافت کنن | 693 chars
+  REVIEW_ITEM id=502db8375e message=662
+  REVIEW_REQUIRED reason=denied_link sent=662
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/11-30-27c02080
+REVIEW_DRAFT Hugging Face Daily Papers | StruC: Structured SVG Generation via Contour Latent Flow | 1067 chars
+  REVIEW_ITEM id=5436a6597e message=663
+  REVIEW_REQUIRED reason=research_paper sent=663
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/11-30-554d5d0d
+RELEVANCE candidates=92 kept=52 dropped=40
+  SKIP_NOT_AI TechCrunch | Allstate’s website is down again, while agents complain of continued outages
+  SKIP_NOT_AI arXiv | Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
+  SKIP_NOT_AI arXiv | Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning
+  SKIP_NOT_AI arXiv | On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
+  SKIP_NOT_AI arXiv | Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
+  SKIP_NOT_AI arXiv | Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+  SKIP_NOT_AI The Record | Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election
+  SKIP_NOT_AI Artificial Analysis Articles | Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1
+  SKIP_NOT_AI ... +32 more
+DIVERSITY target=security queue=4 fresh=17 deferred=49 rejected=source_weekly:40,source_consecutive:4,category_consecutive:11
+  DIVERSITY_QUEUE security:Google Project Zero | tools:KDnuggets | tools:arXiv | tools:Product Hunt
+QUEUE_SKIPPED 60
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia’s stock gives back its Huang bump entirely
+  QUEUE_SKIP source_weekly | TechCrunch | Here is Jensen Huang’s plan to stop Nvidia chip diversion
+  QUEUE_SKIP source_weekly | TechCrunch | Google engineer resigns over ‘reckless pace of AI development’
+  QUEUE_SKIP source_weekly | TechCrunch | AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise
+  QUEUE_SKIP source_weekly | Ars Technica AI | Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.
+  QUEUE_SKIP source_weekly | The Decoder | UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation
+  QUEUE_SKIP source_weekly | TechCrunch | Gemini in Chrome can now automatically apply saved AI skills
+  QUEUE_SKIP source_consecutive | ArchiveTell | 🔥 چت رایگان با ارگو، غول ۱٫۱ تریلیون پارامتری آمازون
+  QUEUE_SKIP source_weekly | Ars Technica AI | Gemini Notebook upgrade promises 93% fewer hallucinations
+  QUEUE_SKIP category_consecutive | Google DeepMind Blog | Accurate, robust transcription for real-world audio
+  QUEUE_SKIP ... +50 more
+QUEUE_HELD 12
+  QUEUE_HOLD source_weekly | TechCrunch | AI agent Instinct rolls out its own app ahead of WhatsApp removal
+  QUEUE_HOLD category_consecutive | arXiv | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+  QUEUE_HOLD category_consecutive | arXiv | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+  QUEUE_HOLD category_consecutive | arXiv | PhysHow: Grounding Procedural Knowledge into Physical Experience
+  QUEUE_HOLD category_consecutive | arXiv | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection
+  QUEUE_HOLD source_weekly | The Decoder | Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started
+  QUEUE_HOLD source_weekly | The Decoder | Meta brings the foundation model approach behind modern AI to brain research
+  QUEUE_HOLD category_consecutive | Google Models & Research | Google DeepMind and Cancer Research UK are launching a new fellowship for data science.
+  QUEUE_HOLD category_consecutive | OpenAI News | How much water and electricity does AI use?
+  QUEUE_HOLD source_weekly | Simon Willison - Prompt Injection | Earshot: speech to text that stays on your device
+  QUEUE_HOLD ... +2 more
+ATTEMPT 1/4 | deferred 0/3 Google Project Zero | Testing ubiquitous binary formats, Part 1: zlib(s) | 11.5h
+  TOOL_LINK candidate https://github.com/apple-oss-distributions/zlib | score 32
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TYPE_STANDARDIZED_FOR_IMAGE
+  STYLE_WARNING why | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=security | QA 42/43 | $0.001287 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-11/11-30
+ATTEMPT 2/4 | deferred 0/3 KDnuggets | Running a Sandboxed Coding Agent: A Practical Guide | 28.5h
+  TOOL_LINK candidate https://github.com/e2b-dev/e2b-cookbook | score 22
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK applied https://github.com/e2b-dev/e2b-cookbook
+  SLOT_GAP_WAIT 687s
+POST 2/2 status=sent category=tools | QA 43/43 | $0.000531 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-11/11-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003325 | post $0.000531 | tokens 59523
+TITLE اجرای امن کد تولیدشده با هوش مصنوعی در محیط ایزوله
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-11/11-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST security | sent | $0.001287 | باز شدن یک باگ امنیتی در کتابخانه zlib اپل
+  POST tools | sent | $0.000531 | اجرای امن کد تولیدشده با هوش مصنوعی در محیط ایزوله
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-11T08:15:16Z
+# گزارش روزانه 2026-12-11 (جمعه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 2
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.002678
+- توکن: 64235
+- میانگین هر پست ارسال‌شده: $0.000893
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 18 | 31 | 13 |
+| مدل‌ها و پژوهش | 9 | 24 | 15 |
+| امنیت و حریم خصوصی | 11 | 11 | 0 |
+| کسب‌وکار و بازار | 10 | 11 | 1 |
+| مجموع | 48 | 77 | 29 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000859 | 23626 | گوگل از مدل‌های ترنسکرایب Gemini رونمایی کرد |
+| 11:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.001287 | 28991 | باز شدن یک باگ امنیتی در کتابخانه zlib اپل |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000531 | 11618 | اجرای امن کد تولیدشده با هوش مصنوعی در محیط ایزوله |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 5
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 2، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 49
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-11.md
+SOURCE_STATUS 2026-12-11T08:15:16Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-11.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — جمعه ۲۰ آذر ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 3
+صف بازبینی: 301 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 49
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48741041425
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
