@@ -1,0 +1,177 @@
+RUN 48858925796 | send/main | slot auto | 2026-12-11T19:30:55Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-11T23:00+03:30 | WEEK 2026-12-05 | MODE SEND
+QUOTA tools 20/31 | models 9/24 | security 11/11 | business 10/11
+DAILY 5/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 48
+  DEFERRED source_weekly | try 0/3 | OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load
+  DEFERRED source_weekly | try 0/3 | Sex, drugs, and security clearances: The trouble with nationalizing AI
+  DEFERRED source_daily | try 0/3 | Can AI Pass a Data Science Interview but Fail the Actual Job?
+  DEFERRED source_daily | try 0/3 | Easing power grid congestion
+  DEFERRED source_daily | try 0/3 | 🔥دسترسی رایگان به DeepSeek V4.1 Flash 1017
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 67h | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+REVIEW_PENDING pool=1
+  REVIEW_ITEM id=3d6cfc23e8 message=672
+  REVIEW_FLUSHED reason=denied_link sent=672
+SOURCE_DISCOVERY already_ran date=2026-12-11 dynamic=0
+SOURCE_HEALTH active=70 watch=2 probation=0 quarantined=0 protected=14 dynamic=0
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+POLICY_STATE saved
+COLLECT sources=25 items=218 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=117 nodate=0 nonai=1 dup=39 dup_other=0 kept=94 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=324 pending=34 leads=9 nolink=2 nonai=0 denied=2 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=1 ocr_text=1 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=1 capped=1
+MEMORY lanes=main:1106,review:5 delivered=1111 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE Crunchbase News | The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup | already main: دو استارتاپ هوش مصنوعی هر کدام ۳ میلیارد دلار جذب کردند
+REVIEW_LEADS 5 separate_from_main=yes cap=none
+  REVIEW_ITEM id=35b491a765 message=673
+  REVIEW_REQUIRED reason=denied_link sent=673
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/23-00-5b90f189
+REVIEW_DRAFT ArchiveTell | 💬مقایسه ASTRA 6.3 و OPUS 5.6 بیایید ببینیم که ASTRA 6.3 جدید در عمل چه توانایی‌هایی | 1203 chars
+  REVIEW_ITEM id=e7e61952c1 message=674
+  REVIEW_REQUIRED reason=denied_link sent=674
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/23-00-ccab0790
+  REVIEW_ITEM id=e81f5569a0 message=675
+  REVIEW_REQUIRED reason=ocr_discovery sent=675
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/23-00-8b336ac4
+  REVIEW_ITEM id=2daa5f9455 message=676
+  REVIEW_REQUIRED reason=denied_link sent=676
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/23-00-8e21c978
+REVIEW_DRAFT MatinSenPaii | مدل داخلی Model 7 کمپانی Anthropic بدون اینکه فکرش رو بنویسه، از همه مدل‌های قبلی جلو | 709 chars
+  REVIEW_ITEM id=c88816c862 message=677
+  REVIEW_REQUIRED reason=denied_link sent=677
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-11/23-00-736032b7
+RELEVANCE candidates=88 kept=46 dropped=42
+  SKIP_NOT_AI nabu | Bring your agent · Nabu Live
+  SKIP_NOT_AI TechCrunch | SpaceX-inspired heat pump startup raises $320M to cool data centers
+  SKIP_NOT_AI Krebs on Security | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+  SKIP_NOT_AI Crunchbase News | Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?
+  SKIP_NOT_AI arXiv | Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
+  SKIP_NOT_AI arXiv | Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning
+  SKIP_NOT_AI arXiv | On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
+  SKIP_NOT_AI arXiv | Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
+  SKIP_NOT_AI ... +34 more
+DIVERSITY target=tools queue=3 fresh=12 deferred=48 rejected=source_daily:8,source_weekly:37,category_consecutive:7,quota_full:2
+  DIVERSITY_QUEUE models:Google Models & Research | models:OpenAI News | tools:دانیجت | Dunijet
+QUEUE_SKIPPED 56
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load
+  QUEUE_SKIP source_weekly | TechCrunch | Sex, drugs, and security clearances: The trouble with nationalizing AI
+  QUEUE_SKIP source_daily | KDnuggets | Can AI Pass a Data Science Interview but Fail the Actual Job?
+  QUEUE_SKIP source_daily | Google DeepMind Blog | Easing power grid congestion
+  QUEUE_SKIP source_daily | ArchiveTell | 🔥دسترسی رایگان به DeepSeek V4.1 Flash 1017
+  QUEUE_SKIP category_consecutive | دانیجت | Dunijet | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic raises automated AI research risk to "uncertain" after internal "Model 7" crosses warning threshold
+  QUEUE_SKIP source_daily | ArchiveTell | 🤡 100 میلیون توکن از Zcode، این بار برای GLM 5.4. کسانی که هنوز GLM 5.4
+  QUEUE_SKIP source_weekly | TechCrunch | AI agent Instinct rolls out its own app ahead of WhatsApp removal
+  QUEUE_SKIP category_consecutive | Product Hunt | Claude Duet
+  QUEUE_SKIP ... +46 more
+QUEUE_HELD 9
+  QUEUE_HOLD source_daily | ArchiveTell | یک ابزار رایگان برای ایجاد آیکون‌های سفارشی و حرفه‌ای پیدا شد😎
+  QUEUE_HOLD source_daily | ArchiveTell | 💬مقایسه ASTRA 6.3 و OPUS 5.6
+  QUEUE_HOLD source_weekly | TechCrunch | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom
+  QUEUE_HOLD source_weekly | The Decoder | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code
+  QUEUE_HOLD quota_full | OpenAI News | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+  QUEUE_HOLD category_consecutive | Product Hunt | Exa 3.1
+  QUEUE_HOLD source_weekly | Ars Technica AI | Gemini Notebook upgrade promises 93% fewer hallucinations
+  QUEUE_HOLD source_daily | KDnuggets | Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama
+  QUEUE_HOLD source_weekly | Ars Technica AI | Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China
+ATTEMPT 1/3 | deferred 1/3 Google Models & Research | Google DeepMind and Cancer Research UK are launching a new fellowship for data science. | 39h
+  TOOL_LINK candidate https://deepmind.google/education/ | score 16
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  IMAGE_SET_BY_POLICY
+  QA_FAILED schema,source_url,category_fresh | one repair retry
+  REPAIR_QA FAIL | score 42/43 | problems category_fresh | warnings none
+  QA_FAILED category_fresh | score 42/43
+ATTEMPT 2/3 | deferred 0/3 OpenAI News | How much water and electricity does AI use? | 47h
+  TOOL_LINK candidate https://pubs.usgs.gov/circ/1441/circ1441.pdf | score 15
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words,category_fresh | one repair retry
+  REPAIR_QA FAIL | score 42/43 | problems category_fresh | warnings none
+  QA_FAILED category_fresh | score 42/43
+ATTEMPT 3/3 دانیجت | Dunijet | 🤖 اپ Claude Duet از مرحله پیش‌نمایش بیرون اومد و دیگه لیست انتظار نداره | 1.8h
+  TOOL_LINK candidate https://claude.ai/duet | score 46
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK applied https://claude.ai/duet
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000620 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-11/23-00
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.003747 | post $0.000620 | tokens 77124
+TITLE Claude Duet بدون لیست انتظار در دسترس همه قرار گرفت
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-11/23-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000620 | Claude Duet بدون لیست انتظار در دسترس همه قرار گرفت
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-11T19:31:47Z
+# گزارش روزانه 2026-12-11 (جمعه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 6 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 6، خالی 2
+
+## آمار روز
+- پست ارسال‌شده: 6 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، ابزارها و محصولات 4
+- آفر: ارسال‌شده 1 | بازبینی 3
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 20
+- اسلات‌های خالی: 2
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، ابزارها و محصولات 4
+
+## هزینه
+- هزینه مدل: $0.008454
+- توکن: 169336
+- میانگین هر پست ارسال‌شده: $0.001409
+
+## سهمیه هفتگی (هفته 2026-12-05)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 21 | 31 | 10 |
+| مدل‌ها و پژوهش | 9 | 24 | 15 |
+| امنیت و حریم خصوصی | 11 | 11 | 0 |
+| کسب‌وکار و بازار | 10 | 11 | 1 |
+| مجموع | 51 | 77 | 26 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000859 | 23626 | گوگل از مدل‌های ترنسکرایب Gemini رونمایی کرد |
+| 11:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.001287 | 28991 | باز شدن یک باگ امنیتی در کتابخانه zlib اپل |
+| 11:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000531 | 11618 | اجرای امن کد تولیدشده با هوش مصنوعی در محیط ایزوله |
+| 14:00 | ابزارها و محصولات | ارسال‌شده | 47/48 | $0.000707 | 12454 | مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد |
+| 14:00 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000663 | 12260 | Claude Duet بدون لیست انتظار در دسترس همه قرار گرفت |
+| 17:00 |  | خالی | — | $0.002148 | 39995 |  |
+| 20:30 |  | خالی | — | $0.001639 | 28285 |  |
+| 23:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000620 | 12107 | Claude Duet بدون لیست انتظار در دسترس همه قرار گرفت |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 18
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 13، مقاله پژوهشی منتخب 1، لینک قابل استفاده ندارد 1، متن داخل تصویر، سرنخ کشف‌شده 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-11.md
+SOURCE_STATUS 2026-12-11T19:31:47Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-11.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — جمعه ۲۰ آذر ۱۴۰۵
+پست امروز: 6 | کپی بازبینی: 0 | اسلات خالی: 2 | کل امروز: 6
+صف بازبینی: 314 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 0 آزمایشی، 0 کنارگذاشته (0 پویا)
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48858925796
+STATUS_CARD_END
+STATUS_SENT message_id=391 target=report
