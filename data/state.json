@@ -1,113 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T17:02:14.808Z",
+  "updatedAt": "2026-12-12T19:31:45.214Z",
   "seen": {
-    "url:61007d755c8f8fd7": {
-      "at": "2026-11-12T17:01:40.560Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "طبق بیانیه رسمی انویدیا، جنسن هوانگ از مدیرعاملی این شرکت استعفا داده.",
-      "url": "https://t.me/Mohammad_zammani/7203"
-    },
-    "title:3d8af39b8e12899d": {
-      "at": "2026-11-12T17:01:40.560Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "طبق بیانیه رسمی انویدیا، جنسن هوانگ از مدیرعاملی این شرکت استعفا داده.",
-      "url": "https://t.me/Mohammad_zammani/7203"
-    },
-    "url:c567bfde43b8e50c": {
-      "at": "2026-11-12T17:01:59.970Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "این دو تا فایل HTML رو از نظر UI بررسی کنید و نظرتون رو زیر این",
-      "url": "https://t.me/ArchiveTell/8389"
-    },
-    "title:bf4c4b98cf4a1921": {
-      "at": "2026-11-12T17:01:59.970Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "این دو تا فایل HTML رو از نظر UI بررسی کنید و نظرتون رو زیر این",
-      "url": "https://t.me/ArchiveTell/8389"
-    },
-    "url:bc26fbf440c52f9d": {
-      "at": "2026-11-12T17:04:21.232Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "LEASH: Stay Safe in Agentic Robotics",
-      "url": "https://huggingface.co/papers/2611.14115"
-    },
-    "title:1a24e073c51d6d5d": {
-      "at": "2026-11-12T17:04:21.232Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "LEASH: Stay Safe in Agentic Robotics",
-      "url": "https://huggingface.co/papers/2611.14115"
-    },
-    "url:b6fcdc4692ac3301": {
-      "at": "2026-11-12T17:05:19.366Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "Startup Founders Are Using AI To File Patents. Here’s Where DIY Becomes A Liability.",
-      "url": "https://news.crunchbase.com/ai/startup-founder-diy-patents-legal-liabiity-drapkin-mutter-landfall"
-    },
-    "title:e356703bbe0bf9da": {
-      "at": "2026-11-12T17:05:19.366Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "Startup Founders Are Using AI To File Patents. Here’s Where DIY Becomes A Liability.",
-      "url": "https://news.crunchbase.com/ai/startup-founder-diy-patents-legal-liabiity-drapkin-mutter-landfall"
-    },
-    "url:75ea0dd626c9305f": {
-      "at": "2026-11-12T17:50:33.030Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "🚀 مدل جدید Gemini 4 Hydrogen منتشر شد!",
-      "url": "https://t.me/ArchiveTell/8391"
-    },
-    "title:e8e4f7c283420916": {
-      "at": "2026-11-12T17:50:33.030Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "🚀 مدل جدید Gemini 4 Hydrogen منتشر شد!",
-      "url": "https://t.me/ArchiveTell/8391"
-    },
-    "url:de0b78c54f8e7111": {
-      "at": "2026-11-12T17:52:12.742Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "Scientists are using Google AI to help restore giant kelp forests.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/saving-giant-kelp-australia"
-    },
-    "title:13fbcd131e66413c": {
-      "at": "2026-11-12T17:52:12.742Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-12T20:30+03:30",
-      "title": "Scientists are using Google AI to help restore giant kelp forests.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/saving-giant-kelp-australia"
-    },
     "url:4a496b32dce8dcb7": {
       "at": "2026-11-12T19:30:58.500Z",
       "decision": "story_duplicate",
@@ -25679,6 +25573,114 @@
       "slot": "2026-12-12T20:30+03:30",
       "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
       "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama"
+    },
+    "url:44e36b398c5bee13": {
+      "at": "2026-12-12T19:31:13.887Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "🎨 ۷ کتابخانه برای رابط کاربری شیک و متحرک",
+      "url": "https://lightswind.com/components/backgrounds"
+    },
+    "title:905642360d068c47": {
+      "at": "2026-12-12T19:31:13.887Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "🎨 ۷ کتابخانه برای رابط کاربری شیک و متحرک",
+      "url": "https://lightswind.com/components/backgrounds"
+    },
+    "url:4978b92cf0a4f988": {
+      "at": "2026-12-12T19:31:13.887Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts"
+    },
+    "title:8ed4c8ae68c520b6": {
+      "at": "2026-12-12T19:31:13.887Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts"
+    },
+    "url:c7e6e57166612b0a": {
+      "at": "2026-12-12T19:31:20.037Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "🤯 بالاخره می‌شه با هوش مصنوعی فیلم ۴۵ ثانیه‌ای با چهره کاملاً ثابت ساخت!",
+      "url": "https://t.me/asrnovin_ir/11643"
+    },
+    "title:14f81fbf5069ae10": {
+      "at": "2026-12-12T19:31:20.037Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "🤯 بالاخره می‌شه با هوش مصنوعی فیلم ۴۵ ثانیه‌ای با چهره کاملاً ثابت ساخت!",
+      "url": "https://t.me/asrnovin_ir/11643"
+    },
+    "url:3a3734a17eb93b49": {
+      "at": "2026-12-12T19:31:22.791Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "مدل‌های OpenAI دارن صحنه‌های سه‌بعدی تعاملی رو مستقیم توی مرورگر می‌سازن",
+      "url": "https://t.me/MatinSenPaii/6084"
+    },
+    "title:1d4df29178c6de71": {
+      "at": "2026-12-12T19:31:22.791Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "مدل‌های OpenAI دارن صحنه‌های سه‌بعدی تعاملی رو مستقیم توی مرورگر می‌سازن",
+      "url": "https://t.me/MatinSenPaii/6084"
+    },
+    "url:e1ed68788ea2e705": {
+      "at": "2026-12-12T19:31:25.214Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "✴️ 20 دلار اعتبار GPT 6.3 Astra بدون نیاز به کارت اعتباری توسط شرکت Zo",
+      "url": "https://t.me/ArchiveTell/9011"
+    },
+    "title:8fad555b07fa8790": {
+      "at": "2026-12-12T19:31:25.214Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "✴️ 20 دلار اعتبار GPT 6.3 Astra بدون نیاز به کارت اعتباری توسط شرکت Zo",
+      "url": "https://t.me/ArchiveTell/9011"
+    },
+    "url:3b891474f1ec041d": {
+      "at": "2026-12-12T19:31:45.210Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    "title:f9765c4d29caba9d": {
+      "at": "2026-12-12T19:31:45.210Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-12T23:00+03:30",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
     }
   },
   "deferred": {
@@ -26567,53 +26569,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:3b891474f1ec041d": {
-      "id": "defer:url:3b891474f1ec041d",
-      "at": "2026-12-11T13:31:30.334Z",
-      "firstAt": "2026-12-11T13:31:30.334Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:3b891474f1ec041d",
-        "title:f9765c4d29caba9d"
-      ],
-      "canonical": "https://huggingface.co/blog/training-swarms-part-2",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "link": "https://huggingface.co/blog/training-swarms-part-2",
-        "canonical": "https://huggingface.co/blog/training-swarms-part-2",
-        "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/training-swarms-part-2",
-        "images": [],
-        "ageHours": 13.5,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:3b891474f1ec041d",
-          "title:f9765c4d29caba9d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:25008ad6b3275f58": {
       "id": "defer:url:25008ad6b3275f58",
       "at": "2026-12-11T17:01:54.815Z",
@@ -27057,12 +27012,13 @@
     },
     "defer:url:e81222d1930030d5": {
       "id": "defer:url:e81222d1930030d5",
-      "at": "2026-12-11T19:31:24.844Z",
+      "at": "2026-12-12T19:31:41.325Z",
       "firstAt": "2026-12-11T19:31:24.844Z",
-      "attempts": 0,
-      "reason": "quota_full",
+      "attempts": 1,
+      "reason": "category_consecutive",
       "reasons": [
-        "quota_full"
+        "quota_full",
+        "category_consecutive"
       ],
       "keys": [
         "url:e81222d1930030d5",
@@ -27099,8 +27055,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
-      }
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:e81222d1930030d5",
+          "attempts": 0
+        }
+      },
+      "detail": "tools"
     },
     "defer:url:e5d7fe526f2bbce5": {
       "id": "defer:url:e5d7fe526f2bbce5",
@@ -28060,6 +28021,152 @@
         "keys": [
           "url:f85627619834ce68",
           "title:037e22c46680bf87"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3c0dfe4adc743ad6": {
+      "id": "defer:url:3c0dfe4adc743ad6",
+      "at": "2026-12-12T19:31:25.236Z",
+      "firstAt": "2026-12-12T19:31:25.236Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3c0dfe4adc743ad6",
+        "title:cd06f76f482542b2"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "canonical": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "images": [],
+        "ageHours": 1.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:3c0dfe4adc743ad6",
+          "title:cd06f76f482542b2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:90ea77f72bdc46b9": {
+      "id": "defer:url:90ea77f72bdc46b9",
+      "at": "2026-12-12T19:31:25.236Z",
+      "firstAt": "2026-12-12T19:31:25.236Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:90ea77f72bdc46b9",
+        "title:52ec9a4da1b09f24"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "canonical": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "images": [],
+        "ageHours": 2.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:90ea77f72bdc46b9",
+          "title:52ec9a4da1b09f24"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1fd17eed7e36c4ee": {
+      "id": "defer:url:1fd17eed7e36c4ee",
+      "at": "2026-12-12T19:31:25.236Z",
+      "firstAt": "2026-12-12T19:31:25.236Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:1fd17eed7e36c4ee",
+        "title:f4e50bf33ad0772e"
+      ],
+      "canonical": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+        "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "canonical": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+        "published": "Sat, 12 Dec 2026 17:18:55 +0000",
+        "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png"
+        ],
+        "ageHours": 2.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:1fd17eed7e36c4ee",
+          "title:f4e50bf33ad0772e"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -35099,6 +35206,14 @@
       "cost": 0.0032662168,
       "tokens": 65073,
       "posts": []
+    },
+    "2026-12-12T23:00+03:30": {
+      "at": "2026-12-12T19:31:45.211Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0031115,
+      "tokens": 63835,
+      "posts": []
     }
   },
   "published": [
@@ -39791,116 +39906,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9010,
-      "last_at": "2026-12-12T14:29:15+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 9016,
+      "last_at": "2026-12-12T19:30:22+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "ai_farshad": {
-      "last_id": 6632,
-      "last_at": "2026-12-12T16:03:15+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 6633,
+      "last_at": "2026-12-12T19:02:42+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "Mohammad_zammani": {
       "last_id": 7373,
       "last_at": "2026-12-12T14:02:23+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "techiin_ir": {
-      "last_id": 21016,
-      "last_at": "2026-12-10T17:14:39+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 21020,
+      "last_at": "2026-12-10T20:10:11+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "mgh_mobin": {
       "last_id": 566,
       "last_at": "2026-12-12T08:38:21+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "web3nabu": {
-      "last_id": 2250,
-      "last_at": "2026-12-11T19:45:29+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 2252,
+      "last_at": "2026-12-12T18:35:04+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "asrnovin_ir": {
-      "last_id": 11642,
-      "last_at": "2026-12-12T16:06:46+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 11643,
+      "last_at": "2026-12-12T19:03:42+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "shayanode": {
       "last_id": 345,
       "last_at": "2026-12-10T16:28:11+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "codecloude": {
       "last_id": 2685,
       "last_at": "2026-12-12T12:14:43+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "dunijet_ai": {
       "last_id": 2699,
       "last_at": "2026-12-12T15:36:42+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "MatinSenPaii": {
-      "last_id": 6083,
-      "last_at": "2026-12-12T10:16:01+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "last_id": 6084,
+      "last_at": "2026-12-12T19:00:10+00:00",
+      "checked_at": "2026-12-12T19:30:57.051Z"
     },
     "thenimaonAI": {
       "last_id": 691,
       "last_at": "2026-12-12T12:43:51+00:00",
-      "checked_at": "2026-12-12T17:01:15.219Z"
+      "checked_at": "2026-12-12T19:30:57.051Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-28|tg-asr-novin|https://t.me/asrnovin_ir/11565",
-      "date": "2026-11-28",
-      "at": "2026-11-28T19:30:55.417Z",
-      "source": "tg-asr-novin",
-      "title": "😍😍😍😍😍 به درخواست شما بالاخره بهترین ربات ساخت پنل فروش کانفیگ رو کامل معرفی کردم تا",
-      "url": "https://t.me/asrnovin_ir/11565",
-      "reason": "denied_link",
-      "slot": "2026-11-28T23:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-28|tg-codecloude|https://t.me/codecloude/2628",
-      "date": "2026-11-28",
-      "at": "2026-11-28T19:30:55.417Z",
-      "source": "tg-codecloude",
-      "title": "🎬 گیت‌هاب مخصوص تدوین ویدیو با هوش مصنوعی هم از راه رسید!",
-      "url": "https://t.me/codecloude/2628",
-      "reason": "denied_link",
-      "slot": "2026-11-28T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-29|offer-watch:ai-free|https://aifree.dev/free-api-credits",
       "date": "2026-11-29",
@@ -43968,6 +44059,42 @@
       "slot": "2026-12-12T20:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-asr-novin|https://t.me/asrnovin_ir/11643",
+      "date": "2026-12-12",
+      "at": "2026-12-12T19:30:57.051Z",
+      "source": "tg-asr-novin",
+      "title": "🤯 بالاخره می‌شه با هوش مصنوعی فیلم ۴۵ ثانیه‌ای با چهره کاملاً ثابت ساخت!",
+      "url": "https://t.me/asrnovin_ir/11643",
+      "reason": "denied_link",
+      "slot": "2026-12-12T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-matin-senpai|https://t.me/MatinSenPaii/6084",
+      "date": "2026-12-12",
+      "at": "2026-12-12T19:30:57.051Z",
+      "source": "tg-matin-senpai",
+      "title": "مدل‌های OpenAI دارن صحنه‌های سه‌بعدی تعاملی رو مستقیم توی مرورگر می‌سازن",
+      "url": "https://t.me/MatinSenPaii/6084",
+      "reason": "denied_link",
+      "slot": "2026-12-12T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-archive-tell|https://t.me/ArchiveTell/9011",
+      "date": "2026-12-12",
+      "at": "2026-12-12T19:30:57.051Z",
+      "source": "tg-archive-tell",
+      "title": "✴️ 20 دلار اعتبار GPT 6.3 Astra بدون نیاز به کارت اعتباری توسط شرکت Zo",
+      "url": "https://t.me/ArchiveTell/9011",
+      "reason": "denied_link",
+      "slot": "2026-12-12T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -44279,7 +44406,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-12T13:30:55.822Z",
+      "lastCheck": "2026-12-12T19:30:57.051Z",
       "status": "active",
       "misses": 0
     },
@@ -44290,7 +44417,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-12T13:30:55.822Z",
+      "lastCheck": "2026-12-12T19:30:57.051Z",
       "status": "active",
       "misses": 0
     }
