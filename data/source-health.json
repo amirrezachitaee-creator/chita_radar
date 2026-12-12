@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T19:31:48.310Z",
+  "updatedAt": "2026-12-12T05:01:13.760Z",
   "lastStatusDate": "2026-12-11",
   "lastStatusAt": "2026-12-11T19:31:48.309Z",
   "sources": {
@@ -1807,18 +1807,18 @@
       "protected": false,
       "status": "active",
       "reason": "ok",
-      "score": 0.9286,
+      "score": 0.9333,
       "negativeRate": 0,
       "counts": {
         "rejects": 0,
         "rewrites": 0,
         "manualPublishes": 0,
-        "autoPublishes": 12,
-        "publishes": 12,
-        "decisions": 12
+        "autoPublishes": 13,
+        "publishes": 13,
+        "decisions": 13
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-09T10:31:29.548Z",
+      "lastEventAt": "2026-12-11T19:31:47.428Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",
@@ -1959,6 +1959,33 @@
       "trialUntil": "",
       "cooldownUntil": "",
       "decidedAt": "2026-11-16T17:01:04.951Z"
+    },
+    "auto-projectzero-google-500039": {
+      "name": "projectzero.google",
+      "discoveredAt": "2026-12-12T05:01:04.768Z",
+      "id": "auto-projectzero-google-500039",
+      "type": "discovered_feed",
+      "dynamic": true,
+      "protected": false,
+      "status": "probation",
+      "reason": "new_source",
+      "score": 0.5,
+      "negativeRate": 0,
+      "counts": {
+        "rejects": 0,
+        "rewrites": 0,
+        "manualPublishes": 0,
+        "autoPublishes": 0,
+        "publishes": 0,
+        "decisions": 0
+      },
+      "rejectReasons": {},
+      "lastEventAt": "",
+      "since": "2026-12-12T05:01:04.768Z",
+      "trialStart": "2026-12-12T05:01:04.768Z",
+      "trialUntil": "2026-12-26T05:01:04.768Z",
+      "cooldownUntil": "",
+      "decidedAt": "2026-12-12T05:01:04.768Z"
     }
   },
   "history": [
@@ -1975,6 +2002,13 @@
       "from": "active",
       "to": "watch",
       "reason": "reject_pattern"
+    },
+    {
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "auto-projectzero-google-500039",
+      "from": "",
+      "to": "probation",
+      "reason": "new_source"
     }
   ]
 }

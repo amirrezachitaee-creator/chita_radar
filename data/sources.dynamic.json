@@ -1,7 +1,32 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T05:01:29.980Z",
-  "lastDiscoveryDate": "2026-12-11",
-  "lastCheckedAt": "2026-12-11T05:01:26.560Z",
-  "sources": []
+  "updatedAt": "2026-12-12T05:01:13.756Z",
+  "lastDiscoveryDate": "2026-12-12",
+  "lastCheckedAt": "2026-12-12T05:01:04.768Z",
+  "sources": [
+    {
+      "id": "auto-projectzero-google-500039",
+      "name": "projectzero.google",
+      "url": "https://projectzero.google/",
+      "feed_url": "https://projectzero.google/feed.xml",
+      "type": "discovered_feed",
+      "use": "feed",
+      "categories": [
+        "tools"
+      ],
+      "require_ai": true,
+      "max_items_per_run": 1,
+      "discoveredAt": "2026-12-12T05:01:04.768Z",
+      "trialUntil": "2026-12-26T05:01:04.768Z",
+      "discoveredFrom": [
+        "https://projectzero.google/2026/11/disclosure-policy.html",
+        "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+      ],
+      "sampleTitles": [
+        "Testing ubiquitous binary formats, Part 1: zlib(s)",
+        "Policy and Disclosure: 2026 Edition",
+        "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines"
+      ]
+    }
+  ]
 }

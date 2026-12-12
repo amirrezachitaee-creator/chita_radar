@@ -1,0 +1,226 @@
+RUN 48933843345 | send/main | slot auto | 2026-12-12T05:01:04Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-12T08:30+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 0/31 | models 0/24 | security 0/11 | business 0/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 08:30
+DEFERRED_POOL 48
+  DEFERRED source_daily | try 0/3 | 💬مقایسه ASTRA 6.3 و OPUS 5.6
+  DEFERRED source_weekly | try 0/3 | Anthropic co-founder Tom Brown is giving kids a piece of the AI boom
+  DEFERRED source_daily | try 0/3 | یک ابزار رایگان برای ایجاد آیکون‌های سفارشی و حرفه‌ای پیدا شد😎
+  DEFERRED source_weekly | try 0/3 | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code
+  DEFERRED source_weekly | try 0/3 | OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 58h | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official
+  CHANGE ai-free new_lines=392
+  OFFER ai-free status=review reason=source_not_official expiry=2026-11-28
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=95
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  WATCH nvidia-build unchanged
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  CHANGE elevenlabs new_lines=210
+  CHANGE ollama new_lines=10
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=8 baseline=0 offers=0 reviews=3
+  REVIEW_ITEM id=eeec1a8bbd message=678
+  REVIEW_REQUIRED reason=offer_watch sent=678
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-5188ac28
+  REVIEW_ITEM id=574d7694cc message=679
+  REVIEW_REQUIRED reason=offer_watch sent=679
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-e63417ff
+  REVIEW_ITEM id=57f3cf6ddb message=680
+  REVIEW_REQUIRED reason=offer_watch sent=680
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=1 | projectzero.google
+SOURCE_DISCOVERY found=1 attempts=6 errors=5
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+SOURCE_DISCOVERY added auto-projectzero-google-500039 feed=https://projectzero.google/feed.xml trial=2026-12-26T05:01:04.768Z
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=131 nodate=0 nonai=1 dup=42 dup_other=0 kept=98 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=320 pending=44 leads=14 nolink=5 nonai=0 denied=3 promo=0 stale=0 before=0 dup=2 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1110,review:5 delivered=1115 window=30d
+STORY_DUPLICATES 4 skipped=worked_story
+  STORY_DUPLICATE Simon Willison - Prompt Injection | Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | already main: دستور جدید datasette llm به Datasette اضافه شد
+  STORY_DUPLICATE ArchiveTell | 630 سبک آماده برای ایجاد انیمیشن‌های سه‌بعدی با استفاده از GPT-6.3 Astra، که در یک مکان | already main: 😎 امروز برای عرضه GPT 6.3 Astra آماده باشید
+  STORY_DUPLICATE دانیجت | Dunijet | 🤖 مدل GPT-6.3 Astra از طرف OpenAI معرفی شد؛ حالا می‌تونه بیش از ۲۴ ساعت روی | already main: OpenAI دو مدل جدید با قیمت کمتر معرفی کرد
+  STORY_DUPLICATE Simon Willison - Prompt Injection | datasette-graphql 3.2a0 | already main: دستور جدید datasette llm به Datasette اضافه شد
+REVIEW_LEADS 11 separate_from_main=yes cap=none
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖 شرکت OpenAI رسماً از مدل پرچمدار جدیدش یعنی GPT-6.3 Astra رونمایی کرد؛ مدلی که برای | 1601 chars
+  REVIEW_ITEM id=c7a7172585 message=681
+  REVIEW_REQUIRED reason=denied_link sent=681
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-cd81cfb4
+  REVIEW_ITEM id=9cdae5831a message=682
+  REVIEW_REQUIRED reason=no_link sent=682
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-489190c3
+  REVIEW_DUPLICATE Pedram Gholizadeh | پدرام قلی‌زاده | GPT 6.3 Astra 🔥 مدل جدید OpenAI اومده بیرون، اگر پلاس دارید، میتونید تست کنید و | این وسط GPT 6.3 Astra هم اومده و باحاله
+  REVIEW_ITEM id=5c8f645ce8 message=683
+  REVIEW_REQUIRED reason=denied_link sent=683
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-5dbf43ed
+  REVIEW_DUPLICATE Pedram Gholizadeh | پدرام قلی‌زاده | GPT 6.3 Astra 🔥 مدل جدید OpenAI اومده بیرون، اگر پلاس دارید، میتونید تست کنید و | این وسط GPT 6.3 Astra هم اومده و باحاله
+REVIEW_DRAFT عصر نوین | AminiYT | ⚠️ #هوش_مصنوعی به نقاط ضعف #رمزنگاری_اینترنت رسید؛ هشدار تازه درباره امنیت اطلاعات کاربران | 447 chars
+  REVIEW_ITEM id=3f57913c2d message=684
+  REVIEW_REQUIRED reason=denied_link sent=684
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-e3c7e9be
+  REVIEW_ITEM id=059e1b2603 message=685
+  REVIEW_REQUIRED reason=denied_link sent=685
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-b5eb5104
+  REVIEW_ITEM id=c4f53875ab message=686
+  REVIEW_REQUIRED reason=denied_link sent=686
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-e5613d1d
+  REVIEW_ITEM id=5a92776320 message=687
+  REVIEW_REQUIRED reason=denied_link sent=687
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-3d706622
+REVIEW_DRAFT Hugging Face Daily Papers | Can Coding Agents Build Search Engines? | 1357 chars
+  REVIEW_ITEM id=0c4b2f20f5 message=688
+  REVIEW_REQUIRED reason=research_paper sent=688
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-d89126c1
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ کَنوا دستیار هوش مصنوعی Cora رو برای طراحی و ساخت انواع محتوا معرفی کرد | 585 chars
+  REVIEW_ITEM id=7adc38b225 message=689
+  REVIEW_REQUIRED reason=denied_link sent=689
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-12/08-30-5fa77b5e
+RELEVANCE candidates=83 kept=44 dropped=39
+  SKIP_NOT_AI TechCrunch | SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
+  SKIP_NOT_AI TechCrunch | SpaceX-inspired heat pump startup raises $320M to cool data centers
+  SKIP_NOT_AI Krebs on Security | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+  SKIP_NOT_AI Crunchbase News | Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?
+  SKIP_NOT_AI Product Hunt | Superintendent
+  SKIP_NOT_AI Product Hunt | Vibe Kids
+  SKIP_NOT_AI arXiv | Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
+  SKIP_NOT_AI arXiv | Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning
+  SKIP_NOT_AI ... +31 more
+DIVERSITY target=models queue=4 fresh=13 deferred=48 rejected=none
+  DIVERSITY_QUEUE models:The Decoder | models:Google DeepMind Blog | models:Simon Willison - Prompt Injection | models:Artificial Analysis Articles
+QUEUE_SKIPPED 46
+  QUEUE_SKIP source_duplicate | The Decoder | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code
+  QUEUE_SKIP source_duplicate | Hugging Face Blog | Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?
+  QUEUE_SKIP source_duplicate | Hugging Face Blog | Training the next Olmo with Google Cloud TPUs
+  QUEUE_SKIP source_duplicate | Hugging Face Blog | QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU
+  QUEUE_SKIP source_duplicate | The Decoder | Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data
+  QUEUE_SKIP source_duplicate | The Decoder | How a Swiss startup turned 50,000 neural networks into training data for a single AI model
+  QUEUE_SKIP source_duplicate | The Decoder | Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started
+  QUEUE_SKIP source_duplicate | The Decoder | Meta brings the foundation model approach behind modern AI to brain research
+  QUEUE_SKIP source_duplicate | The Decoder | Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates
+  QUEUE_SKIP source_duplicate | Ars Technica AI | Gemini Notebook upgrade promises 93% fewer hallucinations
+  QUEUE_SKIP ... +36 more
+ATTEMPT 1/4 | deferred 0/3 The Decoder | Anthropic raises automated AI research risk to "uncertain" after internal "Model 7" crosses warning threshold | 1h
+  TOOL_LINK candidate https://www.anthropic.com/dec-2026-aird-risk-update | score 16
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA FAIL | score 41/43 | problems verification_source | warnings why
+  DEFERRED qa_failed | try 1/3
+  QA_FAILED verification_source | score 41/43
+ATTEMPT 2/4 | deferred 0/3 Google DeepMind Blog | Easing power grid congestion | 2h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK none | source line kept
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000543 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30
+ATTEMPT 3/4 Simon Willison - Prompt Injection | GPT-6.3 Astra | 6.5h
+  TOOL_LINK candidate https://developers.openai.com/api/docs/models/gpt-6.3-astra | score 24
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  SLOT_GAP_WAIT 630s
+POST 2/2 status=sent category=models | QA 42/43 | $0.000822 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30-2
+RESULT SENT category=models | offer=no | image=no | QA 42/43 | cost $0.004081 | post $0.000822 | tokens 94912
+TITLE GPT-6.3 Astra از OpenAI رونمایی شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST tools | sent | $0.000543 | گوگل دو مدل هوش مصنوعی برای رفع ترافیک شبکه برق معرفی کرد
+  POST models | sent | $0.000822 | GPT-6.3 Astra از OpenAI رونمایی شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-12T05:15:37Z
+# گزارش روزانه 2026-12-12 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.001365
+- توکن: 34127
+- میانگین هر پست ارسال‌شده: $0.000682
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 1 | 31 | 30 |
+| مدل‌ها و پژوهش | 1 | 24 | 23 |
+| امنیت و حریم خصوصی | 0 | 11 | 11 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 2 | 77 | 75 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000543 | 11344 | گوگل دو مدل هوش مصنوعی برای رفع ترافیک شبکه برق معرفی کرد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000822 | 22783 | GPT-6.3 Astra از OpenAI رونمایی شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 12
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 7، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 47
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-12.md
+SOURCE_STATUS 2026-12-12T05:15:37Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-12.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۲۱ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 326 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 47
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• projectzero.google: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/48933843345
+STATUS_CARD_END
+STATUS_SKIP reason=before_22

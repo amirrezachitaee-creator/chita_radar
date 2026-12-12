@@ -1,70 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T19:31:47.432Z",
+  "updatedAt": "2026-12-12T05:15:37.777Z",
   "seen": {
-    "url:a482fb1cdd062455": {
-      "at": "2026-11-11T19:31:00.461Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "🔥تصور کن نقشه دوبعدی یه خونه رو به هوش مصنوعی بدی و چند دقیقه بعد، داخل",
-      "url": "https://t.me/codecloude/2579"
-    },
-    "title:47fd7f6176384c85": {
-      "at": "2026-11-11T19:31:00.461Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "🔥تصور کن نقشه دوبعدی یه خونه رو به هوش مصنوعی بدی و چند دقیقه بعد، داخل",
-      "url": "https://t.me/codecloude/2579"
-    },
-    "url:447a55563fd3408d": {
-      "at": "2026-11-11T19:31:00.650Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "GitHub - google-deepmind/mujoco: Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-      "url": "https://github.com/google-deepmind/mujoco"
-    },
-    "title:c78fd1ab03468275": {
-      "at": "2026-11-11T19:31:00.650Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "GitHub - google-deepmind/mujoco: Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-      "url": "https://github.com/google-deepmind/mujoco"
-    },
-    "url:8303ab561e9a4e2c": {
-      "at": "2026-11-11T19:31:12.520Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "9 Key LLM Inference Metrics Explained in 5 Minutes",
-      "url": "https://www.kdnuggets.com/9-key-llm-inference-metrics-explained-in-5-minutes"
-    },
-    "title:a8d1fa42ffd519be": {
-      "at": "2026-11-11T19:31:12.520Z",
-      "decision": "skip",
-      "reason": "off_topic",
-      "category": "",
-      "slot": "2026-11-11T23:00+03:30",
-      "title": "9 Key LLM Inference Metrics Explained in 5 Minutes",
-      "url": "https://www.kdnuggets.com/9-key-llm-inference-metrics-explained-in-5-minutes"
-    },
-    "offerwatch:596d067fac62afd6": {
-      "at": "2026-11-12T05:00:54.752Z",
-      "decision": "review",
-      "reason": "offer_watch",
-      "category": "",
-      "slot": "2026-11-12T08:30+03:30",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/"
-    },
     "url:6abc850c195dc558": {
       "at": "2026-11-12T05:01:09.460Z",
       "decision": "story_duplicate",
@@ -25374,6 +25311,330 @@
       "title": "🤖 اپ Claude Duet از مرحله پیش‌نمایش بیرون اومد و دیگه لیست انتظار نداره",
       "url": "http://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "benchmark": false
+    },
+    "offerwatch:6ea04df9e4fb5c95": {
+      "at": "2026-12-12T05:01:12.764Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits"
+    },
+    "offerwatch:d19ed972ef54cc00": {
+      "at": "2026-12-12T05:01:12.941Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "offerwatch:29c982ea4d59e82c": {
+      "at": "2026-12-12T05:01:13.109Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/"
+    },
+    "url:3767ebdca3f4fd60": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+    },
+    "title:24dc1e1056d0f1af": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+    },
+    "url:99d29584c8426d10": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "630 سبک آماده برای ایجاد انیمیشن‌های سه‌بعدی با استفاده از GPT-6.3 Astra، که در یک مکان",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    "title:011a1c5892aee0b6": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "630 سبک آماده برای ایجاد انیمیشن‌های سه‌بعدی با استفاده از GPT-6.3 Astra، که در یک مکان",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    "url:1844b91c889d1469": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "🤖 مدل GPT-6.3 Astra از طرف OpenAI معرفی شد؛ حالا می‌تونه بیش از ۲۴ ساعت روی",
+      "url": "https://t.me/dunijet_ai/2696"
+    },
+    "title:144f50f17d23088b": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "🤖 مدل GPT-6.3 Astra از طرف OpenAI معرفی شد؛ حالا می‌تونه بیش از ۲۴ ساعت روی",
+      "url": "https://t.me/dunijet_ai/2696"
+    },
+    "url:da23a289cd1123f4": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
+    },
+    "title:905338209647e9d7": {
+      "at": "2026-12-12T05:01:26.964Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
+    },
+    "url:cd81cfb433c9d610": {
+      "at": "2026-12-12T05:01:35.636Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "🤖 شرکت OpenAI رسماً از مدل پرچمدار جدیدش یعنی GPT-6.3 Astra رونمایی کرد؛ مدلی که برای",
+      "url": "https://t.me/Mohammad_zammani/7368"
+    },
+    "title:b7e0048ab7d6a369": {
+      "at": "2026-12-12T05:01:35.636Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "🤖 شرکت OpenAI رسماً از مدل پرچمدار جدیدش یعنی GPT-6.3 Astra رونمایی کرد؛ مدلی که برای",
+      "url": "https://t.me/Mohammad_zammani/7368"
+    },
+    "url:489190c380cecdf7": {
+      "at": "2026-12-12T05:01:35.838Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "این وسط GPT 6.3 Astra هم اومده و باحاله",
+      "url": "https://t.me/MatinSenPaii/6078"
+    },
+    "title:ee9a35ecc1e92eae": {
+      "at": "2026-12-12T05:01:35.838Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "این وسط GPT 6.3 Astra هم اومده و باحاله",
+      "url": "https://t.me/MatinSenPaii/6078"
+    },
+    "url:203b73fcc5752c5e": {
+      "at": "2026-12-12T05:01:35.854Z",
+      "decision": "review_duplicate",
+      "reason": "duplicate_in_review",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT 6.3 Astra 🔥 مدل جدید OpenAI اومده بیرون، اگر پلاس دارید، میتونید تست کنید و",
+      "url": "https://t.me/pedramgholizadeh/831"
+    },
+    "title:9d2081f91136025f": {
+      "at": "2026-12-12T05:01:36.132Z",
+      "decision": "review_duplicate",
+      "reason": "duplicate_in_review",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT 6.3 Astra 🔥 مدل جدید OpenAI اومده بیرون، اگر پلاس دارید، میتونید تست کنید و",
+      "url": "https://t.me/pedramgholizadeh/830"
+    },
+    "url:5dbf43ed05bee486": {
+      "at": "2026-12-12T05:01:36.115Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT 6.3 Astra 🔥",
+      "url": "https://t.me/pedramgholizadeh/829"
+    },
+    "title:b539c47fd28fca89": {
+      "at": "2026-12-12T05:01:36.115Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT 6.3 Astra 🔥",
+      "url": "https://t.me/pedramgholizadeh/829"
+    },
+    "url:fe97a7f1f3c5f9c8": {
+      "at": "2026-12-12T05:01:36.132Z",
+      "decision": "review_duplicate",
+      "reason": "duplicate_in_review",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT 6.3 Astra 🔥 مدل جدید OpenAI اومده بیرون، اگر پلاس دارید، میتونید تست کنید و",
+      "url": "https://t.me/pedramgholizadeh/830"
+    },
+    "url:e3c7e9bed6a02afb": {
+      "at": "2026-12-12T05:01:44.823Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "⚠️ #هوش_مصنوعی به نقاط ضعف #رمزنگاری_اینترنت رسید؛ هشدار تازه درباره امنیت اطلاعات کاربران",
+      "url": "https://t.me/asrnovin_ir/11639"
+    },
+    "title:c816368b27b98fd2": {
+      "at": "2026-12-12T05:01:44.823Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "⚠️ #هوش_مصنوعی به نقاط ضعف #رمزنگاری_اینترنت رسید؛ هشدار تازه درباره امنیت اطلاعات کاربران",
+      "url": "https://t.me/asrnovin_ir/11639"
+    },
+    "url:b5eb51049331f828": {
+      "at": "2026-12-12T05:01:45.010Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "shannon ai – shannon-ai.com",
+      "url": "https://t.me/ArchiveTell/8995"
+    },
+    "title:072dbb8f09b4de39": {
+      "at": "2026-12-12T05:01:45.010Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "shannon ai – shannon-ai.com",
+      "url": "https://t.me/ArchiveTell/8995"
+    },
+    "url:e5613d1dd04678a4": {
+      "at": "2026-12-12T05:01:45.206Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "چطور ممکنه این کار رو کرده باشه؟",
+      "url": "https://t.me/ArchiveTell/8994"
+    },
+    "title:d888c22049518605": {
+      "at": "2026-12-12T05:01:45.206Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "چطور ممکنه این کار رو کرده باشه؟",
+      "url": "https://t.me/ArchiveTell/8994"
+    },
+    "url:3d706622fee9e3da": {
+      "at": "2026-12-12T05:01:45.433Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "این ویدیو به طور کامل توسط GPT-6.3 Astra تولید شده است: از طراحی بصری و گرافیک",
+      "url": "https://t.me/ArchiveTell/8993"
+    },
+    "title:50cafa0e88d1b75e": {
+      "at": "2026-12-12T05:01:45.433Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "این ویدیو به طور کامل توسط GPT-6.3 Astra تولید شده است: از طراحی بصری و گرافیک",
+      "url": "https://t.me/ArchiveTell/8993"
+    },
+    "url:d89126c1f06cadb0": {
+      "at": "2026-12-12T05:01:50.335Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Can Coding Agents Build Search Engines?",
+      "url": "https://huggingface.co/papers/2612.16984"
+    },
+    "title:a5085e88c43de6f4": {
+      "at": "2026-12-12T05:01:50.335Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Can Coding Agents Build Search Engines?",
+      "url": "https://huggingface.co/papers/2612.16984"
+    },
+    "url:5fa77b5e53887542": {
+      "at": "2026-12-12T05:01:53.896Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "✅ کَنوا دستیار هوش مصنوعی Cora رو برای طراحی و ساخت انواع محتوا معرفی کرد",
+      "url": "https://t.me/techiin_ir/21009"
+    },
+    "title:120e5f587964cb25": {
+      "at": "2026-12-12T05:01:53.896Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "✅ کَنوا دستیار هوش مصنوعی Cora رو برای طراحی و ساخت انواع محتوا معرفی کرد",
+      "url": "https://t.me/techiin_ir/21009"
+    },
+    "url:7ca95df875c0ffa1": {
+      "at": "2026-12-12T05:03:37.346Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "benchmark": false
+    },
+    "title:5fc25a5db10640c8": {
+      "at": "2026-12-12T05:03:37.346Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "benchmark": false
+    },
+    "url:7ffe01c610ece69a": {
+      "at": "2026-12-12T05:15:37.772Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "benchmark": true
+    },
+    "title:ca06fa99452d75b2": {
+      "at": "2026-12-12T05:15:37.772Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-12T08:30+03:30",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "benchmark": true
     }
   },
   "deferred": {
@@ -26294,52 +26555,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:68e237af4f7af05a": {
-      "id": "defer:url:68e237af4f7af05a",
-      "at": "2026-12-11T08:01:53.873Z",
-      "firstAt": "2026-12-11T08:01:53.873Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:68e237af4f7af05a",
-        "title:7f6ead6932356b53"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/8/earshot",
-      "title": "Earshot: speech to text that stays on your device",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Earshot: speech to text that stays on your device",
-        "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-        "canonical": "https://simonwillison.net/2026/Dec/8/earshot",
-        "published": "2026-12-08T22:38:00+00:00",
-        "summary": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p> <p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4\">port the model to ONNX</a> and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's <a href=\"https://huggingface.co/spaces/rjwittams/earshot\">the Hugging Face Spaces demo</a>, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! <p><small></small>Via <a href=\"https://twitter.com/rjwittams/status/2130394749550924055\">@rjwittams</a></small></p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/cohere\">cohere</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/speech-to-text\">speech-to-text</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/8/earshot/",
-        "images": [],
-        "ageHours": 57.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:68e237af4f7af05a",
-          "title:7f6ead6932356b53"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:c714003e08fdb05a": {
       "id": "defer:url:c714003e08fdb05a",
       "at": "2026-12-11T10:31:21.014Z",
@@ -26833,12 +27048,13 @@
     },
     "defer:url:0c8715f5821ad609": {
       "id": "defer:url:0c8715f5821ad609",
-      "at": "2026-12-11T13:31:30.334Z",
+      "at": "2026-12-12T05:03:09.046Z",
       "firstAt": "2026-12-11T13:31:30.334Z",
-      "attempts": 0,
-      "reason": "source_weekly",
+      "attempts": 1,
+      "reason": "qa_failed",
       "reasons": [
-        "source_weekly"
+        "source_weekly",
+        "qa_failed"
       ],
       "keys": [
         "url:0c8715f5821ad609",
@@ -26878,8 +27094,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
-      }
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:0c8715f5821ad609",
+          "attempts": 0
+        }
+      },
+      "detail": "verification_source"
     },
     "defer:url:5232e4b68b587092": {
       "id": "defer:url:5232e4b68b587092",
@@ -27303,107 +27524,6 @@
         "educationHint": false,
         "webEducation": false,
         "officialCourse": false
-      }
-    },
-    "defer:url:6d2fb7b49fb16a6c": {
-      "id": "defer:url:6d2fb7b49fb16a6c",
-      "at": "2026-12-11T17:01:54.815Z",
-      "firstAt": "2026-12-11T17:01:54.815Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:6d2fb7b49fb16a6c",
-        "title:7edb89a52e0c0362"
-      ],
-      "canonical": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-        "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-        "canonical": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
-        "published": "Tue, 08 Dec 2026 19:53:50 +0000",
-        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-500x500.jpeg"
-        ],
-        "ageHours": 69.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:6d2fb7b49fb16a6c",
-          "title:7edb89a52e0c0362"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7ca95df875c0ffa1": {
-      "id": "defer:url:7ca95df875c0ffa1",
-      "at": "2026-12-11T17:01:54.815Z",
-      "firstAt": "2026-12-11T17:01:54.815Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:7ca95df875c0ffa1",
-        "title:5fc25a5db10640c8"
-      ],
-      "canonical": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
-      "candidate": {
-        "sourceId": "deepmind-blog",
-        "sourceName": "Google DeepMind Blog",
-        "sourceType": "official_blog",
-        "title": "Easing power grid congestion",
-        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "canonical": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-        "published": "Fri, 11 Dec 2026 14:59:34 +0000",
-        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-        "messageText": "",
-        "leadPostUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "images": [
-          "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
-        ],
-        "ageHours": 2,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7ca95df875c0ffa1",
-          "title:5fc25a5db10640c8"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
       }
     },
     "defer:url:130804281637e067": {
@@ -34773,6 +34893,52 @@
           "at": "2026-12-11T19:31:47.428Z"
         }
       ]
+    },
+    "2026-12-12T08:30+03:30": {
+      "at": "2026-12-12T05:03:37.346Z",
+      "status": "sent",
+      "category": "models",
+      "title": "GPT-6.3 Astra از OpenAI رونمایی شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30-2",
+      "messageId": 279,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0040809608,
+      "tokens": 94912,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "گوگل دو مدل هوش مصنوعی برای رفع ترافیک شبکه برق معرفی کرد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 278,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0005425112,
+          "tokens": 11344,
+          "qa": "43/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-12T05:03:37.346Z"
+        },
+        {
+          "title": "GPT-6.3 Astra از OpenAI رونمایی شد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 279,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-12/08-30-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008220464,
+          "tokens": 22783,
+          "qa": "42/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-12T05:15:37.772Z"
+        }
+      ]
     }
   },
   "published": [
@@ -39371,120 +39537,132 @@
       "sourceTitle": "Work has a new rhythm with Claude Duet",
       "sourceText": "🤖 اپ Claude Duet از مرحله پیش‌نمایش بیرون اومد و دیگه لیست انتظار نداره\n\nاین ایجنت مستقل روی Claude Opus 5.5 اجرا می‌شه و توی ۱۵۰ کشور برای پلن‌های Pro، Max، Ultra و Team در دسترسه؛ فقط EEA، انگلیس و سوئیس فعلا نه.\n\nیه کامپیوتر و مرورگر اختصاصی توی کلود داره، خودش ایمیل و تقویمت رو چک می‌کنه، جلسه پیشنهاد می‌ده، اسلاید می‌سازه و صبح‌ها یه خلاصه کوتاه از کارهای روز برات می‌فرسته. نسخه iOS، اندروید، مک و وب داره:\n\nclaude.com/resources/articles/claude-duet-waitlist-lifted\n\n@dunijet_ai\n\n❤1",
       "at": "2026-12-11T19:31:47.428Z"
+    },
+    {
+      "week": "2026-12-12",
+      "slot": "2026-12-12T08:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "گوگل دو مدل هوش مصنوعی برای رفع ترافیک شبکه برق معرفی کرد",
+      "why": "با این سرعت، اپراتورها می‌تونن گلوگاه‌های روزانه رو بدون هدر دادن انرژی پاک یا افزایش هزینه مصرف‌کننده‌ها برطرف کنن و حتی پروژه‌های جدید خورشیدی و بادی که قبلاً رد می‌شدن رو بررسی کنن.",
+      "dedupe_key": "google-canos-pst-switch-launch",
+      "post_key": "2026-12-12/08-30/1",
+      "sourceId": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "sourceType": "official_blog",
+      "benchmark": false,
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceTitle": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind",
+      "sourceText": "Introducing two new methods that help relieve power grid congestion in milliseconds\nToday, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy.\nAs demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion.\nThese actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion , while European congestion management reached an estimated €8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts.\nIn day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this t",
+      "at": "2026-12-12T05:03:37.347Z"
+    },
+    {
+      "week": "2026-12-12",
+      "slot": "2026-12-12T08:30+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "GPT-6.3 Astra از OpenAI رونمایی شد",
+      "why": "با قیمت کمتر و دسترسی بیشتر، مدل پیشرفته برای افراد بیشتری در دسترس قرار می‌گیره.",
+      "dedupe_key": "post-b82731c90275eac2",
+      "post_key": "2026-12-12/08-30/2",
+      "sourceId": "simon-willison-prompt-injection",
+      "sourceName": "Simon Willison - Prompt Injection",
+      "sourceType": "blog_tag",
+      "benchmark": true,
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "sourceTitle": "GPT-6.3 Astra",
+      "sourceText": "GPT-6.3 Astra ( via ) Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost:\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead\nWe’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\nA 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.\nThe model is also multi-modal beyond just image inputs. From the new model page :\nIn the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls.\nVideo understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/",
+      "at": "2026-12-12T05:15:37.773Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 8986,
-      "last_at": "2026-12-11T19:19:07+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 8999,
+      "last_at": "2026-12-11T21:27:40+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "pedramgholizadeh": {
-      "last_id": 828,
-      "last_at": "2026-12-11T12:12:25+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 831,
+      "last_at": "2026-12-11T20:56:49+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "ai_farshad": {
       "last_id": 6627,
       "last_at": "2026-12-11T19:30:36+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7367,
-      "last_at": "2026-12-11T15:15:29+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 7368,
+      "last_at": "2026-12-12T04:55:03+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "techiin_ir": {
-      "last_id": 21007,
-      "last_at": "2026-12-09T18:45:37+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 21009,
+      "last_at": "2026-12-09T20:23:38+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "mgh_mobin": {
       "last_id": 563,
       "last_at": "2026-12-11T08:04:33+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "web3nabu": {
-      "last_id": 2249,
-      "last_at": "2026-12-11T18:09:50+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 2250,
+      "last_at": "2026-12-11T19:45:29+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "asrnovin_ir": {
-      "last_id": 11638,
-      "last_at": "2026-12-11T16:25:17+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 11639,
+      "last_at": "2026-12-11T20:44:53+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "shayanode": {
       "last_id": 345,
       "last_at": "2026-12-10T16:28:11+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "codecloude": {
-      "last_id": 2679,
-      "last_at": "2026-12-11T10:29:18+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 2680,
+      "last_at": "2026-12-11T21:05:04+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "dunijet_ai": {
-      "last_id": 2695,
-      "last_at": "2026-12-11T17:43:02+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 2696,
+      "last_at": "2026-12-11T21:19:46+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "MatinSenPaii": {
-      "last_id": 6072,
-      "last_at": "2026-12-11T18:31:39+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "last_id": 6079,
+      "last_at": "2026-12-11T22:51:33+00:00",
+      "checked_at": "2026-12-12T05:01:04.768Z"
     },
     "thenimaonAI": {
       "last_id": 682,
       "last_at": "2026-12-11T08:17:29+00:00",
-      "checked_at": "2026-12-11T19:30:55.415Z"
+      "checked_at": "2026-12-12T05:01:04.768Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-11-27|tg-codecloude|https://t.me/codecloude/2627",
-      "date": "2026-11-27",
-      "at": "2026-11-27T19:31:02.557Z",
-      "source": "tg-codecloude",
-      "title": "🔥 چندتا ایجنت هوش مصنوعی داری که وسط کار سهمیه‌شون تموم می‌شه؟ آپدیت جدید OpenBot به",
-      "url": "https://t.me/codecloude/2627",
-      "reason": "denied_link",
-      "slot": "2026-11-27T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-11-27|tg-techiin|https://t.me/techiin_ir/20865",
-      "date": "2026-11-27",
-      "at": "2026-11-27T19:31:02.557Z",
-      "source": "tg-techiin",
-      "title": "✅ مدل‌های هوش مصنوعی Anthropic و OpenAI اثبات‌هایی برای یک مسئله ریاضی 47 ساله ارائه دادن",
-      "url": "https://t.me/techiin_ir/20865",
-      "reason": "denied_link",
-      "slot": "2026-11-27T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-11-28|offer-watch:ai-free|https://aifree.dev/free-api-credits",
       "date": "2026-11-28",
@@ -43348,16 +43526,153 @@
       "slot": "2026-12-11T23:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|offer-watch:ai-free|https://aifree.dev/free-api-credits",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "offer-watch:ai-free",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits",
+      "reason": "offer_watch",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|offer-watch:free-inference|https://www.freeinference.dev/",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "offer-watch:free-inference",
+      "title": "Free Inference You Can Build With",
+      "url": "https://www.freeinference.dev/",
+      "reason": "offer_watch",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7368",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-mohammad-zammani",
+      "title": "🤖 شرکت OpenAI رسماً از مدل پرچمدار جدیدش یعنی GPT-6.3 Astra رونمایی کرد؛ مدلی که برای",
+      "url": "https://t.me/Mohammad_zammani/7368",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-matin-senpai|https://t.me/MatinSenPaii/6078",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-matin-senpai",
+      "title": "این وسط GPT 6.3 Astra هم اومده و باحاله",
+      "url": "https://t.me/MatinSenPaii/6078",
+      "reason": "no_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-pedram-gholizadeh|https://t.me/pedramgholizadeh/829",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-pedram-gholizadeh",
+      "title": "GPT 6.3 Astra 🔥",
+      "url": "https://t.me/pedramgholizadeh/829",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-asr-novin|https://t.me/asrnovin_ir/11639",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-asr-novin",
+      "title": "⚠️ #هوش_مصنوعی به نقاط ضعف #رمزنگاری_اینترنت رسید؛ هشدار تازه درباره امنیت اطلاعات کاربران",
+      "url": "https://t.me/asrnovin_ir/11639",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-archive-tell|https://t.me/ArchiveTell/8995",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-archive-tell",
+      "title": "shannon ai – shannon-ai.com",
+      "url": "https://t.me/ArchiveTell/8995",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-archive-tell|https://t.me/ArchiveTell/8994",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-archive-tell",
+      "title": "چطور ممکنه این کار رو کرده باشه؟",
+      "url": "https://t.me/ArchiveTell/8994",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-archive-tell|https://t.me/ArchiveTell/8993",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-archive-tell",
+      "title": "این ویدیو به طور کامل توسط GPT-6.3 Astra تولید شده است: از طراحی بصری و گرافیک",
+      "url": "https://t.me/ArchiveTell/8993",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|hf-papers|https://huggingface.co/papers/2612.16984",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "hf-papers",
+      "title": "Can Coding Agents Build Search Engines?",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "reason": "research_paper",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-12|tg-techiin|https://t.me/techiin_ir/21009",
+      "date": "2026-12-12",
+      "at": "2026-12-12T05:01:04.768Z",
+      "source": "tg-techiin",
+      "title": "✅ کَنوا دستیار هوش مصنوعی Cora رو برای طراحی و ساخت انواع محتوا معرفی کرد",
+      "url": "https://t.me/techiin_ir/21009",
+      "reason": "denied_link",
+      "slot": "2026-12-12T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-miladxtalks",
-      "title": "دیگه برای ادیت حرفه‌ای لازم نیست ماه‌ها نرم‌افزار یاد بگیرید یا یه ادیتور گرون استخدام کنید‼️",
-      "url": "https://telegram.me/mxaiacademy",
-      "slot": "2026-11-27T23:00+03:30",
-      "at": "2026-11-27T19:31:02.557Z"
-    },
     {
       "source": "tg-ai-farshad",
       "title": "دوره AI ULTRA | ساخت برند، سایت و نمونه‌کار با هوش مصنوعی",
@@ -43676,10 +43991,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-11",
-    "at": "2026-12-11T05:01:26.560Z",
-    "found": 2,
-    "delivered": 2
+    "lastDate": "2026-12-12",
+    "at": "2026-12-12T05:01:04.768Z",
+    "found": 3,
+    "delivered": 3
   },
   "openOffers": {
     "blog.google": {
@@ -43701,7 +44016,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-11T13:31:07.463Z",
+      "lastCheck": "2026-12-12T05:01:04.768Z",
       "status": "active",
       "misses": 0
     },
@@ -43712,7 +44027,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-11T17:01:10.397Z",
+      "lastCheck": "2026-12-12T05:01:04.768Z",
       "status": "active",
       "misses": 0
     }
