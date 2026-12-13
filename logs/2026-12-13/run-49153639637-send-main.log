@@ -1,0 +1,144 @@
+RUN 49153639637 | send/main | slot auto | 2026-12-13T19:31:00Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-13T23:00+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 6/31 | models 3/24 | security 1/11 | business 2/11
+DAILY 6/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 36
+  DEFERRED source_daily | try 0/3 | There’s more to the AI viking slop that’s circulating the internet
+  DEFERRED source_daily | try 0/3 | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  DEFERRED source_daily | try 0/3 | Researchers found that video games like Tetris can hinder AI cyberattacks
+  DEFERRED source_daily | try 0/3 | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  DEFERRED category_consecutive | try 1/3 | 💬 آموزش اضافه کردن قابلیت اینستاگردی به Claude با Agent-Reach
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+REVIEW_PENDING pool=1
+  REVIEW_ITEM id=0e3ccb436a message=738
+  REVIEW_FLUSHED reason=denied_link sent=738
+SOURCE_DISCOVERY already_ran date=2026-12-13 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=229 nodate=0 nonai=0 dup=17 dup_other=0 kept=42 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=319 pending=36 leads=7 nolink=3 nonai=0 denied=4 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1120,review:5 delivered=1125 window=30d
+REVIEW_LEADS 4 separate_from_main=yes cap=none
+REVIEW_DRAFT دانیجت | Dunijet | مدل‌های هوش مصنوعی می‌تونن با هم تیم بشن و رد پاشون رو پاک کنن؛ مصطفی سلیمان، | 499 chars
+  REVIEW_ITEM id=a3b92a7c6a message=739
+  REVIEW_REQUIRED reason=denied_link sent=739
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-13/23-00-3bad15ba
+REVIEW_DRAFT MatinSenPaii | هر بار یه مدل جدید مثل GPT-6.3 Astra یا Gemini Neon میاد بیرون، نصف تایم لاین | 1116 chars
+  REVIEW_ITEM id=f2261b4636 message=740
+  REVIEW_REQUIRED reason=denied_link sent=740
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-13/23-00-6d1e8396
+  REVIEW_ITEM id=55960b6558 message=741
+  REVIEW_REQUIRED reason=denied_link sent=741
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-13/23-00-7276402b
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✴️ دستور ترامپ به نهادهای دولتی برای استفاده از هوش مصنوعی برای دفاع سایبری | 637 chars
+  REVIEW_ITEM id=8a41bd52e5 message=742
+  REVIEW_REQUIRED reason=denied_link sent=742
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-13/23-00-e5de2368
+RELEVANCE candidates=38 kept=12 dropped=26
+  SKIP_NOT_AI TechCrunch | The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’
+  SKIP_NOT_AI TechCrunch | TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-auth-atproto 0.1
+  SKIP_NOT_AI Product Hunt | DocsAlot Support Widget
+  SKIP_NOT_AI Krebs on Security | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+  SKIP_NOT_AI Crunchbase News | Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?
+  SKIP_NOT_AI ArchiveTell | ☁️ سرور لینوکسی رایگان Altare با دسترسی root
+  SKIP_NOT_AI MatinSenPaii | اینم ویدئوش
+  SKIP_NOT_AI ... +18 more
+DIVERSITY target=tools queue=0 fresh=1 deferred=36 rejected=source_daily:25,source_consecutive:3,category_consecutive:9
+QUEUE_SKIPPED 37
+  QUEUE_SKIP source_daily | TechCrunch | There’s more to the AI viking slop that’s circulating the internet
+  QUEUE_SKIP source_daily | The Decoder | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  QUEUE_SKIP source_daily | TechCrunch | Researchers found that video games like Tetris can hinder AI cyberattacks
+  QUEUE_SKIP source_daily | The Decoder | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  QUEUE_SKIP category_consecutive | آموزش هوش مصنوعی | ابزار و پرامپت | 💬 آموزش اضافه کردن قابلیت اینستاگردی به Claude با Agent-Reach
+  QUEUE_SKIP source_consecutive | ArchiveTell | 🎨 اپ Ink Studio برای نقاشی دیجیتال رایگان و متن‌باز
+  QUEUE_SKIP source_daily | The Decoder | Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+  QUEUE_SKIP source_daily | The Decoder | How decades of human management research could guide the design of AI agent teams
+  QUEUE_SKIP category_consecutive | هوش مصنوعی | محمد زمانی | 🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟
+  QUEUE_SKIP source_daily | MatinSenPaii | یه برنامه‌نویس ایرانی با GPT-6.3 Astra یه مانیتور زنده برای ویندوز ساخته
+  QUEUE_SKIP ... +27 more
+QUEUE_HELD 1
+  QUEUE_HOLD source_daily | The Decoder | People worry they'll forget how to think for themselves, Anthropic survey finds
+RESULT EMPTY reason=diversity_unavailable
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-13T19:31:26Z
+# گزارش روزانه 2026-12-13 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 6 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 6، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 6 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 3، مدل‌ها و پژوهش 2، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 7
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 3، مدل‌ها و پژوهش 2، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.004425
+- توکن: 115199
+- میانگین هر پست ارسال‌شده: $0.000737
+- برای 1 اسلات داده هزینه ثبت نشده است.
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 6 | 31 | 25 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 12 | 77 | 65 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000894 | 23180 | Qwen-SVG؛ تولید تصویر، ویدیو و صدا با یک فایل کد |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000929 | 23001 | مدل اوپن سورس Molmo 3 درک فضایی تصاویر را متحول می‌کند |
+| 14:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000441 | 10946 | ۱۰ ابزار و پلاگین برای تقویت Claude Code |
+| 17:00 | کسب‌وکار و بازار | ارسال‌شده | 43/43 | $0.000715 | 21337 | گفت‌وگو درباره ملی‌سازی هوش مصنوعی بالا گرفت |
+| 17:00 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001200 | 26921 | GPT‑6.3 Astra، مدل پرچمدار جدید OpenAI معرفی شد |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000245 | 9814 | یک اسکیل برای طراحی آیکون در Claude Code، Codex و Cursor |
+| 23:00 |  | خالی | — | — | — |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 31
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 24، منبع رسمی شرکت نیست 2، لینک قابل استفاده ندارد 1، مدل این مورد را رد کرد 1، لینک معتبر برای این آفر پیدا نشد 1
+
+## صف تعویق
+- در انتظار: 40
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-13.md
+SOURCE_STATUS 2026-12-13T19:31:26Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-13.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۲۲ آذر ۱۴۰۵
+پست امروز: 6 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 6
+صف بازبینی: 227 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 40
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• projectzero.google: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49153639637
+STATUS_CARD_END
+STATUS_SENT message_id=393 target=report
