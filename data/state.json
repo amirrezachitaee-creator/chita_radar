@@ -1,25 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T20:16:40.087Z",
+  "updatedAt": "2026-12-13T05:02:44.585Z",
   "seen": {
-    "offerwatch:b29c6c65b81524a4": {
-      "at": "2026-11-13T05:00:55.218Z",
-      "decision": "review",
-      "reason": "offer_watch",
-      "category": "",
-      "slot": "2026-11-13T08:30+03:30",
-      "title": "Free API access falls into three groups.",
-      "url": "https://aifree.dev/free-api-credits"
-    },
-    "offerwatch:5f2a605fc3482fbc": {
-      "at": "2026-11-13T05:00:55.402Z",
-      "decision": "review",
-      "reason": "offer_watch",
-      "category": "",
-      "slot": "2026-11-13T08:30+03:30",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/"
-    },
     "url:aeee01f562824dca": {
       "at": "2026-11-13T05:01:09.712Z",
       "decision": "story_duplicate",
@@ -25568,6 +25550,78 @@
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "benchmark": false
+    },
+    "offerwatch:6a5032d9901f0d52": {
+      "at": "2026-12-13T05:01:03.856Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits"
+    },
+    "offerwatch:d1f564c649963765": {
+      "at": "2026-12-13T05:01:04.155Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "url:37be2c38fbda813f": {
+      "at": "2026-12-13T05:01:30.778Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "ویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت",
+      "url": "https://t.me/MatinSenPaii/6089"
+    },
+    "title:94d645cac3557442": {
+      "at": "2026-12-13T05:01:30.778Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "ویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت",
+      "url": "https://t.me/MatinSenPaii/6089"
+    },
+    "url:14f235597a97f4ca": {
+      "at": "2026-12-13T05:01:31.279Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter",
+      "url": "https://api.pirouter.ai/v1"
+    },
+    "title:f397cc336a459e0d": {
+      "at": "2026-12-13T05:01:31.279Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter",
+      "url": "https://api.pirouter.ai/v1"
+    },
+    "url:5085980f99ddc5d7": {
+      "at": "2026-12-13T05:02:44.580Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "benchmark": false
+    },
+    "title:3ed93b2e9f02061f": {
+      "at": "2026-12-13T05:02:44.580Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-13T08:30+03:30",
+      "title": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -26137,52 +26191,6 @@
         "keys": [
           "url:e5fd76837e34e5e3",
           "title:f78216c39d407bfd"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:bf560422ab52fd5c": {
-      "id": "defer:url:bf560422ab52fd5c",
-      "at": "2026-12-11T10:31:21.014Z",
-      "firstAt": "2026-12-11T10:31:21.014Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:bf560422ab52fd5c",
-        "title:e4f2abcf6d619f8e"
-      ],
-      "canonical": "https://www.producthunt.com/products/claude-explore",
-      "title": "Claude Explore",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Claude Explore",
-        "link": "https://www.producthunt.com/products/claude-explore",
-        "canonical": "https://www.producthunt.com/products/claude-explore",
-        "published": "2026-12-09T12:23:10-08:00",
-        "summary": "<p> Find, remix, and share what people make with Claude </p> <p> <a href=\"https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352871?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/claude-explore",
-        "images": [],
-        "ageHours": 38.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:bf560422ab52fd5c",
-          "title:e4f2abcf6d619f8e"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26995,58 +27003,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:2eb3239f92fac6db": {
-      "id": "defer:url:2eb3239f92fac6db",
-      "at": "2026-12-11T19:31:24.844Z",
-      "firstAt": "2026-12-11T19:31:24.844Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:2eb3239f92fac6db",
-        "title:3e6bfd0005ab1078"
-      ],
-      "canonical": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-        "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-        "canonical": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
-        "published": "Wed, 09 Dec 2026 21:15:28 +0000",
-        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-500x500-1796848824.jpg"
-        ],
-        "ageHours": 46.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:2eb3239f92fac6db",
-          "title:3e6bfd0005ab1078"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:491ca8157d3b3263": {
       "id": "defer:url:491ca8157d3b3263",
       "at": "2026-12-12T08:01:31.770Z",
@@ -27343,72 +27299,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:5085980f99ddc5d7": {
-      "id": "defer:url:5085980f99ddc5d7",
-      "at": "2026-12-12T10:31:22.782Z",
-      "firstAt": "2026-12-12T10:31:22.782Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:5085980f99ddc5d7",
-        "title:3ed93b2e9f02061f"
-      ],
-      "canonical": "https://github.com/QwenLM/Qwen-SVG",
-      "title": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه",
-      "candidate": {
-        "sourceId": "tg-matin-senpai",
-        "sourceName": "MatinSenPaii",
-        "sourceType": "telegram_channel",
-        "title": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه",
-        "link": "https://github.com/QwenLM/Qwen-SVG",
-        "canonical": "https://github.com/QwenLM/Qwen-SVG",
-        "messageText": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه\n\nیعنی خروجی یه فایل SVGـه که می‌تونید بخونیدش و دستی ادیتش کنید؛ شکل‌ها می‌شن path، متن می‌شه text و حرکت هم با transform ساخته می‌شه. قشنگ‌ترین بخشش صداست: صدا به یه سری ضریب کسینوسی تبدیل می‌شه که همون توی مرورگر دیکد می‌شه و توی مثال خودشون ۱۰۷ خط کد، ۷۳ هزار سمپل صدا رو بازسازی می‌کنه.\n\nمزیتش برای شما اینه که اگه یه رنگ یا یه حرکت رو دوست نداشتید، لازم نیست کل کار رو از اول جنریت کنید؛ همون یه خط کد رو عوض می‌کنید. برای موشن گرافیک و طراحی یعنی کنترل خروجی دست خودتونه. به قول کاوه، عکس و ویدیو و صدا بالاخره یه زبون مشترک پیدا کردن.\n\nفقط فعلا مدل و کد قابل اجرا منتشر نشده؛ روی گیت‌هاب فقط پیپر و نمونه فایل‌هاست و خودشون هم گفتن این تازه نقطه شروعه.\n\n🔗 ریپو\n✉️ t.me/MatinSenPaii\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n💯10🆒3👍2❤1",
-        "leadPostUrl": "https://t.me/MatinSenPaii/6083",
-        "published": "2026-12-12T10:16:01+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn1.telesco.pe/file/aaNmIFPv_OlhBx5hC4JnXsQHMviBlYti0yjYQFJ2pVF4xQvGm6m-nxPzCgN3bqtvZB_G4Q38NGAqVkNrl2nkZANE4dmmytgAyrFq0FfDORPfJtd-MayJse9oNP-4631q4h06xBVsUX1ColYVZk1Pk5Ii_P2AekCIyeTee7wOTCHoQ1YZu7uQERQU-u8kdDLlPg4AqI_x2cs5Xg4rjiYciO5BweprGA-GiXIAHzmujKAiS5o8dTofXjMg_PnVqzPtGC53pd36io8bAzs7WZ110vQOxENeoTLW6GSIizir67Af8_yIhMaoHf9gLzPVGLLDkxNzdXXtP8deUUFu-Ob5Rw.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": true,
-        "relatedLinks": [
-          "https://x.com/0xKaveh/status/2131086443439112426",
-          "https://github.com/QwenLM/Qwen-SVG"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:5085980f99ddc5d7",
-          "title:3ed93b2e9f02061f"
-        ],
-        "leadSource": "MatinSenPaii",
-        "leadMessageId": 6083,
-        "leadChannelUrl": "https://t.me/MatinSenPaii",
-        "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:40eab7249f220d17": {
       "id": "defer:url:40eab7249f220d17",
       "at": "2026-12-12T10:31:22.782Z",
@@ -27548,72 +27438,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:14f235597a97f4ca": {
-      "id": "defer:url:14f235597a97f4ca",
-      "at": "2026-12-12T13:31:47.387Z",
-      "firstAt": "2026-12-12T13:31:47.387Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:14f235597a97f4ca",
-        "title:f397cc336a459e0d"
-      ],
-      "canonical": "https://api.pirouter.ai/v1",
-      "title": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter",
-        "link": "https://api.pirouter.ai/v1",
-        "canonical": "https://api.pirouter.ai/v1",
-        "messageText": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter\n⠀\n🤖 بدون کارت و شارژ، با ۵۱۲ هزار توکن ورودی و ۱۲۸ هزار توکن خروجی؛ تصویر و فراخوانی ابزار هم داره.\n⠀\n📌 نحوهٔ دریافت:\n✅ توی کنسول pirouter با Google، GitHub یا ایمیل وارد شو و از API Keys کلید بساز\n✅ نشانی پایه رو و مدل رو openai/gpt-6.2-astra-free بذار\n⚠️ نکات مهم:\n⠀\n📋 جزئیات بیشتر\n— سطح استدلال مدل قابل تنظیمه\n— نسخهٔ پولی کانتکست ۱٫۰۵ میلیون توکنی و توان پردازشی بیشتری داره\n\n⠀\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤11🫡1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9003",
-        "published": "2026-12-12T13:18:07+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/lGsXuBytnczRwVx6iL42Z3LARg0NLhdowRyVkcj7X1Akx42u_1N6MYs--t6TLA0KGSolIM1Hf6hxba9ObmIDRVGL8Jju8tuN6dRUY4aNON5JSA0q8YSKZjO_tCUmiagxiuffl8dGXQCYHNn2htj1godeHejKMMvg7Wt6mHHPBGpf8cGfwSF20njFh3lC-FBSyU7SD-YCYbTYrrnOSSpKZzyILknlMpleRbIjdtaPlsUqCzxbQNfTRV0Jg1qqAqZe-SkB8WR9ceL1Ik4LAshV-K1fQ3jfb0iiUg_G688D_4jru1Tm7MHyf8O6xo_MbrFjcnmrY2BmKf3QOYJPrb3Lcg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://app.pirouter.ai/",
-          "https://api.pirouter.ai/v1"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:14f235597a97f4ca",
-          "title:f397cc336a459e0d"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9003,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:c11583360297c3d4": {
@@ -27809,52 +27633,6 @@
         "keys": [
           "url:cd06e44d9dd57f6f",
           "title:faf871e37e48fe53"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f85627619834ce68": {
-      "id": "defer:url:f85627619834ce68",
-      "at": "2026-12-12T17:01:43.838Z",
-      "firstAt": "2026-12-12T17:01:43.838Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:f85627619834ce68",
-        "title:037e22c46680bf87"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-        "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-        "canonical": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-        "published": "2026-12-09T23:56:27+00:00",
-        "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p> <a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>) to serve local models that can then be prompted through <a href=\"https://agent.datasette.io/\">Datasette Agent</a>.</p> <p>In this video I demonstrate the new plugin running both <a href=\"https://huggingface.co/Qwen/Qwen3.5-4B\">Qwen 3.5 4B</a> (2.7 GB) and <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen 4 35B-A3B</a> (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using <a href=\"https://github.com/datasette/datasette-apps\">Datasette Apps</a>.</p> <p>Since these are local models, all of this can run entirely offline once the models themselves have been installed.</p> <p>Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of <code>llama-server</code>):</p> <pre><code>uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db </code></pre> <p>You can grab the <code>content.db</code> database I used with:</p> <pre><code>wget https://datasette.io/content.db </code></pre> <p><lite-youtube videoid=\"_cUd4W6HMXI\" js-api=\"js-api\" title=\"Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)\" playlabel=\"Play: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)\" > </lite-youtube> <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/local-llms\">local-llms</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/qwen\">qwen</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-        "images": [],
-        "ageHours": 65.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:f85627619834ce68",
-          "title:037e22c46680bf87"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -35184,6 +34962,37 @@
       "model": "DeepSeek-V4-Flash",
       "fallback": null,
       "qa": "42/43"
+    },
+    "2026-12-13T08:30+03:30": {
+      "at": "2026-12-13T05:02:44.580Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "Qwen-SVG؛ تولید تصویر، ویدیو و صدا با یک فایل کد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-13/08-30",
+      "messageId": 284,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0022410864,
+      "tokens": 32648,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "Qwen-SVG؛ تولید تصویر، ویدیو و صدا با یک فایل کد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 284,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-13/08-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0008944264,
+          "tokens": 23180,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-13T05:02:44.580Z"
+        }
+      ]
     }
   },
   "published": [
@@ -39890,93 +39699,111 @@
       "sourceTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "sourceText": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.\nBugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October\nMozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.\nThe team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users.\nMozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content.\nEach target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potent",
       "at": "2026-12-12T20:16:40.084Z"
+    },
+    {
+      "week": "2026-12-12",
+      "slot": "2026-12-13T08:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "Qwen-SVG؛ تولید تصویر، ویدیو و صدا با یک فایل کد",
+      "why": "این روش هنوز محدودیت‌های SVG رو داره و نمی‌تونه پیچیدگی کامل دنیای واقعی رو نشون بده، ولی قدم اول به سمت تولید محتوای قابل کنترل و قابل فهمه.",
+      "dedupe_key": "qwen-qwen-svg-release",
+      "post_key": "2026-12-13/08-30/1",
+      "sourceId": "tg-matin-senpai",
+      "sourceName": "MatinSenPaii",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "sourceTitle": "GitHub - QwenLM/Qwen-SVG",
+      "sourceText": "Qwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه\n\nیعنی خروجی یه فایل SVGـه که می‌تونید بخونیدش و دستی ادیتش کنید؛ شکل‌ها می‌شن path، متن می‌شه text و حرکت هم با transform ساخته می‌شه. قشنگ‌ترین بخشش صداست: صدا به یه سری ضریب کسینوسی تبدیل می‌شه که همون توی مرورگر دیکد می‌شه و توی مثال خودشون ۱۰۷ خط کد، ۷۳ هزار سمپل صدا رو بازسازی می‌کنه.\n\nمزیتش برای شما اینه که اگه یه رنگ یا یه حرکت رو دوست نداشتید، لازم نیست کل کار رو از اول جنریت کنید؛ همون یه خط کد رو عوض می‌کنید. برای موشن گرافیک و طراحی یعنی کنترل خروجی دست خودتونه. به قول کاوه، عکس و ویدیو و صدا بالاخره یه زبون مشترک پیدا کردن.\n\nفقط فعلا مدل و کد قابل اجرا منتشر نشده؛ روی گیت‌هاب فقط پیپر و نمونه فایل‌هاست و خودشون هم گفتن این تازه نقطه شروعه.\n\n🔗 ریپو\n✉️ t.me/MatinSenPaii\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n💯10🆒3👍2❤1",
+      "at": "2026-12-13T05:02:44.581Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9017,
-      "last_at": "2026-12-12T20:01:32+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "last_id": 9018,
+      "last_at": "2026-12-12T20:30:02+00:00",
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "ai_farshad": {
       "last_id": 6633,
       "last_at": "2026-12-12T19:02:42+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "Mohammad_zammani": {
       "last_id": 7373,
       "last_at": "2026-12-12T14:02:23+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "techiin_ir": {
-      "last_id": 21022,
-      "last_at": "2026-12-11T10:24:56+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "last_id": 21023,
+      "last_at": "2026-12-11T10:25:05+00:00",
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "mgh_mobin": {
       "last_id": 566,
       "last_at": "2026-12-12T08:38:21+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "web3nabu": {
       "last_id": 2252,
       "last_at": "2026-12-12T18:35:04+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "asrnovin_ir": {
       "last_id": 11643,
       "last_at": "2026-12-12T19:03:42+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "shayanode": {
       "last_id": 345,
       "last_at": "2026-12-10T16:28:11+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "codecloude": {
       "last_id": 2685,
       "last_at": "2026-12-12T12:14:43+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "dunijet_ai": {
       "last_id": 2699,
       "last_at": "2026-12-12T15:36:42+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "MatinSenPaii": {
-      "last_id": 6087,
-      "last_at": "2026-12-12T19:50:12+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "last_id": 6089,
+      "last_at": "2026-12-13T04:05:09+00:00",
+      "checked_at": "2026-12-13T05:00:58.134Z"
     },
     "thenimaonAI": {
       "last_id": 691,
       "last_at": "2026-12-12T12:43:51+00:00",
-      "checked_at": "2026-12-12T20:16:09.920Z"
+      "checked_at": "2026-12-13T05:00:58.134Z"
     }
   },
   "offerReviews": [
@@ -44083,6 +43910,54 @@
       "slot": "2026-12-12T23:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-13|offer-watch:ai-free|https://aifree.dev/free-api-credits",
+      "date": "2026-12-13",
+      "at": "2026-12-13T05:00:58.134Z",
+      "source": "offer-watch:ai-free",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits",
+      "reason": "offer_watch",
+      "slot": "2026-12-13T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-13|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-13",
+      "at": "2026-12-13T05:00:58.134Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-13T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-13|tg-matin-senpai|https://t.me/MatinSenPaii/6089",
+      "date": "2026-12-13",
+      "at": "2026-12-13T05:00:58.134Z",
+      "source": "tg-matin-senpai",
+      "title": "ویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت",
+      "url": "https://t.me/MatinSenPaii/6089",
+      "reason": "denied_link",
+      "slot": "2026-12-13T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-13|tg-archive-tell|https://api.pirouter.ai/v1",
+      "date": "2026-12-13",
+      "at": "2026-12-13T05:00:58.134Z",
+      "source": "tg-archive-tell",
+      "title": "🎁 API رایگان مدل GPT-6.2 Astra توی pirouter",
+      "url": "https://api.pirouter.ai/v1",
+      "reason": "source_not_official",
+      "slot": "2026-12-13T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -44369,10 +44244,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-12",
-    "at": "2026-12-12T05:01:04.768Z",
-    "found": 3,
-    "delivered": 3
+    "lastDate": "2026-12-13",
+    "at": "2026-12-13T05:00:58.134Z",
+    "found": 2,
+    "delivered": 2
   },
   "openOffers": {
     "blog.google": {
@@ -44394,7 +44269,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-12T19:30:57.051Z",
+      "lastCheck": "2026-12-13T05:00:58.134Z",
       "status": "active",
       "misses": 0
     },
@@ -44405,7 +44280,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-12T19:30:57.051Z",
+      "lastCheck": "2026-12-13T05:00:58.134Z",
       "status": "active",
       "misses": 0
     }
