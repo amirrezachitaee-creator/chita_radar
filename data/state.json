@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T19:31:26.771Z",
+  "updatedAt": "2026-12-13T19:37:23.815Z",
   "seen": {
     "url:10266bdfb6648734": {
       "at": "2026-11-13T17:01:07.839Z",
@@ -27671,6 +27671,54 @@
         "webEducation": false,
         "leadKind": ""
       }
+    },
+    "defer:url:caef79540627ec14": {
+      "id": "defer:url:caef79540627ec14",
+      "at": "2026-12-13T19:37:23.790Z",
+      "firstAt": "2026-12-13T19:37:23.790Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:caef79540627ec14",
+        "title:6d21a0291173c5c2"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "title": "Claude users’ biggest request is AI safety",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Claude users’ biggest request is AI safety",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "canonical": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "images": [],
+        "ageHours": 0.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:caef79540627ec14",
+          "title:6d21a0291173c5c2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -39733,87 +39781,87 @@
     "ArchiveTell": {
       "last_id": 9058,
       "last_at": "2026-12-13T19:11:42+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "ai_farshad": {
       "last_id": 6640,
       "last_at": "2026-12-13T18:38:18+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "Mohammad_zammani": {
       "last_id": 7379,
       "last_at": "2026-12-13T17:08:43+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "techiin_ir": {
-      "last_id": 21032,
-      "last_at": "2026-12-12T14:02:04+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "last_id": 21033,
+      "last_at": "2026-12-12T14:02:15+00:00",
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "mgh_mobin": {
       "last_id": 569,
       "last_at": "2026-12-13T11:04:23+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "web3nabu": {
       "last_id": 2255,
       "last_at": "2026-12-13T18:58:10+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "asrnovin_ir": {
       "last_id": 11644,
       "last_at": "2026-12-13T17:07:08+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "shayanode": {
-      "last_id": 347,
+      "last_id": 348,
       "last_at": "2026-12-13T15:58:58+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "codecloude": {
       "last_id": 2685,
       "last_at": "2026-12-12T12:14:43+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "dunijet_ai": {
       "last_id": 2706,
       "last_at": "2026-12-13T19:22:02+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "MatinSenPaii": {
       "last_id": 6095,
       "last_at": "2026-12-13T19:12:32+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     },
     "thenimaonAI": {
       "last_id": 694,
       "last_at": "2026-12-13T05:51:28+00:00",
-      "checked_at": "2026-12-13T19:31:00.574Z"
+      "checked_at": "2026-12-13T19:37:07.947Z"
     }
   },
   "offerReviews": [
@@ -44337,7 +44385,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-13T13:31:04.776Z",
+      "lastCheck": "2026-12-13T19:37:07.947Z",
       "status": "active",
       "misses": 0
     },
@@ -44348,7 +44396,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-13T13:31:04.776Z",
+      "lastCheck": "2026-12-13T19:37:07.947Z",
       "status": "active",
       "misses": 0
     }
