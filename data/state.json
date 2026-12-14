@@ -1,59 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T13:31:54.632Z",
+  "updatedAt": "2026-12-14T17:02:19.726Z",
   "seen": {
-    "url:39098380552f5c0c": {
-      "at": "2026-11-14T13:31:24.626Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "🤖از حدود ۱۷ و ۱۸ آبان ۱۴۰۵، گزارش‌هایی درباره یه چک‌پوینت داخلی جدید تو خانواده مدل‌های",
-      "url": "https://t.me/Mohammad_zammani/7211"
-    },
-    "title:569d3a306a853975": {
-      "at": "2026-11-14T13:31:24.626Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "🤖از حدود ۱۷ و ۱۸ آبان ۱۴۰۵، گزارش‌هایی درباره یه چک‌پوینت داخلی جدید تو خانواده مدل‌های",
-      "url": "https://t.me/Mohammad_zammani/7211"
-    },
-    "url:2680848f94c17bb4": {
-      "at": "2026-11-14T13:31:24.878Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "🤖 اگه هوش مصنوعی رو برای برنامه‌نویسی استفاده می‌کنی، باید بدونی هر کاری رو به کدوم",
-      "url": "https://t.me/ai_farshad/6437"
-    },
-    "title:2d22d93e397209d3": {
-      "at": "2026-11-14T13:31:24.878Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "🤖 اگه هوش مصنوعی رو برای برنامه‌نویسی استفاده می‌کنی، باید بدونی هر کاری رو به کدوم",
-      "url": "https://t.me/ai_farshad/6437"
-    },
-    "url:347f017526ce65f6": {
-      "at": "2026-11-14T13:45:21.348Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "شرکت Cloudflare مرورگر مخصوص ایجنت‌های AI رو متن‌باز کرد",
-      "url": "http://blog.cloudflare.com/kitesurf-open-source"
-    },
-    "title:f34863c723d940b5": {
-      "at": "2026-11-14T13:45:21.348Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-14T17:00+03:30",
-      "title": "شرکت Cloudflare مرورگر مخصوص ایجنت‌های AI رو متن‌باز کرد",
-      "url": "http://blog.cloudflare.com/kitesurf-open-source"
-    },
     "url:da064ff05244322e": {
       "at": "2026-11-14T17:01:10.345Z",
       "decision": "story_duplicate",
@@ -25181,191 +25129,261 @@
       "title": "بازگشت غول: چینی‌ها نسخه V4.1 از Flash را به‌روزرسانی کردند – اکنون این مدل در برخی",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "benchmark": false
+    },
+    "url:d844eaff220c2c51": {
+      "at": "2026-12-14T17:01:23.200Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "Build an MCP Server and Client in Python for Vision Agents",
+      "url": "https://pyimagesearch.com/2026/12/14/build-an-mcp-server-and-client-in-python-for-vision-agents"
+    },
+    "title:d6d322c8cbce5f27": {
+      "at": "2026-12-14T17:01:23.200Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "Build an MCP Server and Client in Python for Vision Agents",
+      "url": "https://pyimagesearch.com/2026/12/14/build-an-mcp-server-and-client-in-python-for-vision-agents"
+    },
+    "url:ca525f148bc496d3": {
+      "at": "2026-12-14T17:01:23.201Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+      "url": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable"
+    },
+    "title:b39a1fab3a8c9a8e": {
+      "at": "2026-12-14T17:01:23.201Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+      "url": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable"
+    },
+    "url:134b61090a45fc75": {
+      "at": "2026-12-14T17:01:26.366Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🤡 دسترسی رایگان به DeepSeek V4.1 Flash 1017 بدون سانسور",
+      "url": "https://nomask.ai/chat"
+    },
+    "title:6ad8609d9acfdc4a": {
+      "at": "2026-12-14T17:01:26.366Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🤡 دسترسی رایگان به DeepSeek V4.1 Flash 1017 بدون سانسور",
+      "url": "https://nomask.ai/chat"
+    },
+    "url:42d3dff456f2f2b6": {
+      "at": "2026-12-14T17:01:26.366Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "مدل DeepSeek-V4.1-Flash-1214 معرفی شد",
+      "url": "https://t.me/MatinSenPaii/6100"
+    },
+    "title:a9774ebb9ec64339": {
+      "at": "2026-12-14T17:01:26.366Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "مدل DeepSeek-V4.1-Flash-1214 معرفی شد",
+      "url": "https://t.me/MatinSenPaii/6100"
+    },
+    "url:7eaa622e34f9eb00": {
+      "at": "2026-12-14T17:01:28.409Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "مدل جدید Deepseek ارائه شد",
+      "url": "https://t.me/dunijet_ai/2711"
+    },
+    "title:dceca11a6351029e": {
+      "at": "2026-12-14T17:01:28.409Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "مدل جدید Deepseek ارائه شد",
+      "url": "https://t.me/dunijet_ai/2711"
+    },
+    "url:00f76d2688cf23ee": {
+      "at": "2026-12-14T17:01:50.351Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🔥 یه رفرنس جذاب برای کسایی که به ساخت ویدیو با هوش مصنوعی و Vibe Coding",
+      "url": "https://t.me/thenimaonAI/699"
+    },
+    "title:75f1cb0379cc3fa0": {
+      "at": "2026-12-14T17:01:50.351Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🔥 یه رفرنس جذاب برای کسایی که به ساخت ویدیو با هوش مصنوعی و Vibe Coding",
+      "url": "https://t.me/thenimaonAI/699"
+    },
+    "url:91f32f6bc1f88013": {
+      "at": "2026-12-14T17:02:03.794Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "شرکت Kling AI نسخه پیش‌نمایش مدل جدید ویدیوساز خودش یعنی Kling 4.5 Preview رو منتشر کرد",
+      "url": "https://t.me/Mohammad_zammani/7385"
+    },
+    "title:d4c35a689df55e2a": {
+      "at": "2026-12-14T17:02:03.794Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "شرکت Kling AI نسخه پیش‌نمایش مدل جدید ویدیوساز خودش یعنی Kling 4.5 Preview رو منتشر کرد",
+      "url": "https://t.me/Mohammad_zammani/7385"
+    },
+    "url:192ede72c34a9f0b": {
+      "at": "2026-12-14T17:02:10.611Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد",
+      "url": "https://t.me/ArchiveTell/9073"
+    },
+    "title:4f46a18241f45d71": {
+      "at": "2026-12-14T17:02:10.611Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد",
+      "url": "https://t.me/ArchiveTell/9073"
+    },
+    "url:20be73348810a6fd": {
+      "at": "2026-12-14T17:02:10.829Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "آقا بیدار شید دیپ سیک مدل جدید داد",
+      "url": "https://t.me/MatinSenPaii/6099"
+    },
+    "title:fd41f40b72ce4e64": {
+      "at": "2026-12-14T17:02:10.829Z",
+      "decision": "review",
+      "reason": "no_link",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "آقا بیدار شید دیپ سیک مدل جدید داد",
+      "url": "https://t.me/MatinSenPaii/6099"
+    },
+    "url:95c1e1bdfdd67bab": {
+      "at": "2026-12-14T17:02:11.043Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "😍😍😍😍😍 در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل،",
+      "url": "https://t.me/asrnovin_ir/11650"
+    },
+    "title:16a8640510910a5c": {
+      "at": "2026-12-14T17:02:11.043Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "😍😍😍😍😍 در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل،",
+      "url": "https://t.me/asrnovin_ir/11650"
+    },
+    "url:ac6226208ee386f5": {
+      "at": "2026-12-14T17:02:14.501Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل، یک",
+      "url": "https://youtu.be/C0ChG4I5AA0"
+    },
+    "title:91942ebb8f6c1f42": {
+      "at": "2026-12-14T17:02:14.501Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل، یک",
+      "url": "https://youtu.be/C0ChG4I5AA0"
+    },
+    "url:aa2903a671eccac0": {
+      "at": "2026-12-14T17:02:16.211Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "⚡️شرکت DeepSeek به طور رسمی از توسعه شبکه‌های عصبی خود-بهبوددهنده خبر داد.",
+      "url": "https://t.me/ArchiveTell/9072"
+    },
+    "title:aa5e7b5fe2431364": {
+      "at": "2026-12-14T17:02:16.211Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "⚡️شرکت DeepSeek به طور رسمی از توسعه شبکه‌های عصبی خود-بهبوددهنده خبر داد.",
+      "url": "https://t.me/ArchiveTell/9072"
+    },
+    "url:5433fdf35f1fd801": {
+      "at": "2026-12-14T17:02:16.527Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers"
+    },
+    "title:73c100b83f0da064": {
+      "at": "2026-12-14T17:02:16.527Z",
+      "decision": "review",
+      "reason": "source_not_official",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers"
+    },
+    "url:a4ff4fbdd7685feb": {
+      "at": "2026-12-14T17:02:19.722Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟",
+      "url": "https://www.aialphabet.ir/voice-to-text-ai"
+    },
+    "title:1bd1ac96e9760e54": {
+      "at": "2026-12-14T17:02:19.722Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-14T20:30+03:30",
+      "title": "🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟",
+      "url": "https://www.aialphabet.ir/voice-to-text-ai"
     }
   },
   "deferred": {
-    "defer:url:25008ad6b3275f58": {
-      "id": "defer:url:25008ad6b3275f58",
-      "at": "2026-12-11T17:01:54.815Z",
-      "firstAt": "2026-12-11T17:01:54.815Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:25008ad6b3275f58",
-        "title:234aa333da08fd9a"
-      ],
-      "canonical": "https://api.runcomputer.id/v1",
-      "title": "🔥دسترسی رایگان به DeepSeek V4.1 Flash 1017",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "🔥دسترسی رایگان به DeepSeek V4.1 Flash 1017",
-        "link": "https://api.runcomputer.id/v1",
-        "canonical": "https://api.runcomputer.id/v1",
-        "messageText": "🔥دسترسی رایگان به DeepSeek V4.1 Flash 1017\n\n🔵ثبت نام در این سایت.\n🔵ایجاد یک کلید API در داشبورد.\n🔵 Base URL: \n🔵 Model: deepseek-v4.1-flash-1017\n\nهیچ محدودیت و تاریخ انقضایی اعلام نشده است.\nمدل SubQ Savant 1.4 نیز در آنجا به صورت رایگان ارائه می‌شود.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤15🔥1🫡1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/8974",
-        "published": "2026-12-11T14:54:56+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn1.telesco.pe/file/fOuq4ZXLmCIE_mUH99wxq1THcqRSIrGsycplFFwqFTgrTqC8IwdmH2bON4wBThDs823-JIq1EYJK1P80Z6NktpVnvbolS6gpO6t0vz0LbKHiEPuaV9pEVLmuNw3W3dK695ASlK9QftMe4E5vokgzrQwwIlotfdLLQYCCl2xBR2dVhvwMpRVCvtNSD25fodL-8hAVXlP77InqRBgzN03dQ6uM8O9plF8owQ5hqiSXKjcl4VltlPAoKGyfX2SjD6lQI0tfvqveB7eDaJvoitQNq-DhRvUn5-XRLI6R5ePHFMkQ_ALmjzMAmFdbru6DQAvMeNjvgmJo5nAeflImqbTvow.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://runcomputer.id/",
-          "https://api.runcomputer.id/v1"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:25008ad6b3275f58",
-          "title:234aa333da08fd9a"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 8974,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:8c688d3a9e569c09": {
-      "id": "defer:url:8c688d3a9e569c09",
-      "at": "2026-12-11T17:01:54.815Z",
-      "firstAt": "2026-12-11T17:01:54.815Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:8c688d3a9e569c09",
-        "title:8bfcca14930c9000"
-      ],
-      "canonical": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-        "link": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-        "canonical": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-        "published": "Fri, 11 Dec 2026 15:00:00 +0000",
-        "summary": "We tested how AI handles clear questions and ambiguous business requests.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Can-AI-Pass-a-Data-Science-Interview-but-Fail-the-Actual-Job-1.png"
-        ],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:8c688d3a9e569c09",
-          "title:8bfcca14930c9000"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f7a1d2120e35ba44": {
-      "id": "defer:url:f7a1d2120e35ba44",
-      "at": "2026-12-11T17:01:54.815Z",
-      "firstAt": "2026-12-11T17:01:54.815Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f7a1d2120e35ba44",
-        "title:955627c9333fe221"
-      ],
-      "canonical": "http://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "title": "شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون",
-      "candidate": {
-        "sourceId": "tg-dunijet-ai",
-        "sourceName": "دانیجت | Dunijet",
-        "sourceType": "telegram_channel",
-        "title": "شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون",
-        "link": "http://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "canonical": "http://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "messageText": "شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون ساختار مولکول‌ها رو بازسازی می‌کنه، بدون نرم‌افزار تخصصی مثل RELION یا Coot و با نتیجه‌ای نزدیک به کارشناس‌ها.\n\nمدل خودش کد می‌نویسه و روش محاسباتی می‌سازه؛ هزاران ویدیوی خام رو پردازش می‌کنه، حرکت رو تصحیح می‌کنه، ذرات رو انتخاب و دسته‌بندی می‌کنه و مدل اتمی می‌سازه. بعضی دیتاست‌ها رو تو چند ساعت تموم کرده، کاری که معمولا هفته‌ها طول می‌کشه.\n\nبنچمارک CryoAnalysisBench هم با همکاری Ligo Biosciences ساخته شده و ۱۰۰ تسک داره: بازسازی نقشه، ساخت مدل اتمی و بهبود رزولوشن موضعی.\n\nopenai.com/index/reconstructing-molecular-structures-with-ai\n\n@dunijet_ai\n\n❤1",
-        "leadPostUrl": "https://t.me/dunijet_ai/2694",
-        "published": "2026-12-11T14:42:02+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/lamTbQjeLO1W-dCB4-DsejdT1r2SQ_lB-l-SeW4tI_-CwKSMTKQLLFu1q6xkYIRBFHHpRJo7hFURwMPyeKnswY-ZHyJiVafo4VHTs3YMRhIWrka0dBW5pDR0g5L2_r7nlkVh5wMHqDyUgPxagBbGfAaC7yiIExierHR1kaMRxJSeweh0Jvp4iNmOqJnFpqu5nJbkrQY_E3mpplJaxST9VJ3Voye9DAlNH6aidZKnAMqYUPWKSz4S-hiMebeir1ZN0SjNI9LZlc9YRtgrsaEEoR1HAWkHMp0gIGQ0keNAMCwnd0gaMx_h3jctImstNqIF8tutQw6bc2a4sUdbvBXuWg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://openai.com/index/reconstructing-molecular-structures-with-ai"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "security",
-          "business"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:f7a1d2120e35ba44",
-          "title:955627c9333fe221"
-        ],
-        "leadSource": "dunijet_ai",
-        "leadMessageId": 2694,
-        "leadChannelUrl": "https://t.me/dunijet_ai",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:03641063bb0644aa": {
       "id": "defer:url:03641063bb0644aa",
       "at": "2026-12-11T19:31:24.844Z",
@@ -25612,52 +25630,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:40eab7249f220d17": {
-      "id": "defer:url:40eab7249f220d17",
-      "at": "2026-12-12T10:31:22.782Z",
-      "firstAt": "2026-12-12T10:31:22.782Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:40eab7249f220d17",
-        "title:6cf56840fea99f46"
-      ],
-      "canonical": "https://www.producthunt.com/products/soloriff",
-      "title": "SoloRiff",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "SoloRiff",
-        "link": "https://www.producthunt.com/products/soloriff",
-        "canonical": "https://www.producthunt.com/products/soloriff",
-        "published": "2026-12-11T07:43:21-08:00",
-        "summary": "<p> An AI sales agent that writes only to likely buyers </p> <p> <a href=\"https://www.producthunt.com/products/soloriff?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1356257?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/soloriff",
-        "images": [],
-        "ageHours": 18.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:40eab7249f220d17",
-          "title:6cf56840fea99f46"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:73d81a6c03b6aff4": {
       "id": "defer:url:73d81a6c03b6aff4",
       "at": "2026-12-12T13:31:47.388Z",
@@ -25852,120 +25824,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:c3a7f86a12ebfcd2": {
-      "id": "defer:url:c3a7f86a12ebfcd2",
-      "at": "2026-12-12T20:16:25.912Z",
-      "firstAt": "2026-12-12T20:16:25.912Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c3a7f86a12ebfcd2",
-        "title:b0c27fca74fa9193"
-      ],
-      "canonical": "https://www.producthunt.com/products/roma-2",
-      "title": "Roma",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Roma",
-        "link": "https://www.producthunt.com/products/roma-2",
-        "canonical": "https://www.producthunt.com/products/roma-2",
-        "published": "2026-12-11T07:47:27-08:00",
-        "summary": "<p> The to-do list for your AI agents </p> <p> <a href=\"https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1356260?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/roma-2",
-        "images": [],
-        "ageHours": 28.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:c3a7f86a12ebfcd2",
-          "title:b0c27fca74fa9193"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a4ff4fbdd7685feb": {
-      "id": "defer:url:a4ff4fbdd7685feb",
-      "at": "2026-12-13T08:01:51.649Z",
-      "firstAt": "2026-12-13T08:01:51.649Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a4ff4fbdd7685feb",
-        "title:1bd1ac96e9760e54"
-      ],
-      "canonical": "https://www.aialphabet.ir/voice-to-text-ai",
-      "title": "🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟",
-      "candidate": {
-        "sourceId": "tg-mohammad-zammani",
-        "sourceName": "هوش مصنوعی | محمد زمانی",
-        "sourceType": "telegram_channel",
-        "title": "🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟",
-        "link": "https://www.aialphabet.ir/voice-to-text-ai/",
-        "canonical": "https://www.aialphabet.ir/voice-to-text-ai",
-        "messageText": "🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟\n\nیه راه خیلی ساده‌تر هست: هوش مصنوعی تو چند دقیقه ویست رو به متن فارسی تبدیل می‌کنه. از ویس تلگرام گرفته تا فایل جلسه‌ی چندساعته.\n\nتو مقاله‌ی جدید سایت، ۸ ابزار ایرانی و خارجی رو کنار هم گذاشتیم:\n\n• کدوم‌ها بدون فیلترشکن کار می‌کنن\n• کدوم رایگانه و کدوم دقیقه‌ای حساب می‌کنه\n• مدل جدید گوگل که تا ۸ ساعت صدا رو یه‌جا متن می‌کنه، و فارسیش چطوره\n• یه پرامپت آماده که متن جلسه رو تبدیل به صورت‌جلسه می‌کنه 📝\n\nاگه دانشجویی، خبرنگاری یا کلی جلسه داری، این مقاله کلی وقتت رو نجات می‌ده\n\n🔗 \n\n📌 برای اون دوستت که همیشه ویس می‌فرسته هم بفرست:)\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n👍12💯7⚡6❤6🔥4🥰1",
-        "leadPostUrl": "https://t.me/Mohammad_zammani/7375",
-        "published": "2026-12-13T06:33:49+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/BpmP-z_MJ98o-r63BfX6lnVjenpqUyyNGEsmVQ6MyrFdPyT4QrJI3zM6RZWbU65daWLjVKM1NTMSy6yZpa151iLIyc8R3Kp74GCggr3gk2iAHd_6B8NLhKD8wB0MuQL5oJZSnUHs7O1RbJRAF-zsDEwYuT2_ohtxDV3vsVpYcRcjqTk56rnXqU3QjBUTUudvdWtf0O-4J7W4iJrV2Fs00qbfPiK2XCYmV4RifE_BiuQGQWV5nnKIcl5AmtgcR-npCalbShGP3NV4UaJjDOkOEGmw0H7zIcKv_ihX1Iy-ysljHXAGAEkrqO0zv_y6ROZspVJ0yIGNhda4GitF3xjZgQ.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://www.aialphabet.ir/voice-to-text-ai",
-          "https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D",
-          "https://www.aialphabet.ir/"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "business"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:a4ff4fbdd7685feb",
-          "title:1bd1ac96e9760e54"
-        ],
-        "leadSource": "Mohammad_zammani",
-        "leadMessageId": 7375,
-        "leadChannelUrl": "https://t.me/Mohammad_zammani",
-        "sourceFocus": "news",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:7e19374919e48f30": {
@@ -26701,55 +26559,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:5433fdf35f1fd801": {
-      "id": "defer:url:5433fdf35f1fd801",
-      "at": "2026-12-14T13:31:25.748Z",
-      "firstAt": "2026-12-14T13:31:25.748Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:5433fdf35f1fd801",
-        "title:73c100b83f0da064"
-      ],
-      "canonical": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-        "link": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-        "canonical": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-        "published": "Mon, 14 Dec 2026 13:00:00 +0000",
-        "summary": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Self-Hosted-AI-Agents-You-Can-Run-on-Free-Tiers-scaled.png"
-        ],
-        "ageHours": 0.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5433fdf35f1fd801",
-          "title:73c100b83f0da064"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:f45e1ed8d6497839": {
       "id": "defer:url:f45e1ed8d6497839",
       "at": "2026-12-14T13:31:25.748Z",
@@ -27090,6 +26899,482 @@
         "educationHint": false,
         "webEducation": false,
         "officialCourse": false
+      }
+    },
+    "defer:url:1e986d43e3db67fd": {
+      "id": "defer:url:1e986d43e3db67fd",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:1e986d43e3db67fd",
+        "title:f8e726fdcfdc7859"
+      ],
+      "canonical": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:free",
+      "title": "🤖 دسترسی رایگان به DeepSeek-1214 در openrouter",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🤖 دسترسی رایگان به DeepSeek-1214 در openrouter",
+        "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:free",
+        "canonical": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:free",
+        "messageText": "🤖 دسترسی رایگان به DeepSeek-1214 در openrouter\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤16🔥3🤔1😍1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9070",
+        "published": "2026-12-14T15:13:07+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn1.telesco.pe/file/UKlw34O8TaliKbMehbueHVKRaZoLl1X5HWwGZunN9G3fVYRZpYuI9kXU4cau_EVM7Z5NwKCuH-mbQ_no8PbGs8ORdP34NtUR832Ph5pJ_iSzt3idgvwfacPVxGrhXP9Jsyah_XaGAOQzslvWmbluVJIPMKrGnWorbBTJN_a5UJq_RDZBG_BxLXvz-YwMyx22i5FjRkrgWgHpOXGBwWWskhosfkW9KvsraOPgPKbRtui7lWyod4gh4V3wBY3V_Z8esQO1ZaPb4rdOSU9YoY6pi_8tc7JPycu9B6cIbjlBFH1InJo4Tjynixg3Rgi3gE1W8A9DdhFwWR-jZ7z5ZKBt0Q.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:free"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:1e986d43e3db67fd",
+          "title:f8e726fdcfdc7859"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9070,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:aa149d83f937d6ab": {
+      "id": "defer:url:aa149d83f937d6ab",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:aa149d83f937d6ab",
+        "title:fd0301c100946f42"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "canonical": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+        "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+        "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "images": [],
+        "ageHours": 0,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:aa149d83f937d6ab",
+          "title:fd0301c100946f42"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:efa3fc98fad32e37": {
+      "id": "defer:url:efa3fc98fad32e37",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:efa3fc98fad32e37",
+        "title:013a4a23567f2e37"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "canonical": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+        "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+        "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company […]",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "images": [],
+        "ageHours": 0,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:efa3fc98fad32e37",
+          "title:013a4a23567f2e37"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:bf79bd18dfb136a7": {
+      "id": "defer:url:bf79bd18dfb136a7",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:bf79bd18dfb136a7",
+        "title:3745231a8efe29cf"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
+      "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
+        "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+        "canonical": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
+        "published": "Mon, 14 Dec 2026 16:38:52 +0000",
+        "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+        "images": [],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:bf79bd18dfb136a7",
+          "title:3745231a8efe29cf"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:52ba0a28ce81dd40": {
+      "id": "defer:url:52ba0a28ce81dd40",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:52ba0a28ce81dd40",
+        "title:0559a38885a46ca0"
+      ],
+      "canonical": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+        "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "canonical": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
+        "published": "Mon, 14 Dec 2026 16:07:19 +0000",
+        "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "images": [
+          "http://the-decoder.com/wp-content/uploads/2026/12/deepseek_41_3D-1.mp4",
+          "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:52ba0a28ce81dd40",
+          "title:0559a38885a46ca0"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:fb9674dbefb5f033": {
+      "id": "defer:url:fb9674dbefb5f033",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:fb9674dbefb5f033",
+        "title:b8094b96f379e795"
+      ],
+      "canonical": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues",
+      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+        "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "canonical": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues",
+        "published": "Mon, 14 Dec 2026 15:19:57 +0000",
+        "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg"
+        ],
+        "ageHours": 1.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:fb9674dbefb5f033",
+          "title:b8094b96f379e795"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c7e7695ba509daf3": {
+      "id": "defer:url:c7e7695ba509daf3",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:c7e7695ba509daf3",
+        "title:2b1307a52e647f41"
+      ],
+      "canonical": "https://openmo.dev/v1",
+      "title": "🔥 2 دلار رایگان برای استفاده از API مدل DeepSeek-1214 در OpenMo",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔥 2 دلار رایگان برای استفاده از API مدل DeepSeek-1214 در OpenMo",
+        "link": "https://openmo.dev/v1",
+        "canonical": "https://openmo.dev/v1",
+        "messageText": "🔥 2 دلار رایگان برای استفاده از API مدل DeepSeek-1214 در OpenMo\n\n؛ OpenMo بلافاصله بعد از ثبت‌نام، 2 دلار به حساب شما واریز می‌کند، بدون نیاز به وارد کردن اطلاعات کارت. می‌توانید از مدل‌ها از طریق API استفاده کنید یا آن‌ها را مستقیماً در مرورگر خود از طریق Web Playground تست کنید.\n\nنحوه اتصال:\n1. در ثبت‌نام کنید و یک کلید API در بخش \"API Keys\" ایجاد کنید.\n2. در Cursor، Cline، Open code یا OpenAI SDK، آدرس Base URL را به این صورت تنظیم کنید:\n\n3. برای مدل Claude Code:\nANTHROPIC_BASE_URL=\" \n\nعلاوه بر DeepSeek-1214، مدل‌های Claude، GPT، Gemini، Qwen، GLM و Kimi نیز در دسترس هستند.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14🔥2🗿1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9069",
+        "published": "2026-12-14T14:38:50+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/oCg8_8GZODt8A2ZgotC8gvjDYWsS-NPRcOZnVNQFRv5sEgz8URpptpn9UgJCB85aXnJy9X9nzsNJcZTCnsKxEr0T7UBPxh0y7RzNa0JYM4ENByNCm7biQgR32LoMbnqamSLxDOMrsCNhGOpl-rnmF-8yoBlNDIrG3dr-Wq7mYrHyjnexwarWsgAAZKOqueLUlgoFo0vWUrIvCAHmMeKSCmPxlncQnKEi_WNps0Kp_5XZ1okYbvozfV_k-lqenTUiyBqoMPlfNcRh7xp3RBLKmml8oA8JFpiR3ajRxvCRT1pTN9TC-8GxBOfRzzYeL8fgNUkQJoIY6ANsGH0eMBtlNg.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://openmo.dev/",
+          "https://openmo.dev/v1"
+        ],
+        "offerHint": false,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:c7e7695ba509daf3",
+          "title:2b1307a52e647f41"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9069,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:44b7477dcdf6b810": {
+      "id": "defer:url:44b7477dcdf6b810",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:44b7477dcdf6b810",
+        "title:8229fc5cf6f6851d"
+      ],
+      "canonical": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+        "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+        "canonical": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+        "published": "Mon, 14 Dec 2026 14:31:53 +0000",
+        "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png"
+        ],
+        "ageHours": 2.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:44b7477dcdf6b810",
+          "title:8229fc5cf6f6851d"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:d171d090400dd697": {
+      "id": "defer:url:d171d090400dd697",
+      "at": "2026-12-14T17:02:16.232Z",
+      "firstAt": "2026-12-14T17:02:16.232Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:d171d090400dd697",
+        "title:ca1939c2e1cb1b1c"
+      ],
+      "canonical": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
+      "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+        "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+        "canonical": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
+        "published": "Mon, 14 Dec 2026 14:25:40 +0000",
+        "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/07/meta_logo-2.png"
+        ],
+        "ageHours": 2.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:d171d090400dd697",
+          "title:ca1939c2e1cb1b1c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
       }
     }
   },
@@ -34472,6 +34757,14 @@
           "at": "2026-12-14T13:31:54.628Z"
         }
       ]
+    },
+    "2026-12-14T20:30+03:30": {
+      "at": "2026-12-14T17:02:19.722Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0019093424,
+      "tokens": 29568,
+      "posts": []
     }
   },
   "published": [
@@ -39380,89 +39673,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9066,
-      "last_at": "2026-12-14T13:19:17+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 9075,
+      "last_at": "2026-12-14T16:58:11+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "ai_farshad": {
-      "last_id": 6646,
-      "last_at": "2026-12-14T10:35:02+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 6648,
+      "last_at": "2026-12-14T16:54:42+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7384,
-      "last_at": "2026-12-14T12:08:32+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 7385,
+      "last_at": "2026-12-14T16:10:13+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "techiin_ir": {
-      "last_id": 21040,
-      "last_at": "2026-12-12T20:01:01+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 21044,
+      "last_at": "2026-12-13T12:12:48+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "mgh_mobin": {
       "last_id": 572,
       "last_at": "2026-12-14T12:13:09+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "web3nabu": {
       "last_id": 2256,
       "last_at": "2026-12-13T20:10:09+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "asrnovin_ir": {
-      "last_id": 11648,
-      "last_at": "2026-12-14T12:29:50+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 11650,
+      "last_at": "2026-12-14T16:57:52+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "shayanode": {
       "last_id": 349,
       "last_at": "2026-12-13T16:27:10+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "codecloude": {
-      "last_id": 2686,
-      "last_at": "2026-12-14T10:44:44+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 2687,
+      "last_at": "2026-12-14T14:38:04+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "dunijet_ai": {
-      "last_id": 2708,
-      "last_at": "2026-12-14T08:12:02+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 2711,
+      "last_at": "2026-12-14T17:01:15+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "MatinSenPaii": {
-      "last_id": 6098,
-      "last_at": "2026-12-14T08:10:30+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 6100,
+      "last_at": "2026-12-14T14:25:32+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     },
     "thenimaonAI": {
-      "last_id": 698,
-      "last_at": "2026-12-14T10:24:18+00:00",
-      "checked_at": "2026-12-14T13:31:01.894Z"
+      "last_id": 699,
+      "last_at": "2026-12-14T16:27:52+00:00",
+      "checked_at": "2026-12-14T17:01:07.564Z"
     }
   },
   "offerReviews": [
@@ -43617,6 +43910,78 @@
       "slot": "2026-12-14T17:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|tg-dunijet-ai|https://t.me/dunijet_ai/2711",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "tg-dunijet-ai",
+      "title": "مدل جدید Deepseek ارائه شد",
+      "url": "https://t.me/dunijet_ai/2711",
+      "reason": "no_link",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|tg-thenima|https://t.me/thenimaonAI/699",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "tg-thenima",
+      "title": "🔥 یه رفرنس جذاب برای کسایی که به ساخت ویدیو با هوش مصنوعی و Vibe Coding",
+      "url": "https://t.me/thenimaonAI/699",
+      "reason": "denied_link",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7385",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "tg-mohammad-zammani",
+      "title": "شرکت Kling AI نسخه پیش‌نمایش مدل جدید ویدیوساز خودش یعنی Kling 4.5 Preview رو منتشر کرد",
+      "url": "https://t.me/Mohammad_zammani/7385",
+      "reason": "denied_link",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|tg-archive-tell|https://t.me/ArchiveTell/9073",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "tg-archive-tell",
+      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد",
+      "url": "https://t.me/ArchiveTell/9073",
+      "reason": "denied_link",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|tg-matin-senpai|https://t.me/MatinSenPaii/6099",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "tg-matin-senpai",
+      "title": "آقا بیدار شید دیپ سیک مدل جدید داد",
+      "url": "https://t.me/MatinSenPaii/6099",
+      "reason": "no_link",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-14|kdnuggets|https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+      "date": "2026-12-14",
+      "at": "2026-12-14T17:01:07.564Z",
+      "source": "kdnuggets",
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+      "reason": "source_not_official",
+      "slot": "2026-12-14T20:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -43885,6 +44250,27 @@
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
       "slot": "2026-12-14T17:00+03:30",
       "at": "2026-12-14T13:31:01.894Z"
+    },
+    {
+      "source": "tg-asr-novin",
+      "title": "😍😍😍😍😍 در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل،",
+      "url": "https://t.me/asrnovin_ir/11650",
+      "slot": "2026-12-14T20:30+03:30",
+      "at": "2026-12-14T17:01:07.564Z"
+    },
+    {
+      "source": "tg-asr-novin",
+      "title": "در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل، یک",
+      "url": "https://youtu.be/C0ChG4I5AA0",
+      "slot": "2026-12-14T20:30+03:30",
+      "at": "2026-12-14T17:01:07.564Z"
+    },
+    {
+      "source": "tg-archive-tell",
+      "title": "⚡️شرکت DeepSeek به طور رسمی از توسعه شبکه‌های عصبی خود-بهبوددهنده خبر داد.",
+      "url": "https://t.me/ArchiveTell/9072",
+      "slot": "2026-12-14T20:30+03:30",
+      "at": "2026-12-14T17:01:07.564Z"
     }
   ],
   "reviewPending": {},
