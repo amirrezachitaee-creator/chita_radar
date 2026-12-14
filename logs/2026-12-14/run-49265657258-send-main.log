@@ -1,0 +1,152 @@
+RUN 49265657258 | send/main | slot auto | 2026-12-14T10:30:59Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-14T14:00+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 6/31 | models 4/24 | security 1/11 | business 4/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 14:00
+DEFERRED_POOL 33
+  DEFERRED source_daily | try 0/3 | There’s more to the AI viking slop that’s circulating the internet
+  DEFERRED source_daily | try 0/3 | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  DEFERRED source_daily | try 0/3 | Researchers found that video games like Tetris can hinder AI cyberattacks
+  DEFERRED source_daily | try 0/3 | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  DEFERRED category_consecutive | try 1/3 | 💬 آموزش اضافه کردن قابلیت اینستاگردی به Claude با Agent-Reach
+DEFERRED_BENCHMARK 5 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 8h EXPIRING | A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
+  DEFERRED_BENCHMARK category_consecutive | expires 8h EXPIRING | PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+  DEFERRED_BENCHMARK category_consecutive | expires 8h EXPIRING | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+  DEFERRED_BENCHMARK category_consecutive | expires 8h EXPIRING | Containing Rogue AI Swarms with Defender Agents
+  DEFERRED_BENCHMARK category_consecutive | expires 4h EXPIRING | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+SOURCE_DISCOVERY already_ran date=2026-12-14 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=219 nodate=0 nonai=0 dup=14 dup_other=0 kept=53 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=324 pending=25 leads=5 nolink=0 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1122,review:5 delivered=1127 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE MatinSenPaii | کمپانی MiniMax مدل DeepSeek رو گذاشته داخل اشتراک کدنویسی خودش؛ ۷۲٪ توکن کمتر مدل DeepSeek Flash | already main: کمپانی MiniMax مدل DeepSeek رو گذاشته داخل اشتراک کدنویسی خودش؛ ۷۲٪ توکن کمتر
+  STORY_DUPLICATE تِک‌این | آموزش و فناوری | گوگل با معرفی مدل جدید آنتی‌گرویتی وارد مرحله تازه‌ای از برنامه‌نویسی هوشمند شده | already main: گوگل دو مدل صوتی زنده جدید معرفی کرد
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+  REVIEW_ITEM id=2b1b4da01c message=751
+  REVIEW_REQUIRED reason=denied_link sent=751
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/14-00-81474dea
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | شرکت Anthropic دسترسی به قابلیت Claude Science رو گسترده‌تر کرده و اون رو مستقیماً آورده داخل | 726 chars
+  REVIEW_ITEM id=2f0dbaa304 message=752
+  REVIEW_REQUIRED reason=denied_link sent=752
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/14-00-422b3f61
+RELEVANCE candidates=49 kept=21 dropped=28
+  SKIP_NOT_AI Simon Willison - Prompt Injection | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+  SKIP_NOT_AI TechCrunch | The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’
+  SKIP_NOT_AI TechCrunch | TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-auth-atproto 0.1
+  SKIP_NOT_AI Product Hunt | Filament
+  SKIP_NOT_AI Product Hunt | Doc2Doodle
+  SKIP_NOT_AI arXiv | Beyond Compliance: Norm Internalisation in Multi-Agent Systems
+  SKIP_NOT_AI arXiv | Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
+  SKIP_NOT_AI ... +20 more
+DIVERSITY target=tools queue=2 fresh=5 deferred=33 rejected=source_daily:6,source_consecutive:11
+  DIVERSITY_QUEUE tools:آموزش هوش مصنوعی | ابزار و پرامپت | tools:هوش مصنوعی | محمد زمانی
+QUEUE_SKIPPED 31
+  QUEUE_SKIP source_daily | TechCrunch | There’s more to the AI viking slop that’s circulating the internet
+  QUEUE_SKIP source_consecutive | The Decoder | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  QUEUE_SKIP source_daily | TechCrunch | Researchers found that video games like Tetris can hinder AI cyberattacks
+  QUEUE_SKIP source_consecutive | The Decoder | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  QUEUE_SKIP source_consecutive | The Decoder | Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+  QUEUE_SKIP source_consecutive | The Decoder | How decades of human management research could guide the design of AI agent teams
+  QUEUE_SKIP source_daily | TechCrunch | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI reportedly sees major revenue slowdown
+  QUEUE_SKIP source_consecutive | The Decoder | Britain's AI safety watchdog laid out its first playbook for frontier models
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds
+  QUEUE_SKIP ... +21 more
+QUEUE_HELD 1
+  QUEUE_HOLD source_consecutive | The Decoder | What happened when Shanghai's AI industry grew too fast for the party to keep up
+ATTEMPT 1/2 | deferred 1/3 آموزش هوش مصنوعی | ابزار و پرامپت | 💬 آموزش اضافه کردن قابلیت اینستاگردی به Claude با Agent-Reach | 1.4h
+  TOOL_LINK candidate https://github.com/Panniantong/Agent-Reach | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED title_words | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://github.com/Panniantong/Agent-Reach
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000755 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-14/14-00
+ATTEMPT 2/2 | deferred 0/3 هوش مصنوعی | محمد زمانی | 🎙 هنوز ویس‌های ۱۰ دقیقه‌ای رو کامل گوش می‌دی؟ | 1.5h
+  OFFER_SKIP offer_stale
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.002113 | post $0.000755 | tokens 31456
+TITLE Agent Reach به ایجنت‌ها دسترسی به شبکه‌های اجتماعی می‌دهد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-14/14-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000755 | Agent Reach به ایجنت‌ها دسترسی به شبکه‌های اجتماعی می‌دهد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-14T10:33:59Z
+# گزارش روزانه 2026-12-14 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 4 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 4
+
+## آمار روز
+- پست ارسال‌شده: 4 از 11
+- ترکیب دسته‌ها: کسب‌وکار و بازار 2، مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 0
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: کسب‌وکار و بازار 2، مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003427
+- توکن: 93447
+- میانگین هر پست ارسال‌شده: $0.000857
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 7 | 31 | 24 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 16 | 77 | 61 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001069 | 24180 | خواسته اصلی کاربران Claude از Anthropic: توسعه امن‌تر هوش مصنوعی |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000512 | 11569 | GPT-6.3 Astra در بنچمارک Gamefeel صدرنشین شد |
+| 11:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001090 | 35774 | گزارش تازه OpenAI از مصرف برق و آب چتباتها |
+| 14:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000755 | 21924 | Agent Reach به ایجنت‌ها دسترسی به شبکه‌های اجتماعی می‌دهد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 8
+- دلایل: لینک قابل استفاده ندارد 1، لینک خارجی این پست پذیرفته نشد 5، بررسی کیفیت پاس نشد 1، جزئیات ابزار کامل نشد 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 33
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-14.md
+SOURCE_STATUS 2026-12-14T10:33:59Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-14.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۲۳ آذر ۱۴۰۵
+پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 4
+صف بازبینی: 235 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 33
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49265657258
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
