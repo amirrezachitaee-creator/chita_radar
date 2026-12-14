@@ -1,0 +1,165 @@
+RUN 49240142987 | send/main | slot auto | 2026-12-14T08:01:05Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-14T11:30+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 6/31 | models 4/24 | security 1/11 | business 3/11
+DAILY 2/11
+DIVERSITY_TARGET models | slot 11:30
+DEFERRED_POOL 29
+  DEFERRED source_daily | try 0/3 | People worry they'll forget how to think for themselves, Anthropic survey finds
+  DEFERRED source_daily | try 0/3 | There’s more to the AI viking slop that’s circulating the internet
+  DEFERRED source_daily | try 0/3 | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  DEFERRED source_daily | try 0/3 | Researchers found that video games like Tetris can hinder AI cyberattacks
+  DEFERRED source_daily | try 0/3 | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 7h EXPIRING | شرکت OpenAI یه بنچمارک جدید ساخته که توش مدل GPT‑6.2 Astra از داده‌های خام میکروسکوپ کرایو-الکترون
+SOURCE_DISCOVERY already_ran date=2026-12-14 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=221 nodate=0 nonai=0 dup=13 dup_other=0 kept=51 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=323 pending=28 leads=4 nolink=3 nonai=0 denied=3 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1123,review:5 delivered=1128 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE The Decoder | People worry they'll forget how to think for themselves, Anthropic survey finds | already main: Claude users’ biggest request is AI safety
+  STORY_DUPLICATE تِک‌این | آموزش و فناوری | ✅ مدل GPT-6.3 Astra با حالت کاری 24 ساعته رونمایی شد | already main: GPT-6.3 Astra از OpenAI رونمایی شد
+DEFERRED_STORY_DUPLICATES 1 skipped=worked_story
+  DEFERRED_DUPLICATE The Decoder | People worry they'll forget how to think for themselves, Anthropic survey finds | already main: Claude users’ biggest request is AI safety
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT MatinSenPaii | کمپانی MiniMax مدل DeepSeek رو گذاشته داخل اشتراک کدنویسی خودش؛ ۷۲٪ توکن کمتر | 525 chars
+  REVIEW_ITEM id=06c522c747 message=747
+  REVIEW_REQUIRED reason=denied_link sent=747
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/11-30-f06b4c52
+  REVIEW_ITEM id=5782b5e2f9 message=748
+  REVIEW_REQUIRED reason=denied_link sent=748
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/11-30-d4c5c97d
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD ai_farshad | education | 🍃 ساخت انیمه‌های سینمایی با هوش مصنوعی؛ از تصویر تا ویدئو!
+  EDU_REVIEW leads=1 sent=1 ids=749 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/11-30-education/education.txt
+RELEVANCE candidates=46 kept=18 dropped=28
+  SKIP_NOT_AI Simon Willison - Prompt Injection | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+  SKIP_NOT_AI TechCrunch | The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’
+  SKIP_NOT_AI TechCrunch | TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-auth-atproto 0.1
+  SKIP_NOT_AI Product Hunt | DocsAlot Support Widget
+  SKIP_NOT_AI arXiv | Beyond Compliance: Norm Internalisation in Multi-Agent Systems
+  SKIP_NOT_AI arXiv | Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
+  SKIP_NOT_AI arXiv | SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks
+  SKIP_NOT_AI ... +20 more
+DIVERSITY target=models queue=2 fresh=8 deferred=28 rejected=source_daily:6,category_consecutive:17
+  DIVERSITY_QUEUE tools:MatinSenPaii | tools:The Decoder
+QUEUE_SKIPPED 28
+  QUEUE_SKIP source_daily | TechCrunch | There’s more to the AI viking slop that’s circulating the internet
+  QUEUE_SKIP category_consecutive | The Decoder | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  QUEUE_SKIP source_daily | TechCrunch | Researchers found that video games like Tetris can hinder AI cyberattacks
+  QUEUE_SKIP category_consecutive | The Decoder | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  QUEUE_SKIP category_consecutive | The Decoder | Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+  QUEUE_SKIP category_consecutive | The Decoder | How decades of human management research could guide the design of AI agent teams
+  QUEUE_SKIP source_daily | TechCrunch | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI reportedly sees major revenue slowdown
+  QUEUE_SKIP category_consecutive | The Decoder | Britain's AI safety watchdog laid out its first playbook for frontier models
+  QUEUE_SKIP category_consecutive | The Decoder | OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds
+  QUEUE_SKIP ... +18 more
+QUEUE_HELD 7
+  QUEUE_HOLD category_consecutive | arXiv | A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
+  QUEUE_HOLD category_consecutive | arXiv | EigenMark : Robust and Undetectable Image Watermarking
+  QUEUE_HOLD category_consecutive | arXiv | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+  QUEUE_HOLD category_consecutive | arXiv | SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
+  QUEUE_HOLD category_consecutive | arXiv | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+  QUEUE_HOLD category_consecutive | arXiv | PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+  QUEUE_HOLD category_consecutive | arXiv | Containing Rogue AI Swarms with Defender Agents
+ATTEMPT 1/2 | deferred 0/3 MatinSenPaii | یه برنامه‌نویس ایرانی با GPT-6.3 Astra یه مانیتور زنده برای ویندوز ساخته | 0.4h
+  TOOL_LINK candidate https://github.com/sajjadmrx/Trace | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  REVIEW_ITEM id=801744d6cd message=750
+  REVIEW_REQUIRED reason=tool_incomplete sent=750
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-14/11-30-6d2d4759
+  QA_FAILED ai_relevance | score 41/43
+ATTEMPT 2/2 | deferred 0/3 The Decoder | OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load | 0.7h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA FAIL | score 41/43 | problems title_words | warnings why
+  TITLE_REPAIR title_words | focused retry
+  TITLE_REPAIR_QA PASS | title_problems 0 | applied
+POST 1/2 status=sent category=business | QA 42/43 | $0.001090 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-14/11-30
+RESULT SENT category=business | offer=no | image=yes | QA 42/43 | cost $0.002870 | post $0.001090 | tokens 56053
+TITLE گزارش تازه OpenAI از مصرف برق و آب چتباتها
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-14/11-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST business | sent | $0.001090 | گزارش تازه OpenAI از مصرف برق و آب چتباتها
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-14T08:02:28Z
+# گزارش روزانه 2026-12-14 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: کسب‌وکار و بازار 2، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 0
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 4
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: کسب‌وکار و بازار 2، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.002671
+- توکن: 71523
+- میانگین هر پست ارسال‌شده: $0.000890
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 6 | 31 | 25 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 15 | 77 | 62 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001069 | 24180 | خواسته اصلی کاربران Claude از Anthropic: توسعه امن‌تر هوش مصنوعی |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000512 | 11569 | GPT-6.3 Astra در بنچمارک Gamefeel صدرنشین شد |
+| 11:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001090 | 35774 | گزارش تازه OpenAI از مصرف برق و آب چتباتها |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 6
+- دلایل: لینک قابل استفاده ندارد 1، لینک خارجی این پست پذیرفته نشد 3، بررسی کیفیت پاس نشد 1، جزئیات ابزار کامل نشد 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 33
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-14.md
+SOURCE_STATUS 2026-12-14T08:02:29Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-14.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۲۳ آذر ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 3
+صف بازبینی: 233 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 33
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49240142987
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
