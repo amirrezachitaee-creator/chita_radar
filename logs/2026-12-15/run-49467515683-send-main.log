@@ -1,0 +1,197 @@
+RUN 49467515683 | send/main | slot auto | 2026-12-15T05:01:30Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-15T08:30+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 8/31 | models 5/24 | security 1/11 | business 4/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 08:30
+DEFERRED_POOL 35
+  DEFERRED category_consecutive | try 0/3 | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+  DEFERRED source_daily | try 0/3 | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise
+  DEFERRED source_daily | try 0/3 | ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures
+  DEFERRED source_consecutive | try 0/3 | ؛ DeepSeek V4.1 Flash جدید با 300 اعتبار رایگان در Qoder🔥
+  DEFERRED category_consecutive | try 0/3 | Meet Skydive
+DEFERRED_BENCHMARK 2 lane=benchmark
+  DEFERRED_BENCHMARK source_daily | expires 59h | DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control
+  DEFERRED_BENCHMARK category_consecutive | expires 43h | Agents get most of a banker's model right, but rarely everything that matters
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official
+  CHANGE ai-free new_lines=394
+  OFFER ai-free status=seen reason=already_reported
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=95
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  CHANGE jina-ai new_lines=214
+  CHANGE huggingface new_lines=107
+  WATCH nvidia-build unchanged
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  CHANGE elevenlabs new_lines=210
+  CHANGE ollama new_lines=10
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=9 baseline=0 offers=0 reviews=2
+  REVIEW_ITEM id=8800502212 message=770
+  REVIEW_REQUIRED reason=offer_watch sent=770
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-e63417ff
+  REVIEW_ITEM id=e30c741af6 message=771
+  REVIEW_REQUIRED reason=offer_watch sent=771
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=1 | projectzero.google
+SOURCE_DISCOVERY found=1 attempts=6 errors=5
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+SOURCE_DISCOVERY skipped projectzero.google reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=231 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=219 nodate=0 nonai=0 dup=10 dup_other=0 kept=73 errors=0
+TELEGRAM channels=17 posts=329 pending=32 leads=10 nolink=2 nonai=1 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1132,review:5 delivered=1137 window=30d
+  EDU_LANG_SKIP Machine Learning Mastery | persian=0 latin=295 | Multi-Model Serving, Routing, and Adapters
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE The Decoder | OpenAI is folding ChatGPT's "Work" agent mode into regular chat | already main: دستیارهای هوشمند Dots برای همه کاربران پلاس فعال شد
+REVIEW_LEADS 6 separate_from_main=yes cap=none
+  REVIEW_ITEM id=b8893196b6 message=772
+  REVIEW_REQUIRED reason=denied_link sent=772
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-66fb2fad
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖شرکت OpenAI قابلیت جدیدی به اسم Skydive رو توی اپلیکیشن دسکتاپ ChatGPT برای macOS منتشر کرد | 1546 chars
+  REVIEW_ITEM id=ed6e3ae0e2 message=773
+  REVIEW_REQUIRED reason=denied_link sent=773
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-b2a7b5ff
+  REVIEW_ITEM id=e5c0dec731 message=774
+  REVIEW_REQUIRED reason=denied_link sent=774
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-62f5eb38
+  REVIEW_DUPLICATE Thenima.one | آیا ما آخرین نسلی هستیم که باید کار کنه؟!🤔 | Thenima.one pinned «اگر آینده‌ای که از هوش مصنوعی میگن اتفاق بیفته، اگر ما شغل‌هامون رو از
+  REVIEW_DUPLICATE Thenima.one | اگر آینده‌ای که از هوش مصنوعی میگن اتفاق بیفته، اگر ما شغل‌هامون رو از دست بدیم | Thenima.one pinned «اگر آینده‌ای که از هوش مصنوعی میگن اتفاق بیفته، اگر ما شغل‌هامون رو از
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ امکان ساخت و اجرای مهارت‌ها در کروم با هوش مصنوعی جمینای فراهم شد | 663 chars
+  REVIEW_DRAFT_QA FAIL source | $0.000285
+  REVIEW_ITEM id=0b4a88eae1 message=775
+  REVIEW_REQUIRED reason=denied_link sent=775
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-be2e5e62
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD ai_farshad | education | 🟪 ساخت ویدیوهای آموزشی حرفه‌ای از هر وب‌سایت یا نرم‌افزار، فقط با چند کلیک!
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=776 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/08-30-education/education.txt
+RELEVANCE candidates=64 kept=41 dropped=23
+  SKIP_NOT_AI TechCrunch | Oracle said it immediately sold Microsoft’s abandoned GPUs
+  SKIP_NOT_AI Simon Willison - Prompt Injection | sqlite-utils 4.4
+  SKIP_NOT_AI TechCrunch | Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+  SKIP_NOT_AI TechCrunch | ClickHouse raises $500M at $25B valuation from Goldman Sachs
+  SKIP_NOT_AI Simon Willison - Prompt Injection | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+  SKIP_NOT_AI Product Hunt | Searchlight
+  SKIP_NOT_AI arXiv | GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation
+  SKIP_NOT_AI arXiv | Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes
+  SKIP_NOT_AI ... +15 more
+DIVERSITY target=models queue=6 fresh=24 deferred=35 rejected=none
+  DIVERSITY_QUEUE models:OpenAI News | models:The Decoder | models:Hugging Face Blog | models:arXiv | tools:Code.Cloud | کـــد کلاد | security:Simon Willison - Prompt Injection
+QUEUE_SKIPPED 47
+  QUEUE_SKIP source_duplicate | The Decoder | What happened when Shanghai's AI industry grew too fast for the party to keep up
+  QUEUE_SKIP source_duplicate | The Decoder | Messy, open-ended tasks might not be the permanent wall for AI that critics expect
+  QUEUE_SKIP source_duplicate | The Decoder | OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds
+  QUEUE_SKIP source_duplicate | The Decoder | ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures
+  QUEUE_SKIP source_duplicate | OpenAI News | Meet Skydive
+  QUEUE_SKIP source_duplicate | The Decoder | Blocking AI from cryptography research could backfire on cybersecurity, expert argues
+  QUEUE_SKIP source_duplicate | The Decoder | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch
+  QUEUE_SKIP source_duplicate | The Decoder | Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+  QUEUE_SKIP source_duplicate | The Decoder | Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them
+  QUEUE_SKIP source_duplicate | The Decoder | Britain's AI safety watchdog laid out its first playbook for frontier models
+  QUEUE_SKIP ... +37 more
+ATTEMPT 1/6 | deferred 0/3 OpenAI News | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” | -0.5h
+  TOOL_LINK candidate https://openai.com/norad-holiday-workshop | score 19
+  MODEL DeepSeek-V4-Flash | image allowed
+  retry in 5s (status 502 {"detail":"Model gateway is unavailable"})
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK applied https://openai.com/norad-holiday-workshop
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000282 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-15/08-30
+ATTEMPT 2/6 | deferred 0/3 The Decoder | DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control | 0.9h
+  TOOL_LINK candidate https://github.com/deepseek-ai/deepseek-recipe | score 32
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA PASS | score 41/43 | problems none | warnings why,numbers_grounded
+  SLOT_GAP_WAIT 699s
+POST 2/2 status=sent category=models | QA 41/43 | $0.000914 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-15/08-30-2
+RESULT SENT category=models | offer=no | image=yes | QA 41/43 | cost $0.002877 | post $0.000914 | tokens 53152
+TITLE DeepSeek مدل V4.1-Flash را با فراخوانی موازی ابزار به‌روزرسانی کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-15/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST tools | sent | $0.000282 | همکاری OpenAI و NORAD برای کریسمس؛ سه فعالیت سرگرم‌کننده در ChatGPT
+  POST models | sent | $0.000914 | DeepSeek مدل V4.1-Flash را با فراخوانی موازی ابزار به‌روزرسانی کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-15T05:14:41Z
+# گزارش روزانه 2026-12-15 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: ابزارها و محصولات 1، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.001195
+- توکن: 33379
+- میانگین هر پست ارسال‌شده: $0.000598
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 9 | 31 | 22 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 20 | 77 | 57 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000282 | 10028 | همکاری OpenAI و NORAD برای کریسمس؛ سه فعالیت سرگرم‌کننده در ChatGPT |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.000914 | 23351 | DeepSeek مدل V4.1-Flash را با فراخوانی موازی ابزار به‌روزرسانی کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 6
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 4
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 33
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-15.md
+SOURCE_STATUS 2026-12-15T05:14:41Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-15.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۲۴ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 254 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 33
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49467515683
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
