@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T10:57:20.364Z",
+  "updatedAt": "2026-12-15T13:33:01.165Z",
   "seen": {
     "url:1ef6b45a329f2c69": {
       "at": "2026-11-15T13:31:13.265Z",
@@ -25678,370 +25678,117 @@
       "slot": "2026-12-15T14:00+03:30",
       "title": "✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه",
       "url": "https://t.me/techiin_ir/21053"
+    },
+    "url:c3f77a5ad47eab18": {
+      "at": "2026-12-15T13:31:18.353Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+      "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams"
+    },
+    "title:dc8e224f90cd4b9d": {
+      "at": "2026-12-15T13:31:18.353Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+      "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams"
+    },
+    "url:79ad51a4853dd698": {
+      "at": "2026-12-15T13:31:18.353Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
+      "url": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn"
+    },
+    "title:20e1f514953e08f5": {
+      "at": "2026-12-15T13:31:18.353Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
+      "url": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn"
+    },
+    "url:de3a46f67b5bbd58": {
+      "at": "2026-12-15T13:31:38.725Z",
+      "decision": "review_pending",
+      "reason": "no_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "امروز یکی از این سرویس های واسط رو بررسی کردم ببینم چقدر ارزش داره خریدش .",
+      "url": "https://t.me/codecloude/2694"
+    },
+    "title:9f2096e4a93d1041": {
+      "at": "2026-12-15T13:31:38.725Z",
+      "decision": "review_pending",
+      "reason": "no_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "امروز یکی از این سرویس های واسط رو بررسی کردم ببینم چقدر ارزش داره خریدش .",
+      "url": "https://t.me/codecloude/2694"
+    },
+    "url:f69559e2b19464a9": {
+      "at": "2026-12-15T13:31:46.479Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "گوگل قراره به‌زودی قابلیت جدید Immersive Audio Overviews رو به سرویس Gemini Notebook اضافه کنه که",
+      "url": "https://t.me/Mohammad_zammani/7389"
+    },
+    "title:b64e2a3325e444bf": {
+      "at": "2026-12-15T13:31:46.479Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "گوگل قراره به‌زودی قابلیت جدید Immersive Audio Overviews رو به سرویس Gemini Notebook اضافه کنه که",
+      "url": "https://t.me/Mohammad_zammani/7389"
+    },
+    "url:33528cdfc742c07d": {
+      "at": "2026-12-15T13:31:51.907Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234"
+    },
+    "title:86ca9c14caa8f3fb": {
+      "at": "2026-12-15T13:31:51.907Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234"
+    },
+    "url:cc87b58e197a8646": {
+      "at": "2026-12-15T13:33:01.160Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "models",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "😎 مدل جدید NAMVIS فقط با یک عکس، اشیا را بازسازی و کامل می‌کند.این مدل در",
+      "url": "https://corl-team.github.io/namvis"
+    },
+    "title:45859de76248b614": {
+      "at": "2026-12-15T13:33:01.160Z",
+      "decision": "qa_failed",
+      "reason": "ai_relevance",
+      "category": "models",
+      "slot": "2026-12-15T17:00+03:30",
+      "title": "😎 مدل جدید NAMVIS فقط با یک عکس، اشیا را بازسازی و کامل می‌کند.این مدل در",
+      "url": "https://corl-team.github.io/namvis"
     }
   },
   "deferred": {
-    "defer:url:7e19374919e48f30": {
-      "id": "defer:url:7e19374919e48f30",
-      "at": "2026-12-13T13:31:44.197Z",
-      "firstAt": "2026-12-13T13:31:44.197Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7e19374919e48f30",
-        "title:a9a412c721a64b22"
-      ],
-      "canonical": "https://github.com/praisesora/inkstudio",
-      "title": "🎨 اپ Ink Studio برای نقاشی دیجیتال رایگان و متن‌باز",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "🎨 اپ Ink Studio برای نقاشی دیجیتال رایگان و متن‌باز",
-        "link": "https://github.com/praisesora/inkstudio",
-        "canonical": "https://github.com/praisesora/inkstudio",
-        "messageText": "🎨 اپ Ink Studio برای نقاشی دیجیتال رایگان و متن‌باز\n⠀\nاین برنامهٔ ویندوزی برای تصویرسازی، کمیک و انیمیشن ساده‌ست و بدون حساب و اشتراک، آفلاین روی سیستم خودت اجرا می‌شه.\n⠀\n🎨 ۵۰ قلم‌موی آماده داره و قلم‌های .sut برنامهٔ Clip Studio هم مستقیم واردش می‌شن\n🎨 رنگ‌هاش مثل رنگ واقعی قاطی می‌شن؛ آبی و زرد سبز می‌ده، نه خاکستری\n👥 با کد اتاق یا می‌تونید چندنفره روی یه بوم نقاشی کنید و چت هم داره\n🎬 انیمیشن فریم‌به‌فریم با خروجی GIF و MP4 داره و فایل‌های PSD و CLIP رو هم باز می‌کنه\n⠀\n💸 اگه برای نقاشی دیجیتال اشتراک ماهانه می‌دی و روی ویندوزی، این به کارت میاد؛ هوش مصنوعی هم نداره.\n⠀\n⚠️ محدودیت‌ها و جزئیات\n— فقط روی Windows 10 و 11 اجرا می‌شه و نسخهٔ دیگه‌ای معرفی نشده\n— رابطش فارسی نداره؛ زبان‌هاش انگلیسی، ژاپنی و اسپانیاییه\n— نسخهٔ پرتابل ZIP هم داره، اگه نمی‌خوای چیزی نصب کنی\n\n⠀\n✴️ گیت‌هاب پروژه\n⠀\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14👍1🔥1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9028",
-        "published": "2026-12-13T11:44:34+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/IGiORrbHs0bsRYRziTOHduJO11na-Sno9r2k2i0P5P_VZX_wvl3FPTGX7XcA1HwEGub-Vhemulb4jL6Blld1yNGbaJsAfA-9g2JTGusve7sRPcNIm8mP8iMhQg29b0SkgVn0O94zwDQn2R16SMvWiWj8SPQIHGNeARDDeUc8zFOGY5zff7q8CQn4ga-AUnq3uqzJga1Td1iSNYPzPWgPM0jQzHOXf2aTFia5BTDfmXTycegPOSOHIe8F5Yj2xS3eDDadAkD1E3WUfd-CMePrDu14nOeF1QU8dNu51FYI-aBrhe4XT5FI5yPF1EmsW9vCTu16gkJ_Hww8EfuX9BIPew.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/praisesora/inkstudio"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:7e19374919e48f30",
-          "title:a9a412c721a64b22"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9028,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:a7a04ff0c9f994a7": {
-      "id": "defer:url:a7a04ff0c9f994a7",
-      "at": "2026-12-13T13:31:44.197Z",
-      "firstAt": "2026-12-13T13:31:44.197Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:a7a04ff0c9f994a7",
-        "title:f50784511ae37887"
-      ],
-      "canonical": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
-      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-        "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-        "canonical": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
-        "published": "Sun, 13 Dec 2026 13:22:12 +0000",
-        "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg"
-        ],
-        "ageHours": 0.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a7a04ff0c9f994a7",
-          "title:f50784511ae37887"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:dd0b47c8dd34b29a": {
-      "id": "defer:url:dd0b47c8dd34b29a",
-      "at": "2026-12-13T13:31:44.197Z",
-      "firstAt": "2026-12-13T13:31:44.197Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:dd0b47c8dd34b29a",
-        "title:b5e546b19c287b7a"
-      ],
-      "canonical": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-        "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-        "canonical": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
-        "published": "Sun, 13 Dec 2026 11:22:52 +0000",
-        "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png"
-        ],
-        "ageHours": 2.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:dd0b47c8dd34b29a",
-          "title:b5e546b19c287b7a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:be0d035cc46cc858": {
-      "id": "defer:url:be0d035cc46cc858",
-      "at": "2026-12-13T17:02:24.808Z",
-      "firstAt": "2026-12-13T17:02:24.808Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:be0d035cc46cc858",
-        "title:910e2302cb3fa4c3"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "There’s more to the AI viking slop that’s circulating the internet",
-        "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-        "canonical": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-        "published": "Sun, 13 Dec 2026 16:00:00 +0000",
-        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-        "images": [],
-        "ageHours": 1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:be0d035cc46cc858",
-          "title:910e2302cb3fa4c3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:395ea0fa0036398f": {
-      "id": "defer:url:395ea0fa0036398f",
-      "at": "2026-12-13T17:02:24.808Z",
-      "firstAt": "2026-12-13T17:02:24.808Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:395ea0fa0036398f",
-        "title:f1a7b641a3f424d9"
-      ],
-      "canonical": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-        "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-        "canonical": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
-        "published": "Sun, 13 Dec 2026 15:08:42 +0000",
-        "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
-        ],
-        "ageHours": 1.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:395ea0fa0036398f",
-          "title:f1a7b641a3f424d9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:3651c963154d2b16": {
-      "id": "defer:url:3651c963154d2b16",
-      "at": "2026-12-13T17:02:24.808Z",
-      "firstAt": "2026-12-13T17:02:24.808Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:3651c963154d2b16",
-        "title:356d2300024da480"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-        "canonical": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-        "published": "Sun, 13 Dec 2026 15:00:00 +0000",
-        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-        "images": [],
-        "ageHours": 2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:3651c963154d2b16",
-          "title:356d2300024da480"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:1e7606bcf33b57e9": {
-      "id": "defer:url:1e7606bcf33b57e9",
-      "at": "2026-12-14T10:33:18.944Z",
-      "firstAt": "2026-12-14T10:33:18.944Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:1e7606bcf33b57e9",
-        "title:e24d593ebfabaf36"
-      ],
-      "canonical": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up",
-      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-        "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-        "canonical": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up",
-        "published": "Mon, 14 Dec 2026 10:25:27 +0000",
-        "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2024/08/china_ai_chip.png"
-        ],
-        "ageHours": 0.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:1e7606bcf33b57e9",
-          "title:e24d593ebfabaf36"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:5d0beec43e411dde": {
       "id": "defer:url:5d0beec43e411dde",
       "at": "2026-12-14T13:31:25.748Z",
@@ -26085,102 +25832,6 @@
         "keys": [
           "url:5d0beec43e411dde",
           "title:2942068236a3c95b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:8f2b6627c00081fb": {
-      "id": "defer:url:8f2b6627c00081fb",
-      "at": "2026-12-14T13:31:25.748Z",
-      "firstAt": "2026-12-14T13:31:25.748Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:8f2b6627c00081fb",
-        "title:c41bb5d32f0e612b"
-      ],
-      "canonical": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them",
-      "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-        "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-        "canonical": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them",
-        "published": "Mon, 14 Dec 2026 11:25:38 +0000",
-        "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png"
-        ],
-        "ageHours": 2.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8f2b6627c00081fb",
-          "title:c41bb5d32f0e612b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:6a0c3c131459333e": {
-      "id": "defer:url:6a0c3c131459333e",
-      "at": "2026-12-14T13:31:25.748Z",
-      "firstAt": "2026-12-14T13:31:25.748Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6a0c3c131459333e",
-        "title:25c2b8aebb6a385c"
-      ],
-      "canonical": "https://www.producthunt.com/products/pixverse",
-      "title": "PixVerse V7",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "PixVerse V7",
-        "link": "https://www.producthunt.com/products/pixverse",
-        "canonical": "https://www.producthunt.com/products/pixverse",
-        "published": "2026-12-13T05:59:23-08:00",
-        "summary": "<p> A flagship AI video model for fast, precise production </p> <p> <a href=\"https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1359227?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/pixverse",
-        "images": [],
-        "ageHours": 23.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:6a0c3c131459333e",
-          "title:25c2b8aebb6a385c"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27037,9 +26688,9 @@
     },
     "defer:url:2ee69351b67c6834": {
       "id": "defer:url:2ee69351b67c6834",
-      "at": "2026-12-15T08:01:34.734Z",
+      "at": "2026-12-15T13:32:48.561Z",
       "firstAt": "2026-12-15T08:01:34.734Z",
-      "attempts": 0,
+      "attempts": 1,
       "reason": "category_consecutive",
       "reasons": [
         "category_consecutive"
@@ -27080,8 +26731,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
-      }
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:2ee69351b67c6834",
+          "attempts": 0
+        }
+      },
+      "detail": "tools"
     },
     "defer:url:07658956d3a44794": {
       "id": "defer:url:07658956d3a44794",
@@ -27640,9 +27296,9 @@
     },
     "defer:url:227cc7531f91ba32": {
       "id": "defer:url:227cc7531f91ba32",
-      "at": "2026-12-15T08:01:34.735Z",
+      "at": "2026-12-15T13:32:12.700Z",
       "firstAt": "2026-12-15T08:01:34.735Z",
-      "attempts": 0,
+      "attempts": 1,
       "reason": "category_consecutive",
       "reasons": [
         "category_consecutive"
@@ -27682,8 +27338,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
-      }
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:227cc7531f91ba32",
+          "attempts": 0
+        }
+      },
+      "detail": "tools"
     },
     "defer:url:be7dd943d5814661": {
       "id": "defer:url:be7dd943d5814661",
@@ -28226,6 +27887,483 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
+      }
+    },
+    "defer:url:2b8e8cffc2a77cad": {
+      "id": "defer:url:2b8e8cffc2a77cad",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:2b8e8cffc2a77cad",
+        "title:f40586189fbfcffa"
+      ],
+      "canonical": "https://github.com/2dust/v2rayNG/releases/tag/2.4.6",
+      "title": "🔥 اتصال مستقیم به وارپ کلادفلر داخل v2rayNG!",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔥 اتصال مستقیم به وارپ کلادفلر داخل v2rayNG!",
+        "link": "https://github.com/2dust/v2rayNG/releases/tag/2.4.6?utm_source=chatgpt.com",
+        "canonical": "https://github.com/2dust/v2rayNG/releases/tag/2.4.6",
+        "messageText": "🔥 اتصال مستقیم به وارپ کلادفلر داخل v2rayNG!\n\nنسخه 2.4.6 برنامه v2rayNG در ۱۳ دسامبر منتشر شد و از قابلیت‌های جذاب زیر پشتیبانی می‌کنه.\n\n🔹 پشتیبانی از پروتکل MASQUE (+WARP)\n🔹 اتصال به وارپ رایگان کلادفلر بدون نصب اپلیکیشن جداگانه\n🔹 پشتیبانی از HTTP/3 روی QUIC و HTTP/2 روی TCP\n🔹 امکان وارد کردن کانفیگ‌های خروجی سفارشی از JSON\n\n⚠️ چند نکته مهم\nاین نسخه هنوز آزمایشی (Pre-release) هست.\nبرای اتصال به وارپ، کانفیگ مخصوص MASQUE لازمه.\nکلیدهای کانفیگ‌های قدیمی WireGuard با MASQUE سازگار نیستن.\n\n📥 دانلود نسخه 2.4.6 از گیت‌هاب رسمی\n\n#V2rayNG #WARP #MASQUE #Cloudflare\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤12🔥3👍1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9098",
+        "published": "2026-12-15T11:14:05+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/WE2Al6EGLmzVheeMQMhoeZQDcipqs_RT-A-K18qYDtFI-x7WYuYlCTt268PU-X2GMlUiDPu3zKU9S-e8pgjOuSEXVgkS3cysQ2GbileF-qFJ6HV6DF9c9V4U8T6T0ncrz1zgxv9L8K7r6HIdpqxPdYWvPRPq7GfHvM-hJzB9Uiu3KlrVjSvF1nb5vXWSl0kGuLoMWKWo-VRjhZ6U64JFzG0h9U8YAWBwLaNIlv0vFHttjno99mhCAOHHr08zan6t7MSiWgRTjuz5l94i2xvTBYl1Lx5zNHekKEFfUuSPtdIEemdpRc4X5uV3hZHp1w8l6ANBKPWZ-TfKtL_55CJ7tQ.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/2dust/v2rayNG/releases/tag/2.4.6"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:2b8e8cffc2a77cad",
+          "title:f40586189fbfcffa"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9098,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:99c7ff81ac7fdf8e": {
+      "id": "defer:url:99c7ff81ac7fdf8e",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:99c7ff81ac7fdf8e",
+        "title:5b7999c4142872b3"
+      ],
+      "canonical": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus",
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+        "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "canonical": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus",
+        "published": "Tue, 15 Dec 2026 13:13:57 +0000",
+        "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png"
+        ],
+        "ageHours": 0.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:99c7ff81ac7fdf8e",
+          "title:5b7999c4142872b3"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:70d85fa94ea1832b": {
+      "id": "defer:url:70d85fa94ea1832b",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:70d85fa94ea1832b",
+        "title:5b87d361214a7138"
+      ],
+      "canonical": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+      "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+      "candidate": {
+        "sourceId": "kdnuggets",
+        "sourceName": "KDnuggets",
+        "sourceType": "blog",
+        "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+        "link": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+        "canonical": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+        "published": "Tue, 15 Dec 2026 13:00:00 +0000",
+        "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
+        "messageText": "",
+        "leadPostUrl": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+        "images": [
+          "https://www.kdnuggets.com/wp-content/uploads/awan_ai_agents_break_bitcoin_cryptography_handson_experiment_2.png"
+        ],
+        "ageHours": 0.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:70d85fa94ea1832b",
+          "title:5b87d361214a7138"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:598810c8c8c43b83": {
+      "id": "defer:url:598810c8c8c43b83",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:598810c8c8c43b83",
+        "title:84ee2ef1e27339bf"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Claude now lets you create widgets on iOS and Android",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "canonical": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+        "published": "Tue, 15 Dec 2026 12:24:20 +0000",
+        "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "images": [],
+        "ageHours": 1.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:598810c8c8c43b83",
+          "title:84ee2ef1e27339bf"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c20f1f04cf73b9eb": {
+      "id": "defer:url:c20f1f04cf73b9eb",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:c20f1f04cf73b9eb",
+        "title:50c498a9efaa1043"
+      ],
+      "canonical": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os",
+      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+        "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "canonical": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os",
+        "published": "Tue, 15 Dec 2026 12:11:59 +0000",
+        "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
+        ],
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:c20f1f04cf73b9eb",
+          "title:50c498a9efaa1043"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:03faed5aa59de762": {
+      "id": "defer:url:03faed5aa59de762",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:03faed5aa59de762",
+        "title:79954a28a74287c6"
+      ],
+      "canonical": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+        "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+        "canonical": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+        "published": "Tue, 15 Dec 2026 12:10:55 +0000",
+        "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png"
+        ],
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:03faed5aa59de762",
+          "title:79954a28a74287c6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1ceb82af8e728595": {
+      "id": "defer:url:1ceb82af8e728595",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:1ceb82af8e728595",
+        "title:7e1885711319c1f3"
+      ],
+      "canonical": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras",
+      "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+        "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+        "canonical": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras",
+        "published": "Tue, 15 Dec 2026 11:55:06 +0000",
+        "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/ai_training_at_factory-scaled.jpg"
+        ],
+        "ageHours": 1.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:1ceb82af8e728595",
+          "title:7e1885711319c1f3"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b4c4c1dfa35d2b74": {
+      "id": "defer:url:b4c4c1dfa35d2b74",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:b4c4c1dfa35d2b74",
+        "title:9ba297d55b04bba3"
+      ],
+      "canonical": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks",
+      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+        "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+        "canonical": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks",
+        "published": "Tue, 15 Dec 2026 11:45:18 +0000",
+        "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/perplexity.png"
+        ],
+        "ageHours": 1.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:b4c4c1dfa35d2b74",
+          "title:9ba297d55b04bba3"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:77496f7fc13a3d3d": {
+      "id": "defer:url:77496f7fc13a3d3d",
+      "at": "2026-12-15T13:31:51.933Z",
+      "firstAt": "2026-12-15T13:31:51.933Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:77496f7fc13a3d3d",
+        "title:d450b299dbd26a06"
+      ],
+      "canonical": "https://github.com/TerrorSquad/mezzotint",
+      "title": "🧩 گالری Mezzotint برای مدیریت خصوصی تصاویر",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🧩 گالری Mezzotint برای مدیریت خصوصی تصاویر",
+        "link": "https://github.com/TerrorSquad/mezzotint",
+        "canonical": "https://github.com/TerrorSquad/mezzotint",
+        "messageText": "🧩 گالری Mezzotint برای مدیریت خصوصی تصاویر\n⠀\n🔒 این برنامهٔ متن‌باز، مجموعه‌های بزرگ عکس را بدون حساب یا سرور، روی دستگاه مرتب و جست‌وجو می‌کند.\n⠀\n⚡️ به گفتهٔ سازنده، شبکهٔ تصاویر با بیش از ۵۰ هزار عکس هم روان می‌ماند\n🔍 جست‌وجوی آفلاین با رنگ، متن، تصویر نمونه و شباهت ظاهری؛ عکس‌های تقریباً تکراری را هم پیدا می‌کند\n💾 پوشه‌های معمولی روی دیسک را حفظ می‌کند و کتابخانه را می‌شود موقع ذخیره رمزگذاری کرد\n📸 از GIF، WebP، APNG و JPEG XL، اسلایدشو، کلاژ و بزرگ‌نمایی محلی ۲ یا ۴ برابر پشتیبانی می‌کند\n⠀\n⚙️ سیستم‌های پشتیبانی‌شده\n— مک فقط با تراشه‌های اپل؛ برنامه با شناسهٔ توسعه‌دهندهٔ اپل امضا نشده\n— لینوکس فقط روی x86_64 با glibc ۲.۳۵ یا جدیدتر\n— نسخه‌ای برای ویندوز، اندروید و iOS معرفی نشده\n\n⠀\n📂 برای آرشیوهای چندهزارعکسی به کار میاد.\n⠀\n✴️ گیت‌هاب پروژه\n⠀\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤11🗿1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9099",
+        "published": "2026-12-15T11:30:02+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/WgmCD5sbvhdKEHYeV0QJExqLkIZMXKPaErcp2vZk_QBfQLykMUgfPcA9vsVFwDEffgk4NEPiOgHlBF8b3AFv5O2KQ2p-5Jf0UO966W7uglgxFRYusFoWWABKVeXVVXqWwTOUActOgXAPnDct-uCyjVlDekoTja086HGsxR6ScbqI4KwwE0mYgooKTv9eXKxbdili7w_o4IbEvRguxXTzQDOP39V-SNaSQgcaT_pdl4r7GiHbWpOKb1MvmEqHR-oX1LwPBkpwKggMgve0uWBzgYc39_jPnOg09B5pXCtPW54FEHGaBDJR7CMkjk5FHSJRE6K5JDneAcdbBWQ8cFcMOw.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": false,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/TerrorSquad/mezzotint"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:77496f7fc13a3d3d",
+          "title:d450b299dbd26a06"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9099,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
       }
     }
   },
@@ -35732,6 +35870,14 @@
       "cost": 0.0010866408,
       "tokens": 32341,
       "posts": []
+    },
+    "2026-12-15T17:00+03:30": {
+      "at": "2026-12-15T13:33:01.160Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0035978712000000004,
+      "tokens": 74423,
+      "posts": []
     }
   },
   "published": [
@@ -40712,89 +40858,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9096,
-      "last_at": "2026-12-15T10:06:01+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 9101,
+      "last_at": "2026-12-15T12:26:48+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "ai_farshad": {
-      "last_id": 6650,
-      "last_at": "2026-12-15T07:44:11+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 6652,
+      "last_at": "2026-12-15T11:19:04+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7388,
-      "last_at": "2026-12-15T07:05:46+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 7389,
+      "last_at": "2026-12-15T12:41:49+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "techiin_ir": {
-      "last_id": 21053,
-      "last_at": "2026-12-13T19:53:40+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 21055,
+      "last_at": "2026-12-14T10:21:30+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "mgh_mobin": {
       "last_id": 573,
       "last_at": "2026-12-15T08:25:46+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "web3nabu": {
-      "last_id": 2261,
-      "last_at": "2026-12-15T01:47:16+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 2263,
+      "last_at": "2026-12-15T12:15:07+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "asrnovin_ir": {
       "last_id": 11658,
       "last_at": "2026-12-15T09:22:17+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "shayanode": {
       "last_id": 349,
       "last_at": "2026-12-13T16:27:10+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "codecloude": {
-      "last_id": 2693,
-      "last_at": "2026-12-15T09:16:38+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 2694,
+      "last_at": "2026-12-15T13:08:47+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "dunijet_ai": {
       "last_id": 2712,
       "last_at": "2026-12-14T18:14:04+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "MatinSenPaii": {
       "last_id": 6100,
       "last_at": "2026-12-14T14:25:32+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "checked_at": "2026-12-15T13:31:00.746Z"
     },
     "thenimaonAI": {
-      "last_id": 705,
-      "last_at": "2026-12-15T10:12:21+00:00",
-      "checked_at": "2026-12-15T10:56:20.759Z"
+      "last_id": 708,
+      "last_at": "2026-12-15T11:13:02+00:00",
+      "checked_at": "2026-12-15T13:31:00.746Z"
     }
   },
   "offerReviews": [
@@ -45057,6 +45203,18 @@
       "slot": "2026-12-15T14:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-15|hf-papers|https://huggingface.co/papers/2612.21234",
+      "date": "2026-12-15",
+      "at": "2026-12-15T13:31:00.746Z",
+      "source": "hf-papers",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234",
+      "reason": "research_paper",
+      "slot": "2026-12-15T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -45334,7 +45492,85 @@
       "at": "2026-12-15T05:01:30.853Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-15|tg-codecloude|https://t.me/codecloude/2694": {
+      "id": "2026-12-15|tg-codecloude|https://t.me/codecloude/2694",
+      "source": "tg-codecloude",
+      "sourceName": "Code.Cloud | کـــد کلاد",
+      "sourceType": "telegram_channel",
+      "title": "امروز یکی از این سرویس های واسط رو بررسی کردم ببینم چقدر ارزش داره خریدش .",
+      "url": "https://t.me/codecloude/2694",
+      "reason": "no_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-15T17:00+03:30",
+      "at": "2026-12-15T13:31:00.746Z",
+      "publishedAt": "2026-12-15T13:08:47+00:00",
+      "keys": [
+        "url:de3a46f67b5bbd58",
+        "title:9f2096e4a93d1041"
+      ],
+      "leadPostUrl": "https://t.me/codecloude/2694",
+      "messageText": "امروز یکی از این سرویس های واسط رو بررسی کردم ببینم چقدر ارزش داره خریدش . بهت دسترسی استفاده از مدل های کلاد رو میده با 20 دلار .\n\nولی یه نکته ای خیلی جالب بود برام و اون میزان مصرفه توکن هاییه که با 20 دلار میده\n\nشما اگر 20 دلار اعتبار api بخری از این سایت ها بهت 191 میلیون توکن میده در حالی که که اگر شما اشتراک 20 دلاری CLAUDE PRO رو بخری و با فرض اینکه فقط رو مدل اوپوس 5.5 ازش استفاده کنی و در ماه 4 بار ظرفیت توکن هات ریست بشه شما میتونی چیزی تقریبا معادل ۳.۰۵ میلیارد توکن مصرف کنی\n\nگول تبلیغات الکی رو نخورید\nدنبال جایگزین کردن کلاد باشید .\n\nگفتم فقط درجریان بزارمتون\n\n👌6❤2🤷1",
+      "relatedLinks": [],
+      "images": [
+        "https://cdn4.telesco.pe/file/li5lrJHRSx0uLLr1fNGKwGjBFccy3uv3N4Ie9EIi0J3E2WDyUjWhmxVQ8A0j2eIX9c1jKyIe3re6TPCfnLhuarNZF7kPs8Xb00gF4Ev_76mvLmwZflx398CmVYLWFlOcWz-6mKFgjIQlIdTGJI_Nc4rew7Kzp755HSrlVy_0867tSaY9cX-q8ytdqRAMXoMbvV0d52Hkh5XwxBMDPT90ksHa4F4DzOxKKmT2YS8nzEJV4DS_RttHj0rVoVItL90BQfcybsA2lRTa7Y7ADdo68a6l7moBMRyFNnu0TubtrCC4GpYTOaTYh8GbK0DY9yeB72cgqcnzfyo4pCxYnmTvzg.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nامروز یکی از این سرویس های واسط رو بررسی کردم ببینم چقدر ارزش داره خریدش . بهت دسترسی استفاده از مدل های کلاد رو میده با 20 دلار . ولی یه نکته ای خیلی جالب بود برام و اون میزان مصرفه توکن هاییه که با 20 دلار میده\n\nکانال سرنخ: Code.Cloud | کـــد کلاد\nلینک منبع: ندارد\nپست تلگرام: https://t.me/codecloude/2694\nدلیل بازبینی: لینک قابل استفاده ندارد\nتاریخ انتشار: سه‌شنبه ۲۴ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nمدل این مورد را رد کرد: محتوای ورودی یک بررسی شخصی و غیررسمی از یک سرویس واسط است که منبع معتبر و جزئیات قابل راستی‌آزمایی ندارد و بیشتر جنبه تبلیغی یا نظر شخصی دارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-15T13:31:00.746Z"
+    },
+    "2026-12-15|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7389": {
+      "id": "2026-12-15|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7389",
+      "source": "tg-mohammad-zammani",
+      "sourceName": "هوش مصنوعی | محمد زمانی",
+      "sourceType": "telegram_channel",
+      "title": "گوگل قراره به‌زودی قابلیت جدید Immersive Audio Overviews رو به سرویس Gemini Notebook اضافه کنه که",
+      "url": "https://t.me/Mohammad_zammani/7389",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-15T17:00+03:30",
+      "at": "2026-12-15T13:31:00.746Z",
+      "publishedAt": "2026-12-15T12:41:49+00:00",
+      "keys": [
+        "url:f69559e2b19464a9",
+        "title:b64e2a3325e444bf"
+      ],
+      "leadPostUrl": "https://t.me/Mohammad_zammani/7389",
+      "messageText": "گوگل قراره به‌زودی قابلیت جدید Immersive Audio Overviews رو به سرویس Gemini Notebook اضافه کنه که خلاصه منابع رو با موسیقی پس‌زمینه و حال‌وهوای یک برنامه صوتی حرفه‌ای تولید می‌کنه.\n\nبا این آپدیت دیگه لازم نیست برای ساخت محتوا یا پادکست کلی درگیر تدوین و زیرنویس بشید، چون کاربران می‌تونن خروجی این بخش رو مستقیم به صورت ویدیو همراه با زیرنویس دانلود کنن و توی شبکه‌های اجتماعی منتشر کنن.\n\nتو این نسخه جدید دست کاربر برای شخصی‌سازی حسابی بازه و علاوه بر دریافت چند پیش‌نمایش کوتاه، می‌تونه مواردی مثل نوع موسیقی، سرعت پخش، صدا و حتی تعداد مجری‌ها رو با جزئیات بالا تنظیم کنه یا مستقیم از طریق چت درخواست ساختش رو بده.\n\nهنوز تاریخ دقیق انتشار عمومی این قابلیت مشخص نشده، اما با توجه به تیزر رسمی حساب Gemini Notebook به نظر میرسه طی روزهای آینده شاهد عرضه اون باشیم.\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥9⚡6💯5❤4🥰1",
+      "relatedLinks": [
+        "https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D",
+        "https://www.aialphabet.ir/"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/ZkcxhF3FxjPj7hHStyjVd_8K60lB68Pwt1Y1X49ocg2l2x3Ueike0u0CCeI6JpECAlJPMjMegos0wA04NnxZnwtr8s72VBfIAOvEsnpe95xZNWnVJf0Lg9tjdEu7oD6ZMJh8t6tcij9K2z2vDJMuyhwGNc-Z-bWiZvCi2tLS2AJt9b5YS-8k_D-B6TAPoRBZGeUe20ijSqCpb6MvtedDnvBe77pP2HNScocXVDzcwj7pCoLcxjlAEEGdkElu_ZwFpVG2O2NE8uY6aM-ZHKPtjHq2x18DmQjwwsa9_dddZWRKefHvxfCjkiFSkQ1im6kb4YeBwUIW7Usn-7pljOodQQ.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nگوگل قراره به‌زودی قابلیت جدید Immersive Audio Overviews رو به سرویس Gemini Notebook اضافه کنه که خلاصه منابع رو با موسیقی پس‌زمینه و حال‌وهوای یک برنامه صوتی حرفه‌ای تولید می‌کنه. با این آپدیت دیگه لازم نیست برای ساخت محتوا یا پادکست کلی درگیر تدوین و زیرنویس بشید، چون کاربران می‌تونن خروجی این بخش رو مستقیم به صورت ویدیو همراه با زیرنویس دانلود کنن و توی شبکه‌های اجتماعی منتشر کنن.\n\nکانال سرنخ: هوش مصنوعی | محمد زمانی\nلینک منبع: ندارد\nپست تلگرام: https://t.me/Mohammad_zammani/7389\nلینک داخل پست: https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D\nلینک داخل پست: https://www.aialphabet.ir/\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: سه‌شنبه ۲۴ آذر ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• لینک‌های داخل پست منبع را باز کن؛ اگر خبر را تأیید نمی‌کنند، پست را نفرست.\n\nمدل این مورد را رد کرد: ورودی فقط بازنشر یک پست تلگرامی است و منبع اصلی قابل بررسی ندارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-15T13:31:00.746Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-15",
     "at": "2026-12-15T05:01:30.853Z",
@@ -45361,7 +45597,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-15T05:01:30.853Z",
+      "lastCheck": "2026-12-15T13:31:00.746Z",
       "status": "active",
       "misses": 0
     },
@@ -45372,7 +45608,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-15T05:01:30.853Z",
+      "lastCheck": "2026-12-15T13:31:00.746Z",
       "status": "active",
       "misses": 0
     }
