@@ -1,0 +1,165 @@
+RUN 49596745145 | send/main | slot auto | 2026-12-15T17:03:14Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-15T20:30+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 10/31 | models 6/24 | security 1/11 | business 5/11
+DAILY 4/11
+DIVERSITY_TARGET models | slot 20:30
+DEFERRED_POOL 50
+  DEFERRED category_consecutive | try 0/3 | 20 دلار API دسترسی به DeepSeek V4.1 Flash 1214
+  DEFERRED category_consecutive | try 0/3 | 🧩ابزار Baku؛ سپردن کارهای Blender به ایجنت‌ها
+  DEFERRED source_daily | try 0/3 | Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus
+  DEFERRED source_consecutive | try 0/3 | Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
+  DEFERRED category_consecutive | try 0/3 | Claude now lets you create widgets on iOS and Android
+DEFERRED_BENCHMARK 2 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 44h | FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting
+  DEFERRED_BENCHMARK category_consecutive | expires 31h | Agents get most of a banker's model right, but rarely everything that matters
+SOURCE_DISCOVERY already_ran date=2026-12-15 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=199 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=162 nodate=0 nonai=0 dup=15 dup_other=0 kept=75 errors=3
+  FEED_ERROR machinelearningmastery: HTTP 403 <!DOCTYPE html><title>Checking your browser...</title><noscript><p>Javascript required</p></noscript><meta content="widt
+  FEED_ERROR kdnuggets: HTTP 403 <!DOCTYPE html><title>Checking your browser...</title><noscript><p>Javascript required</p></noscript><meta content="widt
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=328 pending=28 leads=9 nolink=1 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1136,review:5 delivered=1141 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | واحد ATH شرکت Alibaba نسخه جدید مدل دنیای تعاملی خودش یعنی HappyOyster 1.5 رو منتشر کرد؛ | already main: گوگل دو مدل صوتی زنده جدید معرفی کرد
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT ArchiveTell | مدل GPT-6.3 Astra در عرض 45 دقیقه، یک کپی از بازی Dead Space را ساخت | 1597 chars
+  REVIEW_SEND_FAILED TELEGRAM_REQUEST_FAILED | pending kept
+  REVIEW_ITEM id=94c7099fef message=793
+  REVIEW_REQUIRED reason=no_link sent=793
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/20-30-8e59606b
+  REVIEW_ITEM id=9a0c13bd28 message=794
+  REVIEW_REQUIRED reason=no_link sent=794
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/20-30-9ff457cc
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD MatinSenPaii | education | با هوش مصنوعی انیمه ساختم! | آموزش کامل Kling 4.5 + استفاده رایگان
+  EDU_REVIEW leads=1 sent=1 ids=795 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/20-30-education/education.txt
+RELEVANCE candidates=70 kept=44 dropped=26
+  SKIP_NOT_AI TechCrunch | Apple expands the App Store’s business model by letting devs offer group subscriptions
+  SKIP_NOT_AI Product Hunt | Stoic Browser
+  SKIP_NOT_AI TechCrunch | Oracle said it immediately sold Microsoft’s abandoned GPUs
+  SKIP_NOT_AI Simon Willison - Prompt Injection | sqlite-utils 4.4
+  SKIP_NOT_AI Product Hunt | Rook-1
+  SKIP_NOT_AI arXiv | Silent Completion: What Language Models Do with Unstated Physical Premises
+  SKIP_NOT_AI arXiv | Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative
+  SKIP_NOT_AI arXiv | Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning
+  SKIP_NOT_AI ... +18 more
+DIVERSITY target=models queue=6 fresh=23 deferred=50 rejected=source_daily:16,source_consecutive:1,category_consecutive:11
+  DIVERSITY_QUEUE models:Hugging Face Blog | models:TechCrunch | tools:آموزش هوش مصنوعی | ابزار و پرامپت | tools:هوش مصنوعی | محمد زمانی | tools:دانیجت | Dunijet | security:The Record
+QUEUE_SKIPPED 61
+  QUEUE_SKIP source_daily | The Decoder | Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus
+  QUEUE_SKIP source_daily | KDnuggets | Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
+  QUEUE_SKIP source_daily | The Decoder | Claude's new widgets hint at a future where you prompt your own phone OS
+  QUEUE_SKIP source_daily | The Decoder | Nvidia halts shipments of four US-compliant AI chips to China
+  QUEUE_SKIP source_daily | The Decoder | Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras
+  QUEUE_SKIP source_daily | The Decoder | Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks
+  QUEUE_SKIP source_daily | OpenAI News | AI use is accelerating. So is the gap between companies.
+  QUEUE_SKIP source_daily | The Decoder | OpenAI launches Skydive to let ChatGPT control computers via live video
+  QUEUE_SKIP category_consecutive | TechCrunch | Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise
+  QUEUE_SKIP source_daily | The Decoder | ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures
+  QUEUE_SKIP ... +51 more
+QUEUE_HELD 8
+  QUEUE_HOLD category_consecutive | TechCrunch | GM’s CEO succession plans are being shaped by AI, autonomy, and robotics
+  QUEUE_HOLD category_consecutive | TechCrunch | Nvidia reportedly pauses AI chip shipments to China
+  QUEUE_HOLD source_consecutive | Google AI Blog | How scientists really use AI, according to new data
+  QUEUE_HOLD category_consecutive | TechCrunch | Freebuff raises $15M as it bets ads can pay for free AI tools
+  QUEUE_HOLD category_consecutive | TechCrunch | UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
+  QUEUE_HOLD category_consecutive | Crunchbase News | Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results
+  QUEUE_HOLD category_consecutive | TechCrunch | Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+  QUEUE_HOLD category_consecutive | Crunchbase News | Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027
+ATTEMPT 1/6 | deferred 2/3 Hugging Face Blog | Programmatic Inference: Compiling Requests into Self-Verifying Programs | 10.2h
+  TOOL_LINK candidate https://huggingface.co/spaces/ibm-granite/programmatic-inference | score 41
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words | one repair retry
+  REPAIR_QA FAIL | score 42/43 | problems title_words | warnings none
+  TITLE_REPAIR title_words | focused retry
+  TITLE_REPAIR_QA PASS | title_problems 0 | applied
+  TOOL_LINK applied https://huggingface.co/spaces/ibm-granite/programmatic-inference
+SEND_RETRY attempt=1 reason=TELEGRAM_REQUEST_FAILED wait=3s
+  REVIEW_ITEM id=bb57015d06 message=796
+  REVIEW_REQUIRED reason=send_failed sent=796
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/20-30-227cc753
+  DEFERRED send_failed | try 1/3
+SEND_FAILED TELEGRAM_REQUEST_FAILED
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-15/20-30
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-15T17:04:31Z
+# گزارش روزانه 2026-12-15 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 4 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 4، خالی 1، آماده 1
+
+## آمار روز
+- پست ارسال‌شده: 4 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 6
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 10
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.006626
+- توکن: 159387
+- میانگین هر پست ارسال‌شده: $0.001656
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 10 | 31 | 21 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 5 | 11 | 6 |
+| مجموع | 22 | 77 | 55 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000282 | 10028 | همکاری OpenAI و NORAD برای کریسمس؛ سه فعالیت سرگرم‌کننده در ChatGPT |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.000914 | 23351 | DeepSeek مدل V4.1-Flash را با فراخوانی موازی ابزار به‌روزرسانی کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000863 | 23136 | بازبینی خودکار کد با Claude Code در گیت‌هاب |
+| 14:00 |  | خالی | — | $0.001087 | 32341 |  |
+| 17:00 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000920 | 22947 | گزارش گوگل از ۶۰ میلیون تعامل با هوش مصنوعی |
+| 20:30 | ابزارها و محصولات | آماده | 43/43 | $0.002561 | 47584 | روش جدید IBM برای اجرای دقیق دستورهای پیچیده |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 25
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 15، مدل این مورد را رد کرد 2، لینک قابل استفاده ندارد 4، مقاله پژوهشی منتخب 1، ارسال به کانال اصلی ناموفق بود 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+- در انتظار ارسال به بازبینی: 1
+
+## صف تعویق
+- در انتظار: 58
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-15.md
+SOURCE_STATUS 2026-12-15T17:04:31Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-15.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۲۴ آذر ۱۴۰۵
+پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 4
+صف بازبینی: 273 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 58
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49596745145
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
