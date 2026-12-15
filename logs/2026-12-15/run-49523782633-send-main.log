@@ -1,0 +1,141 @@
+RUN 49523782633 | send/main | slot auto | 2026-12-15T10:56:20Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-15T14:00+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 10/31 | models 6/24 | security 1/11 | business 4/11
+DAILY 3/11
+DIVERSITY_TARGET business | slot 14:00
+DEFERRED_POOL 50
+  DEFERRED category_consecutive | try 0/3 | 🖥 کنترل رایانه با Skydive در ChatGPT
+  DEFERRED category_consecutive | try 0/3 | 🆕نسخه جدید Kling 4.5 منتشر شد
+  DEFERRED category_consecutive | try 0/3 | ⚠️ اگر اکانت Claude شما هم بن شده:
+  DEFERRED category_consecutive | try 0/3 | 🚀 برای آنتی‌گرویتی صدها اسکیل رایگان هست، با یه دستور نصب می‌شن!
+  DEFERRED category_consecutive | try 0/3 | Stack Overflow for Agents
+DEFERRED_BENCHMARK 2 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 50h | FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting
+  DEFERRED_BENCHMARK category_consecutive | expires 37h | Agents get most of a banker's model right, but rarely everything that matters
+SOURCE_DISCOVERY already_ran date=2026-12-15 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=231 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=201 nodate=0 nonai=0 dup=16 dup_other=0 kept=62 errors=0
+TELEGRAM channels=17 posts=328 pending=16 leads=1 nolink=0 nonai=0 denied=0 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1138,review:5 delivered=1143 window=30d
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه | 507 chars
+  REVIEW_DRAFT_QA FAIL title_words,source,length | $0.000252
+  REVIEW_ITEM id=f006dc1f0a message=788
+  REVIEW_REQUIRED reason=denied_link sent=788
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-15/14-00-b3fadc34
+RELEVANCE candidates=61 kept=32 dropped=29
+  SKIP_NOT_AI Product Hunt | Stoic Browser
+  SKIP_NOT_AI TechCrunch | Oracle said it immediately sold Microsoft’s abandoned GPUs
+  SKIP_NOT_AI Simon Willison - Prompt Injection | sqlite-utils 4.4
+  SKIP_NOT_AI Product Hunt | Tabbit
+  SKIP_NOT_AI TechCrunch | Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+  SKIP_NOT_AI TechCrunch | ClickHouse raises $500M at $25B valuation from Goldman Sachs
+  SKIP_NOT_AI arXiv | Silent Completion: What Language Models Do with Unstated Physical Premises
+  SKIP_NOT_AI arXiv | Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning
+  SKIP_NOT_AI ... +21 more
+DIVERSITY target=business queue=2 fresh=10 deferred=50 rejected=source_daily:17,category_consecutive:15
+  DIVERSITY_QUEUE business:TechCrunch | business:Crunchbase News
+QUEUE_SKIPPED 55
+  QUEUE_SKIP category_consecutive | ArchiveTell | 🖥 کنترل رایانه با Skydive در ChatGPT
+  QUEUE_SKIP category_consecutive | ArchiveTell | 🆕نسخه جدید Kling 4.5 منتشر شد
+  QUEUE_SKIP category_consecutive | عصر نوین | AminiYT | ⚠️ اگر اکانت Claude شما هم بن شده:
+  QUEUE_SKIP category_consecutive | Code.Cloud | کـــد کلاد | 🚀 برای آنتی‌گرویتی صدها اسکیل رایگان هست، با یه دستور نصب می‌شن!
+  QUEUE_SKIP category_consecutive | Product Hunt | Stack Overflow for Agents
+  QUEUE_SKIP category_consecutive | Product Hunt | Claude Widgets
+  QUEUE_SKIP category_consecutive | Product Hunt | Skydive in ChatGPT
+  QUEUE_SKIP source_daily | The Decoder | OpenAI launches Skydive to let ChatGPT control computers via live video
+  QUEUE_SKIP category_consecutive | Product Hunt | Krisp Voice Isolation API
+  QUEUE_SKIP source_daily | The Decoder | ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures
+  QUEUE_SKIP ... +45 more
+QUEUE_HELD 1
+  QUEUE_HOLD category_consecutive | Product Hunt | Cloudflare Clef 2
+ATTEMPT 1/2 | deferred 1/3 TechCrunch | Google’s new Gemini agent takes on Muse and Instinct | 0h
+  TOOL_LINK candidate https://gemini.google/overview/productivity/ | score 10
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED title_words | one repair retry
+  REPAIR_QA PASS | score 43/43 | problems none | warnings none
+  TOOL_LINK applied https://gemini.google/overview/productivity/
+  DIVERSITY_CATEGORY_CONSECUTIVE tools
+  DEFERRED category_consecutive | try 2/3
+ATTEMPT 2/2 | deferred 0/3 Crunchbase News | Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027 | 1.5h
+  GATE_STALE 87.3h/72h
+RESULT EMPTY attempts=3 reviews=1 deferred=50 | cost $0.001087 | tokens 32341
+  EMPTY_ATTEMPT review reason=denied_link | ✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه
+  EMPTY_ATTEMPT deferred reason=category_consecutive | Google’s new Gemini agent takes on Muse and Instinct
+  EMPTY_ATTEMPT gate_stale | Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-15T10:57:20Z
+# گزارش روزانه 2026-12-15 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 6
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 6
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.003145
+- توکن: 88856
+- میانگین هر پست ارسال‌شده: $0.001048
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 10 | 31 | 21 |
+| مدل‌ها و پژوهش | 6 | 24 | 18 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 21 | 77 | 56 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000282 | 10028 | همکاری OpenAI و NORAD برای کریسمس؛ سه فعالیت سرگرم‌کننده در ChatGPT |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.000914 | 23351 | DeepSeek مدل V4.1-Flash را با فراخوانی موازی ابزار به‌روزرسانی کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000863 | 23136 | بازبینی خودکار کد با Claude Code در گیت‌هاب |
+| 14:00 |  | خالی | — | $0.001087 | 32341 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 18
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 13، مدل این مورد را رد کرد 2، لینک قابل استفاده ندارد 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-15.md
+SOURCE_STATUS 2026-12-15T10:57:20Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-15.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۲۴ آذر ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 3
+صف بازبینی: 266 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/49523782633
+STATUS_CARD_END
+STATUS_SKIP reason=before_22

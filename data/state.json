@@ -1,25 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T10:33:13.141Z",
+  "updatedAt": "2026-12-15T10:57:20.364Z",
   "seen": {
-    "url:b16f4676ab80a5d2": {
-      "at": "2026-11-15T10:32:01.949Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-15T14:00+03:30",
-      "title": "یه ابزار متن‌باز که با کلاد کد و بدون هیچ مدل ویدئویی‌ای، موزیک‌ویدئو می‌سازه",
-      "url": "https://t.me/MatinSenPaii/5884"
-    },
-    "title:090544c87af23a5a": {
-      "at": "2026-11-15T10:32:01.949Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-15T14:00+03:30",
-      "title": "یه ابزار متن‌باز که با کلاد کد و بدون هیچ مدل ویدئویی‌ای، موزیک‌ویدئو می‌سازه",
-      "url": "https://t.me/MatinSenPaii/5884"
-    },
     "url:1ef6b45a329f2c69": {
       "at": "2026-11-15T13:31:13.265Z",
       "decision": "review",
@@ -25678,6 +25660,24 @@
       "slot": "2026-12-15T14:00+03:30",
       "title": "Quoting Sarah Drasner",
       "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner"
+    },
+    "url:b3fadc34ddc4499c": {
+      "at": "2026-12-15T10:56:50.152Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-15T14:00+03:30",
+      "title": "✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه",
+      "url": "https://t.me/techiin_ir/21053"
+    },
+    "title:012eccb0a350929c": {
+      "at": "2026-12-15T10:56:50.152Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-15T14:00+03:30",
+      "title": "✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه",
+      "url": "https://t.me/techiin_ir/21053"
     }
   },
   "deferred": {
@@ -25840,56 +25840,6 @@
         "keys": [
           "url:dd0b47c8dd34b29a",
           "title:b5e546b19c287b7a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:944d4ac71ec7cee6": {
-      "id": "defer:url:944d4ac71ec7cee6",
-      "at": "2026-12-13T13:31:44.197Z",
-      "firstAt": "2026-12-13T13:31:44.197Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:944d4ac71ec7cee6",
-        "title:1bbdd61bad17f4ce"
-      ],
-      "canonical": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
-      "title": "How decades of human management research could guide the design of AI agent teams",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "How decades of human management research could guide the design of AI agent teams",
-        "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-        "canonical": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
-        "published": "Sun, 13 Dec 2026 10:41:16 +0000",
-        "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg"
-        ],
-        "ageHours": 2.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:944d4ac71ec7cee6",
-          "title:1bbdd61bad17f4ce"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26304,9 +26254,9 @@
     },
     "defer:url:aa149d83f937d6ab": {
       "id": "defer:url:aa149d83f937d6ab",
-      "at": "2026-12-15T10:33:00.922Z",
+      "at": "2026-12-15T10:57:20.156Z",
       "firstAt": "2026-12-14T17:02:16.232Z",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "category_consecutive",
       "reasons": [
         "source_daily",
@@ -26351,7 +26301,7 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:aa149d83f937d6ab",
-          "attempts": 0
+          "attempts": 1
         }
       },
       "detail": "tools"
@@ -28226,6 +28176,52 @@
         "keys": [
           "url:f9530fcfd183fa4e",
           "title:6d914a8f5aae3865"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7f251a2320ab82b5": {
+      "id": "defer:url:7f251a2320ab82b5",
+      "at": "2026-12-15T10:56:50.170Z",
+      "firstAt": "2026-12-15T10:56:50.170Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:7f251a2320ab82b5",
+        "title:70c0980ab9bdceae"
+      ],
+      "canonical": "https://www.producthunt.com/products/cloudflare",
+      "title": "Cloudflare Clef 2",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "Cloudflare Clef 2",
+        "link": "https://www.producthunt.com/products/cloudflare",
+        "canonical": "https://www.producthunt.com/products/cloudflare",
+        "published": "2026-12-14T12:03:40-08:00",
+        "summary": "<p> A more accurate decision model, now on Workers AI </p> <p> <a href=\"https://www.producthunt.com/products/cloudflare?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361761?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/cloudflare",
+        "images": [],
+        "ageHours": 14.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:7f251a2320ab82b5",
+          "title:70c0980ab9bdceae"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -35733,8 +35729,8 @@
       "at": "2026-12-15T10:33:13.137Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.004272548,
-      "tokens": 105589,
+      "cost": 0.0010866408,
+      "tokens": 32341,
       "posts": []
     }
   },
@@ -40718,87 +40714,87 @@
     "ArchiveTell": {
       "last_id": 9096,
       "last_at": "2026-12-15T10:06:01+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "pedramgholizadeh": {
       "last_id": 831,
       "last_at": "2026-12-11T20:56:49+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "ai_farshad": {
       "last_id": 6650,
       "last_at": "2026-12-15T07:44:11+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "Mohammad_zammani": {
       "last_id": 7388,
       "last_at": "2026-12-15T07:05:46+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "techiin_ir": {
-      "last_id": 21052,
-      "last_at": "2026-12-13T18:46:34+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "last_id": 21053,
+      "last_at": "2026-12-13T19:53:40+00:00",
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "mgh_mobin": {
       "last_id": 573,
       "last_at": "2026-12-15T08:25:46+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "web3nabu": {
       "last_id": 2261,
       "last_at": "2026-12-15T01:47:16+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "asrnovin_ir": {
       "last_id": 11658,
       "last_at": "2026-12-15T09:22:17+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "shayanode": {
       "last_id": 349,
       "last_at": "2026-12-13T16:27:10+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "codecloude": {
       "last_id": 2693,
       "last_at": "2026-12-15T09:16:38+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "dunijet_ai": {
       "last_id": 2712,
       "last_at": "2026-12-14T18:14:04+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "MatinSenPaii": {
       "last_id": 6100,
       "last_at": "2026-12-14T14:25:32+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     },
     "thenimaonAI": {
       "last_id": 705,
       "last_at": "2026-12-15T10:12:21+00:00",
-      "checked_at": "2026-12-15T10:31:27.031Z"
+      "checked_at": "2026-12-15T10:56:20.759Z"
     }
   },
   "offerReviews": [
@@ -45048,6 +45044,18 @@
       "reason": "model_skip",
       "slot": "2026-12-15T14:00+03:30",
       "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-15|tg-techiin|https://t.me/techiin_ir/21053",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:56:20.759Z",
+      "source": "tg-techiin",
+      "title": "✅ واتس‌اپ دسترسی ChatGPT و سایر دستیارهای هوش مصنوعی رو از فردا محدود می‌کنه",
+      "url": "https://t.me/techiin_ir/21053",
+      "reason": "denied_link",
+      "slot": "2026-12-15T14:00+03:30",
+      "kind": "post",
       "mainEligible": false
     }
   ],
