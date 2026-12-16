@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T19:32:38.075Z",
+  "updatedAt": "2026-12-16T20:01:28.667Z",
   "seen": {
-    "url:e945fcfc3ce30449": {
-      "at": "2026-11-16T19:31:30.406Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "✅ علی‌بابا از مدل Qwen4-Max با 2.4 تریلیون پارامتر رونمایی کرد",
-      "url": "https://t.me/techiin_ir/20787"
-    },
-    "title:d1f6363f667b31da": {
-      "at": "2026-11-16T19:31:30.406Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "✅ علی‌بابا از مدل Qwen4-Max با 2.4 تریلیون پارامتر رونمایی کرد",
-      "url": "https://t.me/techiin_ir/20787"
-    },
-    "url:aff827fd09d31e74": {
-      "at": "2026-11-16T19:31:35.885Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "🎬 یه سناریو بنویس، یه فیلم کامل تحویل بگیر! 🤯🔥",
-      "url": "https://t.me/codecloude/2593"
-    },
-    "title:29311931b58fad81": {
-      "at": "2026-11-16T19:31:35.885Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "🎬 یه سناریو بنویس، یه فیلم کامل تحویل بگیر! 🤯🔥",
-      "url": "https://t.me/codecloude/2593"
-    },
-    "url:97ccbb732ccbce60": {
-      "at": "2026-11-16T19:31:36.250Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "پیش‌فروش مینی‌دوره ساخت ربات تلگرام با Codex 🤖",
-      "url": "https://t.me/shaynmll"
-    },
-    "title:8b6c761e41fe1016": {
-      "at": "2026-11-16T19:31:36.250Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-16T23:00+03:30",
-      "title": "پیش‌فروش مینی‌دوره ساخت ربات تلگرام با Codex 🤖",
-      "url": "https://t.me/shaynmll"
-    },
     "offerwatch:2af0ba0f0a7d95c6": {
       "at": "2026-11-19T11:26:07.203Z",
       "decision": "review_reject",
@@ -25894,50 +25840,45 @@
       "slot": "2026-12-16T23:00+03:30",
       "title": "Nemotron 3.5 Decision",
       "url": "https://www.producthunt.com/products/nvidia"
+    },
+    "url:27e29e634038a44d": {
+      "at": "2026-12-16T20:00:00.553Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-16T23:00+03:30",
+      "title": "✅ اوپن‌ای‌آی از Skydive برای ChatGPT و کنترل زنده کامپیوتر با صدا یا متن رونمایی کرد",
+      "url": "https://t.me/techiin_ir/21079"
+    },
+    "title:fdf56cfd22d30431": {
+      "at": "2026-12-16T20:00:00.553Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-16T23:00+03:30",
+      "title": "✅ اوپن‌ای‌آی از Skydive برای ChatGPT و کنترل زنده کامپیوتر با صدا یا متن رونمایی کرد",
+      "url": "https://t.me/techiin_ir/21079"
+    },
+    "url:8c2c29cfbc0208ef": {
+      "at": "2026-12-16T20:01:28.664Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-16T23:00+03:30",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "url": "https://arxiv.org/abs/2612.25144v1"
+    },
+    "title:983aadc80869241e": {
+      "at": "2026-12-16T20:01:28.664Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-16T23:00+03:30",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "url": "https://arxiv.org/abs/2612.25144v1"
     }
   },
   "deferred": {
-    "defer:url:67ac4d51b6ac57c9": {
-      "id": "defer:url:67ac4d51b6ac57c9",
-      "at": "2026-12-16T08:15:55.336Z",
-      "firstAt": "2026-12-16T08:15:55.336Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:67ac4d51b6ac57c9",
-        "title:a3ce34ef1a8c04c1"
-      ],
-      "canonical": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
-      "title": "NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontier",
-      "candidate": {
-        "sourceId": "artificial-analysis-articles",
-        "sourceName": "Artificial Analysis Articles",
-        "sourceType": "benchmark",
-        "title": "NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontier",
-        "link": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
-        "canonical": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
-        "published": "2026-12-15",
-        "summary": "",
-        "images": [],
-        "ageHours": 32.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:67ac4d51b6ac57c9",
-          "title:a3ce34ef1a8c04c1"
-        ]
-      },
-      "detail": "models"
-    },
     "defer:url:e3fdf61387d1ce0a": {
       "id": "defer:url:e3fdf61387d1ce0a",
       "at": "2026-12-16T10:31:57.261Z",
@@ -26035,52 +25976,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:8c2c29cfbc0208ef": {
-      "id": "defer:url:8c2c29cfbc0208ef",
-      "at": "2026-12-16T10:31:57.261Z",
-      "firstAt": "2026-12-16T10:31:57.261Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:8c2c29cfbc0208ef",
-        "title:983aadc80869241e"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.25144v1",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-        "link": "https://arxiv.org/abs/2612.25144v1",
-        "canonical": "https://arxiv.org/abs/2612.25144v1",
-        "published": "2026-12-15T18:59:02Z",
-        "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.25144v1",
-        "images": [],
-        "ageHours": 15.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:8c2c29cfbc0208ef",
-          "title:983aadc80869241e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:bac888d872d3ff03": {
       "id": "defer:url:bac888d872d3ff03",
       "at": "2026-12-16T10:31:57.261Z",
@@ -26121,190 +26016,6 @@
         "keys": [
           "url:bac888d872d3ff03",
           "title:17e2ac0a4761df09"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:42639e08d33bcaeb": {
-      "id": "defer:url:42639e08d33bcaeb",
-      "at": "2026-12-16T10:31:57.261Z",
-      "firstAt": "2026-12-16T10:31:57.261Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:42639e08d33bcaeb",
-        "title:a088f78163ae6916"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.25128v1",
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-        "link": "https://arxiv.org/abs/2612.25128v1",
-        "canonical": "https://arxiv.org/abs/2612.25128v1",
-        "published": "2026-12-15T18:56:04Z",
-        "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.25128v1",
-        "images": [],
-        "ageHours": 15.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:42639e08d33bcaeb",
-          "title:a088f78163ae6916"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:57b5b1fbb9188f23": {
-      "id": "defer:url:57b5b1fbb9188f23",
-      "at": "2026-12-16T10:31:57.261Z",
-      "firstAt": "2026-12-16T10:31:57.261Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:57b5b1fbb9188f23",
-        "title:746184b17d8d261d"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.25099v1",
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-        "link": "https://arxiv.org/abs/2612.25099v1",
-        "canonical": "https://arxiv.org/abs/2612.25099v1",
-        "published": "2026-12-15T18:44:49Z",
-        "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and identify checks that still require expert interpretation.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.25099v1",
-        "images": [],
-        "ageHours": 15.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:57b5b1fbb9188f23",
-          "title:746184b17d8d261d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:263f2f9dcc95e587": {
-      "id": "defer:url:263f2f9dcc95e587",
-      "at": "2026-12-16T10:31:57.261Z",
-      "firstAt": "2026-12-16T10:31:57.261Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:263f2f9dcc95e587",
-        "title:1c09b330b2c41049"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.25084v1",
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-        "link": "https://arxiv.org/abs/2612.25084v1",
-        "canonical": "https://arxiv.org/abs/2612.25084v1",
-        "published": "2026-12-15T18:42:20Z",
-        "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.25084v1",
-        "images": [],
-        "ageHours": 15.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:263f2f9dcc95e587",
-          "title:1c09b330b2c41049"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:99671ec801194dda": {
-      "id": "defer:url:99671ec801194dda",
-      "at": "2026-12-16T10:31:57.261Z",
-      "firstAt": "2026-12-16T10:31:57.261Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:99671ec801194dda",
-        "title:a0e7e1bc439b2d7a"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.25069v1",
-      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-        "link": "https://arxiv.org/abs/2612.25069v1",
-        "canonical": "https://arxiv.org/abs/2612.25069v1",
-        "published": "2026-12-15T18:36:47Z",
-        "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.25069v1",
-        "images": [],
-        "ageHours": 15.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:99671ec801194dda",
-          "title:a0e7e1bc439b2d7a"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28232,12 +27943,13 @@
     },
     "defer:url:7b1e4f4683ea56b3": {
       "id": "defer:url:7b1e4f4683ea56b3",
-      "at": "2026-12-16T19:32:13.266Z",
+      "at": "2026-12-16T20:01:26.084Z",
       "firstAt": "2026-12-16T19:32:13.266Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
+      "attempts": 2,
+      "reason": "category_daily_cap",
       "reasons": [
-        "category_consecutive"
+        "category_consecutive",
+        "category_daily_cap"
       ],
       "keys": [
         "url:7b1e4f4683ea56b3",
@@ -28276,9 +27988,13 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:7b1e4f4683ea56b3",
+          "attempts": 1
+        }
       },
-      "detail": "business"
+      "detail": "security"
     },
     "defer:url:edf02c61e79383a2": {
       "id": "defer:url:edf02c61e79383a2",
@@ -28332,6 +28048,319 @@
         "leadKind": ""
       },
       "detail": "security"
+    },
+    "defer:url:17a38eb8688e1d6d": {
+      "id": "defer:url:17a38eb8688e1d6d",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:17a38eb8688e1d6d",
+        "title:a7e6001ad7cb894c"
+      ],
+      "canonical": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+      "title": "امنیت اینترنت دوباره در خطر: یک ریاضیدان چینی با استفاده از GPT-6.3 Astra، با پرداخت 200",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "امنیت اینترنت دوباره در خطر: یک ریاضیدان چینی با استفاده از GPT-6.3 Astra، با پرداخت 200",
+        "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+        "canonical": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+        "messageText": "امنیت اینترنت دوباره در خطر: یک ریاضیدان چینی با استفاده از GPT-6.3 Astra، با پرداخت 200 دلار و صرف 10 ساعت، روش جدیدی برای حمله به رمزنگاری 👻 پیدا کرده است.\n\nاین محقق با استفاده از Codex، یک الگوریتم جدید برای حل مسئله لگاریتم گسسته در منحنی‌های بیضوی توسعه داده است. امنیت بیت‌کوین، بخش قابل توجهی از ترافیک وب و تعدادی از برنامه‌های پیام‌رسان، بر مبنای پیچیدگی این مسئله استوار است. نکته مهم این است که برای این حمله، نیازی به یک کامپیوتر کوانتومی نیست و الگوریتم او از قبل توسط یک نهاد مستقل مورد بررسی قرار گرفته است.\n\nبا اینکه این الگوریتم برای هک عملی بسیار کند است، اما کارشناسان رمزنگاری که توسط Financial Times مورد مصاحبه قرار گرفتند، نگران هستند که شبکه‌های عصبی (هوش مصنوعی) بتوانند آن را بهینه و سرعت بخشند.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤯15🫡1🗿1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9158",
+        "published": "2026-12-16T19:50:44+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn1.telesco.pe/file/YZRAfKds4cOH2YTqk9dniAArK20yCeG2g-2NFcNCI45B8MHIjyoq5fEQlC1mA42HIgS6femgvMckokNEY0F_FzuM7IGW9Xrah6JBlFEm4u8TnJ3wOuOlmVfttp7ig9VYrDDvjnFW29Ohib4q064zifIkhT4RNJ7fIaPcHyrvSJXq8zdMmQP4YBp0v538Qh9a_nilrYbzlsl8kYeoXUvrAALMJ9mo2lk_pqwgdMGNXStdH7s5MvCVlO3PEg6YMVX1wrRboYZCqF_Nw0ksY8-fWO8r-gGfPNSaScQgqR9X1tMq4tgNDrdDzzGIoLK8x1Pu8A4LGXHRPEKLxpY_aLXYjQ.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1"
+        ],
+        "offerHint": false,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "security",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:17a38eb8688e1d6d",
+          "title:a7e6001ad7cb894c"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9158,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "news",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:44cafdcf8eb78e31": {
+      "id": "defer:url:44cafdcf8eb78e31",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:44cafdcf8eb78e31",
+        "title:745300e2cc73fc61"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+        "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "canonical": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
+        "published": "Tue, 15 Dec 2026 19:56:35 +0000",
+        "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
+        ],
+        "ageHours": 24.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:44cafdcf8eb78e31",
+          "title:745300e2cc73fc61"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:d4039e83d79fc053": {
+      "id": "defer:url:d4039e83d79fc053",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "category_daily",
+      "reasons": [
+        "category_daily"
+      ],
+      "keys": [
+        "url:d4039e83d79fc053",
+        "title:65d94800e2453b5c"
+      ],
+      "canonical": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+        "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+        "canonical": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+        "published": "Tue, 15 Dec 2026 18:49:20 +0000",
+        "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-500x500.jpeg"
+        ],
+        "ageHours": 25.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:d4039e83d79fc053",
+          "title:65d94800e2453b5c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0a6f115665021abb": {
+      "id": "defer:url:0a6f115665021abb",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "category_daily",
+      "reasons": [
+        "category_daily"
+      ],
+      "keys": [
+        "url:0a6f115665021abb",
+        "title:bc74c0da70d8d0f2"
+      ],
+      "canonical": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "canonical": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+        "published": "Tue, 15 Dec 2026 18:00:31 +0000",
+        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-500x500.jpg"
+        ],
+        "ageHours": 26,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:0a6f115665021abb",
+          "title:bc74c0da70d8d0f2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:07658956d3a44794": {
+      "id": "defer:url:07658956d3a44794",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:07658956d3a44794",
+        "title:e34f3284fe97e16f"
+      ],
+      "canonical": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "Is insurance the answer?",
+        "link": "https://openai.com/index/is-insurance-the-answer",
+        "canonical": "https://openai.com/index/is-insurance-the-answer",
+        "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/index/is-insurance-the-answer",
+        "images": [],
+        "ageHours": 50,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:07658956d3a44794",
+          "title:e34f3284fe97e16f"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:db0dc8bb8f489155": {
+      "id": "defer:url:db0dc8bb8f489155",
+      "at": "2026-12-16T20:00:02.310Z",
+      "firstAt": "2026-12-16T20:00:02.310Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:db0dc8bb8f489155",
+        "title:0b9a3dc63143820b"
+      ],
+      "canonical": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "Meet Skydive",
+        "link": "https://openai.com/index/meet-skydive",
+        "canonical": "https://openai.com/index/meet-skydive",
+        "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+        "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/index/meet-skydive",
+        "images": [],
+        "ageHours": 50,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:db0dc8bb8f489155",
+          "title:0b9a3dc63143820b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -36118,8 +36147,8 @@
       "at": "2026-12-16T19:32:38.071Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.0047284608,
-      "tokens": 118248,
+      "cost": 0.0009729608,
+      "tokens": 31876,
       "posts": []
     }
   },
@@ -41281,89 +41310,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9156,
-      "last_at": "2026-12-16T19:18:54+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "last_id": 9158,
+      "last_at": "2026-12-16T19:50:44+00:00",
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "pedramgholizadeh": {
       "last_id": 833,
       "last_at": "2026-12-16T15:39:34+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "ai_farshad": {
-      "last_id": 6665,
-      "last_at": "2026-12-16T16:55:22+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "last_id": 6667,
+      "last_at": "2026-12-16T19:31:45+00:00",
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "Mohammad_zammani": {
       "last_id": 7404,
       "last_at": "2026-12-16T17:16:57+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "techiin_ir": {
-      "last_id": 21078,
-      "last_at": "2026-12-15T18:16:05+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "last_id": 21079,
+      "last_at": "2026-12-15T19:13:57+00:00",
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "mgh_mobin": {
       "last_id": 580,
       "last_at": "2026-12-16T12:17:13+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "web3nabu": {
       "last_id": 2267,
       "last_at": "2026-12-16T18:50:25+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "asrnovin_ir": {
       "last_id": 11667,
       "last_at": "2026-12-16T18:32:28+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "shayanode": {
       "last_id": 349,
       "last_at": "2026-12-13T16:27:10+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "codecloude": {
       "last_id": 2696,
       "last_at": "2026-12-16T08:45:30+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "dunijet_ai": {
-      "last_id": 2717,
-      "last_at": "2026-12-16T19:19:02+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "last_id": 2718,
+      "last_at": "2026-12-16T19:39:35+00:00",
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "MatinSenPaii": {
       "last_id": 6106,
       "last_at": "2026-12-15T18:04:29+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     },
     "thenimaonAI": {
       "last_id": 716,
       "last_at": "2026-12-16T12:37:44+00:00",
-      "checked_at": "2026-12-16T19:31:05.074Z"
+      "checked_at": "2026-12-16T19:59:47.567Z"
     }
   },
   "offerReviews": [
