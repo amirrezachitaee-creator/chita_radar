@@ -1,0 +1,167 @@
+RUN 50138910508 | send/main | slot auto | 2026-12-17T19:31:05Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-17T23:00+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 13/31 | models 12/24 | security 4/11 | business 8/11
+DAILY 6/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 47
+  DEFERRED source_weekly | try 0/3 | OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues
+  DEFERRED source_weekly | try 0/3 | Frontier labs aren’t opening up AI chatbots for user safety testing
+  DEFERRED source_weekly | try 0/3 | AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records
+  DEFERRED source_weekly | try 0/3 | Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon
+  DEFERRED source_weekly | try 0/3 | Crux raises $100M Series C to help finance energy for the AI buildout
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-17 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=121 nodate=0 nonai=3 dup=40 dup_other=0 kept=94 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=327 pending=31 leads=4 nolink=2 nonai=0 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1159,review:3 delivered=1162 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE دانیجت | Dunijet | شرکت OpenAI یه تکنیک جدید به اسم Dynamic Weird Machine Programming معرفی کرده که به مدل‌های | already main: OpenAI: GPT-6 Cyber اکسپلویت‌های پیچیده رو زنده اجرا می‌کنه
+  STORY_DUPLICATE TechCrunch | Lovable now lets you vibe-code native iOS and Android apps | already main: کلود ویجت سفارشی برای آیفون و اندروید می‌سازد
+RELEVANCE candidates=92 kept=57 dropped=35
+  SKIP_NOT_AI TechCrunch | Meta’s Muse wants to be the voice of your app
+  SKIP_NOT_AI TechCrunch | Pocket says it has sold 600k devices as it preps to launch an agent for work automation
+  SKIP_NOT_AI TechCrunch | Readwise Books launches its all-in-one alternative to Kindle and Goodreads
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Datasette Enrichments (Datasette Advent Day 16)
+  SKIP_NOT_AI arXiv | Sampling a Language Model by Perturbing Its Weights
+  SKIP_NOT_AI arXiv | Conformal Prediction Under Calibration Data Leakage in Language Models
+  SKIP_NOT_AI arXiv | CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning
+  SKIP_NOT_AI Product Hunt | Vocci
+  SKIP_NOT_AI ... +27 more
+DIVERSITY target=tools queue=4 fresh=34 deferred=47 rejected=source_daily:20,source_weekly:36,source_consecutive:1,category_consecutive:14
+  DIVERSITY_QUEUE tools:Google AI Blog | tools:Code.Cloud | کـــد کلاد | tools:تِک‌این | آموزش و فناوری | security:Google DeepMind Blog
+QUEUE_SKIPPED 75
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues
+  QUEUE_SKIP source_weekly | TechCrunch | Frontier labs aren’t opening up AI chatbots for user safety testing
+  QUEUE_SKIP source_weekly | The Decoder | AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records
+  QUEUE_SKIP source_weekly | The Decoder | Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon
+  QUEUE_SKIP source_weekly | TechCrunch | Crux raises $100M Series C to help finance energy for the AI buildout
+  QUEUE_SKIP source_daily | The Record | Google agrees to $1 billion fine for requiring AI search for children
+  QUEUE_SKIP source_daily | دانیجت | Dunijet | انویدیا مدل Nemotron 3.5 Decision 8B رو رونمایی کرد؛ یه مدل متن‌باز که به‌جای چت کردن،
+  QUEUE_SKIP source_weekly | The Decoder | Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement
+  QUEUE_SKIP source_weekly | The Decoder | Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China
+  QUEUE_SKIP source_weekly | The Decoder | Meta launches Muse Video 2 and Muse Image 2 AI models
+  QUEUE_SKIP ... +65 more
+QUEUE_HELD 29
+  QUEUE_HOLD source_weekly | The Decoder | Suspected AI-powered cyberattacks continue to hit the private sector and US government
+  QUEUE_HOLD source_daily | Ars Technica AI | LG announces "AI sidekick" software for its 2027 monitors
+  QUEUE_HOLD source_consecutive | ArchiveTell | یک برنامه‌نویس، یک سیستم هوش مصنوعی را مستقیماً در یک صفحه کلید مکانیکی تعبیه کرد😳
+  QUEUE_HOLD source_weekly | The Decoder | Anthropic publishes hundreds of AI-generated biology hypotheses
+  QUEUE_HOLD source_weekly | TechCrunch | Mistral takes aim at China’s open AI dominance with two new models
+  QUEUE_HOLD source_weekly | TechCrunch | Claude will now let you trigger tasks and write emails by voice
+  QUEUE_HOLD source_weekly | The Decoder | Arm and Anthropic want one standard for AI agents in robotics and industry
+  QUEUE_HOLD source_weekly | TechCrunch | Nvidia’s board told to testify publicly about chip smuggling next year
+  QUEUE_HOLD source_weekly | TechCrunch | Suno’s new Spin feature lets users remix AI music without writing prompts
+  QUEUE_HOLD source_daily | Google Models & Research | A new fund to help scientists validate AI-generated ideas
+  QUEUE_HOLD ... +19 more
+ATTEMPT 1/4 | deferred 0/3 Google AI Blog | What artists taught us about creative tools in 2026 | 3h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این پست یک گزارش مرور سالانه از همکاری گوگل با هنرمندان است و خبر مشخص و قابل انتشار برای کانال ندارد.
+ATTEMPT 2/4 | deferred 0/3 Code.Cloud | کـــد کلاد | 🔥تولید تصاویر 2K با مدل های چینی و با پس‌زمینه شفاف، فقط با ۳.۲ سنت! | 3.5h
+  CONTENT_SUPPLEMENT +855 chars telegram
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=465dc09d5c message=862
+  REVIEW_REQUIRED reason=model_skip sent=862
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/23-00-421ad94e
+  MODEL_SKIP no_source | ورودی فقط بازنشر پست تلگرامی است و هیچ منبع اصلی قابل بررسی (لینک رسمی یا رسانه معتبر) ندارد.
+ATTEMPT 3/4 تِک‌این | آموزش و فناوری | ✅ 6 هزار پادکست ناب خارجی با دوبله فارسی برای کاربران تِک‌این رایگان شد | 29.5h
+  OFFER_SKIP offer_stale
+ATTEMPT 4/4 Google DeepMind Blog | Advancing frontier cyber defense with Gemini Titanium | 27.5h
+  TOOL_LINK candidate https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/ | score 13
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=security | QA 42/43 | $0.001085 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-17/23-00
+RESULT SENT category=security | offer=no | image=yes | QA 42/43 | cost $0.002804 | post $0.001085 | tokens 45522
+TITLE گوگل مدل امنیت سایبری Gemini Titanium را معرفی کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-17/23-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST security | sent | $0.001085 | گوگل مدل امنیت سایبری Gemini Titanium را معرفی کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-17T19:32:42Z
+# گزارش روزانه 2026-12-17 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 7 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 7
+
+## آمار روز
+- پست ارسال‌شده: 7 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 2، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 11
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 2، کسب‌وکار و بازار 2، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.006183
+- توکن: 169851
+- میانگین هر پست ارسال‌شده: $0.000883
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 13 | 31 | 18 |
+| مدل‌ها و پژوهش | 12 | 24 | 12 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 8 | 11 | 3 |
+| مجموع | 38 | 77 | 39 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.000893 | 22413 | بنچمارک Gamefeel: معماری داخلی مدل‌ها سرعت استنتاج را تغییر می‌دهد |
+| 11:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.000799 | 22292 | ویروس جدیدی مخصوص حمله به ایجنت‌های کدنویسی پیدا شده |
+| 14:00 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000990 | 23121 | دادخواست ۴ ایالت آمریکا علیه غول‌های هوش مصنوعی |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000666 | 21098 | گوگل با هوش مصنوعی، پیش‌بینی شیوع بیماری را آغاز کرد |
+| 20:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001077 | 34754 | جریمه یک میلیارد دلاری گوگل برای تحمیل هوش مصنوعی به مدارس |
+| 20:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000673 | 21090 | مدل جدید بلینک اطلاعات حساس را در ویدیو تشخیص می‌دهد |
+| 23:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.001085 | 25083 | گوگل مدل امنیت سایبری Gemini Titanium را معرفی کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 32
+- دلایل: از رصد آفر پیدا شد 6، لینک خارجی این پست پذیرفته نشد 16، مقاله پژوهشی منتخب 2، مدل این مورد را رد کرد 4، لینک قابل استفاده ندارد 1، منبع رسمی شرکت نیست 3
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-17.md
+SOURCE_STATUS 2026-12-17T19:32:42Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-17.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۲۶ آذر ۱۴۰۵
+پست امروز: 7 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 7
+صف بازبینی: 337 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50138910508
+STATUS_CARD_END
+STATUS_SKIP reason=already_sent
