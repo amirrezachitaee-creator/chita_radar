@@ -1,0 +1,192 @@
+RUN 50064408089 | send/main | slot auto | 2026-12-17T13:31:06Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-17T17:00+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 12/31 | models 11/24 | security 4/11 | business 7/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 17:00
+DEFERRED_POOL 48
+  DEFERRED source_weekly | try 0/3 | Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China
+  DEFERRED source_weekly | try 0/3 | Meta launches Muse Video 2 and Muse Image 2 AI models
+  DEFERRED source_weekly | try 0/3 | How Higgsfield built a fast-growing business around AI video
+  DEFERRED source_weekly | try 0/3 | Meta’s Muse can now make images and videos, so brace for holiday AI slop
+  DEFERRED source_weekly | try 0/3 | Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+SOURCE_DISCOVERY already_ran date=2026-12-17 dynamic=1
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=130 nodate=0 nonai=2 dup=36 dup_other=0 kept=99 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=323 pending=36 leads=12 nolink=0 nonai=1 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=2
+MEMORY lanes=main:1157,review:3 delivered=1160 window=30d
+  EDU_LANG_SKIP KDnuggets | persian=0 latin=144 | This 27B AI Coding Model Is Smaller Than 6GB
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+STORY_DUPLICATES 4 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | 10 دلار رایگان برای GPT-6.3 Astra، Claude Opus 5.5 و Gemini 4 Neon در Amp | already main: 🎁۱۰ دلار اعتبار رایگان GPT-6.3 Astra در GPTHELP
+  STORY_DUPLICATE دانیجت | Dunijet | دوستان اگه با Claude Code کدنویسی می‌کنید، یه مخزن گیت‌هاب پیدا کردم پر از بهترین روش‌ها | already main: بازبینی خودکار کد با Claude Code در گیت‌هاب
+  STORY_DUPLICATE The Decoder | GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption | already main: GPT-6.3 Astra از OpenAI رونمایی شد
+  STORY_DUPLICATE The Decoder | OpenAI's "Dynamic Weird Machine Programming" lets AI adapt cyberattacks in real time | already main: OpenAI: GPT-6 Cyber اکسپلویت‌های پیچیده رو زنده اجرا می‌کنه
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT ArchiveTell | یک جایگزین متن‌باز برای Skydive شرکت OpenAI: به کامپیوتر خود بگویید چه کاری انجام دهد و | 321 chars
+  REVIEW_ITEM id=cbebdaa06d message=852
+  REVIEW_REQUIRED reason=denied_link sent=852
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-b240c611
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | شرکت ByteDance تو کنفرانس FORCE سرویس ابری Volcano Engine تو شانگهای از مدل جدید تولید ویدیوی | 1599 chars
+  REVIEW_ITEM id=8d44bec682 message=853
+  REVIEW_REQUIRED reason=denied_link sent=853
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-94483ad6
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ پیشنهاد معاون سیاست‌گذاری وزیر ارتباطات برای فروش محصولات هوش مصنوعی بدون نیاز به پروانه AISP | 607 chars
+  REVIEW_ITEM id=96f49b5281 message=854
+  REVIEW_REQUIRED reason=denied_link sent=854
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-74455b60
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | آموزش گرفتن دامنه یکساله تا 10 ساله کاملا رایگان فقط با یک جیمیل
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=855 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-education/education.txt
+RELEVANCE candidates=90 kept=56 dropped=34
+  SKIP_NOT_AI Product Hunt | Hermes Mobile
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Datasette Enrichments (Datasette Advent Day 16)
+  SKIP_NOT_AI TechCrunch | Google launches Titanium, its first dedicated frontier cyber model
+  SKIP_NOT_AI TechCrunch | The unfolding Jensen Huang scandal: a timeline
+  SKIP_NOT_AI arXiv | Sampling a Language Model by Perturbing Its Weights
+  SKIP_NOT_AI arXiv | Conformal Prediction Under Calibration Data Leakage in Language Models
+  SKIP_NOT_AI arXiv | CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning
+  SKIP_NOT_AI Product Hunt | Caramel-2
+  SKIP_NOT_AI ... +26 more
+DIVERSITY target=tools queue=6 fresh=16 deferred=48 rejected=source_daily:10,source_weekly:27,source_consecutive:3,category_consecutive:2
+  DIVERSITY_QUEUE tools:Product Hunt | models:Google Models & Research | tools:Code.Cloud | کـــد کلاد | tools:ArchiveTell | models:The Decoder | models:Hugging Face Blog
+QUEUE_SKIPPED 54
+  QUEUE_SKIP source_weekly | The Decoder | Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China
+  QUEUE_SKIP source_weekly | The Decoder | Meta launches Muse Video 2 and Muse Image 2 AI models
+  QUEUE_SKIP source_weekly | TechCrunch | How Higgsfield built a fast-growing business around AI video
+  QUEUE_SKIP source_weekly | TechCrunch | Meta’s Muse can now make images and videos, so brace for holiday AI slop
+  QUEUE_SKIP source_weekly | TechCrunch | Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+  QUEUE_SKIP source_weekly | OpenAI News | PerfectTed is making AI everyone’s advantage
+  QUEUE_SKIP source_consecutive | The Record | Warner plans AI focus as Senate Intel Committee chair
+  QUEUE_SKIP source_weekly | TechCrunch | State AGs say they don’t need new laws to rein in frontier AI
+  QUEUE_SKIP source_consecutive | The Record | Australia grapples with dozens of cyberattacks as PM blames AI
+  QUEUE_SKIP source_weekly | TechCrunch | UC Berkeley professor launches platform to help academics protect and publish their work in the AI age
+  QUEUE_SKIP ... +44 more
+QUEUE_HELD 3
+  QUEUE_HOLD source_daily | دانیجت | Dunijet | انویدیا مدل Nemotron 3.5 Decision 8B رو رونمایی کرد؛ یه مدل متن‌باز که به‌جای چت کردن،
+  QUEUE_HOLD source_weekly | The Decoder | Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement
+  QUEUE_HOLD source_consecutive | The Record | Switzerland warns of surge in cyberattacks on its critical infrastructure
+ATTEMPT 1/6 | deferred 2/3 Product Hunt | Clueso AI | 17.6h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  DEFERRED fetch_failed | try 3/3
+  DEFER_LIMIT fetch_failed | no more retries
+ATTEMPT 2/6 | deferred 0/3 Google Models & Research | Here’s how we're helping communities and public health teams with Outbreak Resilience. | 14h
+  TOOL_LINK candidate https://blog.google/innovation-and-ai/technology/research/helping-communities-prepare-for-natural-disasters/ | score 19
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://blog.google/innovation-and-ai/technology/research/helping-communities-prepare-for-natural-disasters/
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000666 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-17/17-00
+ATTEMPT 3/6 Code.Cloud | کـــد کلاد | GitHub - obra/superpowers: An agentic skills framework & software development methodology that works. | 0.2h
+  TOOL_LINK candidate https://github.com/obra/superpowers | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED ai_relevance | score 41/43
+ATTEMPT 4/6 ArchiveTell | 🤡 تولید تصاویر و ویدیوهای هوش مصنوعی نامحدود، بدون هزینه | 1.6h
+  REVIEW_ITEM id=7e53bd1ba0 message=856
+  REVIEW_REQUIRED reason=source_not_official sent=856
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-6bcda3d2
+  OFFER_REVIEW source_not_official
+ATTEMPT 5/6 The Decoder | Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations | 1.6h
+  REVIEW_ITEM id=1279c69f5a message=857
+  REVIEW_REQUIRED reason=source_not_official sent=857
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-17/17-00-2c7a7946
+  OFFER_REVIEW source_not_official
+ATTEMPT 6/6 Hugging Face Blog | Hugging Face Memo Series | 25.2h
+  TOOL_LINK candidate https://huggingface.co/spaces/irenesolaiman/safety-open-weights-conferences | score 41
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words,grounding_superlatives | one repair retry
+  REPAIR_QA FAIL | score 40/43 | problems grounding_superlatives | warnings why,grounding_cues
+  DEFERRED qa_failed | try 1/3
+  QA_FAILED grounding_superlatives | score 40/43
+RESULT SENT category=tools | offer=no | image=yes | QA 42/43 | cost $0.003734 | post $0.000666 | tokens 83610
+TITLE گوگل با هوش مصنوعی، پیش‌بینی شیوع بیماری را آغاز کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-17/17-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000666 | گوگل با هوش مصنوعی، پیش‌بینی شیوع بیماری را آغاز کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-17T13:33:00Z
+# گزارش روزانه 2026-12-17 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 4 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 4
+
+## آمار روز
+- پست ارسال‌شده: 4 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 10
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1، کسب‌وکار و بازار 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003348
+- توکن: 88924
+- میانگین هر پست ارسال‌شده: $0.000837
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 13 | 31 | 18 |
+| مدل‌ها و پژوهش | 11 | 24 | 13 |
+| امنیت و حریم خصوصی | 4 | 11 | 7 |
+| کسب‌وکار و بازار | 7 | 11 | 4 |
+| مجموع | 35 | 77 | 42 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.000893 | 22413 | بنچمارک Gamefeel: معماری داخلی مدل‌ها سرعت استنتاج را تغییر می‌دهد |
+| 11:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.000799 | 22292 | ویروس جدیدی مخصوص حمله به ایجنت‌های کدنویسی پیدا شده |
+| 14:00 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.000990 | 23121 | دادخواست ۴ ایالت آمریکا علیه غول‌های هوش مصنوعی |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000666 | 21098 | گوگل با هوش مصنوعی، پیش‌بینی شیوع بیماری را آغاز کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 27
+- دلایل: از رصد آفر پیدا شد 6، لینک خارجی این پست پذیرفته نشد 13، مقاله پژوهشی منتخب 1، مدل این مورد را رد کرد 3، لینک قابل استفاده ندارد 1، منبع رسمی شرکت نیست 3
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 51
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-17.md
+SOURCE_STATUS 2026-12-17T13:33:00Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-17.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۲۶ آذر ۱۴۰۵
+پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 4
+صف بازبینی: 332 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 51
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50064408089
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
