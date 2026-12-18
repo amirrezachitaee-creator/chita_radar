@@ -1,0 +1,207 @@
+RUN 50228901293 | send/main | slot auto | 2026-12-18T05:01:10Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-18T08:30+03:30 | WEEK 2026-12-12 | MODE SEND
+QUOTA tools 13/31 | models 12/24 | security 5/11 | business 8/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 08:30
+DEFERRED_POOL 47
+  DEFERRED source_weekly | try 0/3 | Suspected AI-powered cyberattacks continue to hit the private sector and US government
+  DEFERRED category_consecutive | try 0/3 | Adding segmentation and text-free pointing to vLLM for Molmo 3
+  DEFERRED source_daily | try 0/3 | LG announces "AI sidekick" software for its 2027 monitors
+  DEFERRED source_consecutive | try 0/3 | یک برنامه‌نویس، یک سیستم هوش مصنوعی را مستقیماً در یک صفحه کلید مکانیکی تعبیه کرد😳
+  DEFERRED source_weekly | try 0/3 | Anthropic publishes hundreds of AI-generated biology hypotheses
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 43h | Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index
+DEFERRED_EXHAUSTED 1
+  WATCH perq unchanged
+  CHANGE ai-free new_lines=266
+  OFFER ai-free status=review reason=source_not_official expiry=2026-11-29
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=94
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  CHANGE nvidia-build new_lines=37
+  OFFER nvidia-build status=seen reason=already_reported
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  CHANGE elevenlabs new_lines=208
+  CHANGE ollama new_lines=80
+  OFFER ollama status=seen reason=already_reported
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=8 baseline=0 offers=0 reviews=2
+  REVIEW_ITEM id=6ea983e36e message=863
+  REVIEW_REQUIRED reason=offer_watch sent=863
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-5188ac28
+  REVIEW_ITEM id=3355b2d097 message=864
+  REVIEW_REQUIRED reason=offer_watch sent=864
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=0
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=0 protected=14 dynamic=1
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=207 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=120 nodate=0 nonai=4 dup=35 dup_other=0 kept=89 errors=2
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FEED_ERROR arxiv: HTTP 429 Rate exceeded.
+TELEGRAM channels=17 posts=324 pending=32 leads=7 nolink=0 nonai=1 denied=3 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1159,review:3 delivered=1162 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE Simon Willison - Prompt Injection | datasette-enrichments-re2 0.2a0 | already main: دستور جدید datasette llm به Datasette اضافه شد
+REVIEW_LEADS 6 separate_from_main=yes cap=none
+  REVIEW_ITEM id=7f18c03ebd message=865
+  REVIEW_REQUIRED reason=denied_link sent=865
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-577ae5d1
+REVIEW_DRAFT ArchiveTell | 🔥احتمالاً یک مدل جدید تصویر به زودی در ChatGPT قرار خواهد گرفت! | 586 chars
+  REVIEW_ITEM id=0bc73b0fa9 message=866
+  REVIEW_REQUIRED reason=denied_link sent=866
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-21142f7c
+REVIEW_DRAFT ArchiveTell | مدل GPT-6.3 با یک عکس، شما را در هر جای کره زمین پیدا می‌کند 😳 | 472 chars
+  REVIEW_ITEM id=d65a7d7c39 message=867
+  REVIEW_REQUIRED reason=denied_link sent=867
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-8282c758
+REVIEW_DRAFT ArchiveTell | 💬 شرکت OpenAI قابلیت تماس تلفنی را برای ChatGPT Dots در یک گروه کوچک آزمایش می‌کند | 419 chars
+  REVIEW_ITEM id=c947ae6025 message=868
+  REVIEW_REQUIRED reason=denied_link sent=868
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-68906ef5
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ ساخت آهنگ با زمزمه کردن ملودی با مدل جدید Lyria 4 گوگل | 635 chars
+  REVIEW_ITEM id=49d5c3e259 message=869
+  REVIEW_REQUIRED reason=denied_link sent=869
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-554a4cde
+REVIEW_DRAFT Hugging Face Daily Papers | Memory Enables Continual Improvement of Biomedical AI Agents | 1838 chars
+  REVIEW_DRAFT_QA FAIL title_words,category_fresh | $0.000382
+  REVIEW_ITEM id=a5df844c3b message=870
+  REVIEW_REQUIRED reason=research_paper sent=870
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-6c443d39
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD Mohammad_zammani | education | 🍉 ویژه یلدا
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=871 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-18/08-30-education/education.txt
+RELEVANCE candidates=81 kept=50 dropped=31
+  SKIP_NOT_AI Product Hunt | Hermes Mobile
+  SKIP_NOT_AI Artificial Analysis Articles | Introducing the Optima CLI: build and run evals from your terminal or coding agent
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Datasette Enrichments (Datasette Advent Day 16)
+  SKIP_NOT_AI Product Hunt | Vocci
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+  SKIP_NOT_AI Product Hunt | Bug Scouts
+  SKIP_NOT_AI TechCrunch | India’s deep tech ambitions collide with its VCs’ risk appetite
+  SKIP_NOT_AI TechCrunch | Tesla Cybercab crash in Texas comes amid robotaxi expansion
+  SKIP_NOT_AI ... +23 more
+DIVERSITY target=models queue=3 fresh=19 deferred=47 rejected=source_weekly:31
+  DIVERSITY_QUEUE models:دانیجت | Dunijet | models:Hugging Face Blog | tools:Simon Willison - Prompt Injection
+QUEUE_SKIPPED 55
+  QUEUE_SKIP source_weekly | The Decoder | Suspected AI-powered cyberattacks continue to hit the private sector and US government
+  QUEUE_SKIP source_weekly | ArchiveTell | یک برنامه‌نویس، یک سیستم هوش مصنوعی را مستقیماً در یک صفحه کلید مکانیکی تعبیه کرد😳
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic publishes hundreds of AI-generated biology hypotheses
+  QUEUE_SKIP source_weekly | TechCrunch | Mistral takes aim at China’s open AI dominance with two new models
+  QUEUE_SKIP source_weekly | TechCrunch | Claude will now let you trigger tasks and write emails by voice
+  QUEUE_SKIP source_weekly | TechCrunch | Nvidia’s board told to testify publicly about chip smuggling next year
+  QUEUE_SKIP source_weekly | The Decoder | Arm and Anthropic want one standard for AI agents in robotics and industry
+  QUEUE_SKIP source_weekly | TechCrunch | Suno’s new Spin feature lets users remix AI music without writing prompts
+  QUEUE_SKIP source_weekly | The Decoder | Google Finance lands on iPhone with AI answers about your portfolio
+  QUEUE_SKIP source_weekly | OpenAI News | Global post-election report
+  QUEUE_SKIP ... +45 more
+QUEUE_HELD 7
+  QUEUE_HOLD source_weekly | TechCrunch | Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
+  QUEUE_HOLD source_weekly | TechCrunch | Grok offered suicide advice to a man who gambled away his savings, lawsuit says
+  QUEUE_HOLD source_weekly | ArchiveTell | 😨 هوش مصنوعی، کسب‌وکار "آنلی‌فنز" را نابود کرد
+  QUEUE_HOLD source_weekly | TechCrunch | Lutnick stands by embattled Nvidia CEO Jensen Huang
+  QUEUE_HOLD source_weekly | The Decoder | Claude's new Quick Write feature lets you dictate into almost any desktop app
+  QUEUE_HOLD source_weekly | TechCrunch | Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China
+  QUEUE_HOLD source_weekly | OpenAI News | How Deutsche Telekom turns conversation into connection
+ATTEMPT 1/3 | deferred 0/3 دانیجت | Dunijet | انویدیا مدل Nemotron 3.5 Decision 8B رو رونمایی کرد؛ یه مدل متن‌باز که به‌جای چت کردن، | 0h
+  TOOL_LINK candidate https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+POST 1/2 status=sent category=models | QA 43/43 | $0.000669 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-18/08-30
+ATTEMPT 2/3 | deferred 0/3 Hugging Face Blog | Adding segmentation and text-free pointing to vLLM for Molmo 3 | 0.1h
+  TOOL_LINK candidate https://github.com/allenai/molmo3-vllm | score 38
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://github.com/allenai/molmo3-vllm
+  SLOT_GAP_WAIT 707s
+POST 2/2 status=sent category=tools | QA 43/43 | $0.000663 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-18/08-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003503 | post $0.000663 | tokens 72932
+TITLE پشتیبانی vLLM از مدل Molmo 3 با قابلیت اشاره و بخش‌بندی
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-18/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.000669 | مدل تصمیم‌گیری ۸ میلیاردی انویدیا منتشر شد
+  POST tools | sent | $0.000663 | پشتیبانی vLLM از مدل Molmo 3 با قابلیت اشاره و بخش‌بندی
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-18T05:14:46Z
+# گزارش روزانه 2026-12-18 (جمعه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.001332
+- توکن: 24948
+- میانگین هر پست ارسال‌شده: $0.000666
+
+## سهمیه هفتگی (هفته 2026-12-12)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 14 | 31 | 17 |
+| مدل‌ها و پژوهش | 13 | 24 | 11 |
+| امنیت و حریم خصوصی | 5 | 11 | 6 |
+| کسب‌وکار و بازار | 8 | 11 | 3 |
+| مجموع | 40 | 77 | 37 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000669 | 12469 | مدل تصمیم‌گیری ۸ میلیاردی انویدیا منتشر شد |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000663 | 12479 | پشتیبانی vLLM از مدل Molmo 3 با قابلیت اشاره و بخش‌بندی |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 8
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 5، مقاله پژوهشی منتخب 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 49
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-18.md
+SOURCE_STATUS 2026-12-18T05:14:46Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-18.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — جمعه ۲۷ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 345 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 49
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 0 کنارگذاشته (1 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50228901293
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
