@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T18:29:09.007Z",
+  "updatedAt": "2026-12-18T19:31:55.643Z",
   "seen": {
     "offerwatch:2af0ba0f0a7d95c6": {
       "at": "2026-11-19T11:26:07.203Z",
@@ -26353,358 +26353,63 @@
       "title": "🤖مدل جدید گوگل اومد و فقط یه ماه بعد از مدل قبلی، جاش رو گرفت",
       "url": "https://www.aialphabet.ir/gemini-helium",
       "benchmark": true
+    },
+    "url:ca29de21c77d1be7": {
+      "at": "2026-12-18T19:31:45.981Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks"
+    },
+    "title:ff22e5acdc43cd51": {
+      "at": "2026-12-18T19:31:45.981Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks"
+    },
+    "url:18ce77869fe9d0d4": {
+      "at": "2026-12-18T19:31:52.426Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16"
+    },
+    "title:0711c32e0323db74": {
+      "at": "2026-12-18T19:31:52.426Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16"
+    },
+    "url:3ca93efdfa3c5790": {
+      "at": "2026-12-18T19:31:55.639Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
+    },
+    "title:552e0d260fad835b": {
+      "at": "2026-12-18T19:31:55.639Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-18T23:00+03:30",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
     }
   },
   "deferred": {
-    "defer:url:5956159c363735e0": {
-      "id": "defer:url:5956159c363735e0",
-      "at": "2026-12-18T05:02:29.968Z",
-      "firstAt": "2026-12-18T05:02:29.968Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5956159c363735e0",
-        "title:430383504a629b48"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "canonical": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
-        "published": "Thu, 17 Dec 2026 20:52:29 +0000",
-        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "images": [],
-        "ageHours": 8.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:5956159c363735e0",
-          "title:430383504a629b48"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a6956d85716c0f69": {
-      "id": "defer:url:a6956d85716c0f69",
-      "at": "2026-12-18T08:01:49.471Z",
-      "firstAt": "2026-12-18T08:01:49.471Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:a6956d85716c0f69",
-        "title:86347de80dd7fb2b"
-      ],
-      "canonical": "https://github.com/Leonxlnx/cinetic",
-      "title": "😎 تبلیغات ویدیویی را مستقیماً در Claude Code و Codex تولید کنید",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "😎 تبلیغات ویدیویی را مستقیماً در Claude Code و Codex تولید کنید",
-        "link": "https://github.com/Leonxlnx/cinetic",
-        "canonical": "https://github.com/Leonxlnx/cinetic",
-        "messageText": "😎 تبلیغات ویدیویی را مستقیماً در Claude Code و Codex تولید کنید\n\nمهارت (اسکیل) Cinetic v3 منتشر شد، که به‌طور خاص برای طراحی گرافیکی متحرک (موشن دیزاین) ایجاد شده است.\n\nما یک خلاصه را به این سیستم می‌دهیم و آن سیستم یک فیلمنامه می‌نویسد، انیمیشن‌ها را ایجاد می‌کند و تدوین را با موسیقی هماهنگ می‌کند. در نهایت، یک ویدیو آماده با کیفیت 1080p و کد منبع قابل ویرایش را دریافت می‌کنیم.\n\nپروژه‌ها را به صورت حرفه‌ای تبلیغ کنید😎\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤10🔥1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9211",
-        "published": "2026-12-18T07:26:44+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/Leonxlnx/cinetic"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:a6956d85716c0f69",
-          "title:86347de80dd7fb2b"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9211,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:bfb1dfb3f52ab1a9": {
-      "id": "defer:url:bfb1dfb3f52ab1a9",
-      "at": "2026-12-18T08:01:49.472Z",
-      "firstAt": "2026-12-18T08:01:49.472Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:bfb1dfb3f52ab1a9",
-        "title:faec9997a61bc3a5"
-      ],
-      "canonical": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "candidate": {
-        "sourceId": "huggingface-blog",
-        "sourceName": "Hugging Face Blog",
-        "sourceType": "official_blog",
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "canonical": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "published": "Fri, 18 Dec 2026 05:00:13 GMT",
-        "summary": "",
-        "messageText": "",
-        "leadPostUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "images": [],
-        "ageHours": 3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:bfb1dfb3f52ab1a9",
-          "title:faec9997a61bc3a5"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:902ef6036dced0f2": {
-      "id": "defer:url:902ef6036dced0f2",
-      "at": "2026-12-18T08:01:49.472Z",
-      "firstAt": "2026-12-18T08:01:49.472Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:902ef6036dced0f2",
-        "title:d594caee6bb4c622"
-      ],
-      "canonical": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-      "title": "MAO",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "MAO",
-        "link": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-        "canonical": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-        "published": "2026-12-16T08:06:52-08:00",
-        "summary": "<p> MAO is a desktop app for multi-agent coding </p> <p> <a href=\"https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365604?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-        "images": [],
-        "ageHours": 39.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:902ef6036dced0f2",
-          "title:d594caee6bb4c622"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:78f8c504bb7bc87e": {
-      "id": "defer:url:78f8c504bb7bc87e",
-      "at": "2026-12-18T08:01:49.472Z",
-      "firstAt": "2026-12-18T08:01:49.472Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:78f8c504bb7bc87e",
-        "title:fc72fc2008805f5a"
-      ],
-      "canonical": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "candidate": {
-        "sourceId": "google-ai-blog",
-        "sourceName": "Google AI Blog",
-        "sourceType": "official_blog",
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "canonical": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-        "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-        "messageText": "",
-        "leadPostUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "images": [
-          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
-        ],
-        "ageHours": 15,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:78f8c504bb7bc87e",
-          "title:fc72fc2008805f5a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5e983ce21c6d0b6c": {
-      "id": "defer:url:5e983ce21c6d0b6c",
-      "at": "2026-12-18T10:32:51.505Z",
-      "firstAt": "2026-12-18T10:32:51.505Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:5e983ce21c6d0b6c",
-        "title:24d3415eb8b90a9a"
-      ],
-      "canonical": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-        "canonical": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
-        "published": "Fri, 18 Dec 2026 08:55:23 +0000",
-        "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png"
-        ],
-        "ageHours": 1.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:5e983ce21c6d0b6c",
-          "title:24d3415eb8b90a9a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:3ca93efdfa3c5790": {
-      "id": "defer:url:3ca93efdfa3c5790",
-      "at": "2026-12-18T10:32:51.506Z",
-      "firstAt": "2026-12-18T10:32:51.506Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:3ca93efdfa3c5790",
-        "title:552e0d260fad835b"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "title": "Quoting Gilad Edelman",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Quoting Gilad Edelman",
-        "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "canonical": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-        "published": "2026-12-18T00:27:27+00:00",
-        "summary": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\">Gilad Edelman</a>, The Literary Industry Is Destroying Its Own Credibility</p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/writing\">writing</a>, <a href=\"https://simonwillison.net/tags/ai-misuse\">ai-misuse</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "images": [],
-        "ageHours": 10.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:3ca93efdfa3c5790",
-          "title:552e0d260fad835b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:fcf327afe5310e74": {
       "id": "defer:url:fcf327afe5310e74",
       "at": "2026-12-18T10:32:51.506Z",
@@ -26798,156 +26503,6 @@
         "keys": [
           "url:a9e79e8ade0e8634",
           "title:dded6489c5e0528a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0c113c9069004a96": {
-      "id": "defer:url:0c113c9069004a96",
-      "at": "2026-12-18T10:32:51.506Z",
-      "firstAt": "2026-12-18T10:32:51.506Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:0c113c9069004a96",
-        "title:f9d9531432989353"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "title": "xkcd 3338: Internet Friends",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "xkcd 3338: Internet Friends",
-        "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-        "canonical": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-        "published": "2026-12-16T22:17:40+00:00",
-        "summary": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p> Today's xkcd is beautiful, and worth spending some time with (it's a long one). <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p> <p>Tags: <a href=\"https://simonwillison.net/tags/internet-history\">internet-history</a>, <a href=\"https://simonwillison.net/tags/xkcd\">xkcd</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-        "images": [],
-        "ageHours": 36.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:0c113c9069004a96",
-          "title:f9d9531432989353"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:96476df30ebad320": {
-      "id": "defer:url:96476df30ebad320",
-      "at": "2026-12-18T10:32:51.506Z",
-      "firstAt": "2026-12-18T10:32:51.506Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:96476df30ebad320",
-        "title:1cd6965ea632148d"
-      ],
-      "canonical": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-        "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-        "canonical": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
-        "published": "Wed, 16 Dec 2026 12:15:53 +0000",
-        "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-500x500-1797375604.jpg"
-        ],
-        "ageHours": 46.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:96476df30ebad320",
-          "title:1cd6965ea632148d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d4039e83d79fc053": {
-      "id": "defer:url:d4039e83d79fc053",
-      "at": "2026-12-18T10:32:51.506Z",
-      "firstAt": "2026-12-18T10:32:51.506Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:d4039e83d79fc053",
-        "title:65d94800e2453b5c"
-      ],
-      "canonical": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-        "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-        "canonical": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-        "published": "Tue, 15 Dec 2026 18:49:20 +0000",
-        "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-500x500.jpeg"
-        ],
-        "ageHours": 63.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:d4039e83d79fc053",
-          "title:65d94800e2453b5c"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27278,52 +26833,6 @@
         "keys": [
           "url:7fd20ec41babe55c",
           "title:da765d7e9b6db50d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:18ce77869fe9d0d4": {
-      "id": "defer:url:18ce77869fe9d0d4",
-      "at": "2026-12-18T13:31:52.902Z",
-      "firstAt": "2026-12-18T13:31:52.902Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:18ce77869fe9d0d4",
-        "title:0711c32e0323db74"
-      ],
-      "canonical": "https://www.producthunt.com/products/meridian-16",
-      "title": "Inflow AI",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "Inflow AI",
-        "link": "https://www.producthunt.com/products/meridian-16",
-        "canonical": "https://www.producthunt.com/products/meridian-16",
-        "published": "2026-12-17T05:48:13-08:00",
-        "summary": "<p> Bring AI to every text field for context aware output </p> <p> <a href=\"https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367462?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/meridian-16",
-        "images": [],
-        "ageHours": 23.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:18ce77869fe9d0d4",
-          "title:0711c32e0323db74"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28810,6 +28319,582 @@
         "keys": [
           "url:21f8014500f758da",
           "title:f72bfb59f260d4ef"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3aab3c32568a23d0": {
+      "id": "defer:url:3aab3c32568a23d0",
+      "at": "2026-12-18T19:31:47.839Z",
+      "firstAt": "2026-12-18T19:31:47.839Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:3aab3c32568a23d0",
+        "title:72e0cd177c91d55e"
+      ],
+      "canonical": "https://dunijet.ir/blog/claude-duet",
+      "title": "وادار کلاد دوئت (Claude Duet) به کدنویسی + ۵۰۰ دلار کردیت Opus رایگان در هفته",
+      "candidate": {
+        "sourceId": "tg-dunijet-ai",
+        "sourceName": "دانیجت | Dunijet",
+        "sourceType": "telegram_channel",
+        "title": "وادار کلاد دوئت (Claude Duet) به کدنویسی + ۵۰۰ دلار کردیت Opus رایگان در هفته",
+        "link": "https://dunijet.ir/blog/claude-duet",
+        "canonical": "https://dunijet.ir/blog/claude-duet",
+        "messageText": "وادار کلاد دوئت (Claude Duet) به کدنویسی + ۵۰۰ دلار کردیت Opus رایگان در هفته\n\nیه مقاله به درد بخور رفت رو سایت اقااااا\n\n❤2",
+        "leadPostUrl": "https://t.me/dunijet_ai/2727",
+        "published": "2026-12-18T19:10:55+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/vN-tNfbaesmnPK8ykuK9eA8z5Fl0D3_UfSqUESbyzxZLTfmkcQMNGZ15hK-Vqu4TK-Viem8Jg0R766L8ZSyD9x7Hwv7tKX_o8LChvu559sD_qdxkF8HhCUATaqEvXdkMkNa1DwEqKDGeAl28yQszOlp5Av7NFBMy1TzLij4rhwh3dEN4AmYMSeXt1P_MDDq9new9amZLs5yHK6KKqyTFRdQ0bEkyADqsscrDGXPCa0N9WDLdbxhxFNW4-dA_8BZ3BsDqjpuAsrVZ7PY7k4mucYL9bEMHB_c_6WTRK92Gn34nKBtqpWEipUiwriwF3wE5mt0uYmovyMX0dEqLDPAHdw.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://dunijet.ir/blog/claude-duet"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models",
+          "security",
+          "business"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:3aab3c32568a23d0",
+          "title:72e0cd177c91d55e"
+        ],
+        "leadSource": "dunijet_ai",
+        "leadMessageId": 2727,
+        "leadChannelUrl": "https://t.me/dunijet_ai",
+        "sourceFocus": "news",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:496e24f305498e1d": {
+      "id": "defer:url:496e24f305498e1d",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:496e24f305498e1d",
+        "title:f502b16eb343366f"
+      ],
+      "canonical": "https://github.com/anthropics/rattle",
+      "title": "شرکت Anthropic زبان برنامه‌نویسی خود را معرفی کرد: Rattle 🤔",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "شرکت Anthropic زبان برنامه‌نویسی خود را معرفی کرد: Rattle 🤔",
+        "link": "https://github.com/anthropics/rattle",
+        "canonical": "https://github.com/anthropics/rattle",
+        "messageText": "شرکت Anthropic زبان برنامه‌نویسی خود را معرفی کرد: Rattle 🤔\n\nتوسعه‌دهندگان Claude، زبان Rust را به عنوان پایه انتخاب کرده‌اند و قابلیتی را اضافه کرده‌اند که امکان اثبات ریاضی صحت برنامه‌ها را تا سطح کد ماشین فراهم می‌کند.\n\nهدف، افزایش سرعت کامپایل تا 10 برابر سریع‌تر از Rust در حالت دیباگ، در حالی که عملکرد بالای برنامه‌ها را حفظ می‌کند.\nدر Anthropic معتقدند که اعتبارسنجی رسمی، زمانی که بیشتر کدها توسط شبکه‌های عصبی نوشته شوند، از اهمیت حیاتی برخوردار خواهد شد.\n\nبرنامه‌نویسی با استفاده از اثبات‌های ریاضی در GitHub 🤒\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤10🔥1🫡1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9230",
+        "published": "2026-12-18T19:26:53+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/mnvvwBfz7cYEDWbmLIFLFKe_FcuuVDmaDYLeXVAiZnf__Ky9kJkgbgMAdt0srtsfnWDXEhGajYDYcF2Hzbt0HTbsebGY1qavFMedIHayNRnUJN9hVGD9wq9FGKzM2hHuCnfQ399K0cNIOaRkmTS0jgHeAWmDW1AN8vQ-SH5eOJziMeOH1d2IJ_MgENEQXpTKIQKUtjZbx2W7d9svmKWAia07u_6otNzdY0nY9U6OpvF7kGMsj7JX4tarMFm25UyaCP5wVtxFuvuqQeQ0z-MIyjhyOgC0leVGqDdMu6mrsqWEYxSKNw7cZDeJ9iQdrD12TbjqaW10aItv9vuEwQs4_A.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/anthropics/rattle"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:496e24f305498e1d",
+          "title:f502b16eb343366f"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9230,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:5533fb0098f2f479": {
+      "id": "defer:url:5533fb0098f2f479",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:5533fb0098f2f479",
+        "title:050c699e4f5687d4"
+      ],
+      "canonical": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+        "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "canonical": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+        "published": "Fri, 18 Dec 2026 18:34:29 +0000",
+        "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:5533fb0098f2f479",
+          "title:050c699e4f5687d4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:90732c7d18e0c6a6": {
+      "id": "defer:url:90732c7d18e0c6a6",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:90732c7d18e0c6a6",
+        "title:3d172768f139f97c"
+      ],
+      "canonical": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "canonical": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+        "published": "Fri, 18 Dec 2026 17:00:22 +0000",
+        "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg"
+        ],
+        "ageHours": 2.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:90732c7d18e0c6a6",
+          "title:3d172768f139f97c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:6dbaaf2820c5bc2b": {
+      "id": "defer:url:6dbaaf2820c5bc2b",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:6dbaaf2820c5bc2b",
+        "title:a664b0b2ea4ac0b1"
+      ],
+      "canonical": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "canonical": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+        "published": "Fri, 18 Dec 2026 16:33:45 +0000",
+        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg"
+        ],
+        "ageHours": 3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:6dbaaf2820c5bc2b",
+          "title:a664b0b2ea4ac0b1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2a479877d2b07d12": {
+      "id": "defer:url:2a479877d2b07d12",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:2a479877d2b07d12",
+        "title:abee08fe0c28f98b"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "canonical": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "images": [],
+        "ageHours": 18,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:2a479877d2b07d12",
+          "title:abee08fe0c28f98b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7229c1f3964c7c45": {
+      "id": "defer:url:7229c1f3964c7c45",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:7229c1f3964c7c45",
+        "title:fe0cf3419d2a2d6a"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "canonical": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+        "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "images": [],
+        "ageHours": 21.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:7229c1f3964c7c45",
+          "title:fe0cf3419d2a2d6a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:7c15b92f8f920c91": {
+      "id": "defer:url:7c15b92f8f920c91",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:7c15b92f8f920c91",
+        "title:bf07bd7d437f3c3a"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "canonical": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+        "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "images": [],
+        "ageHours": 23.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:7c15b92f8f920c91",
+          "title:bf07bd7d437f3c3a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:b9e09e746230010f": {
+      "id": "defer:url:b9e09e746230010f",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:b9e09e746230010f",
+        "title:0903a9b30302b739"
+      ],
+      "canonical": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "canonical": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "images": [],
+        "ageHours": 67.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:b9e09e746230010f",
+          "title:0903a9b30302b739"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ee706ac258555a12": {
+      "id": "defer:url:ee706ac258555a12",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ee706ac258555a12",
+        "title:e9694beef2c76760"
+      ],
+      "canonical": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "candidate": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "sourceType": "official_blog",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "canonical": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "published": "Thu, 17 Dec 2026 17:52:43 GMT",
+        "summary": "",
+        "messageText": "",
+        "leadPostUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "images": [],
+        "ageHours": 25.6,
+        "aiHint": true,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ee706ac258555a12",
+          "title:e9694beef2c76760"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e5289e3843955dea": {
+      "id": "defer:url:e5289e3843955dea",
+      "at": "2026-12-18T19:31:47.840Z",
+      "firstAt": "2026-12-18T19:31:47.840Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:e5289e3843955dea",
+        "title:0dec25f439fb083b"
+      ],
+      "canonical": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+        "canonical": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+        "published": "Fri, 18 Dec 2026 17:59:32 +0000",
+        "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-500x500.jpg"
+        ],
+        "ageHours": 1.5,
+        "aiHint": false,
+        "aiCentral": false,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:e5289e3843955dea",
+          "title:0dec25f439fb083b"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37007,6 +37092,14 @@
       "model": "DeepSeek-V4-Flash",
       "fallback": null,
       "qa": "43/43"
+    },
+    "2026-12-18T23:00+03:30": {
+      "at": "2026-12-18T19:31:55.639Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0014623112,
+      "tokens": 18664,
+      "posts": []
     }
   },
   "published": [
@@ -42437,116 +42530,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9228,
-      "last_at": "2026-12-18T16:31:20+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "last_id": 9230,
+      "last_at": "2026-12-18T19:26:53+00:00",
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "ai_farshad": {
       "last_id": 6678,
       "last_at": "2026-12-18T15:38:02+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "Mohammad_zammani": {
       "last_id": 7421,
       "last_at": "2026-12-18T17:17:38+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "techiin_ir": {
-      "last_id": 21099,
-      "last_at": "2026-12-17T10:05:57+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "last_id": 21101,
+      "last_at": "2026-12-17T10:07:28+00:00",
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "mgh_mobin": {
       "last_id": 582,
       "last_at": "2026-12-17T08:54:16+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "web3nabu": {
-      "last_id": 2270,
-      "last_at": "2026-12-18T17:43:50+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "last_id": 2273,
+      "last_at": "2026-12-18T19:28:32+00:00",
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "asrnovin_ir": {
       "last_id": 11679,
       "last_at": "2026-12-18T17:35:56+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "shayanode": {
       "last_id": 354,
       "last_at": "2026-12-17T09:26:17+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "codecloude": {
       "last_id": 2703,
       "last_at": "2026-12-18T09:27:35+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "dunijet_ai": {
-      "last_id": 2726,
-      "last_at": "2026-12-18T15:54:23+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "last_id": 2727,
+      "last_at": "2026-12-18T19:10:55+00:00",
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "miladxtalks": {
       "last_id": 269,
       "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "MatinSenPaii": {
       "last_id": 6109,
       "last_at": "2026-12-17T06:36:01+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     },
     "thenimaonAI": {
       "last_id": 724,
       "last_at": "2026-12-18T08:46:33+00:00",
-      "checked_at": "2026-12-18T18:15:53.649Z"
+      "checked_at": "2026-12-18T19:31:09.321Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-04|tg-archive-tell|https://t.me/ArchiveTell/8766",
-      "date": "2026-12-04",
-      "at": "2026-12-04T19:30:55.787Z",
-      "source": "tg-archive-tell",
-      "title": "انویدیا و اسپیس‌اکس مراکز داده را به فضا می‌برند: معرفی «کایبر گلکسی» (Kyber Galaxy)",
-      "url": "https://t.me/ArchiveTell/8766",
-      "reason": "denied_link",
-      "slot": "2026-12-04T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-04|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7327",
-      "date": "2026-12-04",
-      "at": "2026-12-04T19:30:55.787Z",
-      "source": "tg-mohammad-zammani",
-      "title": "🤖 ​آنتروپیک داره ظاهر جدید نسخه وب کلود رو به صورت بتا منتشر می‌کنه؛ تغییری که",
-      "url": "https://t.me/Mohammad_zammani/7327",
-      "reason": "denied_link",
-      "slot": "2026-12-04T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-05|offer-watch:perq|https://perq.sh/",
       "date": "2026-12-05",
@@ -47276,7 +47345,7 @@
       "title": "دسترسی کارمندان دولتی کالیفرنیا به ChatGPT فراهم شد",
       "firstSeen": "2026-12-05T08:01:02.006Z",
       "publishedAt": "2026-12-05T08:01:02.006Z",
-      "lastCheck": "2026-12-18T13:31:08.928Z",
+      "lastCheck": "2026-12-18T19:31:09.321Z",
       "status": "active",
       "misses": 0
     },
@@ -47287,7 +47356,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-18T13:31:08.928Z",
+      "lastCheck": "2026-12-18T19:31:09.321Z",
       "status": "active",
       "misses": 0
     }
