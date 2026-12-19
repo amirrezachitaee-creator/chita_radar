@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:31:02.464Z",
+  "updatedAt": "2026-12-19T17:01:03.418Z",
   "lastStatusDate": "2026-12-18",
   "lastStatusAt": "2026-12-18T19:31:56.449Z",
   "sources": {
@@ -850,18 +850,18 @@
       "protected": false,
       "status": "active",
       "reason": "ok",
-      "score": 0.9667,
+      "score": 0.9677,
       "negativeRate": 0,
       "counts": {
         "rejects": 0,
         "rewrites": 0,
         "manualPublishes": 0,
-        "autoPublishes": 28,
-        "publishes": 28,
-        "decisions": 28
+        "autoPublishes": 29,
+        "publishes": 29,
+        "decisions": 29
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-16T08:13:39.647Z",
+      "lastEventAt": "2026-12-19T13:44:17.178Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",
@@ -1579,18 +1579,18 @@
       "protected": false,
       "status": "active",
       "reason": "ok",
-      "score": 0.5714,
+      "score": 0.6667,
       "negativeRate": 0.5,
       "counts": {
         "rejects": 0,
         "rewrites": 1,
         "manualPublishes": 0,
-        "autoPublishes": 1,
-        "publishes": 1,
-        "decisions": 2
+        "autoPublishes": 2,
+        "publishes": 2,
+        "decisions": 3
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-18T18:29:09.003Z",
+      "lastEventAt": "2026-12-19T13:32:15.980Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",

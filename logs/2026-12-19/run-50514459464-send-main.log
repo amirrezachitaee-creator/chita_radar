@@ -1,0 +1,219 @@
+RUN 50514459464 | send/main | slot auto | 2026-12-19T17:01:03Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-19T20:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 2/31 | models 3/24 | security 1/11 | business 0/11
+DAILY 6/11
+DIVERSITY_TARGET tools | slot 20:30
+DEFERRED_POOL 48
+  DEFERRED source_daily | try 0/3 | 🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی
+  DEFERRED source_consecutive | try 0/3 | 🍎 اپل یک مدل زبانی بزرگ (LLM) جدید برای تولید مدل‌های سه بعدی منتشر کرده است.
+  DEFERRED source_consecutive | try 0/3 | هوش مصنوعی در ریاضیات؛ دستاورد بزرگ سال به انتخاب نشریه Science
+  DEFERRED source_consecutive | try 0/3 | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+  DEFERRED category_consecutive | try 0/3 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+DEFERRED_BENCHMARK 11 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 45h | 💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست
+  DEFERRED_BENCHMARK category_consecutive | expires 43h | Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 31h | Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task
+  DEFERRED_BENCHMARK category_consecutive | expires 31h | TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks
+  DEFERRED_BENCHMARK category_consecutive | expires 26h | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+  DEFERRED_BENCHMARK category_consecutive | expires 26h | Joint Discrete Diffusion
+  DEFERRED_BENCHMARK category_consecutive | expires 26h | FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+  DEFERRED_BENCHMARK category_consecutive | expires 26h | Executable annotations of SAE features
+  DEFERRED_BENCHMARK category_consecutive | expires 26h | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+  DEFERRED_BENCHMARK category_consecutive | expires 7h EXPIRING | Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 7h EXPIRING | Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index
+SOURCE_DISCOVERY already_ran date=2026-12-19 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=196 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=0 stale=105 nodate=0 nonai=2 dup=25 dup_other=0 kept=85 errors=4
+  FEED_ERROR huggingface-blog: HTTP 429 <!DOCTYPE html> <html class="" lang="en"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-wi
+  API_ERROR hf-papers: HTTP 429 <!DOCTYPE html> <html class="" lang="en"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-wi
+  FEED_ERROR arstechnica-ai: HTTP 403 <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html> <!-- a p
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=325 pending=30 leads=9 nolink=2 nonai=1 denied=2 promo=1 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1165,review:2 delivered=1167 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE Simon Willison - Prompt Injection | llm-openai-via-codex 0.1a1 | already main: پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد
+  STORY_DUPLICATE OpenAI News | Market beyond your means | already main: پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد
+DEFERRED_STORY_DUPLICATES 2 skipped=worked_story
+  DEFERRED_DUPLICATE Simon Willison - Prompt Injection | llm-openai-via-codex 0.1a1 | already main: پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد
+  DEFERRED_DUPLICATE OpenAI News | Market beyond your means | already main: پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=a17df0047b message=909
+  REVIEW_REQUIRED reason=denied_link sent=909
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-0999b53e
+REVIEW_DRAFT Code.Cloud | کـــد کلاد | ⚠️ مدل‌های Seedance 2.6 و 2.6 Flash رسماً به CapCut اضافه شدند! 🔥 | 879 chars
+  REVIEW_ITEM id=c66d3ba6ae message=910
+  REVIEW_REQUIRED reason=denied_link sent=910
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-5642dae2
+  REVIEW_ITEM id=f700b2b218 message=911
+  REVIEW_REQUIRED reason=denied_link sent=911
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-64a0b472
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | به جای ویندوز اینبار اندروید 17 روی کامپیوتر نصب کردم که واقعا خفن بود
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=912 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-education/education.txt
+RELEVANCE candidates=79 kept=42 dropped=37
+  SKIP_NOT_AI TechCrunch | Cybersecurity leaders are not alright
+  SKIP_NOT_AI Product Hunt | HeyGen Identity Vault
+  SKIP_NOT_AI Google Project Zero | Concurrency in the Linux IP stack using RSS and IP fragmentation
+  SKIP_NOT_AI Artificial Analysis Articles | Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters
+  SKIP_NOT_AI arXiv | CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+  SKIP_NOT_AI arXiv | Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+  SKIP_NOT_AI arXiv | What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+  SKIP_NOT_AI Product Hunt | Wring 2.0
+  SKIP_NOT_AI ... +29 more
+DIVERSITY target=tools queue=6 fresh=14 deferred=46 rejected=source_daily:19,source_consecutive:11,category_consecutive:19
+  DIVERSITY_QUEUE tools:Product Hunt | tools:Google AI Blog | tools:Code.Cloud | کـــد کلاد | tools:MatinSenPaii | tools:آموزش هوش مصنوعی | ابزار و پرامپت | tools:KDnuggets
+QUEUE_SKIPPED 53
+  QUEUE_SKIP source_daily | ArchiveTell | 🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی
+  QUEUE_SKIP source_daily | ArchiveTell | 🍎 اپل یک مدل زبانی بزرگ (LLM) جدید برای تولید مدل‌های سه بعدی منتشر کرده است.
+  QUEUE_SKIP source_daily | ArchiveTell | هوش مصنوعی در ریاضیات؛ دستاورد بزرگ سال به انتخاب نشریه Science
+  QUEUE_SKIP source_daily | TechCrunch | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+  QUEUE_SKIP source_daily | TechCrunch | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+  QUEUE_SKIP source_daily | TechCrunch | Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI adds live video chat to ChatGPT
+  QUEUE_SKIP category_consecutive | Google AI Blog | Google’s 2026 year in review: Research breakthroughs for the agentic era
+  QUEUE_SKIP source_daily | ArchiveTell | بررسی علت کندی عملکرد ربات‌ها — انویدیا ابزار AutoFA را به صورت متن‌باز منتشر کرد، این
+  QUEUE_SKIP source_consecutive | The Decoder | UK Parliament isn't letting Anthropic off the hook over that redacted METR report
+  QUEUE_SKIP ... +43 more
+QUEUE_HELD 10
+  QUEUE_HOLD source_consecutive | The Decoder | OpenAI launches Skydive to let ChatGPT control computers via live video
+  QUEUE_HOLD source_consecutive | The Decoder | Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level
+  QUEUE_HOLD source_daily | ArchiveTell | 🎙 دسترسی رایگان به Gemini Live و Live Duplex از طریق API
+  QUEUE_HOLD source_consecutive | The Decoder | Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows
+  QUEUE_HOLD source_consecutive | The Decoder | US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases
+  QUEUE_HOLD source_consecutive | The Decoder | Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race
+  QUEUE_HOLD source_consecutive | The Decoder | Google Deepmind safety researcher steps down, warns we could lose control of AI
+  QUEUE_HOLD source_consecutive | The Decoder | Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory
+  QUEUE_HOLD source_consecutive | The Decoder | GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation
+  QUEUE_HOLD category_consecutive | arXiv | Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility
+ATTEMPT 1/6 | deferred 0/3 Product Hunt | Perplexity for Engineering | 38.7h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 320 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | خبر فقط یک جمله تبلیغاتی درباره یک محصول است و هیچ جزئیات، عدد یا محتوای قابل استنادی ندارد.
+ATTEMPT 2/6 | deferred 1/3 Google AI Blog | Try the new Google Finance app on iOS for real-time market data and instant insights. | 39h
+  DEFERRED thin_content | try 2/3
+  THIN_CONTENT 246 chars
+ATTEMPT 3/6 Code.Cloud | کـــد کلاد | بالاخره Skydive به نسخه ویندوز ChatGPT هم رسید! 🔥 | 3.4h
+  TOOL_LINK candidate https://chatgpt.com/download/ | score 100
+  MODEL DeepSeek-V4-Flash | image forbidden_alt
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://chatgpt.com/download/
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000502 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/20-30
+ATTEMPT 4/6 MatinSenPaii | اپ OpenCode از Electron خداحافظی کرده و رفته روی Rust، می‌گه تا ۱۰۰ برابر سریع‌تر شده | 0h
+  TOOL_LINK candidate https://github.com/anomalyco/opencode | score 22
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  REVIEW_ITEM id=8c28e27371 message=913
+  REVIEW_REQUIRED reason=tool_incomplete sent=913
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-a510a314
+  QA_FAILED ai_relevance,title_words,category_fresh | score 39/43
+ATTEMPT 5/6 آموزش هوش مصنوعی | ابزار و پرامپت | 💈 کدوم مدل مو بیشتر به چهره‌ات میاد؟ قبل از رفتن به آرایشگاه امتحانش کن! | 3h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=26c3c4771a message=914
+  REVIEW_REQUIRED reason=model_skip sent=914
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/20-30-43349f82
+  MODEL_SKIP off_topic | این ورودی یک پرامپت برای تولید تصویر است، نه خبر مرتبط با هوش مصنوعی.
+ATTEMPT 6/6 KDnuggets | You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing | 4h
+  TOOL_LINK candidate https://chatgpt.com/plugins/scispace | score 46
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP promo | این مطلب یک لیست شخصی از پلاگین‌هاست که در قالب مقاله تبلیغاتی نوشته شده و خبر مشخصی ندارد.
+RESULT SENT category=tools | offer=no | image=no | QA 42/43 | cost $0.003050 | post $0.000502 | tokens 70749
+TITLE اپ دسکتاپ ChatGPT با دسترسی به ایمیل و اسکرین‌شات منتشر شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/20-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000502 | اپ دسکتاپ ChatGPT با دسترسی به ایمیل و اسکرین‌شات منتشر شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-19T17:02:38Z
+# گزارش روزانه 2026-12-19 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 7 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 7
+
+## آمار روز
+- پست ارسال‌شده: 7 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 20
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.006041
+- توکن: 125559
+- میانگین هر پست ارسال‌شده: $0.000863
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 3 | 31 | 28 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 7 | 77 | 70 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000543 | 11508 | مدل Gemini Helium گوگل معرفی شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001041 | 25206 | GPT-Live-1.2 با ویدیوی همزمان معرفی شد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000362 | 10310 | آنتروپیک زبان برنامه‌نویسی Rattle را اوپن سورس کرد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002132 | 23059 | شکایت از Grok به خاطر توصیه به خودکشی |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000366 | 10399 | پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد |
+| 17:00 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.001096 | 25052 | مدل جدید Gemini Helium گوگل معرفی شد |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000502 | 20025 | اپ دسکتاپ ChatGPT با دسترسی به ایمیل و اسکرین‌شات منتشر شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 20
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 13، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 1، مدل این مورد را رد کرد 2، جزئیات ابزار کامل نشد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-19.md
+SOURCE_STATUS 2026-12-19T17:02:38Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-19.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۲۸ آذر ۱۴۰۵
+پست امروز: 7 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 7
+صف بازبینی: 235 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50514459464
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
