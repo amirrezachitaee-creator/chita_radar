@@ -1,0 +1,102 @@
+RUN 50495864261 | send/main | slot auto | 2026-12-19T13:57:53Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-19T17:00+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 2/31 | models 3/24 | security 1/11 | business 0/11
+DAILY 6/11
+DIVERSITY_TARGET models | slot 17:00
+DEFERRED_POOL 49
+  DEFERRED source_daily | try 0/3 | 🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی
+  DEFERRED source_consecutive | try 0/3 | 🍎 اپل یک مدل زبانی بزرگ (LLM) جدید برای تولید مدل‌های سه بعدی منتشر کرده است.
+  DEFERRED source_consecutive | try 0/3 | هوش مصنوعی در ریاضیات؛ دستاورد بزرگ سال به انتخاب نشریه Science
+  DEFERRED source_consecutive | try 0/3 | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+  DEFERRED category_consecutive | try 0/3 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+DEFERRED_BENCHMARK 11 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 48h | 💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست
+  DEFERRED_BENCHMARK category_consecutive | expires 46h | Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 34h | Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task
+  DEFERRED_BENCHMARK category_consecutive | expires 34h | TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks
+  DEFERRED_BENCHMARK category_consecutive | expires 29h | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+  DEFERRED_BENCHMARK category_consecutive | expires 29h | Joint Discrete Diffusion
+  DEFERRED_BENCHMARK category_consecutive | expires 29h | FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+  DEFERRED_BENCHMARK category_consecutive | expires 29h | Executable annotations of SAE features
+  DEFERRED_BENCHMARK category_consecutive | expires 29h | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+  DEFERRED_BENCHMARK category_consecutive | expires 10h EXPIRING | Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 10h EXPIRING | Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index
+SLOT_ALREADY_DONE 2026-12-19T17:00+03:30 status=sent
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-19T13:57:53Z
+# گزارش روزانه 2026-12-19 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 6 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 6
+
+## آمار روز
+- پست ارسال‌شده: 6 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، ابزارها و محصولات 2، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 16
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، ابزارها و محصولات 2، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.005538
+- توکن: 105534
+- میانگین هر پست ارسال‌شده: $0.000923
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 2 | 31 | 29 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 6 | 77 | 71 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000543 | 11508 | مدل Gemini Helium گوگل معرفی شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001041 | 25206 | GPT-Live-1.2 با ویدیوی همزمان معرفی شد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000362 | 10310 | آنتروپیک زبان برنامه‌نویسی Rattle را اوپن سورس کرد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002132 | 23059 | شکایت از Grok به خاطر توصیه به خودکشی |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000366 | 10399 | پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد |
+| 17:00 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.001096 | 25052 | مدل جدید Gemini Helium گوگل معرفی شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 15
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 10، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 1، مدل این مورد را رد کرد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 49
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-19.md
+SOURCE_STATUS 2026-12-19T13:57:53Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-19.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۲۸ آذر ۱۴۰۵
+پست امروز: 6 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 6
+صف بازبینی: 230 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 49
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50495864261
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
