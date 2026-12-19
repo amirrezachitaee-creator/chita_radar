@@ -1,0 +1,178 @@
+RUN 50530088731 | send/main | slot auto | 2026-12-19T19:31:03Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-19T23:00+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 3/31 | models 3/24 | security 1/11 | business 0/11
+DAILY 7/11
+DIVERSITY_TARGET security | slot 23:00
+DEFERRED_POOL 50
+  DEFERRED source_consecutive | try 0/3 | OpenAI launches Skydive to let ChatGPT control computers via live video
+  DEFERRED source_consecutive | try 0/3 | Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level
+  DEFERRED source_daily | try 0/3 | 🎙 دسترسی رایگان به Gemini Live و Live Duplex از طریق API
+  DEFERRED source_consecutive | try 0/3 | Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows
+  DEFERRED source_consecutive | try 0/3 | US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases
+DEFERRED_BENCHMARK 7 lane=benchmark
+  DEFERRED_BENCHMARK source_consecutive | expires 61h | GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation
+  DEFERRED_BENCHMARK category_consecutive | expires 42h | 💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست
+  DEFERRED_BENCHMARK category_consecutive | expires 40h | Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 28h | Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task
+  DEFERRED_BENCHMARK category_consecutive | expires 28h | TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks
+  DEFERRED_BENCHMARK category_consecutive | expires 4h EXPIRING | Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 4h EXPIRING | Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index
+SOURCE_DISCOVERY already_ran date=2026-12-19 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=134 nodate=0 nonai=2 dup=29 dup_other=0 kept=89 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=325 pending=25 leads=5 nolink=1 nonai=0 denied=3 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1168,review:2 delivered=1170 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE دانیجت | Dunijet | زبان برنامه‌نویسی جدید Rattle رو شرکت Anthropic دیروز معرفی کرد؛ ساختارش شبیه Rust هست و هدفش | already main: شرکت Anthropic زبان برنامه‌نویسی خود را معرفی کرد: Rattle 🤔
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | 🙂 شرکت OpenAI تو جدیدترین آپدیت اپلیکیشن ویندوز ChatGPT، قابلیت Skydive رو برای سیستم‌عامل ویندوز هم | already main: بالاخره Skydive به نسخه ویندوز ChatGPT هم رسید! 🔥
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT Thenima.one | چطوری از سنگو خاک یه دنیای دیجیتالی ساختیم؟ تا‌حالا بهش فکر کردی 🤔 #ai #دانستنی #علم | 635 chars
+  REVIEW_ITEM id=db60c6ca6e message=915
+  REVIEW_REQUIRED reason=denied_link sent=915
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/23-00-dc3edec3
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ مدل هوش مصنوعی Duplex 1 با توانایی دیدن، شنیدن و صحبت کردن هم‌زمان معرفی شد | 621 chars
+  REVIEW_ITEM id=6df4df17f4 message=916
+  REVIEW_REQUIRED reason=denied_link sent=916
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/23-00-704abcc5
+REVIEW_DRAFT Hugging Face Daily Papers | Ageval: Composable and Durable Framework for Evaluating Long-Running Agents | 1802 chars
+  REVIEW_DRAFT_QA FAIL category_fresh | $0.000320
+  REVIEW_ITEM id=baf76d2825 message=917
+  REVIEW_REQUIRED reason=research_paper sent=917
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/23-00-9dbe6bb1
+RELEVANCE candidates=84 kept=48 dropped=36
+  SKIP_NOT_AI TechCrunch | Cybersecurity leaders are not alright
+  SKIP_NOT_AI Product Hunt | HeyGen Identity Vault
+  SKIP_NOT_AI Google Project Zero | Concurrency in the Linux IP stack using RSS and IP fragmentation
+  SKIP_NOT_AI Artificial Analysis Articles | Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters
+  SKIP_NOT_AI arXiv | CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+  SKIP_NOT_AI arXiv | Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+  SKIP_NOT_AI arXiv | What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+  SKIP_NOT_AI Product Hunt | Wring 2.0
+  SKIP_NOT_AI ... +28 more
+DIVERSITY target=security queue=3 fresh=8 deferred=50 rejected=source_daily:31,category_consecutive:4
+  DIVERSITY_QUEUE security:Ars Technica AI | models:KDnuggets | models:arXiv
+QUEUE_SKIPPED 52
+  QUEUE_SKIP source_daily | The Decoder | OpenAI launches Skydive to let ChatGPT control computers via live video
+  QUEUE_SKIP source_daily | The Decoder | Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level
+  QUEUE_SKIP source_daily | ArchiveTell | 🎙 دسترسی رایگان به Gemini Live و Live Duplex از طریق API
+  QUEUE_SKIP source_daily | The Decoder | Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows
+  QUEUE_SKIP source_daily | The Decoder | US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases
+  QUEUE_SKIP source_daily | The Decoder | Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race
+  QUEUE_SKIP source_daily | The Decoder | Google Deepmind safety researcher steps down, warns we could lose control of AI
+  QUEUE_SKIP source_daily | ArchiveTell | 🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی
+  QUEUE_SKIP source_daily | The Decoder | Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory
+  QUEUE_SKIP source_daily | ArchiveTell | 🍎 اپل یک مدل زبانی بزرگ (LLM) جدید برای تولید مدل‌های سه بعدی منتشر کرده است.
+  QUEUE_SKIP ... +42 more
+QUEUE_HELD 3
+  QUEUE_HOLD source_daily | The Decoder | OpenAI's AI agents took on more research decisions while humans lost track
+  QUEUE_HOLD category_consecutive | KDnuggets | You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing
+  QUEUE_HOLD category_consecutive | عصر نوین | AminiYT | هنوز وسط کد زدن با ترس از بن شدن اکانت، VPN و احراز هویت سر و
+ATTEMPT 1/3 | deferred 0/3 Ars Technica AI | Drone swarm talks like dolphins to hide military comms while hunting subs | 1.5h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این خبر درباره پهپادهای زیرآبی نظامی است و هوش مصنوعی فقط یکی از اجزای فرعی آن است؛ موضوع اصلی هوش مصنوعی نیست.
+ATTEMPT 2/3 | deferred 0/3 KDnuggets | The Data Scientist Who Never Built a Model | 2h
+  TOOL_LINK candidate https://www.kdnuggets.com/how-i-built-a-data-cleaning-pipeline-using-one-messy-doordash-dataset | score 11
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | متن یک مقاله آموزشی درباره مهارت‌های تحلیل داده بدون یادگیری ماشین است و اشاره صریح یا محوری به هوش مصنوعی ندارد.
+ATTEMPT 3/3 arXiv | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring | 48.5h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط توضیح چارچوب arXivLabs است و هیچ خبری درباره مدل، امتیاز یا جدول بنچمارک Gamefeel ندارد.
+RESULT EMPTY attempts=6 reviews=3 deferred=50 | cost $0.002797 | tokens 61043
+  EMPTY_ATTEMPT review reason=denied_link | چطوری از سنگو خاک یه دنیای دیجیتالی ساختیم؟ تا‌حالا بهش فکر کردی 🤔 #ai #دانستنی #علم
+  EMPTY_ATTEMPT review reason=denied_link | ✅ مدل هوش مصنوعی Duplex 1 با توانایی دیدن، شنیدن و صحبت کردن هم‌زمان معرفی شد
+  EMPTY_ATTEMPT review reason=research_paper | Ageval: Composable and Durable Framework for Evaluating Long-Running Agents
+  EMPTY_ATTEMPT model_skip reason=این خبر درباره پهپادهای زیرآبی نظامی است و هوش مصنوعی فقط یکی از اجزای فرعی آن است؛ موضوع اصلی هوش مصنوعی نیست. | Drone swarm talks like dolphins to hide military comms while hunting subs
+  EMPTY_ATTEMPT model_skip reason=متن یک مقاله آموزشی درباره مهارت‌های تحلیل داده بدون یادگیری ماشین است و اشاره صریح یا محوری به هوش مصنوعی ندارد. | The Data Scientist Who Never Built a Model
+  EMPTY_ATTEMPT model_skip reason=ورودی فقط توضیح چارچوب arXivLabs است و هیچ خبری درباره مدل، امتیاز یا جدول بنچمارک Gamefeel ندارد. | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-19T19:32:11Z
+# گزارش روزانه 2026-12-19 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 7 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 7، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 7 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 24
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، ابزارها و محصولات 3، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.008837
+- توکن: 186602
+- میانگین هر پست ارسال‌شده: $0.001262
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 3 | 31 | 28 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 7 | 77 | 70 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000543 | 11508 | مدل Gemini Helium گوگل معرفی شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001041 | 25206 | GPT-Live-1.2 با ویدیوی همزمان معرفی شد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000362 | 10310 | آنتروپیک زبان برنامه‌نویسی Rattle را اوپن سورس کرد |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.002132 | 23059 | شکایت از Grok به خاطر توصیه به خودکشی |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000366 | 10399 | پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد |
+| 17:00 #2 | مدل‌ها و پژوهش | ارسال‌شده | 41/43 | $0.001096 | 25052 | مدل جدید Gemini Helium گوگل معرفی شد |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000502 | 20025 | اپ دسکتاپ ChatGPT با دسترسی به ایمیل و اسکرین‌شات منتشر شد |
+| 23:00 |  | خالی | — | $0.002797 | 61043 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 23
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 15، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 2، مدل این مورد را رد کرد 2، جزئیات ابزار کامل نشد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-19.md
+SOURCE_STATUS 2026-12-19T19:32:11Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-19.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۲۸ آذر ۱۴۰۵
+پست امروز: 7 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 7
+صف بازبینی: 238 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50530088731
+STATUS_CARD_END
+STATUS_SENT message_id=400 target=report
