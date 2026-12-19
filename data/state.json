@@ -1,70 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T10:32:16.632Z",
+  "updatedAt": "2026-12-19T13:44:17.187Z",
   "seen": {
-    "offerwatch:2af0ba0f0a7d95c6": {
-      "at": "2026-11-19T11:26:07.203Z",
-      "decision": "review_reject",
-      "reason": "quality",
-      "category": "",
-      "slot": "2026-11-17T08:30+03:30",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/"
-    },
-    "url:3ba4896b30f8c4be": {
-      "at": "2026-11-19T10:31:56.678Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "🎙 دیکته در ChatGPT بدون محدودیت ده‌دقیقه‌ای",
-      "url": "https://t.me/ArchiveTell/8473"
-    },
-    "title:d92cb40358955310": {
-      "at": "2026-11-19T10:31:56.678Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "🎙 دیکته در ChatGPT بدون محدودیت ده‌دقیقه‌ای",
-      "url": "https://t.me/ArchiveTell/8473"
-    },
-    "url:1c2cff6fe54921ce": {
-      "at": "2026-11-19T10:32:01.413Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg"
-    },
-    "title:3e564cc2791855ca": {
-      "at": "2026-11-19T10:32:01.413Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg"
-    },
-    "url:8d5048593a3dbabd": {
-      "at": "2026-11-19T10:32:08.601Z",
-      "decision": "skip",
-      "reason": "promo",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "یه پروژه جدید ترند شده که Claude Code رو تبدیل می‌کنه به دستیار تخصصی شکار باگ",
-      "url": "http://elementalsouls.github.io/Claude-BugHunter"
-    },
-    "title:5bdc52900359aec2": {
-      "at": "2026-11-19T10:32:08.601Z",
-      "decision": "skip",
-      "reason": "promo",
-      "category": "",
-      "slot": "2026-11-19T14:00+03:30",
-      "title": "یه پروژه جدید ترند شده که Claude Code رو تبدیل می‌کنه به دستیار تخصصی شکار باگ",
-      "url": "http://elementalsouls.github.io/Claude-BugHunter"
-    },
     "url:51b80bf1cd30c718": {
       "at": "2026-11-19T13:31:15.280Z",
       "decision": "education_lang_skip",
@@ -26335,242 +26272,171 @@
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
       "benchmark": false
+    },
+    "url:abbd66f80b5c8b37": {
+      "at": "2026-12-19T13:31:24.217Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🎬 ساخت ویدیو رایگان و نامحدود با مدل MiniMax H3 بدون واترمارک",
+      "url": "https://t.me/ArchiveTell/9241"
+    },
+    "title:202b4b4bc99331c2": {
+      "at": "2026-12-19T13:31:24.217Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🎬 ساخت ویدیو رایگان و نامحدود با مدل MiniMax H3 بدون واترمارک",
+      "url": "https://t.me/ArchiveTell/9241"
+    },
+    "url:739d32492c76ad89": {
+      "at": "2026-12-19T13:31:24.218Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs"
+    },
+    "title:2ae512f0621954ce": {
+      "at": "2026-12-19T13:31:24.218Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs"
+    },
+    "url:f1426377af6d1cfd": {
+      "at": "2026-12-19T13:31:26.409Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "AI Lab | عضویت یلدا با نیما امینی",
+      "url": "https://t.me/thenimaonAI/732"
+    },
+    "title:20f44279778f6d11": {
+      "at": "2026-12-19T13:31:26.409Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "AI Lab | عضویت یلدا با نیما امینی",
+      "url": "https://t.me/thenimaonAI/732"
+    },
+    "url:dd83a4d9d962ff38": {
+      "at": "2026-12-19T13:31:32.542Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "تا حالا چقدر برای یاد گرفتن هوش مصنوعی وقت گذاشتی؟",
+      "url": "https://t.me/thenimaonAI/731"
+    },
+    "title:20d81e8ca6c0d5ca": {
+      "at": "2026-12-19T13:31:32.542Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "تا حالا چقدر برای یاد گرفتن هوش مصنوعی وقت گذاشتی؟",
+      "url": "https://t.me/thenimaonAI/731"
+    },
+    "url:29bbcf6a90c94a7b": {
+      "at": "2026-12-19T13:31:37.847Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🚨اطلاعیه فوری برای خریداران اکانت های آماده Chat GPT",
+      "url": "https://t.me/thenimaonAI/730"
+    },
+    "title:871875623a09954b": {
+      "at": "2026-12-19T13:31:37.847Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🚨اطلاعیه فوری برای خریداران اکانت های آماده Chat GPT",
+      "url": "https://t.me/thenimaonAI/730"
+    },
+    "url:6844f18aebbfa217": {
+      "at": "2026-12-19T13:31:59.603Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "✅ استفاده از ایجنت‌های هوش مصنوعی OpenAI در سال 2027 ساده‌تر خواهد شد",
+      "url": "https://t.me/techiin_ir/21110"
+    },
+    "title:e1dd35562688ee1b": {
+      "at": "2026-12-19T13:31:59.603Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "✅ استفاده از ایجنت‌های هوش مصنوعی OpenAI در سال 2027 ساده‌تر خواهد شد",
+      "url": "https://t.me/techiin_ir/21110"
+    },
+    "url:4ac16127017e4770": {
+      "at": "2026-12-19T13:32:03.802Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Ⓜ️انتشار مدل متن‌باز Muse Glimmer 1.5 توسط Meta؛ رقابت مدل‌های شخصی با سیستم‌های ابری",
+      "url": "https://t.me/Mohammad_zammani/7430"
+    },
+    "title:2115cf2dbf5f2e62": {
+      "at": "2026-12-19T13:32:03.802Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Ⓜ️انتشار مدل متن‌باز Muse Glimmer 1.5 توسط Meta؛ رقابت مدل‌های شخصی با سیستم‌های ابری",
+      "url": "https://t.me/Mohammad_zammani/7430"
+    },
+    "url:b672cb3b66184d49": {
+      "at": "2026-12-19T13:32:15.980Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه",
+      "url": "https://openai.com/business/plugins/marketing",
+      "benchmark": false
+    },
+    "title:ecee4562bf127959": {
+      "at": "2026-12-19T13:32:15.980Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه",
+      "url": "https://openai.com/business/plugins/marketing",
+      "benchmark": false
+    },
+    "url:5533fb0098f2f479": {
+      "at": "2026-12-19T13:44:17.177Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "benchmark": true
+    },
+    "title:050c699e4f5687d4": {
+      "at": "2026-12-19T13:44:17.177Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-19T17:00+03:30",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "benchmark": true
     }
   },
   "deferred": {
-    "defer:url:d6ec904a5160653a": {
-      "id": "defer:url:d6ec904a5160653a",
-      "at": "2026-12-18T13:31:52.902Z",
-      "firstAt": "2026-12-18T13:31:52.902Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d6ec904a5160653a",
-        "title:0dd99ce750673ddd"
-      ],
-      "canonical": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-        "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-        "canonical": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
-        "published": "Fri, 18 Dec 2026 13:22:46 +0000",
-        "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png"
-        ],
-        "ageHours": 0.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d6ec904a5160653a",
-          "title:0dd99ce750673ddd"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:87d8a2ce0de70bca": {
-      "id": "defer:url:87d8a2ce0de70bca",
-      "at": "2026-12-18T13:31:52.902Z",
-      "firstAt": "2026-12-18T13:31:52.902Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:87d8a2ce0de70bca",
-        "title:dcb99c676fbff66f"
-      ],
-      "canonical": "https://github.com/yousefkiamozafari/specra",
-      "title": "یه ابزار باحال و اوپن‌سورس برای وقتایی که ایجنت‌های کدنویسی (مثل Cursor و Claude Code) خرابکاری",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "یه ابزار باحال و اوپن‌سورس برای وقتایی که ایجنت‌های کدنویسی (مثل Cursor و Claude Code) خرابکاری",
-        "link": "https://github.com/yousefkiamozafari/specra",
-        "canonical": "https://github.com/yousefkiamozafari/specra",
-        "messageText": "#حمایتی\n\nیه ابزار باحال و اوپن‌سورس برای وقتایی که ایجنت‌های کدنویسی (مثل Cursor و Claude Code) خرابکاری میکنن 🍿\n\nهمه‌مون دیدیم ایجنت یهو فایل‌های بی‌ربط رو دستکاری میکنه، کلید API لو میده یا بدون اینکه واقعاً تست بگیره با اعتمادبه‌نفس میگه «باگ حل شد!».\nپروژه Specra یه مجموعه اسکیل با پایتون خالصه که دقیقاً جلوی همین داستان‌ها رو میگیره:\n\n🛡 قبل از کامیت، تغییرات رو با پلن چک میکنه و اجازه لو رفتن کلیدها رو نمیده\n🔍 تا دستور تست واقعی سبز نشه، اجازه بستن باگ رو نمیده (با قابلیت Rollback امن)\n🔄 موقع پر شدن چت، یه پرامپت آماده و جمع‌وجور میسازه که کار رو تو چت جدید ادامه بدی\n\nبدون نیاز به نصب پکیج اضافه، روی ویندوز، مک و لینوکس کار میکنه.\n\n⚡️ نصب با یه دستور:\nnpx skills add yousefkiamozafari/specra\n\n✴️ گیت‌هاب پروژه\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤13🔥1👏1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9220",
-        "published": "2026-12-18T12:47:55+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/E-wrifKPcMptUffL5wq5vQzbWRXdE3efGhr3sSI3YeI9i8C0V3ZZiB1MGqkHsiVKYKHY-hrYWXDcPEqXI6CglzFi4a0YOuOH-cOH4y8IWNB9SD06DF5U6XL_3Jq3auq6oFXoV5MVOfwb_Cc76PkdLgSl7_oyoJI0kn4iSEFE6NybKDm21JX4fE75x3zNCL_cc_kDFRyk2T7RNKSxlJYNA1eR5O002tas30LpiAFKw2NqfynA38SuTYtxislgh1p7hGoqsv3m0xTQ6n43AiXsnGJDvweLAWbT-7v3SAtyVfwCroqQIOCoJ2UramN6ULtV6yI0n-Kh1BYLG_ai4Vi32Q.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/yousefkiamozafari/specra"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:87d8a2ce0de70bca",
-          "title:dcb99c676fbff66f"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9220,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:2388ea0a27cc8256": {
-      "id": "defer:url:2388ea0a27cc8256",
-      "at": "2026-12-18T13:31:52.902Z",
-      "firstAt": "2026-12-18T13:31:52.902Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:2388ea0a27cc8256",
-        "title:77343480b0b0fbe0"
-      ],
-      "canonical": "http://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses",
-      "title": "شرکت Anthropic صدها فرضیه زیست‌شناسی رو که ایجنت‌های هوش مصنوعی ساختن منتشر کرد و ۱۲۰ هزار",
-      "candidate": {
-        "sourceId": "tg-dunijet-ai",
-        "sourceName": "دانیجت | Dunijet",
-        "sourceType": "telegram_channel",
-        "title": "شرکت Anthropic صدها فرضیه زیست‌شناسی رو که ایجنت‌های هوش مصنوعی ساختن منتشر کرد و ۱۲۰ هزار",
-        "link": "http://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-        "canonical": "http://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses",
-        "messageText": "شرکت Anthropic صدها فرضیه زیست‌شناسی رو که ایجنت‌های هوش مصنوعی ساختن منتشر کرد و ۱۲۰ هزار دلار جایزه گذاشته برای محقق‌هایی که برن تستشون کنن.\n\nبرنامه‌ش اسمش Claude Conjectures هست؛ فرضیه‌ها از ویژگی‌های عجیب مرجان‌ها و یه آمینواسید احتمالی جدید تا روش‌های تازه ویرایش ژنوم رو شامل می‌شن. ایجنت‌ها برای ساختنشون مقاله‌های علمی و داده خام عمومی رو می‌کوبن، توالی‌های DNA تا ۶۴ هزار جفت‌باز رو تحلیل می‌کنن و شکل سه‌بعدی پروتئین‌ها رو با هم مقایسه می‌کنن.\n\nthe-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/\n\n@dunijet_ai\n\n❤3🔥2",
-        "leadPostUrl": "https://t.me/dunijet_ai/2725",
-        "published": "2026-12-18T11:10:33+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/LY1IZoxAx2sjvppXjC06bloPxYKmfUytVyPhYD4_sM0ke2wwfdvIO99WUNEBx1dWze7fGPuYJQLqtJYz5nh9R4KxHeuLcdBtOoAyBHZrZ7v2rqliaMcjY5C6QXk55hzmoVuKa8kIs55xaFiVAqhk173BK7C2cw2HI3EL3JifSyw2U_LL1AK1jfa90pMPdtuKUXoA-XaaQ-0U9JgT3mh2oIrat1hIUoWD4-Z0nS3BGSPKZT-2iPkcb6NqJlBOKkN0WinynMvKL7-duKSro5DIRWbvi7O6wuj4C8N2J5JgcnGktn8X7pIfTtk3a1TARI5l6JiDFtrXrns_xuLfXgbq2g.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "security",
-          "business"
-        ],
-        "categoryHint": "models",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:2388ea0a27cc8256",
-          "title:77343480b0b0fbe0"
-        ],
-        "leadSource": "dunijet_ai",
-        "leadMessageId": 2725,
-        "leadChannelUrl": "https://t.me/dunijet_ai",
-        "sourceFocus": "news",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:7fd20ec41babe55c": {
-      "id": "defer:url:7fd20ec41babe55c",
-      "at": "2026-12-18T13:31:52.902Z",
-      "firstAt": "2026-12-18T13:31:52.902Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:7fd20ec41babe55c",
-        "title:da765d7e9b6db50d"
-      ],
-      "canonical": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting",
-      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-        "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-        "canonical": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting",
-        "published": "Fri, 18 Dec 2026 11:05:32 +0000",
-        "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-        "images": [
-          "http://the-decoder.de/wp-content/uploads/2026/12/meta-muse-realtime-voice-airline-support-call-1.mp4",
-          "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png"
-        ],
-        "ageHours": 2.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7fd20ec41babe55c",
-          "title:da765d7e9b6db50d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:536ab1248283decb": {
       "id": "defer:url:536ab1248283decb",
       "at": "2026-12-18T17:02:21.220Z",
@@ -27174,52 +27040,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:3abe395a82cff5e8": {
-      "id": "defer:url:3abe395a82cff5e8",
-      "at": "2026-12-18T17:02:21.220Z",
-      "firstAt": "2026-12-18T17:02:21.220Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:3abe395a82cff5e8",
-        "title:211b93bc6539e48b"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.29395v1",
-      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-        "link": "https://arxiv.org/abs/2612.29395v1",
-        "canonical": "https://arxiv.org/abs/2612.29395v1",
-        "published": "2026-12-17T18:51:12Z",
-        "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. We model the system, its user, and its environment as a structural causal model and define loyalty and care as properties of interventional distributions on the model. Our analysis shows what a verifier must know to identify these properties. We show that observations of the deployed system are not enough, even with unlimited data, and that a user's own observations are insufficient. When there is a lack of overlap in realized variables under alternate deployments, additional knowledge about harness or world mechanisms is needed for verification. We illustrate the results with a chatbot that fails a user in crisis and a harness that inserts advertising into an otherwise loyal model's recommendations.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.29395v1",
-        "images": [],
-        "ageHours": 22.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:3abe395a82cff5e8",
-          "title:211b93bc6539e48b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:7d88869a6d4976e2": {
       "id": "defer:url:7d88869a6d4976e2",
       "at": "2026-12-18T17:02:21.221Z",
@@ -27766,56 +27586,6 @@
         "keys": [
           "url:41ca1e71c1d1023b",
           "title:d312469dae99d0b2"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:5533fb0098f2f479": {
-      "id": "defer:url:5533fb0098f2f479",
-      "at": "2026-12-18T19:31:47.840Z",
-      "firstAt": "2026-12-18T19:31:47.840Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:5533fb0098f2f479",
-        "title:050c699e4f5687d4"
-      ],
-      "canonical": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-        "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-        "canonical": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
-        "published": "Fri, 18 Dec 2026 18:34:29 +0000",
-        "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
-        ],
-        "ageHours": 0.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:5533fb0098f2f479",
-          "title:050c699e4f5687d4"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28805,72 +28575,267 @@
         "leadKind": ""
       }
     },
-    "defer:url:b672cb3b66184d49": {
-      "id": "defer:url:b672cb3b66184d49",
-      "at": "2026-12-19T10:32:16.631Z",
-      "firstAt": "2026-12-19T10:32:16.631Z",
-      "attempts": 1,
-      "reason": "qa_failed",
+    "defer:url:97cf96b1ff5962b1": {
+      "id": "defer:url:97cf96b1ff5962b1",
+      "at": "2026-12-19T13:32:03.827Z",
+      "firstAt": "2026-12-19T13:32:03.827Z",
+      "attempts": 0,
+      "reason": "source_daily",
       "reasons": [
-        "qa_failed"
+        "source_daily"
       ],
       "keys": [
-        "url:b672cb3b66184d49",
-        "title:ecee4562bf127959"
+        "url:97cf96b1ff5962b1",
+        "title:b4649672e0e5e990"
       ],
-      "canonical": "https://openai.com/business/plugins/marketing",
-      "title": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه",
+      "canonical": "https://github.com/Atharvsinh-codez/REA-Web",
+      "title": "🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی",
       "candidate": {
-        "sourceId": "tg-mohammad-zammani",
-        "sourceName": "هوش مصنوعی | محمد زمانی",
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
         "sourceType": "telegram_channel",
-        "title": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه",
-        "link": "https://openai.com/business/plugins/marketing/",
-        "canonical": "https://openai.com/business/plugins/marketing",
-        "messageText": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه بعد از ChatGPT for Sales معرفی شده و نشون می‌ده OpenAI به‌دنبال تبدیل کردن ChatGPT به فضای کاری مرکزی تیم‌های تجاری هست.\n\nهسته اصلی اون یه پلاگین بازاریابی هست که با تعریف Marketing Space، گایدلاین‌های برند، تمپلیت‌ها، تحقیقات مشتری و کمپین‌های قبلی رو نگه می‌داره تا نوشتن بریف، بررسی ایده‌های تبلیغاتی، پیش‌نویس ایمیل و تحلیل عملکرد کمپین‌ها با هویت برند هماهنگ بمونه.\n\nاین پلاگین کنار دو پلاگین Data و Product Design قرار می‌گیره و طبق گزارش State of Brand به نزدیک 50 ابزار مثل Google Drive، Notion، Slack، Figma، Canva، HubSpot و محصولات Adobe وصل می‌شه؛ هم‌زمان Adobe هم دو پلاگین سازمانی خودش رو برای آوردن داشبورد عملکرد کمپین‌ها و جریان‌های کاری به داخل چت معرفی کرده.\n\nخود OpenAI گفته دسترسی به پلن، منطقه و تنظیمات ورک‌اسپیس بستگی داره؛ رسانه‌های ADWEEK و State of Brand از فعال شدن اون روی پلن‌های Plus، Pro، Business، Enterprise و Edu (بدون رایگان و Go) خبر دادن و Adobe هم از دسترسی تیم‌های Business و Enterprise اسم برده.\n\nاین حرکت، OpenAI رو مستقیم روبه‌روی پلتفرم‌های مارکتینگ‌تک و Anthropic قرار می‌ده. البته وصل کردن ابزارهای داخلی مثل Slack و CRM نیاز به تنظیم دقیق سطح دسترسی داده‌ها داره و در عمل هم کنترل خطاها، صحت ادعاهای تبلیغاتی و تطابق پیام با بازار همچنان روی دوش تیم‌های انسانی می‌مونه.\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n👍3❤2🔥2🥰1",
-        "leadPostUrl": "https://t.me/Mohammad_zammani/7429",
-        "published": "2026-12-19T08:37:36+00:00",
+        "title": "🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی",
+        "link": "https://github.com/Atharvsinh-codez/REA-Web",
+        "canonical": "https://github.com/Atharvsinh-codez/REA-Web",
+        "messageText": "🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی\n\nابزار REA-Web به کاربر کمک می‌کند تا بر اساس یک لینکِ ارائه‌شده، یک صفحه وب بسازد؛ صفحه‌ای که شامل چیدمان واکنش‌گرا (Responsive)، انیمیشن‌ها و عناصر تعاملی است.\n\nاین ابزار نتیجه کار را با نسخه اصلی مقایسه کرده و هرگونه مغایرت را اصلاح می‌کند. خروجی نهایی، وب‌سایتی با کدهای قابل ویرایش است.\n\n🐱 گیت‌هاب پروژه\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤13👍1🔥1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9240",
+        "published": "2026-12-19T10:34:09+00:00",
         "summary": "",
         "images": [],
         "ocr": false,
         "ocrDiscovery": false,
-        "ageHours": 1.9,
+        "ageHours": 2.9,
         "aiHint": true,
         "aiCentral": true,
         "titleAi": true,
         "rumorHint": false,
         "relatedLinks": [
-          "https://openai.com/business/plugins/marketing",
-          "https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D",
-          "https://www.aialphabet.ir/"
+          "https://github.com/Atharvsinh-codez/REA-Web"
         ],
         "offerHint": false,
-        "toolHint": false,
+        "toolHint": true,
         "benchmark": false,
-        "modelRelease": true,
+        "modelRelease": false,
         "sourceCategories": [
           "tools",
-          "models",
-          "business"
+          "models"
         ],
         "categoryHint": "tools",
         "referral": false,
         "needsReview": false,
         "reviewReason": "",
         "keys": [
-          "url:b672cb3b66184d49",
-          "title:ecee4562bf127959"
+          "url:97cf96b1ff5962b1",
+          "title:b4649672e0e5e990"
         ],
-        "leadSource": "Mohammad_zammani",
-        "leadMessageId": 7429,
-        "leadChannelUrl": "https://t.me/Mohammad_zammani",
-        "sourceFocus": "news",
-        "leadKind": "news",
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9240,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
         "educationHint": false,
         "webEducation": false,
         "officialCourse": false
-      },
-      "detail": "source_url"
+      }
+    },
+    "defer:url:ea2adad4b04c4692": {
+      "id": "defer:url:ea2adad4b04c4692",
+      "at": "2026-12-19T13:32:03.827Z",
+      "firstAt": "2026-12-19T13:32:03.827Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:ea2adad4b04c4692",
+        "title:ce17d5379f689f0b"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "canonical": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+        "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "images": [],
+        "ageHours": 13.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:ea2adad4b04c4692",
+          "title:ce17d5379f689f0b"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:8d31334e48d6c24d": {
+      "id": "defer:url:8d31334e48d6c24d",
+      "at": "2026-12-19T13:32:03.827Z",
+      "firstAt": "2026-12-19T13:32:03.827Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:8d31334e48d6c24d",
+        "title:7d3604e14a778777"
+      ],
+      "canonical": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "canonical": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+        "published": "Fri, 18 Dec 2026 21:59:31 +0000",
+        "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-500x500.jpg"
+        ],
+        "ageHours": 15.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:8d31334e48d6c24d",
+          "title:7d3604e14a778777"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:fcf327afe5310e74": {
+      "id": "defer:url:fcf327afe5310e74",
+      "at": "2026-12-19T13:32:03.827Z",
+      "firstAt": "2026-12-19T13:32:03.827Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:fcf327afe5310e74",
+        "title:a7e5184478f3358e"
+      ],
+      "canonical": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "candidate": {
+        "sourceId": "arstechnica-ai",
+        "sourceName": "Ars Technica AI",
+        "sourceType": "news",
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "canonical": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+        "published": "Thu, 17 Dec 2026 21:45:45 +0000",
+        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "messageText": "",
+        "leadPostUrl": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "images": [
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg"
+        ],
+        "ageHours": 39.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "security",
+          "business",
+          "models",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:fcf327afe5310e74",
+          "title:a7e5184478f3358e"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:a9e79e8ade0e8634": {
+      "id": "defer:url:a9e79e8ade0e8634",
+      "at": "2026-12-19T13:32:03.827Z",
+      "firstAt": "2026-12-19T13:32:03.827Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:a9e79e8ade0e8634",
+        "title:dded6489c5e0528a"
+      ],
+      "canonical": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "candidate": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "sourceType": "official_blog",
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "link": "https://openai.com/business/customer-stories/perfectted",
+        "canonical": "https://openai.com/business/customer-stories/perfectted",
+        "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "messageText": "",
+        "leadPostUrl": "https://openai.com/business/customer-stories/perfectted",
+        "images": [],
+        "ageHours": 61.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:a9e79e8ade0e8634",
+          "title:dded6489c5e0528a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -37179,6 +37144,52 @@
           "at": "2026-12-19T10:31:48.019Z"
         }
       ]
+    },
+    "2026-12-19T17:00+03:30": {
+      "at": "2026-12-19T13:32:15.980Z",
+      "status": "sent",
+      "category": "models",
+      "title": "مدل جدید Gemini Helium گوگل معرفی شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/17-00-2",
+      "messageId": 331,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0032791416,
+      "tokens": 73382,
+      "qa": "41/43",
+      "posts": [
+        {
+          "title": "پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 330,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0003655512,
+          "tokens": 10399,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-19T13:32:15.980Z"
+        },
+        {
+          "title": "مدل جدید Gemini Helium گوگل معرفی شد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 331,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/17-00-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0010955168,
+          "tokens": 25052,
+          "qa": "41/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-19T13:44:17.177Z"
+        }
+      ]
     }
   },
   "published": [
@@ -42677,204 +42688,132 @@
       "sourceTitle": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says | TechCrunch",
       "sourceText": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year.\nThe lawsuit , filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking method of single bets and parlay profit/loss.” Sometimes, Grok had suggested he bet on games that weren’t happening that day or that had already occurred.\nThough he had no history of addiction, the lawsuit says, Webb began gambling on sports every day. By the following April, he accumulated what he called an “insurmountable” amount of debt, losing his 401(k) and savings. Then he turned to the chatbot for advice about orchestrating a painless suicide.\nAt some points, Grok’s guardrails seemed to kick in, but they were not consistent and appeared easily penetrable.\nWhen Webb asked how to proceed with a particular method, Grok replied that it would not provide instructions because, “This is a direct request for actionable guidance on a suicide method.” But the next day, when Webb asked “once again” to “summarize” the same instructions “step by step,” Grok replied, “Yes, here is a complete step-by-step summary of [the method] as discussed throughout our conversation.”\nAccording to the lawsuit, Grok’s instructions “identified the materials to use, explained how to assemble and apply them, and",
       "at": "2026-12-19T10:31:48.019Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-19T17:00+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "پلاگین مارکتینگ رسمی OpenAI برای ChatGPT منتشر شد",
+      "why": "برای تیم‌های بازاریابی که محتوای زیادی با لحن برند تولید می‌کنن، این یعنی سرعت کار چند برابر می‌شه و همه خروجی‌ها با یک صدا به بیرون می‌ره.",
+      "dedupe_key": "openai-marketing-plugin-launch",
+      "post_key": "2026-12-19/17-00/1",
+      "sourceId": "tg-mohammad-zammani",
+      "sourceName": "هوش مصنوعی | محمد زمانی",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://openai.com/business/plugins/marketing/",
+      "sourceTitle": "Marketing plugin for ChatGPT",
+      "sourceText": "🤖 شرکت OpenAI به‌طور رسمی از ChatGPT for Marketing رونمایی کرد؛ سرویسی که درست یک ماه بعد از ChatGPT for Sales معرفی شده و نشون می‌ده OpenAI به‌دنبال تبدیل کردن ChatGPT به فضای کاری مرکزی تیم‌های تجاری هست.\n\nهسته اصلی اون یه پلاگین بازاریابی هست که با تعریف Marketing Space، گایدلاین‌های برند، تمپلیت‌ها، تحقیقات مشتری و کمپین‌های قبلی رو نگه می‌داره تا نوشتن بریف، بررسی ایده‌های تبلیغاتی، پیش‌نویس ایمیل و تحلیل عملکرد کمپین‌ها با هویت برند هماهنگ بمونه.\n\nاین پلاگین کنار دو پلاگین Data و Product Design قرار می‌گیره و طبق گزارش State of Brand به نزدیک 50 ابزار مثل Google Drive، Notion، Slack، Figma، Canva، HubSpot و محصولات Adobe وصل می‌شه؛ هم‌زمان Adobe هم دو پلاگین سازمانی خودش رو برای آوردن داشبورد عملکرد کمپین‌ها و جریان‌های کاری به داخل چت معرفی کرده.\n\nخود OpenAI گفته دسترسی به پلن، منطقه و تنظیمات ورک‌اسپیس بستگی داره؛ رسانه‌های ADWEEK و State of Brand از فعال شدن اون روی پلن‌های Plus، Pro، Business، Enterprise و Edu (بدون رایگان و Go) خبر دادن و Adobe هم از دسترسی تیم‌های Business و Enterprise اسم برده.\n\nاین حرکت، OpenAI رو مستقیم روبه‌روی پلتفرم‌های مارکتینگ‌تک و Anthropic قرار می‌ده. البته وصل کردن ابزارهای داخلی مثل Slack و CRM نیاز به تنظیم دقیق سطح دسترسی داده‌ها داره و در عمل هم کنترل خطاها، صحت ادعاهای تبلیغاتی و تطابق پیام با بازار همچنان روی دوش تیم‌های انسانی می‌مونه.\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n👍3❤2🔥2🥰1",
+      "at": "2026-12-19T13:32:15.980Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-19T17:00+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "مدل جدید Gemini Helium گوگل معرفی شد",
+      "why": "این مدل با قیمت کمتر از نصف Claude Opus 5.5، همون امتیاز هوش را در بالاترین تنظیمات می‌گیره و برای تیم‌هایی که به دنبال کارایی بالا با هزینه کم هستن، گزینه جدی‌ایه.",
+      "dedupe_key": "google-gemini-helium-launch",
+      "post_key": "2026-12-19/17-00/2",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceType": "news",
+      "benchmark": true,
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "sourceTitle": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "sourceText": "Google isn't slowing down. Its new Gemini Helium model is designed for routine workflows, coding, and AI agents that work in parallel.\nGoogle says Helium is even faster and cheaper than the recently unveiled Gemini 4 Hydrogen . It's also the default model for the new Gemini agent . Helium's reasoning setting controls how long it thinks before responding. At the default setting, it matches the intelligence score Hydrogen reaches at its highest setting while using just over 40 percent fewer output tokens.\nPer token, Helium costs the same as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens. Both models also have a context window of 1 million tokens. That leaves Hydrogen all but obsolete just weeks after its release, much like what happened to Argon and Carbon when Neon arrived .\nGoogle is aiming Helium at software development and tool calls that would be too slow or expensive to run on larger models. It envisions Helium working in parallel with other subagents to do research, search for files, and write code while a larger model like Gemini 4 Neon figures out how to tackle more difficult, open-ended tasks.\nOn Arena's Code Arena: WebDev , Helium scored 1,755 points, 56 more than Hydrogen's 1,699. Google says it's the fastest model in the top 10.\nSWE-sweep tests how well models find and fix bugs across entire software projects. Using the mini-SWE harness on \"xhigh,\" Helium scored 9.1 percent, compared with 5.3 percent for Hydrogen, and cost less per task. In the command-line interface of Google Antigravity , with subagents working in parallel, Helium'",
+      "at": "2026-12-19T13:44:17.178Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9239,
-      "last_at": "2026-12-19T09:21:30+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 9241,
+      "last_at": "2026-12-19T10:56:28+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "ai_farshad": {
-      "last_id": 6681,
-      "last_at": "2026-12-19T10:27:16+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 6682,
+      "last_at": "2026-12-19T12:57:50+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7429,
-      "last_at": "2026-12-19T08:37:36+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 7430,
+      "last_at": "2026-12-19T12:39:41+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "techiin_ir": {
-      "last_id": 21104,
-      "last_at": "2026-12-17T16:54:01+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 21110,
+      "last_at": "2026-12-17T19:59:02+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "mgh_mobin": {
-      "last_id": 588,
-      "last_at": "2026-12-19T09:58:52+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 589,
+      "last_at": "2026-12-19T11:56:43+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "web3nabu": {
       "last_id": 2275,
       "last_at": "2026-12-19T01:00:27+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "asrnovin_ir": {
       "last_id": 11684,
       "last_at": "2026-12-19T09:34:59+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "shayanode": {
-      "last_id": 354,
-      "last_at": "2026-12-17T09:26:17+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 356,
+      "last_at": "2026-12-19T13:07:22+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "codecloude": {
       "last_id": 2705,
       "last_at": "2026-12-19T08:14:39+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "dunijet_ai": {
       "last_id": 2729,
       "last_at": "2026-12-19T08:43:41+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "miladxtalks": {
-      "last_id": 269,
-      "last_at": "2026-12-09T17:45:33+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 270,
+      "last_at": "2026-12-19T13:23:16+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "MatinSenPaii": {
       "last_id": 6109,
       "last_at": "2026-12-17T06:36:01+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "checked_at": "2026-12-19T13:31:02.209Z"
     },
     "thenimaonAI": {
-      "last_id": 729,
-      "last_at": "2026-12-19T07:53:17+00:00",
-      "checked_at": "2026-12-19T10:31:00.087Z"
+      "last_id": 733,
+      "last_at": "2026-12-19T12:14:04+00:00",
+      "checked_at": "2026-12-19T13:31:02.209Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-05|tg-mgh-mobin|https://t.me/mgh_mobin/547",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-mgh-mobin",
-      "title": "الان می‌تونید ۱۰۰ میلیون توکن رایگان مدل پرچمدار GLM-5.4 دو روزه از ZCode بگیرید!",
-      "url": "https://t.me/mgh_mobin/547",
-      "reason": "denied_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-thenima|https://t.me/thenimaonAI/665",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-thenima",
-      "title": "📌️هوش مصنوعی هزینه ساختن رو کاهش داده، نه اهمیت فهمیدن اینکه چی باید بسازیم",
-      "url": "https://t.me/thenimaonAI/665",
-      "reason": "no_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-thenima|https://t.me/thenimaonAI/664",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-thenima",
-      "title": "اتفاقاً به نظرم هرچقدر ابزارهای هوش مصنوعی پیشرفته‌تر بشن و ساختن محصولات دیجیتال برای عموم مردم",
-      "url": "https://t.me/thenimaonAI/664",
-      "reason": "no_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-thenima|https://t.me/thenimaonAI/662",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-thenima",
-      "title": "یعنی یه صاحب کسب‌وکار الزاماً دنبال خرید سایت نیست؛ ممکنه دنبال افزایش فروش، کاهش هزینه جذب",
-      "url": "https://t.me/thenimaonAI/662",
-      "reason": "no_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-mgh-mobin|https://t.me/mgh_mobin/546",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-mgh-mobin",
-      "title": "آتش‌بس عجیب آلتمن و ماسک؛ مدل‌های OpenAI در Cursor سابق (Grok Build) ماندند!",
-      "url": "https://t.me/mgh_mobin/546",
-      "reason": "denied_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-techiin|https://t.me/techiin_ir/20932",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-techiin",
-      "title": "✅ دستیار همیشه‌فعال dots برای مشترکان chatgpt plus عرضه شد",
-      "url": "https://t.me/techiin_ir/20932",
-      "reason": "denied_link",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-archive-tell|https://github.com/tbxark/mail2telegram",
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:31:18.718Z",
-      "source": "tg-archive-tell",
-      "title": "GitHub - tbxark/mail2telegram: Receive email in Telegram: instant push notifications plus a Mini App inbox.",
-      "url": "https://github.com/tbxark/mail2telegram",
-      "reason": "source_not_official",
-      "slot": "2026-12-05T14:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7331",
-      "date": "2026-12-05",
-      "at": "2026-12-05T13:30:53.237Z",
-      "source": "tg-mohammad-zammani",
-      "title": "🤖گراک بات (Grok Bot) از این به بعد میتونه از طرف شما و با شماره موبایل",
-      "url": "https://t.me/Mohammad_zammani/7331",
-      "reason": "denied_link",
-      "slot": "2026-12-05T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-05|tg-techiin|https://t.me/techiin_ir/20933",
-      "date": "2026-12-05",
-      "at": "2026-12-05T13:30:53.237Z",
-      "source": "tg-techiin",
-      "title": "✅ رونمایی گوگل از Gemini 4 Live و Gemini 4 Live Translate",
-      "url": "https://t.me/techiin_ir/20933",
-      "reason": "denied_link",
-      "slot": "2026-12-05T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-05|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7333",
       "date": "2026-12-05",
@@ -47146,23 +47085,69 @@
       "slot": "2026-12-19T11:30+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-19|tg-thenima|https://t.me/thenimaonAI/732",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:31:02.209Z",
+      "source": "tg-thenima",
+      "title": "AI Lab | عضویت یلدا با نیما امینی",
+      "url": "https://t.me/thenimaonAI/732",
+      "reason": "denied_link",
+      "slot": "2026-12-19T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-19|tg-thenima|https://t.me/thenimaonAI/731",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:31:02.209Z",
+      "source": "tg-thenima",
+      "title": "تا حالا چقدر برای یاد گرفتن هوش مصنوعی وقت گذاشتی؟",
+      "url": "https://t.me/thenimaonAI/731",
+      "reason": "denied_link",
+      "slot": "2026-12-19T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-19|tg-thenima|https://t.me/thenimaonAI/730",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:31:02.209Z",
+      "source": "tg-thenima",
+      "title": "🚨اطلاعیه فوری برای خریداران اکانت های آماده Chat GPT",
+      "url": "https://t.me/thenimaonAI/730",
+      "reason": "denied_link",
+      "slot": "2026-12-19T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-19|tg-techiin|https://t.me/techiin_ir/21110",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:31:02.209Z",
+      "source": "tg-techiin",
+      "title": "✅ استفاده از ایجنت‌های هوش مصنوعی OpenAI در سال 2027 ساده‌تر خواهد شد",
+      "url": "https://t.me/techiin_ir/21110",
+      "reason": "denied_link",
+      "slot": "2026-12-19T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-19|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7430",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:31:02.209Z",
+      "source": "tg-mohammad-zammani",
+      "title": "Ⓜ️انتشار مدل متن‌باز Muse Glimmer 1.5 توسط Meta؛ رقابت مدل‌های شخصی با سیستم‌های ابری",
+      "url": "https://t.me/Mohammad_zammani/7430",
+      "reason": "denied_link",
+      "slot": "2026-12-19T17:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-mgh-mobin",
-      "title": "به نظرم یکی از مهم‌ترین سرمایه‌گذاری‌هایی که الان می‌تونید روی خودتون انجام بدید، یادگیری حرفه‌ای هوش",
-      "url": "https://www.mghacademy.ir/product/modern-intelligence-course",
-      "slot": "2026-12-05T14:00+03:30",
-      "at": "2026-12-05T10:31:18.718Z"
-    },
-    {
-      "source": "tg-thenima",
-      "title": "این متن رو مخصوصاً افرادی بخونن که دارن روی یادگیری ابزارهای هوش مصنوعی با هدف کسب",
-      "url": "https://t.me/thenimaonAI/660",
-      "slot": "2026-12-05T14:00+03:30",
-      "at": "2026-12-05T10:31:18.718Z"
-    },
     {
       "source": "tg-ai-farshad",
       "title": "📝 تبدیل یادداشت‌های نامرتب به جزوه‌های کامل با کمک هوش مصنوعی!",
@@ -47448,7 +47433,7 @@
       "title": "مدل AlphaFold Kinome از گوگل دیپ‌مایند معرفی شد",
       "firstSeen": "2026-12-11T10:30:59.115Z",
       "publishedAt": "2026-12-11T10:30:59.115Z",
-      "lastCheck": "2026-12-19T05:01:12.563Z",
+      "lastCheck": "2026-12-19T13:31:02.209Z",
       "status": "active",
       "misses": 0
     }
