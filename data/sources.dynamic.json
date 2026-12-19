@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:01:18.173Z",
-  "lastDiscoveryDate": "2026-12-18",
-  "lastCheckedAt": "2026-12-18T05:01:10.911Z",
+  "updatedAt": "2026-12-19T05:01:25.851Z",
+  "lastDiscoveryDate": "2026-12-19",
+  "lastCheckedAt": "2026-12-19T05:01:12.563Z",
   "sources": [
     {
       "id": "auto-projectzero-google-500039",
@@ -26,6 +26,33 @@
         "Testing ubiquitous binary formats, Part 1: zlib(s)",
         "Policy and Disclosure: 2026 Edition",
         "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines"
+      ]
+    },
+    {
+      "id": "auto-aialphabet-ir-5623f2",
+      "name": "aialphabet.ir",
+      "url": "https://aialphabet.ir/",
+      "feed_url": "https://www.aialphabet.ir/feed/",
+      "type": "discovered_feed",
+      "use": "feed",
+      "categories": [
+        "models",
+        "tools"
+      ],
+      "require_ai": true,
+      "max_items_per_run": 1,
+      "discoveredAt": "2026-12-19T05:01:12.563Z",
+      "trialUntil": "2027-01-02T05:01:12.563Z",
+      "discoveredFrom": [
+        "https://www.aialphabet.ir/gemini-helium",
+        "https://www.aialphabet.ir/free-ai"
+      ],
+      "sampleTitles": [
+        "Gemini Helium گوگل معرفی شد؛ باهوش‌تر از Hydrogen با ۴۰ درصد توکن کمتر",
+        "Seedance 2.6 بایت‌دنس معرفی شد؛ جت لی با جوونی‌های خودش جنگید",
+        "کره جنوبی هوش مصنوعی بومی خودش رو راه انداخت؛ رایگان برای همه تا ۲۰۳۰",
+        "۴۸۳ ابزار رایگان هوش مصنوعی در یک سایت بدون ثبت‌نام (۲۰۲۶)",
+        "هپی‌اویستر ۱٫۵ علی‌بابا معرفی شد؛ دنیای زنده‌ای که وسط صحنه با حرف تو عوض می‌شه"
       ]
     }
   ]

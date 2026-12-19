@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:31:56.450Z",
+  "updatedAt": "2026-12-19T05:01:25.857Z",
   "lastStatusDate": "2026-12-18",
   "lastStatusAt": "2026-12-18T19:31:56.449Z",
   "sources": {
@@ -1986,6 +1986,33 @@
       "trialUntil": "2026-12-26T05:01:04.768Z",
       "cooldownUntil": "",
       "decidedAt": "2026-12-12T05:01:04.768Z"
+    },
+    "auto-aialphabet-ir-5623f2": {
+      "name": "aialphabet.ir",
+      "discoveredAt": "2026-12-19T05:01:12.563Z",
+      "id": "auto-aialphabet-ir-5623f2",
+      "type": "discovered_feed",
+      "dynamic": true,
+      "protected": false,
+      "status": "probation",
+      "reason": "new_source",
+      "score": 0.5,
+      "negativeRate": 0,
+      "counts": {
+        "rejects": 0,
+        "rewrites": 0,
+        "manualPublishes": 0,
+        "autoPublishes": 0,
+        "publishes": 0,
+        "decisions": 0
+      },
+      "rejectReasons": {},
+      "lastEventAt": "",
+      "since": "2026-12-19T05:01:12.563Z",
+      "trialStart": "2026-12-19T05:01:12.563Z",
+      "trialUntil": "2027-01-02T05:01:12.563Z",
+      "cooldownUntil": "",
+      "decidedAt": "2026-12-19T05:01:12.563Z"
     }
   },
   "history": [
@@ -2006,6 +2033,13 @@
     {
       "at": "2026-12-12T05:01:04.768Z",
       "source": "auto-projectzero-google-500039",
+      "from": "",
+      "to": "probation",
+      "reason": "new_source"
+    },
+    {
+      "at": "2026-12-19T05:01:12.563Z",
+      "source": "auto-aialphabet-ir-5623f2",
       "from": "",
       "to": "probation",
       "reason": "new_source"

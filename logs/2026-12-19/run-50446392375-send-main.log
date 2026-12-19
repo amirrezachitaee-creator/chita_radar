@@ -1,0 +1,199 @@
+RUN 50446392375 | send/main | slot auto | 2026-12-19T05:01:12Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active openai.com
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-19T08:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 0/31 | models 0/24 | security 0/11 | business 0/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 08:30
+DEFERRED_POOL 46
+  DEFERRED source_weekly | try 0/3 | شرکت Anthropic زبان برنامه‌نویسی خود را معرفی کرد: Rattle 🤔
+  DEFERRED source_daily | try 0/3 | وادار کلاد دوئت (Claude Duet) به کدنویسی + ۵۰۰ دلار کردیت Opus رایگان در هفته
+  DEFERRED category_consecutive | try 0/3 | Google launches Gemini Helium, a fast new AI model for everyday work and AI agents
+  DEFERRED source_daily | try 0/3 | Drone swarm talks like dolphins to hide military comms while hunting subs
+  DEFERRED source_weekly | try 0/3 | GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time
+DEFERRED_BENCHMARK 11 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 62h | Google launches Gemini Helium, a fast new AI model for everyday work and AI agents
+  DEFERRED_BENCHMARK category_consecutive | expires 57h | 💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست
+  DEFERRED_BENCHMARK category_consecutive | expires 55h | Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 43h | Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | Joint Discrete Diffusion
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | Executable annotations of SAE features
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official
+  CHANGE ai-free new_lines=266
+  OFFER ai-free status=seen reason=already_reported
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=seen reason=already_reported
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=94
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  WATCH nvidia-build unchanged
+  WATCH qoder unchanged
+  CHANGE cline new_lines=19
+  OFFER cline status=publish reason=ok expiry=2027-01-15
+  CHANGE elevenlabs new_lines=208
+  CHANGE ollama new_lines=80
+  OFFER ollama status=seen reason=already_reported
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=9 baseline=0 offers=1 reviews=1
+  REVIEW_ITEM id=da2d016f87 message=893
+  REVIEW_REQUIRED reason=offer_watch sent=893
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/08-30-78c111bf
+  REVIEW_ITEM id=0f5e91b883 message=894
+  REVIEW_REQUIRED reason=offer_watch sent=894
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/08-30-e63417ff
+SOURCE_DISCOVERY candidates=1 | aialphabet.ir
+SOURCE_DISCOVERY found=1 attempts=1 errors=0
+SOURCE_DISCOVERY added auto-aialphabet-ir-5623f2 feed=https://www.aialphabet.ir/feed/ trial=2027-01-02T05:01:12.563Z
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=115 nodate=0 nonai=2 dup=36 dup_other=0 kept=101 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=326 pending=31 leads=6 nolink=1 nonai=1 denied=2 promo=0 stale=0 before=0 dup=2 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1164,review:3 delivered=1167 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE Code.Cloud | کـــد کلاد | Google Gemini | already main: مدل Gemini 4 Helium منتشر شد.
+  STORY_DUPLICATE Crunchbase News | The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup | already main: دو استارتاپ هوش مصنوعی هر کدام ۳ میلیارد دلار جذب کردند
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=56dad93ee6 message=895
+  REVIEW_REQUIRED reason=denied_link sent=895
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/08-30-45752287
+  REVIEW_ITEM id=8df306f901 message=896
+  REVIEW_REQUIRED reason=no_link sent=896
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/08-30-44d9ecdf
+REVIEW_DRAFT Hugging Face Daily Papers | Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring | 1299 chars
+  REVIEW_ITEM id=34f3edb181 message=897
+  REVIEW_REQUIRED reason=research_paper sent=897
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-19/08-30-0f04de83
+RELEVANCE candidates=96 kept=56 dropped=40
+  SKIP_NOT_AI TechCrunch | Cybersecurity leaders are not alright
+  SKIP_NOT_AI Google Project Zero | Concurrency in the Linux IP stack using RSS and IP fragmentation
+  SKIP_NOT_AI Artificial Analysis Articles | Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters
+  SKIP_NOT_AI arXiv | CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+  SKIP_NOT_AI arXiv | Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+  SKIP_NOT_AI arXiv | What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+  SKIP_NOT_AI Artificial Analysis Articles | Introducing the Optima CLI: build and run evals from your terminal or coding agent
+  SKIP_NOT_AI TechCrunch | What Colossal didn’t say about its dire wolves
+  SKIP_NOT_AI ... +32 more
+DIVERSITY target=models queue=6 fresh=19 deferred=46 rejected=none
+  DIVERSITY_QUEUE models:Google Models & Research | tools:OpenAI News | models:Google AI Blog | models:Product Hunt | tools:M G H M O B I N | tools:آموزش هوش مصنوعی | ابزار و پرامپت
+QUEUE_SKIPPED 49
+  QUEUE_SKIP source_duplicate | The Decoder | Perplexity wades into the AI coding wars with model-agnostic agents
+  QUEUE_SKIP source_duplicate | The Decoder | GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time
+  QUEUE_SKIP source_duplicate | The Decoder | Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests
+  QUEUE_SKIP source_duplicate | The Decoder | UK Parliament isn't letting Anthropic off the hook over that redacted METR report
+  QUEUE_SKIP source_duplicate | The Decoder | Meta's new voice model keeps talking while a text model does the heavy lifting
+  QUEUE_SKIP source_duplicate | The Decoder | Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China
+  QUEUE_SKIP source_duplicate | arXiv | Joint Discrete Diffusion
+  QUEUE_SKIP source_duplicate | arXiv | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+  QUEUE_SKIP source_duplicate | arXiv | Executable annotations of SAE features
+  QUEUE_SKIP source_duplicate | arXiv | FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+  QUEUE_SKIP ... +39 more
+ATTEMPT 1/6 | deferred 0/3 Google Models & Research | Introducing Gemini Helium | 1h
+  TOOL_LINK candidate https://aistudio.google.com/docs/whats-new-gemini-helium | score 54
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+POST 1/2 status=sent category=models | QA 42/43 | $0.000543 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/08-30
+ATTEMPT 2/6 | deferred 0/3 OpenAI News | Introducing GPT-Live-1.2 with full-duplex video | 9h
+  TOOL_LINK candidate https://github.com/DanielLin94144/Full-Duplex-Bench | score 32
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  SLOT_GAP_WAIT 691s
+POST 2/2 status=sent category=models | QA 42/43 | $0.001041 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/08-30-2
+RESULT SENT category=models | offer=no | image=yes | QA 42/43 | cost $0.002945 | post $0.001041 | tokens 46241
+TITLE GPT-Live-1.2 با ویدیوی همزمان معرفی شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-19/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.000543 | مدل Gemini Helium گوگل معرفی شد
+  POST models | sent | $0.001041 | GPT-Live-1.2 با ویدیوی همزمان معرفی شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-19T05:14:17Z
+# گزارش روزانه 2026-12-19 (شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2
+- آفر: ارسال‌شده 0 | بازبینی 2
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 4
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2
+
+## هزینه
+- هزینه مدل: $0.001583
+- توکن: 36714
+- میانگین هر پست ارسال‌شده: $0.000792
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 0 | 31 | 31 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 0 | 11 | 11 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 2 | 77 | 75 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000543 | 11508 | مدل Gemini Helium گوگل معرفی شد |
+| 08:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001041 | 25206 | GPT-Live-1.2 با ویدیوی همزمان معرفی شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 5
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 1، لینک قابل استفاده ندارد 1، مقاله پژوهشی منتخب 1
+- واجد شرایط کانال اصلی: 1
+
+## صف تعویق
+- در انتظار: 44
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-19.md
+SOURCE_STATUS 2026-12-19T05:14:17Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-19.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — شنبه ۲۸ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 220 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 44
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50446392375
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
