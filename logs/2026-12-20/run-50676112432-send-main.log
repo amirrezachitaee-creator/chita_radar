@@ -1,0 +1,141 @@
+RUN 50676112432 | send/main | slot auto | 2026-12-20T20:30:21Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-20T23:00+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 6/31 | models 7/24 | security 2/11 | business 1/11
+DAILY 8/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 41
+  DEFERRED source_daily | try 0/3 | GitHub - remotion-dev/skills: Agent Skills
+  DEFERRED source_daily | try 0/3 | Timothée Chalamet closes SNL with a plea for AI guardrails
+  DEFERRED source_consecutive | try 0/3 | Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense
+  DEFERRED source_daily | try 0/3 | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+  DEFERRED source_consecutive | try 0/3 | Nervous lenders are reportedly closing the door on five-year loans for OpenAI
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 3h EXPIRING | TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks
+SOURCE_DISCOVERY candidates=2 | aialphabet.ir,projectzero.google
+SOURCE_DISCOVERY found=1 attempts=6 errors=5
+  SOURCE_DISCOVERY_ERROR aialphabet.ir The operation was aborted due to timeout
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+  SOURCE_DISCOVERY_ERROR projectzero.google HTTP 404 <!DOCTYPE html> <html lang=en> <meta charset=utf-8> <meta name=viewport content="initial-scale=1, minimum-scale=1, width
+SOURCE_DISCOVERY skipped aialphabet.ir reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=209 nodate=0 nonai=0 dup=25 dup_other=0 kept=50 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=332 pending=21 leads=2 nolink=0 nonai=1 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1164,review:0 delivered=1164 window=30d
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD dunijet_ai | education | دوستون دارم بچه ها ♥️🫠 خیلی زیاد
+  EDU_REVIEW leads=1 sent=1 ids=941 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-20/23-00-education/education.txt
+RELEVANCE candidates=49 kept=25 dropped=24
+  SKIP_NOT_AI TechCrunch | TechCrunch Mobility: From a beer run to a driverless truck business
+  SKIP_NOT_AI Product Hunt | Tarry
+  SKIP_NOT_AI Simon Willison - Prompt Injection | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+  SKIP_NOT_AI TechCrunch | Cybersecurity leaders are not alright
+  SKIP_NOT_AI Artificial Analysis Articles | Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters
+  SKIP_NOT_AI TechCrunch | The underrated pleasures of an internet radio
+  SKIP_NOT_AI The Record | Senate approves FISA renewal, sending it to Trump
+  SKIP_NOT_AI The Record | Cyber czar nominee in jeopardy as lawmakers adjourn for the year
+  SKIP_NOT_AI ... +16 more
+DIVERSITY target=tools queue=2 fresh=1 deferred=41 rejected=source_daily:31,source_consecutive:1,category_consecutive:5
+  DIVERSITY_QUEUE models:OpenAI News | models:Hugging Face Blog
+QUEUE_SKIPPED 39
+  QUEUE_SKIP source_daily | Code.Cloud | کـــد کلاد | GitHub - remotion-dev/skills: Agent Skills
+  QUEUE_SKIP source_daily | TechCrunch | Timothée Chalamet closes SNL with a plea for AI guardrails
+  QUEUE_SKIP source_daily | The Decoder | Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense
+  QUEUE_SKIP source_daily | TechCrunch | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+  QUEUE_SKIP source_daily | The Decoder | Nervous lenders are reportedly closing the door on five-year loans for OpenAI
+  QUEUE_SKIP source_daily | The Decoder | Tech companies are using terms of service to block independent AI tests
+  QUEUE_SKIP source_daily | The Decoder | OpenAI shows the AI self-optimization potential Anthropic warned about
+  QUEUE_SKIP source_daily | The Decoder | Meta turns your Muse AI chats into personalized Instagram and Facebook ads
+  QUEUE_SKIP source_daily | The Decoder | Maybe your AI setup doesn't need a whole team of agents after all
+  QUEUE_SKIP source_daily | The Decoder | Neil Lawrence says AI can now handle "almost any abstract deductive thinking" humans have done
+  QUEUE_SKIP ... +29 more
+QUEUE_HELD 1
+  QUEUE_HOLD source_consecutive | MatinSenPaii | اپ دسکتاپ Claude قابلیت Quick Write گرفته که توی تقریبا هر برنامه‌ای براتون تایپ می‌کنه
+ATTEMPT 1/2 | deferred 0/3 OpenAI News | Staying in the loop: Measuring human oversight of agent-mediated AI research | 20.5h
+  TOOL_LINK candidate https://openai.com/index/research-acceleration-jagged-frontier/ | score 13
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED title_words,category_fresh | one repair retry
+  REPAIR_QA FAIL | score 40/43 | problems title_words,category_fresh | warnings grounding_cues
+  QA_FAILED title_words,category_fresh | score 40/43
+ATTEMPT 2/2 | deferred 0/3 Hugging Face Blog | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters | 27h
+  TOOL_LINK candidate https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard | score 40
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED category_fresh | one repair retry
+  REPAIR_QA FAIL | score 42/43 | problems category_fresh | warnings none | kept original
+  QA_FAILED category_fresh | score 42/43
+RESULT EMPTY attempts=2 reviews=0 deferred=40 | cost $0.002250 | tokens 53452
+  EMPTY_ATTEMPT qa_failed | Staying in the loop: Measuring human oversight of agent-mediated AI research
+  EMPTY_ATTEMPT qa_failed | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-20T20:31:16Z
+# گزارش روزانه 2026-12-21 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 0 از 11
+
+## آمار روز
+- پست ارسال‌شده: 0 از 11
+- آفر: ارسال‌شده 0 | بازبینی 0
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 0
+- اسلات‌های خالی: 0
+
+## هزینه
+- هزینه مدل: امروز اجرایی ثبت نشده است.
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 6 | 31 | 25 |
+| مدل‌ها و پژوهش | 7 | 24 | 17 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 16 | 77 | 61 |
+
+## اسلات‌های امروز
+- اسلاتی ثبت نشده است.
+
+## بازبینی
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 40
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-21.md
+SOURCE_STATUS 2026-12-20T20:31:16Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-21.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۳۰ آذر ۱۴۰۵
+پست امروز: 0 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 0
+صف بازبینی: 256 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 40
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50676112432
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
