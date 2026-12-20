@@ -1,0 +1,193 @@
+RUN 50583639128 | send/main | slot auto | 2026-12-20T05:01:02Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-20T08:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 3/31 | models 4/24 | security 1/11 | business 0/11
+DAILY 0/11
+DIVERSITY_TARGET tools | slot 08:30
+DEFERRED_POOL 45
+  DEFERRED source_daily | try 0/3 | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+  DEFERRED source_daily | try 0/3 | OpenAI's AI agents took on more research decisions while humans lost track
+  DEFERRED category_consecutive | try 0/3 | هنوز وسط کد زدن با ترس از بن شدن اکانت، VPN و احراز هویت سر و
+  DEFERRED source_consecutive | try 0/3 | OpenAI launches Skydive to let ChatGPT control computers via live video
+  DEFERRED source_consecutive | try 0/3 | Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level
+DEFERRED_BENCHMARK 4 lane=benchmark
+  DEFERRED_BENCHMARK source_consecutive | expires 52h | GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation
+  DEFERRED_BENCHMARK category_consecutive | expires 33h | 💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks
+  WATCH perq unchanged
+  CHANGE ai-free new_lines=266
+  OFFER ai-free status=seen reason=already_reported
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=94
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  CHANGE jina-ai new_lines=222
+  CHANGE huggingface new_lines=105
+  WATCH nvidia-build unchanged
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  WATCH elevenlabs unchanged
+  CHANGE ollama new_lines=80
+  OFFER ollama status=seen reason=already_reported
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=7 baseline=0 offers=0 reviews=1
+  REVIEW_ITEM id=1a71202a75 message=919
+  REVIEW_REQUIRED reason=offer_watch sent=919
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-20/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=1 | aialphabet.ir
+SOURCE_DISCOVERY found=1 attempts=1 errors=0
+SOURCE_DISCOVERY skipped aialphabet.ir reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=210 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=143 nodate=0 nonai=2 dup=29 dup_other=0 kept=78 errors=2
+  FEED_ERROR crunchbase-news: HTTP 504 <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--> <!--[if IE 7]> <html class="n
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=325 pending=26 leads=7 nolink=1 nonai=0 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1167,review:0 delivered=1167 window=30d
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT MatinSenPaii | ده تا از وایرال‌ترین نبردهای انیمه‌ای این هفته با Kling 4.5 یک‌جا جمع شده | 822 chars
+  REVIEW_ITEM id=56bd293a63 message=920
+  REVIEW_REQUIRED reason=denied_link sent=920
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-20/08-30-f02ec8af
+  REVIEW_ITEM id=ec6b7ecfad message=921
+  REVIEW_REQUIRED reason=denied_link sent=921
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-20/08-30-6fd50892
+RELEVANCE candidates=76 kept=42 dropped=34
+  SKIP_NOT_AI Simon Willison - Prompt Injection | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+  SKIP_NOT_AI TechCrunch | Cybersecurity leaders are not alright
+  SKIP_NOT_AI Product Hunt | HeyGen Identity Vault
+  SKIP_NOT_AI Google Project Zero | Concurrency in the Linux IP stack using RSS and IP fragmentation
+  SKIP_NOT_AI Artificial Analysis Articles | Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters
+  SKIP_NOT_AI arXiv | CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+  SKIP_NOT_AI arXiv | Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+  SKIP_NOT_AI arXiv | What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+  SKIP_NOT_AI ... +26 more
+DIVERSITY target=tools queue=7 fresh=10 deferred=45 rejected=none
+  DIVERSITY_QUEUE models:ArchiveTell | tools:TechCrunch | tools:دانیجت | Dunijet | tools:MatinSenPaii | models:arXiv | security:Simon Willison - Prompt Injection | tools:Code.Cloud | کـــد کلاد
+QUEUE_SKIPPED 39
+  QUEUE_SKIP source_duplicate | ArchiveTell | بررسی علت کندی عملکرد ربات‌ها — انویدیا ابزار AutoFA را به صورت متن‌باز منتشر کرد، این
+  QUEUE_SKIP source_duplicate | ArchiveTell | هوش مصنوعی در ریاضیات؛ دستاورد بزرگ سال به انتخاب نشریه Science
+  QUEUE_SKIP source_duplicate | ArchiveTell | 🎙 دسترسی رایگان به Gemini Live و Live Duplex از طریق API
+  QUEUE_SKIP source_duplicate | ArchiveTell | 🧠 بازسازی وب‌سایت‌ها با استفاده از هوش مصنوعی
+  QUEUE_SKIP source_duplicate | The Decoder | Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows
+  QUEUE_SKIP source_duplicate | TechCrunch | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+  QUEUE_SKIP source_duplicate | OpenAI News | How a small wealth firm puts ChatGPT, Codex, and dots to work
+  QUEUE_SKIP source_duplicate | TechCrunch | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+  QUEUE_SKIP source_duplicate | The Decoder | OpenAI's AI agents took on more research decisions while humans lost track
+  QUEUE_SKIP source_duplicate | The Decoder | UK Parliament isn't letting Anthropic off the hook over that redacted METR report
+  QUEUE_SKIP ... +29 more
+ATTEMPT 1/7 | deferred 0/3 ArchiveTell | 🍎 اپل یک مدل زبانی بزرگ (LLM) جدید برای تولید مدل‌های سه بعدی منتشر کرده است. | 1.2h
+  TOOL_LINK candidate https://huggingface.co/apple/FLiTo | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=models | QA 42/43 | $0.000793 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/08-30
+ATTEMPT 2/7 | deferred 0/3 TechCrunch | OpenAI adds live video chat to ChatGPT | 1h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  DIVERSITY_CATEGORY_CONSECUTIVE models
+  DEFERRED category_consecutive | try 1/3
+ATTEMPT 3/7 دانیجت | Dunijet | ابزار تست نفوذ OpenHack کامل متن‌باز شد | 1.6h
+  TOOL_LINK candidate https://github.com/openhackai/openhack | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://github.com/openhackai/openhack
+  SLOT_GAP_WAIT 689s
+POST 2/2 status=sent category=tools | QA 43/43 | $0.000766 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/08-30-2
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.003709 | post $0.000766 | tokens 66273
+TITLE OpenHack اسکنر امنیتی اوپن سورس برای تست نفوذ منتشر شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.000793 | مدل FLiTo اپل تصویر را در ۰.۲ ثانیه سه‌بعدی می‌کند
+  POST tools | sent | $0.000766 | OpenHack اسکنر امنیتی اوپن سورس برای تست نفوذ منتشر شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-20T05:14:12Z
+# گزارش روزانه 2026-12-20 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 1
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 0
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.001559
+- توکن: 34920
+- میانگین هر پست ارسال‌شده: $0.000779
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 4 | 31 | 27 |
+| مدل‌ها و پژوهش | 5 | 24 | 19 |
+| امنیت و حریم خصوصی | 1 | 11 | 10 |
+| کسب‌وکار و بازار | 0 | 11 | 11 |
+| مجموع | 10 | 77 | 67 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000793 | 21782 | مدل FLiTo اپل تصویر را در ۰.۲ ثانیه سه‌بعدی می‌کند |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000766 | 13138 | OpenHack اسکنر امنیتی اوپن سورس برای تست نفوذ منتشر شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 3
+- دلایل: از رصد آفر پیدا شد 1، لینک خارجی این پست پذیرفته نشد 2
+
+## صف تعویق
+- در انتظار: 44
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-20.md
+SOURCE_STATUS 2026-12-20T05:14:12Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-20.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۲۹ آذر ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 242 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 44
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• aialphabet.ir: جدید ← آزمایشی (new_source)
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/50583639128
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
