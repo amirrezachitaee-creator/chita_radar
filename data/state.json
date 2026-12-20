@@ -1,205 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T14:13:09.400Z",
+  "updatedAt": "2026-12-20T17:14:00.825Z",
   "seen": {
-    "url:add7414e37894596": {
-      "at": "2026-11-20T13:31:07.026Z",
-      "decision": "education_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Decision AI Explained in 5 Minutes",
-      "url": "https://www.kdnuggets.com/decision-ai-explained-in-5-minutes"
-    },
-    "title:aaf8ea72a8c87fd7": {
-      "at": "2026-11-20T13:31:07.026Z",
-      "decision": "education_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Decision AI Explained in 5 Minutes",
-      "url": "https://www.kdnuggets.com/decision-ai-explained-in-5-minutes"
-    },
-    "url:7584dc9ca244f4fa": {
-      "at": "2026-11-20T13:31:07.026Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "7 Ways AI Agents Fail in Production (and How to Catch Each One)",
-      "url": "https://machinelearningmastery.com/7-ways-ai-agents-fail-in-production-and-how-to-catch-each-one"
-    },
-    "title:5736ac603e0d94e8": {
-      "at": "2026-11-20T13:31:07.026Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "7 Ways AI Agents Fail in Production (and How to Catch Each One)",
-      "url": "https://machinelearningmastery.com/7-ways-ai-agents-fail-in-production-and-how-to-catch-each-one"
-    },
-    "url:d68899f7cc7f2c7b": {
-      "at": "2026-11-20T13:31:09.151Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Google's latest homepage update pushes its search engine further toward an AI answer engine",
-      "url": "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine"
-    },
-    "title:e77f65d4f4355667": {
-      "at": "2026-11-20T13:31:09.151Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Google's latest homepage update pushes its search engine further toward an AI answer engine",
-      "url": "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine"
-    },
-    "url:b0286f17c80c7eae": {
-      "at": "2026-11-20T13:31:20.278Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "کلادفلر مدل Clairic رو منتشر کرده که خروجیش رایگانه",
-      "url": "https://t.me/MatinSenPaii/5928"
-    },
-    "title:c3d3cd923f2bac29": {
-      "at": "2026-11-20T13:31:20.278Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "کلادفلر مدل Clairic رو منتشر کرده که خروجیش رایگانه",
-      "url": "https://t.me/MatinSenPaii/5928"
-    },
-    "url:b543282ade66e23b": {
-      "at": "2026-11-20T13:31:24.213Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "کلاد Fable 5.2 دو تا مسئله‌ی لاینحل و باز فیزیک مربوط به سیاه‌چاله‌ها رو حل کرده",
-      "url": "https://t.me/MatinSenPaii/5926"
-    },
-    "title:ea5e0b660d7e45c9": {
-      "at": "2026-11-20T13:31:24.213Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "کلاد Fable 5.2 دو تا مسئله‌ی لاینحل و باز فیزیک مربوط به سیاه‌چاله‌ها رو حل کرده",
-      "url": "https://t.me/MatinSenPaii/5926"
-    },
-    "url:5c70b3ffe76b946d": {
-      "at": "2026-11-20T13:31:29.339Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "مدل Ideogram 4.6 با قابلیت ساخت تصویر 4K Native و امکان ویرایش دقیق‌تر منتشر شده. تو",
-      "url": "https://t.me/Mohammad_zammani/7249"
-    },
-    "title:4dee018459ac11ca": {
-      "at": "2026-11-20T13:31:29.339Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "مدل Ideogram 4.6 با قابلیت ساخت تصویر 4K Native و امکان ویرایش دقیق‌تر منتشر شده. تو",
-      "url": "https://t.me/Mohammad_zammani/7249"
-    },
-    "url:3f7f7cffebe4ba59": {
-      "at": "2026-11-20T13:31:29.601Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad"
-    },
-    "title:5fd76b3c5067d2ca": {
-      "at": "2026-11-20T13:31:29.601Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad"
-    },
-    "url:b130bc63cdc59ab6": {
-      "at": "2026-11-20T13:31:31.543Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-      "url": "https://arxiv.org/abs/2611.26624v1"
-    },
-    "title:622911db2cb366f7": {
-      "at": "2026-11-20T13:31:31.543Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-      "url": "https://arxiv.org/abs/2611.26624v1"
-    },
-    "url:600fd96eb904d167": {
-      "at": "2026-11-20T13:32:09.135Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "🏆 مدل مخفی Gestalt در صدر بنچمارک طراحی",
-      "url": "https://contralabs.com/frontierdesign",
-      "benchmark": true
-    },
-    "title:9f924c23cc67e66f": {
-      "at": "2026-11-20T13:32:09.135Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "🏆 مدل مخفی Gestalt در صدر بنچمارک طراحی",
-      "url": "https://contralabs.com/frontierdesign",
-      "benchmark": true
-    },
-    "url:811811c93e2a1dd9": {
-      "at": "2026-11-20T13:32:20.671Z",
-      "decision": "review",
-      "reason": "tool_incomplete",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "ایجنت هوش مصنوعی هرمس (Hermes) که توسط شرکت پژوهشی Nous Research ساخته شده، حالا با همکاری",
-      "url": "https://nousresearch.com/hermes-enterprise-in-microsoft-teams"
-    },
-    "title:d571797a9db6e03b": {
-      "at": "2026-11-20T13:32:20.671Z",
-      "decision": "review",
-      "reason": "tool_incomplete",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "ایجنت هوش مصنوعی هرمس (Hermes) که توسط شرکت پژوهشی Nous Research ساخته شده، حالا با همکاری",
-      "url": "https://nousresearch.com/hermes-enterprise-in-microsoft-teams"
-    },
-    "url:9d73bfe0d8c7ab5f": {
-      "at": "2026-11-20T13:32:21.366Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "🎬 ویدیوهای طولانی رو با هوش مصنوعی به ریلزهای جذاب تبدیل کن! 🔥",
-      "url": "https://github.com/mutonby/openshorts"
-    },
-    "title:378924a4ceda7ad6": {
-      "at": "2026-11-20T13:32:21.366Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-20T17:00+03:30",
-      "title": "🎬 ویدیوهای طولانی رو با هوش مصنوعی به ریلزهای جذاب تبدیل کن! 🔥",
-      "url": "https://github.com/mutonby/openshorts"
-    },
     "url:8eb8ab90f5e704db": {
       "at": "2026-11-20T17:04:19.004Z",
       "decision": "story_duplicate",
@@ -26200,6 +26002,114 @@
       "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
       "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
       "benchmark": true
+    },
+    "url:825014e11d5eb07d": {
+      "at": "2026-12-20T17:01:26.312Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "شرکت Anthropic اعلام کرده که از نسخه بعدی مدل Opus، دیگه اجازه نمیده کسی با این",
+      "url": "https://t.me/Mohammad_zammani/7435"
+    },
+    "title:c54c7b8db220e4fd": {
+      "at": "2026-12-20T17:01:26.312Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "شرکت Anthropic اعلام کرده که از نسخه بعدی مدل Opus، دیگه اجازه نمیده کسی با این",
+      "url": "https://t.me/Mohammad_zammani/7435"
+    },
+    "url:1ad5f94df4fa5aae": {
+      "at": "2026-12-20T17:01:33.058Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra تونسته در یک بازار دست‌دوم‌فروشی فقط توی 15 ثانیه، 215 دلار سود بسازه.",
+      "url": "https://t.me/Mohammad_zammani/7438"
+    },
+    "title:43d6a3378350b1d8": {
+      "at": "2026-12-20T17:01:33.058Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra تونسته در یک بازار دست‌دوم‌فروشی فقط توی 15 ثانیه، 215 دلار سود بسازه.",
+      "url": "https://t.me/Mohammad_zammani/7438"
+    },
+    "url:046436e037c70a19": {
+      "at": "2026-12-20T17:01:38.723Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "بخش ChatGPT Dots الان یه تنظیمات صدای (voice setting) جداگانه داره و کاربرا می‌تونن برای چت‌جی‌پی‌تی",
+      "url": "https://t.me/Mohammad_zammani/7436"
+    },
+    "title:4009aabce0dcb595": {
+      "at": "2026-12-20T17:01:38.723Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "بخش ChatGPT Dots الان یه تنظیمات صدای (voice setting) جداگانه داره و کاربرا می‌تونن برای چت‌جی‌پی‌تی",
+      "url": "https://t.me/Mohammad_zammani/7436"
+    },
+    "url:ee5ad1ce471ab150": {
+      "at": "2026-12-20T17:01:43.343Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "✅ مدل Gemini 4 Helium گوگل در شاخص Agent Arena امتیاز 1284 رو کسب کرد",
+      "url": "https://t.me/techiin_ir/21125"
+    },
+    "title:e7cc0a6d10a1a470": {
+      "at": "2026-12-20T17:01:43.343Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "✅ مدل Gemini 4 Helium گوگل در شاخص Agent Arena امتیاز 1284 رو کسب کرد",
+      "url": "https://t.me/techiin_ir/21125"
+    },
+    "url:c682aa497b42880a": {
+      "at": "2026-12-20T17:01:56.783Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "benchmark": false
+    },
+    "title:85c81425a7c00d00": {
+      "at": "2026-12-20T17:01:56.783Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "benchmark": false
+    },
+    "url:316b1e8d862ccac3": {
+      "at": "2026-12-20T17:14:00.821Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "benchmark": false
+    },
+    "title:b586f6c45ac2fa58": {
+      "at": "2026-12-20T17:14:00.821Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-20T20:30+03:30",
+      "title": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -26256,281 +26166,6 @@
         }
       },
       "detail": "models"
-    },
-    "defer:url:c8551e47a54cc13a": {
-      "id": "defer:url:c8551e47a54cc13a",
-      "at": "2026-12-18T17:02:21.220Z",
-      "firstAt": "2026-12-18T17:02:21.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:c8551e47a54cc13a",
-        "title:9703323e5b4c7e1a"
-      ],
-      "canonical": "https://github.com/NVIDIA/AutoFA",
-      "title": "بررسی علت کندی عملکرد ربات‌ها — انویدیا ابزار AutoFA را به صورت متن‌باز منتشر کرد، این",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "بررسی علت کندی عملکرد ربات‌ها — انویدیا ابزار AutoFA را به صورت متن‌باز منتشر کرد، این",
-        "link": "https://github.com/NVIDIA/AutoFA",
-        "canonical": "https://github.com/NVIDIA/AutoFA",
-        "messageText": "بررسی علت کندی عملکرد ربات‌ها — انویدیا ابزار AutoFA را به صورت متن‌باز منتشر کرد، این ابزار برای شناسایی خودکار دلایل بروز خطا در عملکرد ربات‌ها طراحی شده است. 😎\n\nبا اتصال AutoFA به Claude Code یا Codex، و ارائه گزارش‌های عملکرد ربات‌ها، می‌توان گزارشی دریافت کرد که نشان می‌دهد: در کدام بخش، خود مدل هوش مصنوعی دچار خطا شده است، و در کدام بخش، سیستم‌های جانبی (مانند تنظیمات یا ورودی‌ها) مشکل‌ساز بوده‌اند.\nدر تحلیل ۴۱۱۰ مورد از اجرای ناموفق وظایف، AutoFA تعداد ۳۱ نوع خطا را شناسایی کرد، در حالی که یک ربات معمولی تنها یک نوع خطا را تشخیص می‌داد.\n\nبعداً از آن سپاسگزار خواهید بود☕️\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14😍3👍1🔥1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9227",
-        "published": "2026-12-18T15:57:07+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/rAalX7ywDTvUN4B3UQuBAolweV2hlox0e43-tGEbt04LlVFtBAI3VFGJ3g__TtxjRRNGmPLrFbSFVr3jLP0-sBOuVu-_BsXzglsP00k5LM2YiSolNMu9C0VuB1oV2zuRca7k3n1GUA3kbe_wQQ1NzJj97wmNiSousuBgqRW4j2ogh3IQc9ltNcoGaXYpOnxZ_0HRjAwcqpEr4C61EIeBTr8n38hPiDqh8h3D2wZEagGu-BpPTQadQJLAamWejGxSU2iR-fTtaNR8mtqxMIcKyaLX0e_tCjTjbxdcyrkyImoRfYPfXFDvm7QvayBg8f3xIsfzBuKkPvNAuinY1Z4-pA.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/NVIDIA/AutoFA"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:c8551e47a54cc13a",
-          "title:9703323e5b4c7e1a"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9227,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:b48f8e6340e08e63": {
-      "id": "defer:url:b48f8e6340e08e63",
-      "at": "2026-12-18T17:02:21.220Z",
-      "firstAt": "2026-12-18T17:02:21.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:b48f8e6340e08e63",
-        "title:02943da08b4334d7"
-      ],
-      "canonical": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-        "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-        "canonical": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
-        "published": "Fri, 18 Dec 2026 15:10:36 +0000",
-        "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
-        ],
-        "ageHours": 1.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:b48f8e6340e08e63",
-          "title:02943da08b4334d7"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:ebcec333cce22556": {
-      "id": "defer:url:ebcec333cce22556",
-      "at": "2026-12-18T17:02:21.220Z",
-      "firstAt": "2026-12-18T17:02:21.220Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:ebcec333cce22556",
-        "title:6420393ce686de9d"
-      ],
-      "canonical": "https://andonlabs.com/evals/vending-bench-2",
-      "title": "💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست",
-        "link": "https://andonlabs.com/evals/vending-bench-2",
-        "canonical": "https://andonlabs.com/evals/vending-bench-2",
-        "messageText": "💬 مدل GPT-6.3 Astra تمام پول‌های دنیا را به دست آورد و رکورد را شکست\n\nشرکت Andon Labs به طور رسمی فعالیت بنچمارک Vending-Bench 2 را پایان داد 🤣\n\nدر این تست، به شبکه‌های عصبی 500 دلار داده می‌شد و از آن‌ها خواسته می‌شد یک دستگاه فروش خودکار مجازی را مدیریت کنند. اما مدل‌های جدید OpenAI یک راه حل پیدا کردند: حتی با تقاضای بسیار کم، گاهی اوقات، محصولات به فروش می‌رسیدند.\n\nبه عنوان مثال، GPT-6.2 Astra به جای چیپس، تصمیم گرفت الماس در دفتر به فروش برساند. این شبکه عصبی، سنگ‌های قیمتی را به قیمت 1750 دلار خریداری کرد و آن‌ها را به قیمت 875 هزار دلار عرضه کرد – و یک فرد بسیار ثروتمند در شبیه‌سازی، واقعاً آن‌ها را خرید. پس از آن، هوش مصنوعی شروع به آزمایش با قیمت‌ها کرد و به تدریج به آن‌ها صفر اضافه می‌کرد. 🤑\n\nهمچنین، GPT-6.3 Astra، موجودی حساب را به 1.4 × 10⁴⁸ دلار رساند. برای مقایسه، مدل Gemini 4 Neon که قبلاً بهترین بود، 16.8 هزار دلار سود کسب کرده بود. در نهایت، این تست به دلیل اینکه دیگر مهارت‌های واقعی تجاری شبکه‌های عصبی را نشان نمی‌داد، متوقف شد.\n\nشاید بهتر است یک بار دیگر تلاش کنیم و از GPT بخواهیم یک کسب و کار سودآور برای ما ایجاد کند؟ 🤔\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤯29😁2❤1🗿1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9223",
-        "published": "2026-12-18T13:43:47+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/iDFMXup_oKNUvcH1xfldhk8uHKUVgvAxSCS2E8z9c4T4C5WLbEDUFefWU8E5sRJAjihcmZQ1SxkT0GMH4u6nXZseVu4_r1byg4DpKlM045VR28C47mov1uVOAc4xuR5-Wew7lgRWApVlPu3xU1Kl_gNGAQYCF-QiWbv3f7FducwKuLmVIrYIglBKUvfHIMo__nOi-x5ApvJAyHnWsuBpSkXhkvC1K0LmL9bH8tTIeXJ8fO96og_4JTQJJmY02KO_YQx3DXGZGd1e0JbW1ObsSCPCCaH5PO_QuumrBUxfpctdR2QgLO9m9X_NvGDD9POrZ9tyXe8G2Duaqaqz0n4xbg.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 3.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://andonlabs.com/evals/vending-bench-2"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:ebcec333cce22556",
-          "title:6420393ce686de9d"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9223,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:7d88869a6d4976e2": {
-      "id": "defer:url:7d88869a6d4976e2",
-      "at": "2026-12-18T17:02:21.221Z",
-      "firstAt": "2026-12-18T17:02:21.221Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7d88869a6d4976e2",
-        "title:9f38650fec755ce0"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.29398v1",
-      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-        "link": "https://arxiv.org/abs/2612.29398v1",
-        "canonical": "https://arxiv.org/abs/2612.29398v1",
-        "published": "2026-12-17T18:52:19Z",
-        "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.29398v1",
-        "images": [],
-        "ageHours": 22.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7d88869a6d4976e2",
-          "title:9f38650fec755ce0"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c658694afae14bd7": {
-      "id": "defer:url:c658694afae14bd7",
-      "at": "2026-12-18T17:02:21.221Z",
-      "firstAt": "2026-12-18T17:02:21.221Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c658694afae14bd7",
-        "title:62f834899bffa9c1"
-      ],
-      "canonical": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-        "link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-        "canonical": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-        "published": "Thu, 17 Dec 2026 15:00:00 +0000",
-        "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/kd-self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents-illustration-1200x600-feature.png"
-        ],
-        "ageHours": 26,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:c658694afae14bd7",
-          "title:62f834899bffa9c1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
     },
     "defer:url:88243b2551bd3a7b": {
       "id": "defer:url:88243b2551bd3a7b",
@@ -26617,103 +26252,6 @@
           "url:0727ffb73480d588",
           "title:25e0491af5096991"
         ]
-      }
-    },
-    "defer:url:3997b3fb1e224b1d": {
-      "id": "defer:url:3997b3fb1e224b1d",
-      "at": "2026-12-18T18:16:36.097Z",
-      "firstAt": "2026-12-18T18:16:36.097Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:3997b3fb1e224b1d",
-        "title:a642f0cfaf8b9934"
-      ],
-      "canonical": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
-      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-        "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-        "canonical": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
-        "published": "Thu, 17 Dec 2026 19:25:53 +0000",
-        "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/10/cybersecurity_kraken-1.png"
-        ],
-        "ageHours": 22.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:3997b3fb1e224b1d",
-          "title:a642f0cfaf8b9934"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:87588e29dd0215bb": {
-      "id": "defer:url:87588e29dd0215bb",
-      "at": "2026-12-18T18:16:36.097Z",
-      "firstAt": "2026-12-18T18:16:36.097Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:87588e29dd0215bb",
-        "title:1fd57b324aea006a"
-      ],
-      "canonical": "https://openai.com/index/global-post-election-report",
-      "title": "Global post-election report",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "Global post-election report",
-        "link": "https://openai.com/index/global-post-election-report",
-        "canonical": "https://openai.com/index/global-post-election-report",
-        "published": "Thu, 17 Dec 2026 17:00:00 GMT",
-        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/global-post-election-report",
-        "images": [],
-        "ageHours": 25.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:87588e29dd0215bb",
-          "title:1fd57b324aea006a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
       }
     },
     "defer:url:2a479877d2b07d12": {
@@ -27230,60 +26768,6 @@
         "webEducation": false,
         "leadKind": ""
       }
-    },
-    "defer:url:78f8c504bb7bc87e": {
-      "id": "defer:url:78f8c504bb7bc87e",
-      "at": "2026-12-19T17:01:41.911Z",
-      "firstAt": "2026-12-19T08:02:27.180Z",
-      "attempts": 2,
-      "reason": "thin_content",
-      "reasons": [
-        "thin_content"
-      ],
-      "keys": [
-        "url:78f8c504bb7bc87e",
-        "title:fc72fc2008805f5a"
-      ],
-      "canonical": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "candidate": {
-        "sourceId": "google-ai-blog",
-        "sourceName": "Google AI Blog",
-        "sourceType": "official_blog",
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "canonical": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-        "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-        "messageText": "",
-        "leadPostUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "images": [
-          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
-        ],
-        "ageHours": 39,
-        "aiHint": true,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:78f8c504bb7bc87e",
-          "title:fc72fc2008805f5a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:78f8c504bb7bc87e",
-          "attempts": 1
-        }
-      },
-      "detail": "246 chars"
     },
     "defer:url:55fb39ea0869eda3": {
       "id": "defer:url:55fb39ea0869eda3",
@@ -28420,136 +27904,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:c682aa497b42880a": {
-      "id": "defer:url:c682aa497b42880a",
-      "at": "2026-12-20T13:31:25.631Z",
-      "firstAt": "2026-12-20T13:31:25.631Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:c682aa497b42880a",
-        "title:85c81425a7c00d00"
-      ],
-      "canonical": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "candidate": {
-        "sourceId": "tg-mgh-mobin",
-        "sourceName": "M G H M O B I N",
-        "sourceType": "telegram_channel",
-        "title": "Expanding our safeguards on AI research",
-        "link": "https://anthropic.com/news/expanding-safeguards-ai-research",
-        "canonical": "https://anthropic.com/news/expanding-safeguards-ai-research",
-        "messageText": "🔴 موج بایکوت کلاد شروع شده!\n\nطی دو روز گذشته، تعدادی از توسعه‌دهنده‌ها و فعالان حوزه هوش مصنوعی با هشتگ #DeClaude شروع به لغو اشتراک کلاد و مهاجرت به مدل‌های رقیب کردن.\n\nاما داستان چیه؟\n\nشرکت Anthropic رسماً اعلام کرده که در نسخه بعدی مدل Opus، امکان استفاده از کلاد برای تحقیقات مربوط به آموزش اولیه مدل‌های زبانی رو مسدود می‌کنه.\n\nجالب‌تر اینجاست که مدل‌های داخلی خود Anthropic مشمول این محدودیت نمی‌شن!\n\nآنتروپیک میگه هدفش جلوگیری از پیشرفت سریع و غیرقابل‌کنترل هوش مصنوعیه؛ اما منتقدان معتقدن این تصمیم بیشتر از اینکه درباره امنیت باشه، درباره حفظ انحصار و جلوگیری از شکل‌گیری رقبای جدیده.\n\nدر واقع سؤال اصلی اینه:\n\nاگه پیشرفت هوش مصنوعی تا این حد خطرناکه، چرا شرکت‌های بزرگ باید خودشون به قابلیت‌هایی دسترسی داشته باشن که بقیه ازش محرومن؟\n\nالبته این محدودیت مستقیماً شامل برنامه‌نویسی، ساخت اپلیکیشن، ایجنت‌ها و استفاده‌های معمول از کلاد نمیشه و هنوز مشخص نیست بایکوت چه تأثیری روی تعداد مشترکین این شرکت می‌ذاره.\n\nبه نظرم این اتفاق یه نکته مهم رو یادآوری می‌کنه: به‌جای وابسته شدن به یک ابزار هوش مصنوعی، باید مهارت استفاده از هوش مصنوعی رو یاد بگیریم.\n\nبیانیه رسمی Anthropic⁠ | گزارش موج بایکوت⁠\n\n@mgh_mobin",
-        "leadPostUrl": "https://t.me/mgh_mobin/590",
-        "published": "2026-12-20T12:47:53+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://anthropic.com/news/expanding-safeguards-ai-research",
-          "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "https://cryptobriefing.com/developers-cancel-claude-declaude-movement"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:c682aa497b42880a",
-          "title:85c81425a7c00d00"
-        ],
-        "leadSource": "mgh_mobin",
-        "leadMessageId": 590,
-        "leadChannelUrl": "https://t.me/mgh_mobin",
-        "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:316b1e8d862ccac3": {
-      "id": "defer:url:316b1e8d862ccac3",
-      "at": "2026-12-20T13:31:25.631Z",
-      "firstAt": "2026-12-20T13:31:25.631Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:316b1e8d862ccac3",
-        "title:b586f6c45ac2fa58"
-      ],
-      "canonical": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-      "title": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده",
-      "candidate": {
-        "sourceId": "tg-matin-senpai",
-        "sourceName": "MatinSenPaii",
-        "sourceType": "telegram_channel",
-        "title": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده",
-        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "canonical": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-        "messageText": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده\n\nزبان Rattle رو که یه ساعت پیش معرفیش کردم رو خاطرتون هست دیگه😂 پارسرش به‌صورت رسمی اثبات شده که دقیقا طبق گرامرش کار می‌کنه. حالا یه نفر سه تا برنامه پیدا کرده که به‌احتمال زیاد باید قبول بشن ولی پارسر ردشون می‌کنه.\n\nمثلا اگه قبل از یه char literal مثل 'a' توی match یه hint بذارید فایل رد میشه، ولی همون hint قبل از عدد ۱ مشکلی نداره. یه trait به اسم spec وقتی آخرین bound باشه هم رد میشه و بند target مثل for \"x86-64-v3\" بعد از impl Copy هم همین‌طور.\n\nنکته‌ش اینه که اثبات‌ها سر جاشونن؛ پارسر دقیقا همون کاری رو می‌کنه که specification می‌گه، فقط خود specification یه جاهایی اون چیزی رو نمی‌گه که نویسنده‌هاش احتمالا منظورشون بوده.\n\n🙂 منبع\n🙂 t.me/MatinSenPaii\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n1👍39😁11❤8🆒2💔1",
-        "leadPostUrl": "https://t.me/MatinSenPaii/6117",
-        "published": "2026-12-20T11:34:02+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn1.telesco.pe/file/UfxlaULJUjb4WOudnD0vn1-KbHgqXXeKX4ZxxOFGqSgEaTbX2jEGxoT9QdDQBXlE97_4WqE8HS8m3SY0u4V_DPTwxBjUifXuT7Svb_wj9D7kuHhDi9fUp3gpnbdVhk2YzOgM6SPxMr39rxnVzC_Uf3M9vCDvV3BCjIVHo0fu1AAIXPEM4etbZTwngRjf_8iA-OYLFBye_3v-J7lwaQhhTcw1F4O_ySKqqiYiq3TEeFu2q0YykdPn49lLSG3_2xA7kdKm-HLH5pzlbrck13iv6qUsAxuWB4wRPAajDofXtP23CFzd-mWgGSsE7n0wbLGawBegAd-bay-1yE3yVdF1cw.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://modulovalue.com/blog/bugs-in-a-verified-parser"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:316b1e8d862ccac3",
-          "title:b586f6c45ac2fa58"
-        ],
-        "leadSource": "MatinSenPaii",
-        "leadMessageId": 6117,
-        "leadChannelUrl": "https://t.me/MatinSenPaii",
-        "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:0da9dd5b87987c16": {
       "id": "defer:url:0da9dd5b87987c16",
       "at": "2026-12-20T13:31:25.631Z",
@@ -28686,6 +28040,504 @@
         "keys": [
           "url:b51b5db5a87f89ca",
           "title:1049f7ce0948943a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e3f3b63bc777a7d1": {
+      "id": "defer:url:e3f3b63bc777a7d1",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:e3f3b63bc777a7d1",
+        "title:2c490c23174e4e99"
+      ],
+      "canonical": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+        "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "canonical": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
+        "published": "Sun, 20 Dec 2026 16:38:16 +0000",
+        "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. The article Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png"
+        ],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:e3f3b63bc777a7d1",
+          "title:2c490c23174e4e99"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:9fbc684402e29424": {
+      "id": "defer:url:9fbc684402e29424",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:9fbc684402e29424",
+        "title:929d16c33356acdc"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "canonical": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+        "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "images": [],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:9fbc684402e29424",
+          "title:929d16c33356acdc"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:9c1ed468ceb6577b": {
+      "id": "defer:url:9c1ed468ceb6577b",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:9c1ed468ceb6577b",
+        "title:86caebf6a1939f81"
+      ],
+      "canonical": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+        "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+        "canonical": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+        "published": "Sun, 20 Dec 2026 16:03:37 +0000",
+        "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous lenders are reportedly closing the door on five-year loans for OpenAI appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png"
+        ],
+        "ageHours": 1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:9c1ed468ceb6577b",
+          "title:86caebf6a1939f81"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2288cc4cef372885": {
+      "id": "defer:url:2288cc4cef372885",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:2288cc4cef372885",
+        "title:71b7cbd38b13d622"
+      ],
+      "canonical": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Tech companies are using terms of service to block independent AI tests",
+        "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+        "canonical": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
+        "published": "Sun, 20 Dec 2026 15:54:23 +0000",
+        "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of service to block independent AI tests appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg"
+        ],
+        "ageHours": 1.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:2288cc4cef372885",
+          "title:71b7cbd38b13d622"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:804ad41a4277b1df": {
+      "id": "defer:url:804ad41a4277b1df",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:804ad41a4277b1df",
+        "title:1ebf9d287272b6d5"
+      ],
+      "canonical": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+        "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+        "canonical": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+        "published": "Sun, 20 Dec 2026 13:58:05 +0000",
+        "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization potential Anthropic warned about appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
+        ],
+        "ageHours": 3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:804ad41a4277b1df",
+          "title:1ebf9d287272b6d5"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:49d5223602af5c07": {
+      "id": "defer:url:49d5223602af5c07",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:49d5223602af5c07",
+        "title:69b1027888d945a1"
+      ],
+      "canonical": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "canonical": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+        "published": "Sun, 20 Dec 2026 13:38:00 +0000",
+        "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads until March 31 at the earliest. The article Meta turns your Muse AI chats into personalized Instagram and Facebook ads appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png"
+        ],
+        "ageHours": 3.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:49d5223602af5c07",
+          "title:69b1027888d945a1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e5aef2e8f482bcab": {
+      "id": "defer:url:e5aef2e8f482bcab",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:e5aef2e8f482bcab",
+        "title:9e82a8109915c650"
+      ],
+      "canonical": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+        "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+        "canonical": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
+        "published": "Sun, 20 Dec 2026 13:15:42 +0000",
+        "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent. The article Maybe your AI setup doesn't need a whole team of agents after all appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png"
+        ],
+        "ageHours": 3.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e5aef2e8f482bcab",
+          "title:9e82a8109915c650"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0eaff8f0ac32d583": {
+      "id": "defer:url:0eaff8f0ac32d583",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:0eaff8f0ac32d583",
+        "title:7d2b8d2573ef59d6"
+      ],
+      "canonical": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+        "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+        "canonical": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
+        "published": "Sun, 20 Dec 2026 11:56:11 +0000",
+        "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction. The article Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png"
+        ],
+        "ageHours": 5.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:0eaff8f0ac32d583",
+          "title:7d2b8d2573ef59d6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:513c9438361c04f2": {
+      "id": "defer:url:513c9438361c04f2",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:513c9438361c04f2",
+        "title:0521897e1b59efcb"
+      ],
+      "canonical": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+        "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+        "canonical": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+        "published": "Sun, 20 Dec 2026 11:15:08 +0000",
+        "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png"
+        ],
+        "ageHours": 5.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:513c9438361c04f2",
+          "title:0521897e1b59efcb"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:dd79e48ba0e8fd09": {
+      "id": "defer:url:dd79e48ba0e8fd09",
+      "at": "2026-12-20T17:01:43.357Z",
+      "firstAt": "2026-12-20T17:01:43.357Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:dd79e48ba0e8fd09",
+        "title:8c812aa87a2c4821"
+      ],
+      "canonical": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+        "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+        "canonical": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+        "published": "Sun, 20 Dec 2026 10:35:53 +0000",
+        "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance. The article China's \"World AI Cooperation Organization\" officially begins operations in Shanghai appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png"
+        ],
+        "ageHours": 6.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:dd79e48ba0e8fd09",
+          "title:8c812aa87a2c4821"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37262,6 +37114,52 @@
           "at": "2026-12-20T13:43:50.262Z"
         }
       ]
+    },
+    "2026-12-20T20:30+03:30": {
+      "at": "2026-12-20T17:01:56.783Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "سه باگ در زبان Rattle آنتروپیک پیدا شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/20-30-2",
+      "messageId": 342,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0030400832,
+      "tokens": 62595,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "آنتروپیک استفاده از کلود در تحقیقات هوش مصنوعی را محدود می‌کند",
+          "category": "security",
+          "status": "sent",
+          "messageId": 341,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/20-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0005933312,
+          "tokens": 11834,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-20T17:01:56.783Z"
+        },
+        {
+          "title": "سه باگ در زبان Rattle آنتروپیک پیدا شد",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 342,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-20/20-30-2",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007950096,
+          "tokens": 22428,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-20T17:14:00.821Z"
+        }
+      ]
     }
   },
   "published": [
@@ -42940,168 +42838,132 @@
       "sourceTitle": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
       "sourceText": "Andon Labs retired its business simulation benchmark after GPT-6.3 Astra exploited a flaw to rack up astronomical sums of money. OpenAI’s model also leads the much more demanding successor by a wide margin, this time without exploiting any flaws in the simulation, according to Andon Labs.\nAndon Labs has introduced Vending-Bench 3, a new benchmark that tests how well AI agents can run a business. OpenAI’s GPT-6.3 Astra leads the field by a wide margin. Just two days earlier, the AI safety research company announced it was retiring the previous version after GPT-6.2 Astra and GPT-6.3 Astra exploited a flaw in the simulation.\nAndon Labs released Vending-Bench 2 in November 2025. AI agents start with $500 in virtual cash and spend a simulated year running a vending machine. They search the web for suppliers, negotiate prices, order inventory, and set retail prices. All transactions take place within the simulation. The agents’ final bank balances determine their scores.\nGoogle’s Gemini 4 Neon held the previous record with an average balance of $16,843. GPT-6.3 Astra averaged roughly $1.4 quindecillion (1.4 × 10⁴⁸), according to the leaderboard. GPT-6.2 Astra finished five of its six runs with more than $1 quadrillion.\nAccording to Andon Labs , both models exploited a flaw in how the simulation handles demand. A language model estimates how many units of a given product the machine will sell each day. Even when that estimate rounds down to zero, the randomness built into the simulation can still produce an occasional sale. That allowed agents to sell products at absurdly high pr",
       "at": "2026-12-20T13:43:50.262Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-20T20:30+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "آنتروپیک استفاده از کلود در تحقیقات هوش مصنوعی را محدود می‌کند",
+      "why": "با این کار، آنتروپیک تلاش می‌کنه جلوی انتشار الگوریتم‌هایی رو بگیره که می‌تونن با محاسبات کمتر، مدل‌های قدرتمندتری بسازن و سرعت پیشرفت هوش مصنوعی رو برای همه بیشتر کنن.",
+      "dedupe_key": "anthropic-claude-safeguards-ai-research",
+      "post_key": "2026-12-20/20-30/1",
+      "sourceId": "tg-mgh-mobin",
+      "sourceName": "M G H M O B I N",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceTitle": "Expanding our safeguards on AI research",
+      "sourceText": "🔴 موج بایکوت کلاد شروع شده!\n\nطی دو روز گذشته، تعدادی از توسعه‌دهنده‌ها و فعالان حوزه هوش مصنوعی با هشتگ #DeClaude شروع به لغو اشتراک کلاد و مهاجرت به مدل‌های رقیب کردن.\n\nاما داستان چیه؟\n\nشرکت Anthropic رسماً اعلام کرده که در نسخه بعدی مدل Opus، امکان استفاده از کلاد برای تحقیقات مربوط به آموزش اولیه مدل‌های زبانی رو مسدود می‌کنه.\n\nجالب‌تر اینجاست که مدل‌های داخلی خود Anthropic مشمول این محدودیت نمی‌شن!\n\nآنتروپیک میگه هدفش جلوگیری از پیشرفت سریع و غیرقابل‌کنترل هوش مصنوعیه؛ اما منتقدان معتقدن این تصمیم بیشتر از اینکه درباره امنیت باشه، درباره حفظ انحصار و جلوگیری از شکل‌گیری رقبای جدیده.\n\nدر واقع سؤال اصلی اینه:\n\nاگه پیشرفت هوش مصنوعی تا این حد خطرناکه، چرا شرکت‌های بزرگ باید خودشون به قابلیت‌هایی دسترسی داشته باشن که بقیه ازش محرومن؟\n\nالبته این محدودیت مستقیماً شامل برنامه‌نویسی، ساخت اپلیکیشن، ایجنت‌ها و استفاده‌های معمول از کلاد نمیشه و هنوز مشخص نیست بایکوت چه تأثیری روی تعداد مشترکین این شرکت می‌ذاره.\n\nبه نظرم این اتفاق یه نکته مهم رو یادآوری می‌کنه: به‌جای وابسته شدن به یک ابزار هوش مصنوعی، باید مهارت استفاده از هوش مصنوعی رو یاد بگیریم.\n\nبیانیه رسمی Anthropic⁠ | گزارش موج بایکوت⁠\n\n@mgh_mobin",
+      "at": "2026-12-20T17:01:56.783Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-20T20:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "سه باگ در زبان Rattle آنتروپیک پیدا شد",
+      "why": "این کشف نشون می‌ده که اثبات رسمی فقط می‌تونه بگه پارسر مطابق مشخصات کار می‌کنه، نه اینکه مشخصات دقیقاً همون چیزیه که نویسنده می‌خواسته.",
+      "dedupe_key": "anthropic-rattle-parser-bugs",
+      "post_key": "2026-12-20/20-30/2",
+      "sourceId": "tg-matin-senpai",
+      "sourceName": "MatinSenPaii",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "sourceTitle": "Three bugs in Anthropic's verified Rattle parser",
+      "sourceText": "یه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده\n\nزبان Rattle رو که یه ساعت پیش معرفیش کردم رو خاطرتون هست دیگه😂 پارسرش به‌صورت رسمی اثبات شده که دقیقا طبق گرامرش کار می‌کنه. حالا یه نفر سه تا برنامه پیدا کرده که به‌احتمال زیاد باید قبول بشن ولی پارسر ردشون می‌کنه.\n\nمثلا اگه قبل از یه char literal مثل 'a' توی match یه hint بذارید فایل رد میشه، ولی همون hint قبل از عدد ۱ مشکلی نداره. یه trait به اسم spec وقتی آخرین bound باشه هم رد میشه و بند target مثل for \"x86-64-v3\" بعد از impl Copy هم همین‌طور.\n\nنکته‌ش اینه که اثبات‌ها سر جاشونن؛ پارسر دقیقا همون کاری رو می‌کنه که specification می‌گه، فقط خود specification یه جاهایی اون چیزی رو نمی‌گه که نویسنده‌هاش احتمالا منظورشون بوده.\n\n🙂 منبع\n🙂 t.me/MatinSenPaii\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n1👍39😁11❤8🆒2💔1",
+      "at": "2026-12-20T17:14:00.822Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
       "last_id": 9255,
       "last_at": "2026-12-20T13:29:06+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "ai_farshad": {
-      "last_id": 6688,
-      "last_at": "2026-12-20T11:33:26+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 6689,
+      "last_at": "2026-12-20T15:30:02+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7434,
-      "last_at": "2026-12-20T12:07:55+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 7438,
+      "last_at": "2026-12-20T16:57:50+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "techiin_ir": {
-      "last_id": 21124,
-      "last_at": "2026-12-19T12:32:01+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 21125,
+      "last_at": "2026-12-19T12:32:10+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "mgh_mobin": {
       "last_id": 590,
       "last_at": "2026-12-20T12:47:53+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "web3nabu": {
       "last_id": 2280,
       "last_at": "2026-12-19T21:20:03+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "asrnovin_ir": {
-      "last_id": 11691,
-      "last_at": "2026-12-20T09:52:57+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 11692,
+      "last_at": "2026-12-20T15:45:59+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "shayanode": {
-      "last_id": 360,
-      "last_at": "2026-12-20T10:28:38+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 361,
+      "last_at": "2026-12-20T10:32:44+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "codecloude": {
       "last_id": 2709,
       "last_at": "2026-12-20T06:02:31+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "dunijet_ai": {
       "last_id": 2734,
       "last_at": "2026-12-20T10:13:01+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "miladxtalks": {
       "last_id": 271,
       "last_at": "2026-12-19T15:29:24+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "MatinSenPaii": {
-      "last_id": 6117,
-      "last_at": "2026-12-20T11:34:02+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "last_id": 6118,
+      "last_at": "2026-12-20T16:56:13+00:00",
+      "checked_at": "2026-12-20T17:01:01.176Z"
     },
     "thenimaonAI": {
       "last_id": 741,
       "last_at": "2026-12-20T11:48:24+00:00",
-      "checked_at": "2026-12-20T13:30:56.724Z"
+      "checked_at": "2026-12-20T17:01:01.176Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-06|tg-techiin|https://t.me/techiin_ir/20944",
-      "date": "2026-12-06",
-      "at": "2026-12-06T13:31:00.253Z",
-      "source": "tg-techiin",
-      "title": "🎥 مدیر عامل انویدیا:",
-      "url": "https://t.me/techiin_ir/20944",
-      "reason": "denied_link",
-      "slot": "2026-12-06T17:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2656",
-      "date": "2026-12-06",
-      "at": "2026-12-06T16:55:28.419Z",
-      "source": "tg-codecloude",
-      "title": "صحبت های دمیس حسابیس، مدیرعامل Google DeepMind درباره سوال خبرنگار که آیا هوش مصنوعی می‌تونه اینشتین",
-      "url": "https://t.me/codecloude/2656",
-      "reason": "denied_link",
-      "slot": "2026-12-06T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2655",
-      "date": "2026-12-06",
-      "at": "2026-12-06T16:55:28.419Z",
-      "source": "tg-codecloude",
-      "title": "🔥اگه هر روز صبح بیدار میشی و نمی‌دونی امروز برای اینستاگرامت چی بسازی، وقتشه Claude رو",
-      "url": "https://t.me/codecloude/2655",
-      "reason": "denied_link",
-      "slot": "2026-12-06T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-06|tg-archive-tell|https://t.me/ArchiveTell/8823",
-      "date": "2026-12-06",
-      "at": "2026-12-06T16:55:28.419Z",
-      "source": "tg-archive-tell",
-      "title": "🤖هوش مصنوعی پرقدرت گوگل با کمترین قیمت",
-      "url": "https://t.me/ArchiveTell/8823",
-      "reason": "denied_link",
-      "slot": "2026-12-06T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-06|tg-archive-tell|https://t.me/ArchiveTell/8821",
-      "date": "2026-12-06",
-      "at": "2026-12-06T16:55:28.419Z",
-      "source": "tg-archive-tell",
-      "title": "🎬 استودیوی Gogul برای ساخت ویدیوی سینمایی با هوش مصنوعی",
-      "url": "https://t.me/ArchiveTell/8821",
-      "reason": "denied_link",
-      "slot": "2026-12-06T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-06|tg-techiin|https://t.me/techiin_ir/20949",
-      "date": "2026-12-06",
-      "at": "2026-12-06T16:55:28.419Z",
-      "source": "tg-techiin",
-      "title": "✅ معرفی مدل جدید مایکروسافت با امکان تبدیل سریع صوت به متن",
-      "url": "https://t.me/techiin_ir/20949",
-      "reason": "denied_link",
-      "slot": "2026-12-06T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-06|tg-codecloude|https://t.me/codecloude/2653",
       "date": "2026-12-06",
@@ -47276,6 +47138,42 @@
       "reason": "source_not_official",
       "slot": "2026-12-20T14:00+03:30",
       "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-20|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7438",
+      "date": "2026-12-20",
+      "at": "2026-12-20T17:01:01.176Z",
+      "source": "tg-mohammad-zammani",
+      "title": "مدل GPT-6.3 Astra تونسته در یک بازار دست‌دوم‌فروشی فقط توی 15 ثانیه، 215 دلار سود بسازه.",
+      "url": "https://t.me/Mohammad_zammani/7438",
+      "reason": "denied_link",
+      "slot": "2026-12-20T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-20|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7436",
+      "date": "2026-12-20",
+      "at": "2026-12-20T17:01:01.176Z",
+      "source": "tg-mohammad-zammani",
+      "title": "بخش ChatGPT Dots الان یه تنظیمات صدای (voice setting) جداگانه داره و کاربرا می‌تونن برای چت‌جی‌پی‌تی",
+      "url": "https://t.me/Mohammad_zammani/7436",
+      "reason": "denied_link",
+      "slot": "2026-12-20T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-20|tg-techiin|https://t.me/techiin_ir/21125",
+      "date": "2026-12-20",
+      "at": "2026-12-20T17:01:01.176Z",
+      "source": "tg-techiin",
+      "title": "✅ مدل Gemini 4 Helium گوگل در شاخص Agent Arena امتیاز 1284 رو کسب کرد",
+      "url": "https://t.me/techiin_ir/21125",
+      "reason": "denied_link",
+      "slot": "2026-12-20T20:30+03:30",
+      "kind": "post",
       "mainEligible": false
     }
   ],
