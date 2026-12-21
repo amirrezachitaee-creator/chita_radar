@@ -12527,6 +12527,53 @@
       "previousMessageIds": [],
       "lastActionAt": "",
       "sentAt": ""
+    },
+    "e558a37de1": {
+      "id": "e558a37de1",
+      "messageId": 949,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-21T14:00+03:30",
+      "reason": "model_skip",
+      "kind": "tool",
+      "source": "tg-dunijet-ai",
+      "sourceName": "دانیجت | Dunijet",
+      "sourceType": "telegram_channel",
+      "title": "math/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "leadPostUrl": "https://t.me/dunijet_ai/2733",
+      "messageText": "شرکت OpenAI یه «اثبات» ۸۰۰ صفحه‌ای برای حدس رتبه‌ی Birch and Swinnerton-Dyer منتشر کرده\n\nادعا اینه که برای هر خم بیضوی روی اعداد گویا، رتبه برابر با مرتبه‌ی صفر شدن L(E,s) در s=1 هست؛ BSD یکی از مسائل جایزه‌ی هزاره‌ست.\n\nفایل روی GitHub آپلود شده نه arXiv و هنوز هیچ ریاضی‌دانی بیرونی نظری نداده. بخش ضریب پیشرو هم در حالت کلی هنوز باز مونده:\n\ngithub.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\n\n@dunijet_ai\n\n❤1",
+      "relatedLinks": [
+        "http://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/vOcnLb85I0XOgUCKF-MZR06NSF6hAxGDUrrNxbztJgC7WyDSoIwuUfI0SPw0R749rSB7He7GZgxb64nZJKEBrRF3fLma4vhlb8rMg9_fFo748HlzMBG1wl6afLKlevwsz-RJWrIQpVsBSfSswqKahpzDAsPP69akft26UCzSzmKKjtuZk8SFRnpnJD2DiE2nep5rWsGKDBgTXWd2D0lEEVegL1OtXA2j42xGbR0JKGaJL0_Z_xFAVBwlqiQNKSkLantxDOm9pB8n1DfkQyjGDSGt_BXtpbrDJibBiGKlHc2Y6FiGiEmRpBKt093105JKAfi1QU7NWxCnXoWYRDudHg.jpg"
+      ],
+      "imageUrl": "",
+      "publishedAt": "2026-12-20T07:12:02.000Z",
+      "keys": [
+        "url:45ba6fe4c4220db7",
+        "title:bf445f0923f1b6d3"
+      ],
+      "benchmark": false,
+      "toolHint": true,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": null,
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-21T10:31:07.780Z",
+      "updatedAt": "2026-12-21T10:31:07.780Z",
+      "lastActionAt": "",
+      "sentAt": ""
     }
   },
   "actions": [
