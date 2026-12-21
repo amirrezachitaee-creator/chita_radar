@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:01:12.004Z",
-  "lastStatusDate": "2026-12-20",
-  "lastStatusAt": "2026-12-20T19:31:55.808Z",
+  "updatedAt": "2026-12-21T19:31:57.871Z",
+  "lastStatusDate": "2026-12-21",
+  "lastStatusAt": "2026-12-21T19:31:57.870Z",
   "sources": {
     "openai-news": {
       "name": "",
@@ -13,18 +13,18 @@
       "protected": true,
       "status": "active",
       "reason": "protected_source",
-      "score": 0.9375,
+      "score": 0.9412,
       "negativeRate": 0,
       "counts": {
         "rejects": 0,
         "rewrites": 0,
         "manualPublishes": 0,
-        "autoPublishes": 14,
-        "publishes": 14,
-        "decisions": 14
+        "autoPublishes": 15,
+        "publishes": 15,
+        "decisions": 15
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-19T05:14:17.324Z",
+      "lastEventAt": "2026-12-21T17:14:10.821Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",
@@ -861,7 +861,7 @@
         "decisions": 30
       },
       "rejectReasons": {},
-      "lastEventAt": "2026-12-20T13:43:50.262Z",
+      "lastEventAt": "2026-12-21T17:02:08.895Z",
       "since": "2026-11-16T17:01:04.951Z",
       "trialStart": "",
       "trialUntil": "",
