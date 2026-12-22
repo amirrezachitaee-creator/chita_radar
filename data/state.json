@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T08:15:55.043Z",
+  "updatedAt": "2026-12-22T10:32:14.434Z",
   "seen": {
-    "url:684791ed3e7bfe1b": {
-      "at": "2026-11-22T08:01:15.280Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-22T11:30+03:30",
-      "title": "خب بلاخره مسخره بازی‌های اینستاگرام دامن پیج منم گرفتم...:)",
-      "url": "https://t.me/thenimaonAI/557"
-    },
-    "title:75112174db8c134a": {
-      "at": "2026-11-22T08:01:15.280Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-22T11:30+03:30",
-      "title": "خب بلاخره مسخره بازی‌های اینستاگرام دامن پیج منم گرفتم...:)",
-      "url": "https://t.me/thenimaonAI/557"
-    },
-    "url:633a67e2de20159c": {
-      "at": "2026-11-22T08:02:14.946Z",
-      "decision": "publish",
-      "category": "business",
-      "slot": "2026-11-22T11:30+03:30",
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models",
-      "benchmark": false
-    },
-    "title:7f432906eee855f3": {
-      "at": "2026-11-22T08:02:14.946Z",
-      "decision": "publish",
-      "category": "business",
-      "slot": "2026-11-22T11:30+03:30",
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models",
-      "benchmark": false
-    },
-    "url:cdf192da367fc246": {
-      "at": "2026-11-22T10:31:03.446Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-22T14:00+03:30",
-      "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
-      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude"
-    },
-    "title:bba660ea427df69d": {
-      "at": "2026-11-22T10:31:03.446Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-22T14:00+03:30",
-      "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
-      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude"
-    },
     "url:a125850f5154e903": {
       "at": "2026-11-22T10:31:21.718Z",
       "decision": "review",
@@ -25966,156 +25912,99 @@
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "benchmark": false
+    },
+    "url:4ac5b262c4fe0017": {
+      "at": "2026-12-22T10:31:25.337Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "⚡️مدل Kimi K3.2 Flash با پنجره متن به طول 1 میلیون توکن و قابلیت پردازش مستقیم",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    "title:e33585cbbf0482cb": {
+      "at": "2026-12-22T10:31:25.337Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "⚡️مدل Kimi K3.2 Flash با پنجره متن به طول 1 میلیون توکن و قابلیت پردازش مستقیم",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    "url:198842552284049e": {
+      "at": "2026-12-22T10:31:25.337Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1"
+    },
+    "title:e8425056fdda21e9": {
+      "at": "2026-12-22T10:31:25.337Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1"
+    },
+    "url:f5b0b6a412266398": {
+      "at": "2026-12-22T10:31:25.338Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    "title:ab8c8446052b8bde": {
+      "at": "2026-12-22T10:31:25.338Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    "url:e5aef2e8f482bcab": {
+      "at": "2026-12-22T10:31:27.199Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all"
+    },
+    "title:9e82a8109915c650": {
+      "at": "2026-12-22T10:31:27.199Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all"
+    },
+    "url:9c1ed468ceb6577b": {
+      "at": "2026-12-22T10:31:50.561Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+      "benchmark": false
+    },
+    "title:86caebf6a1939f81": {
+      "at": "2026-12-22T10:31:50.561Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-22T14:00+03:30",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:aa9fb7c24f660a1f": {
-      "id": "defer:url:aa9fb7c24f660a1f",
-      "at": "2026-12-19T19:32:00.930Z",
-      "firstAt": "2026-12-19T19:32:00.930Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:aa9fb7c24f660a1f",
-        "title:844f3a36a9c4a3f9"
-      ],
-      "canonical": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-      "candidate": {
-        "sourceId": "kdnuggets",
-        "sourceName": "KDnuggets",
-        "sourceType": "blog",
-        "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-        "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-        "canonical": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-        "published": "Sat, 19 Dec 2026 13:00:00 +0000",
-        "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-        "messageText": "",
-        "leadPostUrl": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-        "images": [
-          "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png"
-        ],
-        "ageHours": 6.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:aa9fb7c24f660a1f",
-          "title:844f3a36a9c4a3f9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:ab0fb5c294ff6c65": {
-      "id": "defer:url:ab0fb5c294ff6c65",
-      "at": "2026-12-20T08:02:21.463Z",
-      "firstAt": "2026-12-20T08:02:21.463Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:ab0fb5c294ff6c65",
-        "title:d98b028f17c8d900"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "canonical": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-        "published": "Sat, 19 Dec 2026 20:43:28 +0000",
-        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "images": [],
-        "ageHours": 11.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:ab0fb5c294ff6c65",
-          "title:d98b028f17c8d900"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0da9dd5b87987c16": {
-      "id": "defer:url:0da9dd5b87987c16",
-      "at": "2026-12-20T13:31:25.631Z",
-      "firstAt": "2026-12-20T13:31:25.631Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:0da9dd5b87987c16",
-        "title:f0cedf934dc19e78"
-      ],
-      "canonical": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
-      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-        "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-        "canonical": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
-        "published": "Sun, 20 Dec 2026 10:00:20 +0000",
-        "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png"
-        ],
-        "ageHours": 3.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:0da9dd5b87987c16",
-          "title:f0cedf934dc19e78"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:e3f3b63bc777a7d1": {
       "id": "defer:url:e3f3b63bc777a7d1",
       "at": "2026-12-20T17:01:43.357Z",
@@ -26160,412 +26049,6 @@
         "keys": [
           "url:e3f3b63bc777a7d1",
           "title:2c490c23174e4e99"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:9c1ed468ceb6577b": {
-      "id": "defer:url:9c1ed468ceb6577b",
-      "at": "2026-12-21T05:02:44.182Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "source_consecutive",
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:9c1ed468ceb6577b",
-        "title:86caebf6a1939f81"
-      ],
-      "canonical": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-        "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-        "canonical": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
-        "published": "Sun, 20 Dec 2026 16:03:37 +0000",
-        "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous lenders are reportedly closing the door on five-year loans for OpenAI appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png"
-        ],
-        "ageHours": 1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:9c1ed468ceb6577b",
-          "title:86caebf6a1939f81"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:9c1ed468ceb6577b",
-          "attempts": 0
-        }
-      },
-      "detail": "business"
-    },
-    "defer:url:2288cc4cef372885": {
-      "id": "defer:url:2288cc4cef372885",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:2288cc4cef372885",
-        "title:71b7cbd38b13d622"
-      ],
-      "canonical": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Tech companies are using terms of service to block independent AI tests",
-        "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-        "canonical": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
-        "published": "Sun, 20 Dec 2026 15:54:23 +0000",
-        "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of service to block independent AI tests appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg"
-        ],
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:2288cc4cef372885",
-          "title:71b7cbd38b13d622"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:804ad41a4277b1df": {
-      "id": "defer:url:804ad41a4277b1df",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:804ad41a4277b1df",
-        "title:1ebf9d287272b6d5"
-      ],
-      "canonical": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-        "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-        "canonical": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-        "published": "Sun, 20 Dec 2026 13:58:05 +0000",
-        "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization potential Anthropic warned about appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
-        ],
-        "ageHours": 3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:804ad41a4277b1df",
-          "title:1ebf9d287272b6d5"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:49d5223602af5c07": {
-      "id": "defer:url:49d5223602af5c07",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:49d5223602af5c07",
-        "title:69b1027888d945a1"
-      ],
-      "canonical": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-        "canonical": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
-        "published": "Sun, 20 Dec 2026 13:38:00 +0000",
-        "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads until March 31 at the earliest. The article Meta turns your Muse AI chats into personalized Instagram and Facebook ads appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png"
-        ],
-        "ageHours": 3.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:49d5223602af5c07",
-          "title:69b1027888d945a1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:e5aef2e8f482bcab": {
-      "id": "defer:url:e5aef2e8f482bcab",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:e5aef2e8f482bcab",
-        "title:9e82a8109915c650"
-      ],
-      "canonical": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
-      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-        "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-        "canonical": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
-        "published": "Sun, 20 Dec 2026 13:15:42 +0000",
-        "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent. The article Maybe your AI setup doesn't need a whole team of agents after all appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png"
-        ],
-        "ageHours": 3.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e5aef2e8f482bcab",
-          "title:9e82a8109915c650"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0eaff8f0ac32d583": {
-      "id": "defer:url:0eaff8f0ac32d583",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:0eaff8f0ac32d583",
-        "title:7d2b8d2573ef59d6"
-      ],
-      "canonical": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
-      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-        "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-        "canonical": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
-        "published": "Sun, 20 Dec 2026 11:56:11 +0000",
-        "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction. The article Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png"
-        ],
-        "ageHours": 5.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:0eaff8f0ac32d583",
-          "title:7d2b8d2573ef59d6"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:513c9438361c04f2": {
-      "id": "defer:url:513c9438361c04f2",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:513c9438361c04f2",
-        "title:0521897e1b59efcb"
-      ],
-      "canonical": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-        "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-        "canonical": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
-        "published": "Sun, 20 Dec 2026 11:15:08 +0000",
-        "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png"
-        ],
-        "ageHours": 5.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:513c9438361c04f2",
-          "title:0521897e1b59efcb"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:dd79e48ba0e8fd09": {
-      "id": "defer:url:dd79e48ba0e8fd09",
-      "at": "2026-12-20T17:01:43.357Z",
-      "firstAt": "2026-12-20T17:01:43.357Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:dd79e48ba0e8fd09",
-        "title:8c812aa87a2c4821"
-      ],
-      "canonical": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
-      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-        "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-        "canonical": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
-        "published": "Sun, 20 Dec 2026 10:35:53 +0000",
-        "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance. The article China's \"World AI Cooperation Organization\" officially begins operations in Shanghai appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png"
-        ],
-        "ageHours": 6.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:dd79e48ba0e8fd09",
-          "title:8c812aa87a2c4821"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -28416,6 +27899,587 @@
           "title:d8d6936ca9956e3d"
         ]
       }
+    },
+    "defer:url:36fa9cc70ca048cc": {
+      "id": "defer:url:36fa9cc70ca048cc",
+      "at": "2026-12-22T10:31:27.221Z",
+      "firstAt": "2026-12-22T10:31:27.221Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:36fa9cc70ca048cc",
+        "title:3f45654d40323c28"
+      ],
+      "canonical": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+        "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+        "canonical": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
+        "published": "Tue, 22 Dec 2026 09:40:04 +0000",
+        "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:36fa9cc70ca048cc",
+          "title:3f45654d40323c28"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0fa6e39d78e11f3b": {
+      "id": "defer:url:0fa6e39d78e11f3b",
+      "at": "2026-12-22T10:31:27.221Z",
+      "firstAt": "2026-12-22T10:31:27.221Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:0fa6e39d78e11f3b",
+        "title:3839b9753d33cea6"
+      ],
+      "canonical": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+        "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+        "canonical": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans",
+        "published": "Tue, 22 Dec 2026 08:25:09 +0000",
+        "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg"
+        ],
+        "ageHours": 2.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:0fa6e39d78e11f3b",
+          "title:3839b9753d33cea6"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c2fc001fe7198dbd": {
+      "id": "defer:url:c2fc001fe7198dbd",
+      "at": "2026-12-22T10:31:27.221Z",
+      "firstAt": "2026-12-22T10:31:27.221Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:c2fc001fe7198dbd",
+        "title:7477f62d96af6e2c"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35519v1",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "link": "https://arxiv.org/abs/2612.35519v1",
+        "canonical": "https://arxiv.org/abs/2612.35519v1",
+        "published": "2026-12-21T18:59:27Z",
+        "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within each batch, encouraging monotonic accuracy gains as depth increases. Together, these techniques enable an Aggressive Speculative Decoding (ASD) scheme in which shallow loops serve as early verifiers to guide subsequent drafting. To further reduce decoding latency, we introduce Shift-Residual Parallel (SRP) decoding, which extends CLR with the token-shifting mechanism of the Parallel Loop Transformer. SRP preserves parallel efficiency while matching the prediction quality of sequential looping. We validate OmegaLoop on a mixture-of-experts (MoE) model with 4.8B total and 0.46B active parameters pretrained on 100B tokens, and justify our design choices through extensive ablation studies.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35519v1",
+        "images": [],
+        "ageHours": 15.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c2fc001fe7198dbd",
+          "title:7477f62d96af6e2c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3e57df0c2cb89e2b": {
+      "id": "defer:url:3e57df0c2cb89e2b",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:3e57df0c2cb89e2b",
+        "title:a0872018726184e4"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35527v1",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "link": "https://arxiv.org/abs/2612.35527v1",
+        "canonical": "https://arxiv.org/abs/2612.35527v1",
+        "published": "2026-12-21T18:59:57Z",
+        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35527v1",
+        "images": [],
+        "ageHours": 15.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3e57df0c2cb89e2b",
+          "title:a0872018726184e4"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0c6b75b644d86b60": {
+      "id": "defer:url:0c6b75b644d86b60",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:0c6b75b644d86b60",
+        "title:189972d8d70a8c0a"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35479v1",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+        "link": "https://arxiv.org/abs/2612.35479v1",
+        "canonical": "https://arxiv.org/abs/2612.35479v1",
+        "published": "2026-12-21T18:50:39Z",
+        "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor's own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on small control networks transfers to an unseen control environment and, more surprisingly, to mathematics. Its edit raises a 9B solver's accuracy on 490 held-out math problems by 2.24 percentage points, compared with 0.82 for a math specialist that scores higher when solving them directly. Given identical 27B weights to edit, a math-evolved model also produces a better editor than its ancestor does in a one-step test on the math development panel. These results point toward RSI freedom -- the possibility of turning any reliably scored task into an environment for recursive self-improvement. The task defines what counts as progress. The model evolves the ability to keep making it.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35479v1",
+        "images": [],
+        "ageHours": 15.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:0c6b75b644d86b60",
+          "title:189972d8d70a8c0a"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e41b3743dc10d84b": {
+      "id": "defer:url:e41b3743dc10d84b",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:e41b3743dc10d84b",
+        "title:2652c7a21c8ec9dc"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35455v1",
+      "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
+        "link": "https://arxiv.org/abs/2612.35455v1",
+        "canonical": "https://arxiv.org/abs/2612.35455v1",
+        "published": "2026-12-21T18:45:23Z",
+        "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school task. This article argues that a learning goal should therefore state the intellectual work that pupils must undertake themselves, the knowledge and evidence on which that work depends, and the support available to them. Developing the capacity for justified judgment is a central aim across the curriculum, grounded in understanding and exercised in reasoning and in constructing and refining a response. A conceptual curriculum framework for ages 6-13 is proposed, informed by a purposive synthesis of developmental and classroom studies. It comprises five core literacies (i.e., language and communication, quantitative and data reasoning, scientific inquiry and explanation, information and technology use, and social, ethical, and civic judgment), three cognitive processes, and four age bands. A literacy is defined by a recurring question and its own standard of evidence, which places the framework between generic competences and disciplinary knowledge. Support is distinguished by whether it gives access to a task, supplies an input or cue, or supplies the intellectual work itself, and 92 learning goals are proposed. The studies give direct age-specific evidence mainly for information use and quantitative reasoning, whereas the timing of independent mastery, the separability of the literacies, and transfer across settings remain open.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35455v1",
+        "images": [],
+        "ageHours": 15.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e41b3743dc10d84b",
+          "title:2652c7a21c8ec9dc"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:f9a728a9400966d9": {
+      "id": "defer:url:f9a728a9400966d9",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:f9a728a9400966d9",
+        "title:4126c19259a0f124"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35449v1",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+        "link": "https://arxiv.org/abs/2612.35449v1",
+        "canonical": "https://arxiv.org/abs/2612.35449v1",
+        "published": "2026-12-21T18:44:21Z",
+        "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35449v1",
+        "images": [],
+        "ageHours": 15.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:f9a728a9400966d9",
+          "title:4126c19259a0f124"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c8192ca74192419c": {
+      "id": "defer:url:c8192ca74192419c",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:c8192ca74192419c",
+        "title:b5fe33cda95276cd"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35454v1",
+      "title": "Martel: A Persistent 3D World Generator",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Martel: A Persistent 3D World Generator",
+        "link": "https://arxiv.org/abs/2612.35454v1",
+        "canonical": "https://arxiv.org/abs/2612.35454v1",
+        "published": "2026-12-21T18:45:22Z",
+        "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds can be controlled, edited, and extended through top-down maps and 3D outpainting.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35454v1",
+        "images": [],
+        "ageHours": 15.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c8192ca74192419c",
+          "title:b5fe33cda95276cd"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1c784d8fa1272a90": {
+      "id": "defer:url:1c784d8fa1272a90",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:1c784d8fa1272a90",
+        "title:18ca9190cb042298"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35444v1",
+      "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+        "link": "https://arxiv.org/abs/2612.35444v1",
+        "canonical": "https://arxiv.org/abs/2612.35444v1",
+        "published": "2026-12-21T18:41:35Z",
+        "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world model's error, and a check can change the decision only where the checked candidate errs differently from the leader. To address this gap, we introduce YODO (You Only Dream Once), a training-free check-allocation algorithm that imagines every candidate once, checks the leader, and gives the remaining checks to candidates from other sources, such as scripts, policies or other planners, whose proposals are produced without the world model's ranking. When these sources compete for checks, YODO orders them by how weakly their errors correlate with the leader's on a few development episodes. Even a script that holds the arm still, which never succeeds on its own, becomes useful: at the steps where holding still beats the leader, the planner executes it instead. Across ten settings and five world models, YODO outperforms random checking, published check-allocation rules and a learned reranker at equal checks, raising average success by 22.7 points over planning without checks. On recorded real-world navigation, its routes also stay closer to the driven routes than those of the official planner.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35444v1",
+        "images": [],
+        "ageHours": 15.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:1c784d8fa1272a90",
+          "title:18ca9190cb042298"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:9bf8f4ba5687d904": {
+      "id": "defer:url:9bf8f4ba5687d904",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:9bf8f4ba5687d904",
+        "title:fc5ec0fa8bb2ce1e"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35440v1",
+      "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
+        "link": "https://arxiv.org/abs/2612.35440v1",
+        "canonical": "https://arxiv.org/abs/2612.35440v1",
+        "published": "2026-12-21T18:39:18Z",
+        "summary": "Nothing in the word viscount says that it outranks baron, yet language models answer most questions about such ordered categories correctly, even though their order is a convention that cannot be read off the words. Current accounts of concept geometry describe continuous, cyclic and unordered categorical concepts, but not how such orders are represented. We find that ordered categories are organised along an ordinal axis in the residual stream. The axis can be recovered from the activations of the two endpoint categories alone, and it places the held-out intermediate categories in their correct order across several language models and many domains, from ranks and titles to physical scales. We then show that a model uses this axis when it compares two categories. Exchanging their coordinates along this single direction, and nothing else, flips about a third of the decisions it gets right, whereas random directions of the same size flip far fewer. Finally, we show why a trained causal direction outperforms the ordinal axis. A one-dimensional direction trained to flip the comparison has an in-span component aligned with the ordinal axis and an out-of-span component aligned with the answer-logit gradient. Adding this gradient to the ordinal axis recovers much of the trained direction's effect. These results identify a geometric representation of ordered categorical knowledge, read and used by the model, and add ordered categories to the account of concept geometry.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35440v1",
+        "images": [],
+        "ageHours": 15.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:9bf8f4ba5687d904",
+          "title:fc5ec0fa8bb2ce1e"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4ea3cbc9c3caf025": {
+      "id": "defer:url:4ea3cbc9c3caf025",
+      "at": "2026-12-22T10:31:27.222Z",
+      "firstAt": "2026-12-22T10:31:27.222Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:4ea3cbc9c3caf025",
+        "title:4dfa3735000bd7d8"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.35423v1",
+      "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+        "link": "https://arxiv.org/abs/2612.35423v1",
+        "canonical": "https://arxiv.org/abs/2612.35423v1",
+        "published": "2026-12-21T18:30:35Z",
+        "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate two fundamental open problems in LLM scheduling theory: 1) Does there exist any non-clairvoyant scheduler that approaches the optimal latency scheduler's performance? 2) How does one construct a scheduler that approaches the performance of the optimal latency scheduler? We prove that the answer to the first question, as it turns out, is \"no\". Subsequently, we introduce a clairvoyant polynomial-time scheduler called Time-Asymmetry, the very first LLM scheduling algorithm to provably approach the optimal latency scheduler's performance on nontrivial request workloads. Indeed, given that solving for the exact optimal scheduler is known to be strongly NP-hard, polynomial-time asymptotically optimal schedulers like Time-Asymmetry may be the best schedulers one can theoretically hope for. Finally, through simulations, we empirically demonstrate that Time-Asymmetry outperforms contemporary LLM scheduling algorithms that have some of the strongest proven latency guarantees at the time this paper was written. Moreover, the contemporary scheduling algorithms we benchmarked against were themselves clairvoyant, giving Time-Asymmetry no unique informational advantage.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.35423v1",
+        "images": [],
+        "ageHours": 16,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:4ea3cbc9c3caf025",
+          "title:4dfa3735000bd7d8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:1c1d9208f865361f": {
+      "id": "defer:url:1c1d9208f865361f",
+      "at": "2026-12-22T10:32:14.434Z",
+      "firstAt": "2026-12-22T10:32:14.434Z",
+      "attempts": 1,
+      "reason": "qa_failed",
+      "reasons": [
+        "qa_failed"
+      ],
+      "keys": [
+        "url:1c1d9208f865361f",
+        "title:e77a4e208a9bf575"
+      ],
+      "canonical": "https://capy.ai/free",
+      "title": "؛ Deepseek v4.1 Flash 1214 نامحدود به صورت رایگان🦖",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "؛ Deepseek v4.1 Flash 1214 نامحدود به صورت رایگان🦖",
+        "link": "https://capy.ai/free",
+        "canonical": "https://capy.ai/free",
+        "messageText": "؛ Deepseek v4.1 Flash 1214 نامحدود به صورت رایگان🦖\n\nدر حال حاضر، می‌توانید به صورت رایگان از نسخه نامحدود Deepseek v4.1 Flash 1214 در IDE شرکت Capy استفاده کنید.\n\nدستورالعمل:\n🟡؛ IDE را دانلود کنید.\n🟡 برنامه را اجرا کرده و ثبت‌نام کنید.\n🟡 از آن استفاده کنید.\n💊 اگر پیامی مبنی بر عدم دسترسی مدل‌های رایگان در منطقه شما دریافت کردید، یک VPN رایگان از Windscribe دانلود و فعال کنید و منطقه \"ایالات متحده آمریکا\" (US) را انتخاب کنید.\nمن 100% مطمئن نیستم که این سرویس کاملاً نامحدود است، اما هیچ اشاره‌ای به محدودیت در آن پیدا نکردم.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤15🫡1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9290",
+        "published": "2026-12-22T09:15:16+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/Nf87_G4ZqRhHUOuQsXnAJG96_Vn667TWju_56Hz3noJOwo0GBSZwRs9Oo2BoIMTu6lfkkizo305gj5D8AOmTmhHxs6gFzQkPORD78ZOWhPO2CW7jJgheH11QED8zkh5JN8nILtBbLr6QChcgNxzhEwFootdRmZ0oLTqNvoiIRIpR3BIeJsMYvD3CAfvh1VsouBhtzxOQAdfppkSL7OMpzLd-U91mHhEGhurELZRrebrcPT8mh1ogy1evLZQqMa0khaLvXxraVvoTNG1GrqFpLfZ0JVwNeTGoT6gHTPbs9BOTHKhBsL8h2GulXpFG_lxgX9XZf-hbHCgz7xZTzdA_VA.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://capy.ai/free",
+          "https://windscribe.com/download?amp%3Bos=windows&platform=desktop"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:1c1d9208f865361f",
+          "title:e77a4e208a9bf575"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9290,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      },
+      "detail": "length"
     }
   },
   "slots": {
@@ -37273,6 +37337,37 @@
           "at": "2026-12-22T08:15:55.039Z"
         }
       ]
+    },
+    "2026-12-22T14:00+03:30": {
+      "at": "2026-12-22T10:31:50.561Z",
+      "status": "sent",
+      "category": "business",
+      "title": "بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-22/14-00",
+      "messageId": 351,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.00156646,
+      "tokens": 10302,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند",
+          "category": "business",
+          "status": "sent",
+          "messageId": 351,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-22/14-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.00156646,
+          "tokens": 10302,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-22T10:31:50.561Z"
+        }
+      ]
     }
   },
   "published": [
@@ -43131,144 +43226,114 @@
       "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "sourceText": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.\nWe are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.\nFor Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks.\nFor Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models.\nGPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus ⁠ (opens in a new window) , GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.\nExploitBench Plus ⁠ (opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer.\nGPT‑6.2 Cyber is also particularly strong",
       "at": "2026-12-22T08:15:55.039Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-22T14:00+03:30",
+      "category": "business",
+      "kind": "news",
+      "title": "بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند",
+      "why": "سخت‌تر شدن شرایط وام یعنی هزینه تامین مالی OpenAI بالا می‌ره؛ این فشار مالی رو روی شرکتی که تازه می‌خواد وارد بورس بشه، بیشتر می‌کنه.",
+      "dedupe_key": "openai-loan-terms-tighten",
+      "post_key": "2026-12-22/14-00/1",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "sourceTitle": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "sourceText": "Lenders are demanding tougher terms on new financing for OpenAI. In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire.\nThe demands reflect growing doubts about OpenAI's creditworthiness , according to the report. Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans. One investor told the Financial Times that OpenAI needs to either grow its revenue much faster or sell computing capacity. \"It has to be one or the other. The current state can't continue,\" the investor said.\nAccording to the Financial Times, Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño . Meanwhile, The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027. OpenAI also recently approached banks about a larger line of credit ahead of an IPO as well as private investors . Ad\nAI may be delivering increasingly impressive results , but it's still unclear how companies will refinance their massive investments in data centers. OpenAI faces an added problem: its biggest rival, Anthropic, has stronger numbers and has already built a solid financial cushion by going public early . OpenAI is reportedly aiming to go public in spring 2027 . Ad\nPrices are in USD before tax. You may be charged in your local currenc",
+      "at": "2026-12-22T10:31:50.562Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9286,
-      "last_at": "2026-12-21T21:44:30+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "last_id": 9292,
+      "last_at": "2026-12-22T09:18:09+00:00",
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "ai_farshad": {
       "last_id": 6712,
       "last_at": "2026-12-22T07:33:03+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "Mohammad_zammani": {
       "last_id": 7445,
       "last_at": "2026-12-22T07:26:24+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "techiin_ir": {
-      "last_id": 21142,
-      "last_at": "2026-12-20T13:55:00+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "last_id": 21143,
+      "last_at": "2026-12-20T14:34:32+00:00",
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "mgh_mobin": {
       "last_id": 595,
       "last_at": "2026-12-22T07:07:24+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "web3nabu": {
       "last_id": 2286,
       "last_at": "2026-12-21T19:09:14+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "asrnovin_ir": {
       "last_id": 11701,
       "last_at": "2026-12-22T06:31:57+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "codecloude": {
       "last_id": 2719,
       "last_at": "2026-12-21T21:47:44+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "dunijet_ai": {
       "last_id": 2738,
       "last_at": "2026-12-21T21:59:42+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "miladxtalks": {
       "last_id": 275,
       "last_at": "2026-12-21T09:55:22+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "MatinSenPaii": {
       "last_id": 6132,
       "last_at": "2026-12-22T06:47:15+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     },
     "thenimaonAI": {
       "last_id": 746,
       "last_at": "2026-12-21T10:47:24+00:00",
-      "checked_at": "2026-12-22T08:01:14.380Z"
+      "checked_at": "2026-12-22T10:31:05.219Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-08|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7349",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:30:55.370Z",
-      "source": "tg-mohammad-zammani",
-      "title": "🤖 شرکت OpenAI یه تخفیف ۸۰ درصدی وسوسه‌انگیز روی اشتراک ۱۰۰ دلاری ChatGPT Pro گذاشته و",
-      "url": "https://t.me/Mohammad_zammani/7349",
-      "reason": "denied_link",
-      "slot": "2026-12-08T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-08|tg-archive-tell|https://t.me/ArchiveTell/8862",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:30:55.370Z",
-      "source": "tg-archive-tell",
-      "title": "🍌 امروز، مدل Nano Banana 3 عرضه خواهد شد.",
-      "url": "https://t.me/ArchiveTell/8862",
-      "reason": "denied_link",
-      "slot": "2026-12-08T14:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-08|tg-codecloude|https://github.com/abhishekbhakat/ralph-loop-for-antigravity",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:30:55.370Z",
-      "source": "tg-codecloude",
-      "title": "GitHub - abhishekbhakat/ralph-loop-for-antigravity",
-      "url": "https://github.com/abhishekbhakat/ralph-loop-for-antigravity",
-      "reason": "model_skip",
-      "slot": "2026-12-08T14:00+03:30",
-      "kind": "tool",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-08|arxiv|https://arxiv.org/abs/2612.11667v1",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:30:55.370Z",
-      "source": "arxiv",
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "url": "https://arxiv.org/abs/2612.11667v1",
-      "reason": "model_skip",
-      "slot": "2026-12-08T14:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-08|tg-matin-senpai|https://t.me/MatinSenPaii/6053",
       "date": "2026-12-08",
@@ -47435,13 +47500,6 @@
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-dunijet-ai",
-      "title": "مارک زاکربرگ داره یه اپ اجتماعی جدید به اسم IRL می‌سازه که آدم‌ها رو از فضای",
-      "url": "https://t.me/dunijet_ai/2686",
-      "slot": "2026-12-08T14:00+03:30",
-      "at": "2026-12-08T10:30:55.370Z"
-    },
     {
       "source": "tg-mgh-mobin",
       "title": "دوره آموزشی هوش مدرن",

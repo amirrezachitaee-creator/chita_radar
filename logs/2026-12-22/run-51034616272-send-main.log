@@ -1,0 +1,171 @@
+RUN 51034616272 | send/main | slot auto | 2026-12-22T10:31:05Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-22T14:00+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 7/31 | models 11/24 | security 3/11 | business 3/11
+DAILY 3/11
+DIVERSITY_TARGET business | slot 14:00
+DEFERRED_POOL 50
+  DEFERRED category_consecutive | try 1/3 | Quoting Artificial Analysis
+  DEFERRED category_consecutive | try 0/3 | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+  DEFERRED source_consecutive | try 0/3 | Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+  DEFERRED source_consecutive | try 0/3 | OpenAI is loosening restrictions on its models for cybersecurity pros
+  DEFERRED source_consecutive | try 0/3 | Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines
+DEFERRED_BENCHMARK 4 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 61h | Quoting Artificial Analysis
+  DEFERRED_BENCHMARK category_consecutive | expires 61h | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+  DEFERRED_BENCHMARK category_consecutive | expires 37h | Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2
+  DEFERRED_BENCHMARK category_consecutive | expires 37h | Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work
+SOURCE_DISCOVERY already_ran date=2026-12-22 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=192 nodate=0 nonai=0 dup=13 dup_other=0 kept=66 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=320 pending=23 leads=2 nolink=2 nonai=1 denied=0 promo=0 stale=0 before=0 dup=2 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1161,review:0 delivered=1161 window=30d
+STORY_DUPLICATES 3 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | ⚡️مدل Kimi K3.2 Flash با پنجره متن به طول 1 میلیون توکن و قابلیت پردازش مستقیم | already main: مدل DeepSeek-V4.1-Flash-1214 منتشر شد
+  STORY_DUPLICATE arXiv | LLM Agents Can Beat Commercial EDA Tool from Scratch | already main: مدل رباتیک Ash با نصف اندازه، عملکرد بهتری دارد
+  STORY_DUPLICATE arXiv | Atlas: Persistent Spatial Memory for Map-Grounded World Generation | already main: Fast and Adaptive Visual Memory for Video and World Models
+DEFERRED_STORY_DUPLICATES 1 skipped=worked_story
+  DEFERRED_DUPLICATE The Decoder | Maybe your AI setup doesn't need a whole team of agents after all | already main: Claude Opus 5.6 و Sonnet 5.6 معرفی شدند
+RELEVANCE candidates=63 kept=44 dropped=19
+  SKIP_NOT_AI Product Hunt | Prohostings
+  SKIP_NOT_AI arXiv | Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models
+  SKIP_NOT_AI TechCrunch | Earendil releases Pi Roam, an open source agentic operating system
+  SKIP_NOT_AI Artificial Analysis Articles | SubQ Savant 1.5 scores 51 on the Coding Agent Index
+  SKIP_NOT_AI Simon Willison - Prompt Injection | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+  SKIP_NOT_AI Krebs on Security | Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
+  SKIP_NOT_AI TechCrunch | Less diligence, smaller stakes — how VC has changed in the last decade
+  SKIP_NOT_AI TechCrunch | This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory
+  SKIP_NOT_AI ... +11 more
+DIVERSITY target=business queue=4 fresh=20 deferred=49 rejected=source_daily:13,source_consecutive:3,category_consecutive:34
+  DIVERSITY_QUEUE business:The Decoder | business:Crunchbase News | tools:ArchiveTell | tools:Product Hunt
+QUEUE_SKIPPED 62
+  QUEUE_SKIP category_consecutive | Simon Willison - Prompt Injection | Quoting Artificial Analysis
+  QUEUE_SKIP category_consecutive | Simon Willison - Prompt Injection | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+  QUEUE_SKIP source_daily | TechCrunch | Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI is loosening restrictions on its models for cybersecurity pros
+  QUEUE_SKIP source_daily | TechCrunch | Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines
+  QUEUE_SKIP category_consecutive | The Decoder | OpenAI's GPT-Ada solves a research problem that stumped an expert for years
+  QUEUE_SKIP category_consecutive | دانیجت | Dunijet | شرکت OpenAI یه مدل تحقیقاتی داخلی به اسم EIM1 رو موقتا خاموش کرد، چون ایجنت‌هاش به
+  QUEUE_SKIP source_daily | TechCrunch | Another AI employee leaves Google over frontier pacing concerns
+  QUEUE_SKIP category_consecutive | Hugging Face Blog | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
+  QUEUE_SKIP source_daily | TechCrunch | OpenAI wants partners for GPT-Ada, a powerful unreleased AI model
+  QUEUE_SKIP ... +52 more
+QUEUE_HELD 11
+  QUEUE_HOLD category_consecutive | The Decoder | Claude Code creator Boris Cherny says the "software singularity" has arrived
+  QUEUE_HOLD category_consecutive | The Decoder | Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans
+  QUEUE_HOLD category_consecutive | arXiv | OmegaLoop: Towards Scalable Deep Looping in Language Models
+  QUEUE_HOLD category_consecutive | arXiv | StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+  QUEUE_HOLD category_consecutive | arXiv | $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver
+  QUEUE_HOLD category_consecutive | arXiv | Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13
+  QUEUE_HOLD category_consecutive | arXiv | DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+  QUEUE_HOLD category_consecutive | arXiv | Martel: A Persistent 3D World Generator
+  QUEUE_HOLD category_consecutive | arXiv | You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning
+  QUEUE_HOLD category_consecutive | arXiv | Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs
+  QUEUE_HOLD ... +1 more
+ATTEMPT 1/4 | deferred 1/3 The Decoder | Nervous lenders are reportedly closing the door on five-year loans for OpenAI | 1h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+POST 1/2 status=sent category=business | QA 43/43 | $0.001566 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-22/14-00
+ATTEMPT 2/4 | deferred 0/3 Crunchbase News | Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI | 7.5h
+  GATE_STALE 135.1h/72h
+ATTEMPT 3/4 ArchiveTell | ؛ Deepseek v4.1 Flash 1214 نامحدود به صورت رایگان🦖 | 1.3h
+  TOOL_LINK candidate https://capy.ai/demo | score 22
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED length | one repair retry
+  REPAIR_QA FAIL | score 41/43 | problems length | warnings why
+  DEFERRED qa_failed | try 1/3
+  QA_FAILED length | score 41/43
+ATTEMPT 4/4 Product Hunt | String | 6.4h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 320 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | خبر فقط یک جمله کلی است و جزئیات مشخصی ندارد.
+RESULT SENT category=business | offer=no | image=yes | QA 43/43 | cost $0.002462 | post $0.001566 | tokens 41208
+TITLE بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-22/14-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST business | sent | $0.001566 | بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-22T10:32:31Z
+# گزارش روزانه 2026-12-22 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 4 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 4
+
+## آمار روز
+- پست ارسال‌شده: 4 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 3، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 3، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.003880
+- توکن: 67136
+- میانگین هر پست ارسال‌شده: $0.000970
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 7 | 31 | 24 |
+| مدل‌ها و پژوهش | 11 | 24 | 13 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 25 | 77 | 52 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000854 | 22265 | مدل‌های Sonnet و Opus آنتروپیک به نسخه 5.6 رسیدن |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000830 | 22273 | Claude Opus 5.6 و Sonnet 5.6 معرفی شدند |
+| 11:30 #2 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000630 | 12296 | GPT-6.2 Cyber معرفی شد؛ مدل جدید امنیتی OpenAI |
+| 14:00 | کسب‌وکار و بازار | ارسال‌شده | 43/43 | $0.001566 | 10302 | بانک‌ها برای وام‌های جدید OpenAI شروط سخت‌تری می‌گذارند |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 15
+- دلایل: از رصد آفر پیدا شد 2، لینک خارجی این پست پذیرفته نشد 9، لینک قابل استفاده ندارد 2، بررسی کیفیت پاس نشد 1، خروجی مدل برای آفر کامل نبود 1
+
+## صف تعویق
+- در انتظار: 51
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-22.md
+SOURCE_STATUS 2026-12-22T10:32:31Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-22.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۱ دی ۱۴۰۵
+پست امروز: 4 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 4
+صف بازبینی: 284 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 51
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/51034616272
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
