@@ -1,0 +1,149 @@
+RUN 51281724121 | send/main | slot auto | 2026-12-23T08:01:10Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-23T11:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 9/31 | models 13/24 | security 6/11 | business 4/11
+DAILY 2/11
+DIVERSITY_TARGET models | slot 11:30
+DEFERRED_POOL 49
+  DEFERRED source_weekly | try 0/3 | Friend’s AI pendant now does errands — for a whopping $999 a month
+  DEFERRED source_weekly | try 0/3 | AI agents are asking questions about their consciousness
+  DEFERRED source_daily | try 0/3 | European banks are getting hit with twice as many cyber incidents in 2026, ECB reports
+  DEFERRED source_daily | try 0/3 | Anthropic says AI agents now handle roughly half of its AI research work
+  DEFERRED category_daily | try 0/3 | How we got Gemini back to the frontier
+DEFERRED_BENCHMARK 4 lane=benchmark
+  DEFERRED_BENCHMARK source_daily | expires 54h | Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens
+  DEFERRED_BENCHMARK category_consecutive | expires 40h | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+  DEFERRED_BENCHMARK category_consecutive | expires 35h | You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning
+  DEFERRED_BENCHMARK category_consecutive | expires 16h EXPIRING | Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work
+SOURCE_DISCOVERY already_ran date=2026-12-23 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=154 nodate=0 nonai=0 dup=15 dup_other=0 kept=82 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=327 pending=22 leads=1 nolink=0 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1162,review:0 delivered=1162 window=30d
+RELEVANCE candidates=82 kept=52 dropped=30
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-export-database 0.3a3
+  SKIP_NOT_AI arXiv | Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information
+  SKIP_NOT_AI TechCrunch | Are we in the middle of the next crypto war?
+  SKIP_NOT_AI Product Hunt | Cherrypick
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Fetching and streaming user-provided URLs with safehttpx
+  SKIP_NOT_AI Artificial Analysis Articles | AA-InboxBench: can a model handle a busy inbox consistently?
+  SKIP_NOT_AI Artificial Analysis Articles | SubQ Savant 1.5 scores 51 on the Coding Agent Index
+  SKIP_NOT_AI ArchiveTell | 🎁 اعتبار 1000 دلاری API جی‌پی‌تی
+  SKIP_NOT_AI ... +22 more
+DIVERSITY target=models queue=3 fresh=24 deferred=49 rejected=source_daily:2,source_weekly:16,category_consecutive:5
+  DIVERSITY_QUEUE models:Google Models & Research | models:Hugging Face Blog | business:Crunchbase News
+QUEUE_SKIPPED 63
+  QUEUE_SKIP source_weekly | TechCrunch | Friend’s AI pendant now does errands — for a whopping $999 a month
+  QUEUE_SKIP source_weekly | TechCrunch | AI agents are asking questions about their consciousness
+  QUEUE_SKIP source_weekly | The Decoder | European banks are getting hit with twice as many cyber incidents in 2026, ECB reports
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic says AI agents now handle roughly half of its AI research work
+  QUEUE_SKIP source_weekly | The Decoder | "Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help
+  QUEUE_SKIP source_weekly | TechCrunch | Cognition brings its AI coding agent Devin to iPhone and iPad
+  QUEUE_SKIP source_daily | ArchiveTell | یک تیم توسعه، بیش از 2500 طرح رابط کاربری (UI) جذاب را از بیش از 500
+  QUEUE_SKIP source_weekly | TechCrunch | Have your Muse talk to my Muse, and we’ll get something on the calendar
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic filters out select training data that could turn Claude against the company
+  QUEUE_SKIP source_weekly | The Decoder | Amazon opens its product catalog to AI assistant Instinct
+  QUEUE_SKIP ... +53 more
+QUEUE_HELD 2
+  QUEUE_HOLD category_consecutive | Ars Technica AI | “The answer is no”: What comes next after Americans voted against data centers?
+  QUEUE_HOLD category_consecutive | Ars Technica AI | Congress just made it a lot harder for Trump to keep his trade truce with China
+ATTEMPT 1/3 | deferred 0/3 Google Models & Research | How we got Gemini back to the frontier | 0.3h
+  TOOL_LINK candidate https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ | score 19
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  STYLE_WARNING why | one repair retry
+  retry in 5s (status 429 {"detail":{"error":{"message":"Model 'DeepSeek-V4-Flash' is at capacity; you can)
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=models | QA 42/43 | $0.002203 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/11-30
+ATTEMPT 2/3 | deferred 1/3 Hugging Face Blog | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | 1.3h
+  TOOL_LINK candidate https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2 | score 33
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  DIVERSITY_CATEGORY_CONSECUTIVE models
+  DEFERRED category_consecutive | try 2/3
+ATTEMPT 3/3 Crunchbase News | Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI | 44h
+  GATE_STALE 156.6h/72h
+RESULT SENT category=models | offer=no | image=yes | QA 42/43 | cost $0.002721 | post $0.002203 | tokens 35878
+TITLE Gemini Helium با مصرف کمتر، هوش هیدروژن را می‌گیرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/11-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST models | sent | $0.002203 | Gemini Helium با مصرف کمتر، هوش هیدروژن را می‌گیرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-23T08:04:54Z
+# گزارش روزانه 2026-12-23 (چهارشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 2، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.004393
+- توکن: 75880
+- میانگین هر پست ارسال‌شده: $0.001464
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 9 | 31 | 22 |
+| مدل‌ها و پژوهش | 14 | 24 | 10 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 33 | 77 | 44 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001264 | 28683 | OpenAI مدل GPT-Ada را در پیش‌نمایش محدود عرضه کرد |
+| 08:30 #2 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000925 | 22581 | نخست‌وزیر بریتانیا خواستار دفاع سایبری سریع‌تر با هوش مصنوعی شد |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.002203 | 24616 | Gemini Helium با مصرف کمتر، هوش هیدروژن را می‌گیرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 5
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 1، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-23.md
+SOURCE_STATUS 2026-12-23T08:04:54Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-23.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — چهارشنبه ۲ دی ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 3
+صف بازبینی: 296 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/51281724121
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
