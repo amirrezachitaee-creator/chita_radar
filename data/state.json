@@ -1,97 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T13:45:35.072Z",
+  "updatedAt": "2026-12-23T17:03:58.721Z",
   "seen": {
-    "url:b977eb0e219402e6": {
-      "at": "2026-11-23T13:31:27.986Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "مدیریت Claude Code و Codex با Herdr | همه ایجنت‌ها یک‌جا",
-      "url": "https://t.me/MatinSenPaii/5963"
-    },
-    "title:d4a9b793ec3bac08": {
-      "at": "2026-11-23T13:31:27.986Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "مدیریت Claude Code و Codex با Herdr | همه ایجنت‌ها یک‌جا",
-      "url": "https://t.me/MatinSenPaii/5963"
-    },
-    "url:ac5c1cfc5d24e04c": {
-      "at": "2026-11-23T13:31:49.174Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "🤖 هوش مصنوعی بدون سانسور روی کامپیوتر خودت",
-      "url": "https://t.me/ArchiveTell/8541"
-    },
-    "title:e5ccb40095adc057": {
-      "at": "2026-11-23T13:31:49.174Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "🤖 هوش مصنوعی بدون سانسور روی کامپیوتر خودت",
-      "url": "https://t.me/ArchiveTell/8541"
-    },
-    "url:20fa1847e11cd6b7": {
-      "at": "2026-11-23T13:31:56.266Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "✅ فحاشی به هوش مصنوعی احتمال دریافت پاسخ‌های مفید رو کاهش می‌ده",
-      "url": "https://t.me/techiin_ir/20834"
-    },
-    "title:efcafac709546b82": {
-      "at": "2026-11-23T13:31:56.266Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "✅ فحاشی به هوش مصنوعی احتمال دریافت پاسخ‌های مفید رو کاهش می‌ده",
-      "url": "https://t.me/techiin_ir/20834"
-    },
-    "url:e01ed990abd544a4": {
-      "at": "2026-11-23T13:31:56.602Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "۳ پروژه عملی هوش مصنوعی — آموزش گام‌به‌گام",
-      "url": "https://claude.ai/public/artifacts/ce67e6a2-4942-4161-9ca2-1e1bc744fd95"
-    },
-    "title:c70e2ff8f9fbb887": {
-      "at": "2026-11-23T13:31:56.602Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "۳ پروژه عملی هوش مصنوعی — آموزش گام‌به‌گام",
-      "url": "https://claude.ai/public/artifacts/ce67e6a2-4942-4161-9ca2-1e1bc744fd95"
-    },
-    "url:f22d46a83ecd25c4": {
-      "at": "2026-11-23T13:37:32.930Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-      "benchmark": false
-    },
-    "title:6935a7ab57a1584f": {
-      "at": "2026-11-23T13:37:32.930Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-11-23T17:00+03:30",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-      "benchmark": false
-    },
     "url:5b78c0a7f7e8b871": {
       "at": "2026-11-23T17:01:21.974Z",
       "decision": "education_lang_skip",
@@ -26038,243 +25948,261 @@
       "title": "Top 6 Python Libraries for Structured LLM Outputs",
       "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
       "benchmark": false
+    },
+    "url:5a49c2ffb22821e8": {
+      "at": "2026-12-23T17:01:40.341Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "url": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach"
+    },
+    "title:895a4d26435436a2": {
+      "at": "2026-12-23T17:01:40.341Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "url": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach"
+    },
+    "url:8a8266f9c802145e": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them"
+    },
+    "title:63c9567ea046e6fd": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them"
+    },
+    "url:7f2cf39083f446e5": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد آمودی اعلام کرد که این شبکه",
+      "url": "https://t.me/ArchiveTell/9315"
+    },
+    "title:51df0f381ad84877": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد آمودی اعلام کرد که این شبکه",
+      "url": "https://t.me/ArchiveTell/9315"
+    },
+    "url:cdcfb60d41876f44": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "شرکت Z AI وزن‌های مدل GLM-5.4 رو به‌صورت متن‌باز روی Hugging Face منتشر کرده و الان",
+      "url": "https://t.me/Mohammad_zammani/7450"
+    },
+    "title:e8e9849d7bf65c2f": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "شرکت Z AI وزن‌های مدل GLM-5.4 رو به‌صورت متن‌باز روی Hugging Face منتشر کرده و الان",
+      "url": "https://t.me/Mohammad_zammani/7450"
+    },
+    "url:78a0aec5743d43bd": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "✅ مدل GPT-Ada برای شرکت‌های منتخب در برنامه Voyager معرفی شد",
+      "url": "https://t.me/techiin_ir/21160"
+    },
+    "title:40845bb518734ac8": {
+      "at": "2026-12-23T17:01:46.072Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "✅ مدل GPT-Ada برای شرکت‌های منتخب در برنامه Voyager معرفی شد",
+      "url": "https://t.me/techiin_ir/21160"
+    },
+    "url:e13b1f93a3a8989e": {
+      "at": "2026-12-23T17:01:48.970Z",
+      "decision": "review",
+      "reason": "referral_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🔪🍉 بـازی کـن، اکانت رایگان ببر! 😱",
+      "url": "https://sharifgpt.ai/yalda"
+    },
+    "title:34fd801f7103d64b": {
+      "at": "2026-12-23T17:01:48.970Z",
+      "decision": "review",
+      "reason": "referral_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🔪🍉 بـازی کـن، اکانت رایگان ببر! 😱",
+      "url": "https://sharifgpt.ai/yalda"
+    },
+    "url:5964d1b4a67eb34b": {
+      "at": "2026-12-23T17:01:55.065Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🤖شرکت SpaceXSI داره روی پشتیبانی از بات‌های Linear برای Grok Bot کار می‌کنه تا تیم‌ها بتونن",
+      "url": "https://t.me/Mohammad_zammani/7451"
+    },
+    "title:f087522d771f6044": {
+      "at": "2026-12-23T17:01:55.065Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🤖شرکت SpaceXSI داره روی پشتیبانی از بات‌های Linear برای Grok Bot کار می‌کنه تا تیم‌ها بتونن",
+      "url": "https://t.me/Mohammad_zammani/7451"
+    },
+    "url:1225a7d81cadeb28": {
+      "at": "2026-12-23T17:02:01.184Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra به کشف تناقض در ویدیوهای دوربین‌های مداربسته زندان اپستین کمک کرد 🤔",
+      "url": "https://t.me/ArchiveTell/9319"
+    },
+    "title:5d3c36cc046af0b9": {
+      "at": "2026-12-23T17:02:01.184Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra به کشف تناقض در ویدیوهای دوربین‌های مداربسته زندان اپستین کمک کرد 🤔",
+      "url": "https://t.me/ArchiveTell/9319"
+    },
+    "url:74d73f6ae4af0c52": {
+      "at": "2026-12-23T17:02:05.298Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "ساخت یک بازی جهان‌باز با هوش مصنوعی، فقط در ۸ ساعت و با مصرف ۱۷۱ میلیون",
+      "url": "https://t.me/codecloude/2724"
+    },
+    "title:a0321b2d22098858": {
+      "at": "2026-12-23T17:02:05.298Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "ساخت یک بازی جهان‌باز با هوش مصنوعی، فقط در ۸ ساعت و با مصرف ۱۷۱ میلیون",
+      "url": "https://t.me/codecloude/2724"
+    },
+    "url:c4853b8af0fa8f88": {
+      "at": "2026-12-23T17:02:09.498Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354"
+    },
+    "title:26171f1167851f89": {
+      "at": "2026-12-23T17:02:09.498Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354"
+    },
+    "url:a49cccf66ebc3906": {
+      "at": "2026-12-23T17:02:10.254Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🧠 دسترسی رایگان به Claude Opus 5.6 و GPT-6.3 Astra در Apier",
+      "url": "https://apier.ai/signin?mode=signup"
+    },
+    "title:49500e87acea8463": {
+      "at": "2026-12-23T17:02:10.254Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "🧠 دسترسی رایگان به Claude Opus 5.6 و GPT-6.3 Astra در Apier",
+      "url": "https://apier.ai/signin?mode=signup"
+    },
+    "url:5bad407928c630c0": {
+      "at": "2026-12-23T17:02:11.644Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "AI Agent Tutorial: Build a Research Teammate Step by Step — OpenBot",
+      "url": "https://openbot.run/guides/ai-agent-tutorial"
+    },
+    "title:bf05362260cba64d": {
+      "at": "2026-12-23T17:02:11.644Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "AI Agent Tutorial: Build a Research Teammate Step by Step — OpenBot",
+      "url": "https://openbot.run/guides/ai-agent-tutorial"
+    },
+    "url:4bc2482913de20ed": {
+      "at": "2026-12-23T17:02:16.316Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "روز پدر مبارک",
+      "url": "https://t.me/MatinSenPaii/6139"
+    },
+    "title:886b79ff4f0435c7": {
+      "at": "2026-12-23T17:02:16.316Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "روز پدر مبارک",
+      "url": "https://t.me/MatinSenPaii/6139"
+    },
+    "url:68a43822bce849a6": {
+      "at": "2026-12-23T17:03:58.715Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
+      "benchmark": true
+    },
+    "title:44013ccdc8758e3c": {
+      "at": "2026-12-23T17:03:58.715Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-23T20:30+03:30",
+      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
+      "benchmark": true
     }
   },
   "deferred": {
-    "defer:url:3e57df0c2cb89e2b": {
-      "id": "defer:url:3e57df0c2cb89e2b",
-      "at": "2026-12-22T10:31:27.222Z",
-      "firstAt": "2026-12-22T10:31:27.222Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:3e57df0c2cb89e2b",
-        "title:a0872018726184e4"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.35527v1",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-        "link": "https://arxiv.org/abs/2612.35527v1",
-        "canonical": "https://arxiv.org/abs/2612.35527v1",
-        "published": "2026-12-21T18:59:57Z",
-        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.35527v1",
-        "images": [],
-        "ageHours": 15.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:3e57df0c2cb89e2b",
-          "title:a0872018726184e4"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:0c6b75b644d86b60": {
-      "id": "defer:url:0c6b75b644d86b60",
-      "at": "2026-12-22T10:31:27.222Z",
-      "firstAt": "2026-12-22T10:31:27.222Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:0c6b75b644d86b60",
-        "title:189972d8d70a8c0a"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.35479v1",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-        "link": "https://arxiv.org/abs/2612.35479v1",
-        "canonical": "https://arxiv.org/abs/2612.35479v1",
-        "published": "2026-12-21T18:50:39Z",
-        "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor's own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on small control networks transfers to an unseen control environment and, more surprisingly, to mathematics. Its edit raises a 9B solver's accuracy on 490 held-out math problems by 2.24 percentage points, compared with 0.82 for a math specialist that scores higher when solving them directly. Given identical 27B weights to edit, a math-evolved model also produces a better editor than its ancestor does in a one-step test on the math development panel. These results point toward RSI freedom -- the possibility of turning any reliably scored task into an environment for recursive self-improvement. The task defines what counts as progress. The model evolves the ability to keep making it.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.35479v1",
-        "images": [],
-        "ageHours": 15.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:0c6b75b644d86b60",
-          "title:189972d8d70a8c0a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:e41b3743dc10d84b": {
-      "id": "defer:url:e41b3743dc10d84b",
-      "at": "2026-12-22T10:31:27.222Z",
-      "firstAt": "2026-12-22T10:31:27.222Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:e41b3743dc10d84b",
-        "title:2652c7a21c8ec9dc"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.35455v1",
-      "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
-        "link": "https://arxiv.org/abs/2612.35455v1",
-        "canonical": "https://arxiv.org/abs/2612.35455v1",
-        "published": "2026-12-21T18:45:23Z",
-        "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school task. This article argues that a learning goal should therefore state the intellectual work that pupils must undertake themselves, the knowledge and evidence on which that work depends, and the support available to them. Developing the capacity for justified judgment is a central aim across the curriculum, grounded in understanding and exercised in reasoning and in constructing and refining a response. A conceptual curriculum framework for ages 6-13 is proposed, informed by a purposive synthesis of developmental and classroom studies. It comprises five core literacies (i.e., language and communication, quantitative and data reasoning, scientific inquiry and explanation, information and technology use, and social, ethical, and civic judgment), three cognitive processes, and four age bands. A literacy is defined by a recurring question and its own standard of evidence, which places the framework between generic competences and disciplinary knowledge. Support is distinguished by whether it gives access to a task, supplies an input or cue, or supplies the intellectual work itself, and 92 learning goals are proposed. The studies give direct age-specific evidence mainly for information use and quantitative reasoning, whereas the timing of independent mastery, the separability of the literacies, and transfer across settings remain open.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.35455v1",
-        "images": [],
-        "ageHours": 15.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e41b3743dc10d84b",
-          "title:2652c7a21c8ec9dc"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f9a728a9400966d9": {
-      "id": "defer:url:f9a728a9400966d9",
-      "at": "2026-12-22T10:31:27.222Z",
-      "firstAt": "2026-12-22T10:31:27.222Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f9a728a9400966d9",
-        "title:4126c19259a0f124"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.35449v1",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-        "link": "https://arxiv.org/abs/2612.35449v1",
-        "canonical": "https://arxiv.org/abs/2612.35449v1",
-        "published": "2026-12-21T18:44:21Z",
-        "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.35449v1",
-        "images": [],
-        "ageHours": 15.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f9a728a9400966d9",
-          "title:4126c19259a0f124"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:aca13e241861e050": {
-      "id": "defer:url:aca13e241861e050",
-      "at": "2026-12-22T13:31:38.931Z",
-      "firstAt": "2026-12-22T13:31:38.931Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:aca13e241861e050",
-        "title:39f526fd20021cef"
-      ],
-      "canonical": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-        "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-        "canonical": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
-        "published": "Tue, 22 Dec 2026 08:32:23 +0000",
-        "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png"
-        ],
-        "ageHours": 5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:aca13e241861e050",
-          "title:39f526fd20021cef"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:f373181d421991ad": {
       "id": "defer:url:f373181d421991ad",
       "at": "2026-12-22T17:02:35.409Z",
@@ -26697,58 +26625,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:f680862713cb64f8": {
-      "id": "defer:url:f680862713cb64f8",
-      "at": "2026-12-22T17:02:35.409Z",
-      "firstAt": "2026-12-22T17:02:35.409Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f680862713cb64f8",
-        "title:826a2d3b8de24a3a"
-      ],
-      "canonical": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "candidate": {
-        "sourceId": "arstechnica-ai",
-        "sourceName": "Ars Technica AI",
-        "sourceType": "news",
-        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-        "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-        "canonical": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
-        "published": "Mon, 21 Dec 2026 21:44:38 +0000",
-        "summary": "Developers are turning free data export into shareable cards.",
-        "messageText": "",
-        "leadPostUrl": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-        "images": [
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-          "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-500x500-1797888404.jpg"
-        ],
-        "ageHours": 19.3,
-        "aiHint": false,
-        "aiCentral": false,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business",
-          "models",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:f680862713cb64f8",
-          "title:826a2d3b8de24a3a"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:36bd20ffc8d43e46": {
       "id": "defer:url:36bd20ffc8d43e46",
       "at": "2026-12-22T19:38:44.428Z",
@@ -26948,62 +26824,6 @@
         "webEducation": false,
         "leadKind": ""
       }
-    },
-    "defer:url:68a43822bce849a6": {
-      "id": "defer:url:68a43822bce849a6",
-      "at": "2026-12-23T13:34:12.264Z",
-      "firstAt": "2026-12-22T19:38:44.428Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "source_daily",
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:68a43822bce849a6",
-        "title:44013ccdc8758e3c"
-      ],
-      "canonical": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
-      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-        "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-        "canonical": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
-        "published": "Tue, 22 Dec 2026 14:12:59 +0000",
-        "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png"
-        ],
-        "ageHours": 5.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:68a43822bce849a6",
-          "title:44013ccdc8758e3c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": "",
-        "deferred": {
-          "id": "defer:url:68a43822bce849a6",
-          "attempts": 0
-        }
-      },
-      "detail": "models"
     },
     "defer:url:bcb138e2775990be": {
       "id": "defer:url:bcb138e2775990be",
@@ -28475,6 +28295,383 @@
         "keys": [
           "url:8d12fe1fc95325c9",
           "title:42b0ce2d92a060be"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:0bf2db70d8784b6e": {
+      "id": "defer:url:0bf2db70d8784b6e",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:0bf2db70d8784b6e",
+        "title:ed53b161dda48064"
+      ],
+      "canonical": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+        "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "canonical": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses",
+        "published": "Wed, 23 Dec 2026 12:10:16 +0000",
+        "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png"
+        ],
+        "ageHours": 4.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:0bf2db70d8784b6e",
+          "title:ed53b161dda48064"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:bed9a93b34c02623": {
+      "id": "defer:url:bed9a93b34c02623",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:bed9a93b34c02623",
+        "title:c6759bb8992ec36e"
+      ],
+      "canonical": "https://larrywg.github.io/freedive",
+      "title": "جایگزین رایگان Skydive مخصوص اندروید",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "جایگزین رایگان Skydive مخصوص اندروید",
+        "link": "https://larrywg.github.io/freedive/",
+        "canonical": "https://larrywg.github.io/freedive",
+        "messageText": "Freedive\n\nجایگزین رایگان Skydive مخصوص اندروید\n\nهمراه کوچک اندرویدی شما. از آن بخواهید تا برنامه‌های شما را پیدا کند، توضیح دهد که چه چیزی روی صفحه نمایش داده می‌شود، یا یک تصویر را مرحله به مرحله بکشد. مدل مورد نظر خود را انتخاب کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤16🔥1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9312",
+        "published": "2026-12-23T14:03:18+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn5.telesco.pe/file/aBrJ_be9nM_rBsA60mwcqeYpS_-9iAbYsAA-9hmBRHrw61v3nEvOBwPxkG3Scicl4AxBDVgL-ZibxX_kaePfpO38xFy7gQcN-RC7WRa0lj0Q5vgMgfD6UfTWEDJNmFReomL3cylSd_M8nbvL4i2QWKpb_knDlOUZbyWr3L9j-eGJ1rH2ubZqkLDtIlN0Xlet30EqFcAcyedB1a9IcnLCfKQ-6r9my1BULDpe34ZxMKJZKPNXbAovJDu7kMT7a7rpvaKOhZrsbvn9msTYQk0yCjbkwIjNuTa--u_2V9-7O3OVUB6EIQ3eumo6o2FBXw4n1aYMLSSWKkZsNFUVGMBgzA.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 3,
+        "aiHint": true,
+        "aiCentral": false,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://larrywg.github.io/freedive"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:bed9a93b34c02623",
+          "title:c6759bb8992ec36e"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9312,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:208aef7a332faa93": {
+      "id": "defer:url:208aef7a332faa93",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:208aef7a332faa93",
+        "title:b628a3fcd5a58eef"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "canonical": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+        "published": "Wed, 23 Dec 2026 16:43:29 +0000",
+        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "images": [],
+        "ageHours": 0.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "security",
+        "keys": [
+          "url:208aef7a332faa93",
+          "title:b628a3fcd5a58eef"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:c0059bce60a21b5b": {
+      "id": "defer:url:c0059bce60a21b5b",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:c0059bce60a21b5b",
+        "title:7e48d383996e85c7"
+      ],
+      "canonical": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+        "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+        "canonical": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+        "published": "Wed, 23 Dec 2026 15:45:06 +0000",
+        "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg"
+        ],
+        "ageHours": 1.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:c0059bce60a21b5b",
+          "title:7e48d383996e85c7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:adf8d158a2aa2cc4": {
+      "id": "defer:url:adf8d158a2aa2cc4",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:adf8d158a2aa2cc4",
+        "title:a2184849adfe7dda"
+      ],
+      "canonical": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "candidate": {
+        "sourceId": "kdnuggets",
+        "sourceName": "KDnuggets",
+        "sourceType": "blog",
+        "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+        "link": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+        "canonical": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+        "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+        "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+        "messageText": "",
+        "leadPostUrl": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+        "images": [
+          "https://www.kdnuggets.com/wp-content/uploads/awan_team_behind_n8n_released_opensource_ai_agent_computer_1.png"
+        ],
+        "ageHours": 2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:adf8d158a2aa2cc4",
+          "title:a2184849adfe7dda"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:76db316bfc8eb9d9": {
+      "id": "defer:url:76db316bfc8eb9d9",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:76db316bfc8eb9d9",
+        "title:0a2bf61014028837"
+      ],
+      "canonical": "https://huggingface.co/zai-org/GLM-5.4",
+      "title": "🔥وزن‌های مدل GLM-5.4 اکنون به صورت متن‌باز در Hugging Face در دسترس قرار گرفته‌اند و از",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "🔥وزن‌های مدل GLM-5.4 اکنون به صورت متن‌باز در Hugging Face در دسترس قرار گرفته‌اند و از",
+        "link": "https://huggingface.co/zai-org/GLM-5.4",
+        "canonical": "https://huggingface.co/zai-org/GLM-5.4",
+        "messageText": "🔥وزن‌های مدل GLM-5.4 اکنون به صورت متن‌باز در Hugging Face در دسترس قرار گرفته‌اند و از سرویس‌دهی محلی بر روی پلتفرم‌های SGLang، vLLM، TokenSpeed و Transformers پشتیبانی می‌کنند.\n\n> مدل Transformer با معماری \"حلقه‌ای\" و 750 میلیارد پارامتر، با 28 لایه و دو تکرار، و با پشتیبانی از 1 میلیون توکن، به عملکردی بین 2 تا 3 تریلیون پارامتر دست می‌یابد، بدون اینکه پارامترهای جدیدی به آن اضافه شود.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥13🗿2❤1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9314",
+        "published": "2026-12-23T14:35:07+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/JgmE-7MEsMZgnFnFDCZvCMKMs1N1Nc75u-HUaaJu8desddguVbp1FA8S-6NtYkcCnd0ghwKJ7fTvwHdZsHP-hryHzqTrj_059Ed86Y7Hu0mZ-EQmTQlAJvWpxanzU4yb0GteaYo04-XN2xp1MMxCUL2qr-MNhlwhwf3YXHvOUpuL2ig7qkFgInnqCPO1HTh06_3PXfY9noQFXPu1FW5sYIuW6Hh9shJ5g--G7xIoQw9WcQaEFVdmbO53Y3_eJQu2HuO6YiYp4H2lQOku-2h5FKS7OaXCsdmEwmhqA7_BR9mqcymQnzk2pxu_qXq6kNuTK_qsqUdO0sj9zimLcBV87A.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://huggingface.co/zai-org/GLM-5.4"
+        ],
+        "offerHint": false,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": true,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "models",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:76db316bfc8eb9d9",
+          "title:0a2bf61014028837"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9314,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "news",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:bf1870ec5010dd1e": {
+      "id": "defer:url:bf1870ec5010dd1e",
+      "at": "2026-12-23T17:02:16.346Z",
+      "firstAt": "2026-12-23T17:02:16.346Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:bf1870ec5010dd1e",
+        "title:3135c0cefdd37161"
+      ],
+      "canonical": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+        "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "canonical": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not",
+        "published": "Wed, 23 Dec 2026 11:25:58 +0000",
+        "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic.png"
+        ],
+        "ageHours": 5.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "business",
+        "keys": [
+          "url:bf1870ec5010dd1e",
+          "title:3135c0cefdd37161"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37645,6 +37842,37 @@
           "at": "2026-12-23T13:45:35.069Z"
         }
       ]
+    },
+    "2026-12-23T20:30+03:30": {
+      "at": "2026-12-23T17:03:58.715Z",
+      "status": "sent",
+      "category": "models",
+      "title": "Kimi K3.2 Flash با Pro برابری کرد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/20-30",
+      "messageId": 363,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0028715568,
+      "tokens": 62152,
+      "qa": "41/43",
+      "posts": [
+        {
+          "title": "Kimi K3.2 Flash با Pro برابری کرد",
+          "category": "models",
+          "status": "sent",
+          "messageId": 363,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/20-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0010187632,
+          "tokens": 24001,
+          "qa": "41/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-23T17:03:58.715Z"
+        }
+      ]
     }
   },
   "published": [
@@ -43719,168 +43947,114 @@
       "sourceTitle": "Top 6 Python Libraries for Structured LLM Outputs",
       "sourceText": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.\nYou ask a large language model (LLM) for a record with specific fields, and it answers in text. Your application needs a typed object, so you add \"return JSON\" to the prompt and parse the reply with json.loads() . This (kind of) works until the model adds a closing sentence, drops a field, or wraps the JSON in a Markdown fence.\nThe libraries in this article tackle the problem at different points. Some check the response after it arrives and ask the model to try again. Some build typed outputs into an agent, and some restrict which tokens the model can pick as it generates. Others run validators over what comes back. Most of them take a Pydantic model as the schema, so you describe the shape once and reuse it.\nLet's look at each library in turn, starting with Instructor.\nInstructor wraps your LLM client so that a call returns a validated Pydantic object. It fits extraction from hosted APIs, where you control the prompt and the schema but not the decoding.\nStart with the How Instructor turns LLM responses into Python objects guide. Then work through the tutorial series , which moves from basic extraction to validation techniques and knowledge graphs.\nPydantic AI is an agent framework from the Pydantic team. It fits projects where an agent calls tools and then returns a structured result.\nThe Pydantic Model example builds a validated object from a one-line prompt. Read the output documentation before you pick a mode, since it explains how the thr",
       "at": "2026-12-23T13:45:35.069Z"
+    },
+    {
+      "week": "2026-12-19",
+      "slot": "2026-12-23T20:30+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "Kimi K3.2 Flash با Pro برابری کرد",
+      "why": "وزن‌های مدل قراره هفته‌های آینده منتشر بشن و لایسنسش هم همون موقع اعلام می‌شه.",
+      "dedupe_key": "post-d9ac323b7cb8b6b3",
+      "post_key": "2026-12-23/20-30/1",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceType": "news",
+      "benchmark": true,
+      "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "sourceTitle": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "sourceText": "Kimi K3.2 Flash is Moonshot's first small AI model designed to handle everyday tasks quickly and cheaply.\nMoonshot has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost. The Chinese company says users have been asking for a cheaper alternative since Kimi K3 launched.\nMoonshot is tempering expectations about Flash's performance on the toughest tasks. The company says Kimi K3.1 Pro still has the edge on more demanding work, and Flash continues to trail other leading models. K3.2 Flash has a one-million-token context window and can process text, images, and video but responds only in text.\nAccording to Artificial Analysis on X , Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro. That puts it on par with MiniMax M4 (43 points at the Max setting) and five points ahead of Deepseek V4.1 Flash 1214 (38 points at Max). Flash and Pro earned identical scores, yet Moonshot still recommends Pro for demanding tasks. That probably says something about the limits of benchmarks.\nMoonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation. For agentic workflows, the company envisions K3.1 Pro breaking tasks down, planning the work, and checking the results. Multiple instances of Flash would work in parallel as subagents, exploring codebases, making changes, or running tests.\nOn AA-Briefcase's multistep office and research tasks, K3.2 Flash earned an Elo rating of 1,",
+      "at": "2026-12-23T17:03:58.716Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9311,
-      "last_at": "2026-12-23T11:35:50+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 9322,
+      "last_at": "2026-12-23T16:41:08+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "ai_farshad": {
-      "last_id": 6724,
-      "last_at": "2026-12-23T11:25:08+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 6725,
+      "last_at": "2026-12-23T15:50:33+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7449,
-      "last_at": "2026-12-23T13:14:56+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 7451,
+      "last_at": "2026-12-23T16:27:18+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "techiin_ir": {
-      "last_id": 21159,
-      "last_at": "2026-12-21T20:51:01+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 21160,
+      "last_at": "2026-12-21T20:51:09+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "mgh_mobin": {
-      "last_id": 599,
-      "last_at": "2026-12-22T16:35:19+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 603,
+      "last_at": "2026-12-23T15:16:02+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "web3nabu": {
       "last_id": 2288,
       "last_at": "2026-12-22T19:04:26+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "asrnovin_ir": {
-      "last_id": 11706,
-      "last_at": "2026-12-23T13:09:38+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 11707,
+      "last_at": "2026-12-23T16:35:36+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "codecloude": {
-      "last_id": 2721,
-      "last_at": "2026-12-22T22:26:00+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 2724,
+      "last_at": "2026-12-23T14:21:28+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "dunijet_ai": {
       "last_id": 2741,
       "last_at": "2026-12-23T06:38:23+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "MatinSenPaii": {
-      "last_id": 6138,
-      "last_at": "2026-12-23T08:46:24+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "last_id": 6139,
+      "last_at": "2026-12-23T14:32:32+00:00",
+      "checked_at": "2026-12-23T17:01:15.069Z"
     },
     "thenimaonAI": {
       "last_id": 751,
       "last_at": "2026-12-23T10:11:13+00:00",
-      "checked_at": "2026-12-23T13:31:25.898Z"
+      "checked_at": "2026-12-23T17:01:15.069Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-09|tg-archive-tell|https://t.me/ArchiveTell/8917",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "tg-archive-tell",
-      "title": "🔑 مدل Qwen4-35B-A3B با API رایگان",
-      "url": "https://t.me/ArchiveTell/8917",
-      "reason": "denied_link",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-09|tg-matin-senpai|https://t.me/MatinSenPaii/6058",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "tg-matin-senpai",
-      "title": "اگه درست باشه و قدرتش از دیپ‌سیک بیشتر باشه فوق‌العادست",
-      "url": "https://t.me/MatinSenPaii/6058",
-      "reason": "no_link",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-09|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7360",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "tg-mohammad-zammani",
-      "title": "🤖گوگل رسماً Gemini Agent و یه نسل جدید از همکارهای هوش مصنوعی به اسم Minis رو",
-      "url": "https://t.me/Mohammad_zammani/7360",
-      "reason": "denied_link",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-09|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7359",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "tg-mohammad-zammani",
-      "title": "📝شرکت Canva بعد از تعدیل ۲۲ درصد از کارمندهاش و فشار سنگین هزینه‌های هوش مصنوعی، بالاخره",
-      "url": "https://t.me/Mohammad_zammani/7359",
-      "reason": "denied_link",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-09|tg-techiin|https://t.me/techiin_ir/20985",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "tg-techiin",
-      "title": "✅ مهندس ارشد OpenAI: باید برای پیشرفت هوش مصنوعی نقطه توقف تعیین کنیم",
-      "url": "https://t.me/techiin_ir/20985",
-      "reason": "denied_link",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-09|kdnuggets|https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
-      "date": "2026-12-09",
-      "at": "2026-12-09T17:01:10.465Z",
-      "source": "kdnuggets",
-      "title": "5 Science Projects You Can Run with AI Agents",
-      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
-      "reason": "source_not_official",
-      "slot": "2026-12-09T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-09|tg-codecloude|https://t.me/codecloude/2672",
       "date": "2026-12-09",
@@ -47840,6 +48014,66 @@
       "slot": "2026-12-23T17:00+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-23|tg-asr-novin|https://sharifgpt.ai/yalda",
+      "date": "2026-12-23",
+      "at": "2026-12-23T17:01:15.069Z",
+      "source": "tg-asr-novin",
+      "title": "🔪🍉 بـازی کـن، اکانت رایگان ببر! 😱",
+      "url": "https://sharifgpt.ai/yalda",
+      "reason": "referral_link",
+      "slot": "2026-12-23T20:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-23|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7451",
+      "date": "2026-12-23",
+      "at": "2026-12-23T17:01:15.069Z",
+      "source": "tg-mohammad-zammani",
+      "title": "🤖شرکت SpaceXSI داره روی پشتیبانی از بات‌های Linear برای Grok Bot کار می‌کنه تا تیم‌ها بتونن",
+      "url": "https://t.me/Mohammad_zammani/7451",
+      "reason": "denied_link",
+      "slot": "2026-12-23T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-23|tg-archive-tell|https://t.me/ArchiveTell/9319",
+      "date": "2026-12-23",
+      "at": "2026-12-23T17:01:15.069Z",
+      "source": "tg-archive-tell",
+      "title": "مدل GPT-6.3 Astra به کشف تناقض در ویدیوهای دوربین‌های مداربسته زندان اپستین کمک کرد 🤔",
+      "url": "https://t.me/ArchiveTell/9319",
+      "reason": "denied_link",
+      "slot": "2026-12-23T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-23|tg-codecloude|https://t.me/codecloude/2724",
+      "date": "2026-12-23",
+      "at": "2026-12-23T17:01:15.069Z",
+      "source": "tg-codecloude",
+      "title": "ساخت یک بازی جهان‌باز با هوش مصنوعی، فقط در ۸ ساعت و با مصرف ۱۷۱ میلیون",
+      "url": "https://t.me/codecloude/2724",
+      "reason": "denied_link",
+      "slot": "2026-12-23T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-23|hf-papers|https://huggingface.co/papers/2612.36354",
+      "date": "2026-12-23",
+      "at": "2026-12-23T17:01:15.069Z",
+      "source": "hf-papers",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "reason": "research_paper",
+      "slot": "2026-12-23T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -48080,6 +48314,27 @@
       "url": "http://t.me/pelymedia",
       "slot": "2026-12-23T17:00+03:30",
       "at": "2026-12-23T13:31:25.898Z"
+    },
+    {
+      "source": "tg-archive-tell",
+      "title": "🧠 دسترسی رایگان به Claude Opus 5.6 و GPT-6.3 Astra در Apier",
+      "url": "https://apier.ai/signin?mode=signup",
+      "slot": "2026-12-23T20:30+03:30",
+      "at": "2026-12-23T17:01:15.069Z"
+    },
+    {
+      "source": "tg-mgh-mobin",
+      "title": "AI Agent Tutorial: Build a Research Teammate Step by Step — OpenBot",
+      "url": "https://openbot.run/guides/ai-agent-tutorial",
+      "slot": "2026-12-23T20:30+03:30",
+      "at": "2026-12-23T17:01:15.069Z"
+    },
+    {
+      "source": "tg-matin-senpai",
+      "title": "روز پدر مبارک",
+      "url": "https://t.me/MatinSenPaii/6139",
+      "slot": "2026-12-23T20:30+03:30",
+      "at": "2026-12-23T17:01:15.069Z"
     }
   ],
   "reviewPending": {},
