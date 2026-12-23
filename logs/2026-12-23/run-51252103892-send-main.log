@@ -1,0 +1,197 @@
+RUN 51252103892 | send/main | slot auto | 2026-12-23T05:01:03Z
+RUN_ARGS --send --max-candidates 8
+OPEN_OFFER active deepmind.google
+SLOT 2026-12-23T08:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 9/31 | models 12/24 | security 5/11 | business 4/11
+DAILY 0/11
+DIVERSITY_TARGET security | slot 08:30
+DEFERRED_POOL 50
+  DEFERRED source_daily | try 0/3 | European banks are getting hit with twice as many cyber incidents in 2026, ECB reports
+  DEFERRED source_daily | try 0/3 | Anthropic says AI agents now handle roughly half of its AI research work
+  DEFERRED category_daily | try 0/3 | How we got Gemini back to the frontier
+  DEFERRED source_daily | try 0/3 | "Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help
+  DEFERRED source_daily | try 0/3 | The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+DEFERRED_BENCHMARK 5 lane=benchmark
+  DEFERRED_BENCHMARK source_daily | expires 57h | Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens
+  DEFERRED_BENCHMARK category_consecutive | expires 43h | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+  DEFERRED_BENCHMARK category_consecutive | expires 38h | You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2
+  DEFERRED_BENCHMARK category_consecutive | expires 19h EXPIRING | Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work
+  WATCH perq unchanged
+  CHANGE ai-free new_lines=266
+  OFFER ai-free status=review reason=source_not_official expiry=2026-11-29
+  CHANGE free-llm-api-hub new_lines=21
+  OFFER free-llm-api-hub status=review reason=source_not_official
+  CHANGE free-inference new_lines=132
+  OFFER free-inference status=review reason=source_not_official
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=97
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=106
+  WATCH nvidia-build unchanged
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  WATCH elevenlabs unchanged
+  CHANGE ollama new_lines=80
+  OFFER ollama status=seen reason=already_reported
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=7 baseline=0 offers=0 reviews=3
+  REVIEW_ITEM id=b196941719 message=983
+  REVIEW_REQUIRED reason=offer_watch sent=983
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-23/08-30-5188ac28
+  REVIEW_ITEM id=5f391acdef message=984
+  REVIEW_REQUIRED reason=offer_watch sent=984
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-23/08-30-4513434d
+  REVIEW_ITEM id=2b8d63c67b message=985
+  REVIEW_REQUIRED reason=offer_watch sent=985
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-23/08-30-7aeedfd6
+SOURCE_DISCOVERY candidates=3 | aialphabet.ir,claude.com,projectzero.google
+SOURCE_DISCOVERY found=1 attempts=6 errors=5
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 404 <!DOCTYPE html><html id="__next_error__"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+SOURCE_DISCOVERY skipped aialphabet.ir reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=0 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=157 nodate=0 nonai=0 dup=15 dup_other=0 kept=84 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=319 pending=27 leads=3 nolink=0 nonai=0 denied=3 promo=1 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1162,review:0 delivered=1162 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE Simon Willison - Prompt Injection | llm-anthropic 0.32 | already main: Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+  REVIEW_ITEM id=f08cba2f82 message=986
+  REVIEW_REQUIRED reason=denied_link sent=986
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-23/08-30-6c42de41
+REVIEW_DRAFT Hugging Face Daily Papers | Clicking the Past: When Screen History Misdirects Computer-Use Agents | 1364 chars
+  REVIEW_DRAFT_QA FAIL schema,verification_enum,verification_source,source_url,category_fresh | $0.001425
+  REVIEW_ITEM id=61bfc4b8ff message=987
+  REVIEW_REQUIRED reason=research_paper sent=987
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-23/08-30-0ca96ef4
+RELEVANCE candidates=81 kept=52 dropped=29
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-export-database 0.3a3
+  SKIP_NOT_AI TechCrunch | Are we in the middle of the next crypto war?
+  SKIP_NOT_AI arXiv | Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control
+  SKIP_NOT_AI Product Hunt | Prohostings
+  SKIP_NOT_AI Product Hunt | LFM3-DFlash2
+  SKIP_NOT_AI Simon Willison - Prompt Injection | Fetching and streaming user-provided URLs with safehttpx
+  SKIP_NOT_AI Artificial Analysis Articles | AA-InboxBench: can a model handle a busy inbox consistently?
+  SKIP_NOT_AI Artificial Analysis Articles | SubQ Savant 1.5 scores 51 on the Coding Agent Index
+  SKIP_NOT_AI ... +21 more
+DIVERSITY target=security queue=4 fresh=24 deferred=50 rejected=source_weekly:16
+  DIVERSITY_QUEUE models:ArchiveTell | security:The Record | models:دانیجت | Dunijet | business:Crunchbase News
+QUEUE_SKIPPED 60
+  QUEUE_SKIP source_weekly | The Decoder | European banks are getting hit with twice as many cyber incidents in 2026, ECB reports
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic says AI agents now handle roughly half of its AI research work
+  QUEUE_SKIP source_weekly | The Decoder | "Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help
+  QUEUE_SKIP source_weekly | TechCrunch | Cognition brings its AI coding agent Devin to iPhone and iPad
+  QUEUE_SKIP source_weekly | TechCrunch | Have your Muse talk to my Muse, and we’ll get something on the calendar
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic filters out select training data that could turn Claude against the company
+  QUEUE_SKIP source_weekly | The Decoder | Amazon opens its product catalog to AI assistant Instinct
+  QUEUE_SKIP source_weekly | TechCrunch | Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed
+  QUEUE_SKIP source_weekly | The Decoder | Claude Code creator Boris Cherny says the "software singularity" has arrived
+  QUEUE_SKIP source_weekly | The Decoder | Around 9,100 malicious skills trick AI agents into installing malware
+  QUEUE_SKIP ... +50 more
+QUEUE_HELD 2
+  QUEUE_HOLD source_weekly | TechCrunch | Friend’s AI pendant now does errands — for a whopping $999 a month
+  QUEUE_HOLD source_weekly | TechCrunch | AI agents are asking questions about their consciousness
+ATTEMPT 1/4 | deferred 0/3 ArchiveTell | آلتمن، صنعت توسعه بازی‌های رایانه‌ایِ سنتی را به خاکستر می‌سپارد: OpenAI قابلیت‌های مدل GPT-Ada که در | 2.8h
+  TOOL_LINK candidate https://chatgpt.com/parent-resources/safety-protections/?openaicom_referred=true | score 46
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  STYLE_WARNING why | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=models | QA 42/43 | $0.001264 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/08-30
+ATTEMPT 2/4 | deferred 0/3 The Record | UK PM tells ministers to move faster on cyber defense as AI risk accelerates | 0.7h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED title_words,body_paragraphs | one repair retry
+  BODY_TRIM
+  QUOTE_TRIM
+  REPAIR_QA PASS | score 43/43 | problems none | warnings none
+  SLOT_GAP_WAIT 678s
+POST 2/2 status=sent category=security | QA 43/43 | $0.000925 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/08-30-2
+RESULT SENT category=security | offer=no | image=yes | QA 43/43 | cost $0.003615 | post $0.000925 | tokens 61035
+TITLE نخست‌وزیر بریتانیا خواستار دفاع سایبری سریع‌تر با هوش مصنوعی شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-23/08-30-2
+SLOT_POSTS 2/2 sent=2 review=0
+  POST models | sent | $0.001264 | OpenAI مدل GPT-Ada را در پیش‌نمایش محدود عرضه کرد
+  POST security | sent | $0.000925 | نخست‌وزیر بریتانیا خواستار دفاع سایبری سریع‌تر با هوش مصنوعی شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-23T05:14:41Z
+# گزارش روزانه 2026-12-23 (چهارشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.002190
+- توکن: 51264
+- میانگین هر پست ارسال‌شده: $0.001095
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 9 | 31 | 22 |
+| مدل‌ها و پژوهش | 13 | 24 | 11 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 32 | 77 | 45 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001264 | 28683 | OpenAI مدل GPT-Ada را در پیش‌نمایش محدود عرضه کرد |
+| 08:30 #2 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000925 | 22581 | نخست‌وزیر بریتانیا خواستار دفاع سایبری سریع‌تر با هوش مصنوعی شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 5
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 1، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 49
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-23.md
+SOURCE_STATUS 2026-12-23T05:14:41Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-23.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — چهارشنبه ۲ دی ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 2
+صف بازبینی: 296 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 49
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/51252103892
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
