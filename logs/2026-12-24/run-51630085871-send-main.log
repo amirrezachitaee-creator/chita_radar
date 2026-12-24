@@ -1,0 +1,177 @@
+RUN 51630085871 | send/main | slot auto | 2026-12-24T17:01:07Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-24T20:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 12/31 | models 17/24 | security 6/11 | business 4/11
+DAILY 2/11
+DIVERSITY_TARGET business | slot 20:30
+DEFERRED_POOL 50
+  DEFERRED source_weekly | try 0/3 | 🆓 ؛ blazeapi: دسترسی نامحدود به API به مدت 24 ساعت
+  DEFERRED source_weekly | try 0/3 | Gemini Helium for cyber is Google's latest AI model for cyber defense
+  DEFERRED source_weekly | try 0/3 | Anthropic requires Claude grant applicants to waive claims over similar independent research
+  DEFERRED source_weekly | try 0/3 | OpenAI is pushing for a federal agency to oversee the world's most powerful AI
+  DEFERRED source_weekly | try 0/3 | Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop"
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK category_daily | expires 7h EXPIRING | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+SOURCE_DISCOVERY already_ran date=2026-12-24 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=220 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=154 nodate=0 nonai=0 dup=24 dup_other=0 kept=79 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=322 pending=19 leads=4 nolink=0 nonai=1 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1154,review:0 delivered=1154 window=30d
+TELEGRAM_EDU_DUPLICATES 1 skipped=worked_story
+  EDU_DUPLICATE MatinSenPaii | ایجنت Muse، دستیار شخصی 24 ساعته! آموزش صفر تا صد راه اندازی میوز میوز متا یه | already main: ایجنت Muse، دستیار شخصی 24 ساعته! آموزش صفر تا صد راه اندازی میوز
+  EDU_LANG_SKIP Machine Learning Mastery | persian=0 latin=150 | The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT Hugging Face Daily Papers | WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? | 1471 chars
+  REVIEW_DRAFT_QA FAIL schema,verification_enum,verification_source,title_words,source_url | $0.001459
+  REVIEW_ITEM id=1ab17dbaa0 message=1031
+  REVIEW_REQUIRED reason=research_paper sent=1031
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/20-30-e8e0b5d5
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ معرفی مدل امنیتی جدید با توانایی کشف و ترمیم خودکار آسیب‌پذیری‌ها | 623 chars
+  REVIEW_ITEM id=27955ef4a9 message=1032
+  REVIEW_REQUIRED reason=denied_link sent=1032
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/20-30-8b1155ac
+RELEVANCE candidates=75 kept=38 dropped=37
+  SKIP_NOT_AI TechCrunch | Why tech made us feel insane this year
+  SKIP_NOT_AI arXiv | Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+  SKIP_NOT_AI arXiv | Auditing language models trained to deny their behaviors: What statement likelihoods reveal
+  SKIP_NOT_AI arXiv | ResearchTree: Measuring the Research Horizon of Language Models
+  SKIP_NOT_AI Product Hunt | n8n Werk
+  SKIP_NOT_AI Product Hunt | Railway Express
+  SKIP_NOT_AI Product Hunt | 21st
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-export-database 0.3a3
+  SKIP_NOT_AI ... +29 more
+DIVERSITY target=business queue=5 fresh=11 deferred=50 rejected=source_weekly:34,source_consecutive:16,category_consecutive:2
+  DIVERSITY_QUEUE tools:عصر نوین | AminiYT | tools:Simon Willison - Prompt Injection | business:Crunchbase News | tools:آموزش هوش مصنوعی | ابزار و پرامپت | security:Ars Technica AI
+QUEUE_SKIPPED 55
+  QUEUE_SKIP source_weekly | ArchiveTell | 🆓 ؛ blazeapi: دسترسی نامحدود به API به مدت 24 ساعت
+  QUEUE_SKIP source_weekly | The Decoder | Gemini Helium for cyber is Google's latest AI model for cyber defense
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic requires Claude grant applicants to waive claims over similar independent research
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI is pushing for a federal agency to oversee the world's most powerful AI
+  QUEUE_SKIP source_weekly | The Decoder | Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop"
+  QUEUE_SKIP source_weekly | The Decoder | ChatGPT and Codex now turn text prompts into layered stereo audio tracks
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | ▶️۱۰ اسکیل رایگان ویدیو و موشن برای ایجنت‌ها
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | 🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!
+  QUEUE_SKIP source_weekly | TechCrunch | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | 🔥 با Claude ویجت اختصاصی گوشی خودت رو بساز!
+  QUEUE_SKIP ... +45 more
+QUEUE_HELD 5
+  QUEUE_HOLD source_weekly | TechCrunch | Maven Pet tracks your dog’s vitals so you can chew them over with AI
+  QUEUE_HOLD source_weekly | The Decoder | How Claude Code's creator Boris Cherny changed the way he works with his own tool
+  QUEUE_HOLD source_weekly | TechCrunch | Popular to-do app Things now works with ChatGPT and Claude
+  QUEUE_HOLD source_weekly | ArchiveTell | 🔻Uncensored Free AI
+  QUEUE_HOLD source_weekly | TechCrunch | Friend’s AI pendant now does errands — for a whopping $999 a month
+ATTEMPT 1/5 | deferred 0/3 عصر نوین | AminiYT | 🚀 ایده‌ات رو به یک اپلیکیشن واقعی تبدیل کن؛ حتی می‌تونی ازش درآمد کسب کنی! | 2.1h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=51840d0a83 message=1033
+  REVIEW_REQUIRED reason=model_skip sent=1033
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/20-30-4dce2165
+  MODEL_SKIP promo | محتوای ورودی صرفاً معرفی و تبلیغ یک سرویس است و خبر مشخصی ندارد.
+ATTEMPT 2/5 | deferred 0/3 Simon Willison - Prompt Injection | Datasette Edit (Datasette Advent Day 23) | 10.6h
+  TOOL_LINK candidate https://github.com/sponsors/simonw/ | score 22
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP promo | این ورودی یک پست لینک ساده است که در پایان به حمایت مالی ماهانه دعوت می‌کند و خبر مشخصی ندارد.
+ATTEMPT 3/5 Crunchbase News | These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 | 29h
+  GATE_STALE 189.4h/72h
+ATTEMPT 4/5 آموزش هوش مصنوعی | ابزار و پرامپت | 🤖 قابلیت جدید تولید صدا به ChatGPT و Codex اضافه شد! | 3.2h
+  TOOL_LINK candidate https://chatgpt.com/ | score 32
+  MODEL DeepSeek-V4-Flash | image not_https
+  retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 20s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 45s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://chatgpt.com/
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000285 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-24/20-30
+ATTEMPT 5/5 Ars Technica AI | US AI regulations, from principles to (a lack of) actions | 25h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این خبر درباره سیاست و مقررات هوش مصنوعی در آمریکاست و به هیچ ابزار، مدل، رویداد امنیتی یا خبر تجاری مشخصی اشاره نمی‌کند
+RESULT SENT category=tools | offer=no | image=no | QA 43/43 | cost $0.002774 | post $0.000285 | tokens 60581
+TITLE تولید صدا و موسیقی به ChatGPT و Codex اضافه شد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-24/20-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000285 | تولید صدا و موسیقی به ChatGPT و Codex اضافه شد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-24T17:03:26Z
+# گزارش روزانه 2026-12-24 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: خالی 2، ارسال‌شده 3
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 2 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 2
+- دسته‌های ارسال‌شده: ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.006921
+- توکن: 139372
+- میانگین هر پست ارسال‌شده: $0.002307
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 13 | 31 | 18 |
+| مدل‌ها و پژوهش | 17 | 24 | 7 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 40 | 77 | 37 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.002298 | 40639 |  |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000613 | 12062 | تیم سازنده n8n دستیار هوش مصنوعی اوپن سورس Nod را منتشر کرد |
+| 14:00 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000331 | 10204 | بنچمارک Gamefeel با مدل‌های جدید به‌روزرسانی شد |
+| 17:00 |  | خالی | — | $0.003394 | 66502 |  |
+| 20:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000285 | 9965 | تولید صدا و موسیقی به ChatGPT و Codex اضافه شد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 22
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 14، مقاله پژوهشی منتخب 2، منبع رسمی شرکت نیست 1، جزئیات ابزار کامل نشد 1، مدل این مورد را رد کرد 1
+- آموزش‌های بازبینی امروز: 2 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 50
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-24.md
+SOURCE_STATUS 2026-12-24T17:03:26Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-24.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۳ دی ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 2 | کل امروز: 3
+صف بازبینی: 336 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 50
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/51630085871
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
