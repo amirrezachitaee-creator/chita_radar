@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:31:37.150Z",
+  "updatedAt": "2026-12-24T19:38:12.359Z",
   "seen": {
-    "url:4e3081247a551ab3": {
-      "at": "2026-11-24T19:31:08.502Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "Speculative Decoding",
-      "url": "https://machinelearningmastery.com/speculative-decoding"
-    },
-    "title:79eaa52f46f62294": {
-      "at": "2026-11-24T19:31:08.502Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "Speculative Decoding",
-      "url": "https://machinelearningmastery.com/speculative-decoding"
-    },
-    "url:05544c798129dba4": {
-      "at": "2026-11-24T19:31:12.233Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "✅ فعالیت ستاد هوش مصنوعی با دبیری معاونت علمی ریاست جمهوری",
-      "url": "https://t.me/techiin_ir/20843"
-    },
-    "title:94c2541940a10463": {
-      "at": "2026-11-24T19:31:12.233Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "✅ فعالیت ستاد هوش مصنوعی با دبیری معاونت علمی ریاست جمهوری",
-      "url": "https://t.me/techiin_ir/20843"
-    },
-    "url:bf8c71fe2ac4958a": {
-      "at": "2026-11-24T19:31:29.746Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
-      "url": "https://arxiv.org/abs/2611.31185v1"
-    },
-    "title:c4a08bc6de96498e": {
-      "at": "2026-11-24T19:31:29.746Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-24T23:00+03:30",
-      "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
-      "url": "https://arxiv.org/abs/2611.31185v1"
-    },
     "url:51e5b23cdd2812cc": {
       "at": "2026-11-24T20:21:57.320Z",
       "decision": "story_duplicate",
@@ -26002,6 +25948,42 @@
       "slot": "2026-12-24T23:00+03:30",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action"
+    },
+    "url:3e4fcb5fe0d7dbbe": {
+      "at": "2026-12-24T19:38:02.840Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-24T23:00+03:30",
+      "title": "✅ رونمایی آنتروپیک از Sonnet 5.6 برای کدنویسی، تحلیل و طراحی",
+      "url": "https://t.me/techiin_ir/21172"
+    },
+    "title:f4123df6117716e2": {
+      "at": "2026-12-24T19:38:02.840Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-24T23:00+03:30",
+      "title": "✅ رونمایی آنتروپیک از Sonnet 5.6 برای کدنویسی، تحلیل و طراحی",
+      "url": "https://t.me/techiin_ir/21172"
+    },
+    "url:f680862713cb64f8": {
+      "at": "2026-12-24T19:38:12.355Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-24T23:00+03:30",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall"
+    },
+    "title:826a2d3b8de24a3a": {
+      "at": "2026-12-24T19:38:12.355Z",
+      "decision": "qa_failed",
+      "reason": "category_fresh",
+      "category": "tools",
+      "slot": "2026-12-24T23:00+03:30",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall"
     }
   },
   "deferred": {
@@ -37843,8 +37825,8 @@
       "at": "2026-12-24T19:31:37.146Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.0015323112,
-      "tokens": 19123,
+      "cost": 0.0007981008,
+      "tokens": 31036,
       "posts": []
     }
   },
@@ -43998,87 +43980,87 @@
     "ArchiveTell": {
       "last_id": 9348,
       "last_at": "2026-12-24T19:12:56+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "ai_farshad": {
       "last_id": 6730,
       "last_at": "2026-12-24T16:30:35+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "Mohammad_zammani": {
       "last_id": 7458,
       "last_at": "2026-12-24T17:19:48+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "techiin_ir": {
-      "last_id": 21171,
-      "last_at": "2026-12-22T19:46:57+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "last_id": 21172,
+      "last_at": "2026-12-22T19:47:16+00:00",
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "mgh_mobin": {
       "last_id": 609,
       "last_at": "2026-12-24T10:49:39+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "web3nabu": {
       "last_id": 2293,
       "last_at": "2026-12-24T18:48:49+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "asrnovin_ir": {
       "last_id": 11713,
       "last_at": "2026-12-24T17:58:32+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "codecloude": {
       "last_id": 2732,
       "last_at": "2026-12-24T12:04:37+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "dunijet_ai": {
       "last_id": 2747,
       "last_at": "2026-12-24T13:12:02+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "MatinSenPaii": {
       "last_id": 6156,
       "last_at": "2026-12-24T19:21:49+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     },
     "thenimaonAI": {
       "last_id": 754,
       "last_at": "2026-12-24T08:59:22+00:00",
-      "checked_at": "2026-12-24T19:31:05.703Z"
+      "checked_at": "2026-12-24T19:37:41.001Z"
     }
   },
   "offerReviews": [
@@ -48085,6 +48067,18 @@
       "source": "tg-techiin",
       "title": "✅ توسعه‌دهندگان یک ابزار متن‌باز برای مسدودسازی ترافیک آنتروپیک ساختن",
       "url": "https://t.me/techiin_ir/21171",
+      "reason": "denied_link",
+      "slot": "2026-12-24T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-24|tg-techiin|https://t.me/techiin_ir/21172",
+      "date": "2026-12-24",
+      "at": "2026-12-24T19:37:41.001Z",
+      "source": "tg-techiin",
+      "title": "✅ رونمایی آنتروپیک از Sonnet 5.6 برای کدنویسی، تحلیل و طراحی",
+      "url": "https://t.me/techiin_ir/21172",
       "reason": "denied_link",
       "slot": "2026-12-24T23:00+03:30",
       "kind": "post",
