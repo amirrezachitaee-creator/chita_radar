@@ -1,0 +1,174 @@
+RUN 51541152100 | send/main | slot auto | 2026-12-24T08:01:30Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-24T11:30+03:30 | WEEK 2026-12-19 | MODE SEND
+QUOTA tools 11/31 | models 16/24 | security 6/11 | business 4/11
+DAILY 0/11
+DIVERSITY_TARGET models | slot 11:30
+DEFERRED_POOL 47
+  DEFERRED source_weekly | try 0/3 | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+  DEFERRED source_weekly | try 0/3 | 🔥 با Claude ویجت اختصاصی گوشی خودت رو بساز!
+  DEFERRED source_weekly | try 0/3 | 🔥 100 میلیون توکن در روز
+  DEFERRED source_weekly | try 0/3 | Anthropic's "shadow company" of AI agents shows just how weird the future of work could get
+  DEFERRED source_weekly | try 0/3 | ۱۰ ریپازیتوری که به هوش مصنوعی خوش‌سلیقگی در طراحی یاد می‌دن! 🔥
+DEFERRED_BENCHMARK 3 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 34h | DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?
+  DEFERRED_BENCHMARK category_consecutive | expires 16h EXPIRING | Quoting Artificial Analysis
+  DEFERRED_BENCHMARK category_daily | expires 16h EXPIRING | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+SOURCE_DISCOVERY already_ran date=2026-12-24 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=2 quarantined=0 protected=14 dynamic=2
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-projectzero-google-500039 per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=27 items=232 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=165 nodate=0 nonai=0 dup=26 dup_other=0 kept=82 errors=0
+TELEGRAM channels=17 posts=320 pending=25 leads=7 nolink=1 nonai=0 denied=0 promo=1 stale=0 before=0 dup=1 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1151,review:0 delivered=1151 window=30d
+REVIEW_LEADS 4 separate_from_main=yes cap=none
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖شرکت OpenAI تولید صدای استریو رو توی ChatGPT و Codex بهتر کرده. | 360 chars
+  REVIEW_ITEM id=7e2c0ed8f8 message=1016
+  REVIEW_REQUIRED reason=denied_link sent=1016
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/11-30-25530e39
+  REVIEW_ITEM id=148aa907be message=1017
+  REVIEW_REQUIRED reason=denied_link sent=1017
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/11-30-53489501
+REVIEW_DRAFT دانیجت | Dunijet | بوریس چرنی، از سازنده‌های Claude Code، می‌گه وقتی این ابزار توی فوریه ۲۰۲۵ اومد، Claude فقط | 989 chars
+  REVIEW_ITEM id=ae7e069695 message=1018
+  REVIEW_REQUIRED reason=denied_link sent=1018
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/11-30-5c215285
+REVIEW_DRAFT Hugging Face Daily Papers | Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics | 1643 chars
+  REVIEW_ITEM id=0bedc332b0 message=1019
+  REVIEW_REQUIRED reason=research_paper sent=1019
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-24/11-30-2ebce9b4
+RELEVANCE candidates=78 kept=47 dropped=31
+  SKIP_NOT_AI ArchiveTell | 💬 به چت‌جی‌پی‌تی قابلیت تولید صدا اضافه شد!
+  SKIP_NOT_AI arXiv | Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+  SKIP_NOT_AI arXiv | Auditing language models trained to deny their behaviors: What statement likelihoods reveal
+  SKIP_NOT_AI arXiv | ResearchTree: Measuring the Research Horizon of Language Models
+  SKIP_NOT_AI Simon Willison - Prompt Injection | datasette-export-database 0.3a3
+  SKIP_NOT_AI Product Hunt | Devin for iPhone and iPad
+  SKIP_NOT_AI Product Hunt | Things MCP
+  SKIP_NOT_AI Product Hunt | Playyy
+  SKIP_NOT_AI ... +23 more
+DIVERSITY target=models queue=5 fresh=22 deferred=47 rejected=source_weekly:32
+  DIVERSITY_QUEUE models:KDnuggets | models:arXiv | tools:M G H M O B I N | tools:Product Hunt | business:Crunchbase News
+QUEUE_SKIPPED 61
+  QUEUE_SKIP source_weekly | TechCrunch | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | 🔥 با Claude ویجت اختصاصی گوشی خودت رو بساز!
+  QUEUE_SKIP source_weekly | ArchiveTell | 🔥 100 میلیون توکن در روز
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic's "shadow company" of AI agents shows just how weird the future of work could get
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | ۱۰ ریپازیتوری که به هوش مصنوعی خوش‌سلیقگی در طراحی یاد می‌دن! 🔥
+  QUEUE_SKIP source_weekly | TechCrunch | Inside Anthropic, AI agents run the show and humans try to catch up
+  QUEUE_SKIP source_weekly | Code.Cloud | کـــد کلاد | GitHub - react/compiler: Rust port of the React Compiler on top of Oxc
+  QUEUE_SKIP source_weekly | TechCrunch | Palo Alto Networks to acquire Terra Security to tackle AI security threats
+  QUEUE_SKIP source_weekly | TechCrunch | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
+  QUEUE_SKIP source_weekly | The Decoder | Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio
+  QUEUE_SKIP ... +51 more
+QUEUE_HELD 2
+  QUEUE_HOLD source_weekly | Code.Cloud | کـــد کلاد | ▶️۱۰ اسکیل رایگان ویدیو و موشن برای ایجنت‌ها
+  QUEUE_HOLD source_weekly | Code.Cloud | کـــد کلاد | 🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!
+ATTEMPT 1/5 | deferred 0/3 KDnuggets | The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer | 2h
+  TOOL_LINK candidate https://github.com/n8n-io/nod | score 31
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
+  BODY_TRIM
+  QUOTE_TRIM
+  TOOL_LINK applied https://github.com/n8n-io/nod
+POST 1/2 status=sent category=tools | QA 43/43 | $0.000613 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-24/11-30
+ATTEMPT 2/5 | deferred 0/3 arXiv | DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements? | 16.4h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 20s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط توضیحی درباره arXivLabs است و هیچ اطلاعاتی درباره بنچمارک، امتیازها یا مدل‌ها ندارد.
+ATTEMPT 3/5 M G H M O B I N | Sound generation in ChatGPT and Codex | 0.1h
+  FETCH_FAILED HTTP 403 <!doctype html> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial
+  FETCH_TEXT_FALLBACK 637 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP no_source | خبر فقط در یک پست تلگرامی بازنشر شده و لینک رسمی یا منبع قابل بررسی ندارد؛ وضعیت unverified است.
+ATTEMPT 4/5 Product Hunt | MusicXML Singer | 46h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 330 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا اطلاعات قابل استخراجی ندارد.
+ATTEMPT 5/5 Crunchbase News | These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 | 20h
+  GATE_STALE 180.4h/72h
+RESULT SENT category=tools | offer=no | image=yes | QA 43/43 | cost $0.002749 | post $0.000613 | tokens 69052
+TITLE تیم سازنده n8n دستیار هوش مصنوعی اوپن سورس Nod را منتشر کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-24/11-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000613 | تیم سازنده n8n دستیار هوش مصنوعی اوپن سورس Nod را منتشر کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-24T08:03:39Z
+# گزارش روزانه 2026-12-24 (پنجشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 1 از 11
+- وضعیت اسلات‌ها: خالی 1، ارسال‌شده 1
+
+## آمار روز
+- پست ارسال‌شده: 1 از 11
+- ترکیب دسته‌ها: ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.002911
+- توکن: 52701
+- میانگین هر پست ارسال‌شده: $0.002911
+
+## سهمیه هفتگی (هفته 2026-12-19)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 12 | 31 | 19 |
+| مدل‌ها و پژوهش | 16 | 24 | 8 |
+| امنیت و حریم خصوصی | 6 | 11 | 5 |
+| کسب‌وکار و بازار | 4 | 11 | 7 |
+| مجموع | 38 | 77 | 39 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.002298 | 40639 |  |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000613 | 12062 | تیم سازنده n8n دستیار هوش مصنوعی اوپن سورس Nod را منتشر کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 10
+- دلایل: از رصد آفر پیدا شد 3، لینک خارجی این پست پذیرفته نشد 6، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 48
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-24.md
+SOURCE_STATUS 2026-12-24T08:03:39Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-24.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — پنجشنبه ۳ دی ۱۴۰۵
+پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 1
+صف بازبینی: 324 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 48
+منابع: 70 فعال، 2 زیر نظر، 2 آزمایشی، 0 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• projectzero.google تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | آزمایشی | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/51541152100
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
