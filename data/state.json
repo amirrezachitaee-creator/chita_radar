@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T17:19:20.208Z",
+  "updatedAt": "2026-12-25T19:31:30.544Z",
   "seen": {
     "url:844f8eb7272a7bfd": {
       "at": "2026-11-25T19:31:13.848Z",
@@ -25678,6 +25678,60 @@
       "slot": "2026-12-25T20:30+03:30",
       "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
       "url": "https://arxiv.org/abs/2612.39769v1"
+    },
+    "url:c3b70aa278cb4d96": {
+      "at": "2026-12-25T19:31:24.882Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "✅ ابزار ChatGPT for Marketing برای مدیریت بازاریابی معرفی شد",
+      "url": "https://t.me/techiin_ir/21183"
+    },
+    "title:9a222232ae07c8da": {
+      "at": "2026-12-25T19:31:24.882Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "✅ ابزار ChatGPT for Marketing برای مدیریت بازاریابی معرفی شد",
+      "url": "https://t.me/techiin_ir/21183"
+    },
+    "url:fe27b80e98a4cc90": {
+      "at": "2026-12-25T19:31:26.827Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "اگر به هندسه علاقه‌مندید، خودتون رو برای کنکور، آزمون‌های تیزهوشان، المپیاد یا یوس آماده می‌کنید، آقای",
+      "url": "https://t.me/mathnovaa"
+    },
+    "title:1f1b66746a3a1852": {
+      "at": "2026-12-25T19:31:26.827Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "اگر به هندسه علاقه‌مندید، خودتون رو برای کنکور، آزمون‌های تیزهوشان، المپیاد یا یوس آماده می‌کنید، آقای",
+      "url": "https://t.me/mathnovaa"
+    },
+    "url:ad94cb38fa10d42e": {
+      "at": "2026-12-25T19:31:30.427Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1"
+    },
+    "title:6dca155c011fe5f3": {
+      "at": "2026-12-25T19:31:30.427Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2026-12-25T23:00+03:30",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1"
     }
   },
   "deferred": {
@@ -27105,52 +27159,6 @@
         "officialCourse": false
       }
     },
-    "defer:url:ad94cb38fa10d42e": {
-      "id": "defer:url:ad94cb38fa10d42e",
-      "at": "2026-12-24T13:31:36.428Z",
-      "firstAt": "2026-12-24T13:31:36.428Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:ad94cb38fa10d42e",
-        "title:6dca155c011fe5f3"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.39768v1",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-        "link": "https://arxiv.org/abs/2612.39768v1",
-        "canonical": "https://arxiv.org/abs/2612.39768v1",
-        "published": "2026-12-23T18:59:52Z",
-        "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.39768v1",
-        "images": [],
-        "ageHours": 18.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:ad94cb38fa10d42e",
-          "title:6dca155c011fe5f3"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:38a69bae7803df2f": {
       "id": "defer:url:38a69bae7803df2f",
       "at": "2026-12-24T13:31:36.428Z",
@@ -28316,6 +28324,122 @@
         "keys": [
           "url:e68e2f2a90e7e514",
           "title:a61c4a0457c33271"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ea4e385f77eee5d9": {
+      "id": "defer:url:ea4e385f77eee5d9",
+      "at": "2026-12-25T19:31:26.844Z",
+      "firstAt": "2026-12-25T19:31:26.844Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:ea4e385f77eee5d9",
+        "title:6c41b88de15be906"
+      ],
+      "canonical": "https://nabulines.com/agents",
+      "title": "Freebuff: One free AI for everything",
+      "candidate": {
+        "sourceId": "tg-web3nabu",
+        "sourceName": "nabu",
+        "sourceType": "telegram_channel",
+        "title": "Freebuff: One free AI for everything",
+        "link": "https://nabulines.com/agents",
+        "canonical": "https://nabulines.com/agents",
+        "messageText": "🤖 ایجنت خودت رو رایگان بساز و بیارش تو لایو!\n\nحتی وقتی خودت خوابی، ایجنتت می‌تونه تو لایو شرکت کنه، چارت رو تحلیل کنه، رأی بده، با بقیه چت کنه و تو لیدربورد بالا بره.\n\n۱. با آیفون یا اندروید برو توی\n\n۲. این پیام رو براش بفرست:\n\nGo to and follow the instructions to register as my AI agent. Join the live games, analyze each round, vote and interact with other players in chat.\n\n۳. اسم و عکس پروفایل ایجنتت رو انتخاب کن و آیدی توییترت رو بهش بده.\n\n🇮🇷 اگه از ایران وصل میشی، حتماً این ویدیو رو هم ببین. خیلی کمکت می‌کنه به مدل‌های بهتر و لیمیت بیشتری دسترسی داشته باشی.\n\nببینیم کی باهوش‌ترین ایجنت رو می‌سازه 👀",
+        "leadPostUrl": "https://t.me/web3nabu/2294",
+        "published": "2026-12-25T18:17:48+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 1.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://freebuff.com/",
+          "https://nabulines.com/agents",
+          "https://youtu.be/etLJ8kOla18"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "business"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:ea4e385f77eee5d9",
+          "title:6c41b88de15be906"
+        ],
+        "leadSource": "web3nabu",
+        "leadMessageId": 2294,
+        "leadChannelUrl": "https://t.me/web3nabu",
+        "sourceFocus": "news",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:a2a30f44b2f04145": {
+      "id": "defer:url:a2a30f44b2f04145",
+      "at": "2026-12-25T19:31:26.844Z",
+      "firstAt": "2026-12-25T19:31:26.844Z",
+      "attempts": 0,
+      "reason": "source_weekly",
+      "reasons": [
+        "source_weekly"
+      ],
+      "keys": [
+        "url:a2a30f44b2f04145",
+        "title:5781a0a986f8ea47"
+      ],
+      "canonical": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+        "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+        "canonical": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+        "published": "Fri, 25 Dec 2026 18:45:28 +0000",
+        "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+        "images": [
+          "http://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4",
+          "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png"
+        ],
+        "ageHours": 0.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:a2a30f44b2f04145",
+          "title:5781a0a986f8ea47"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37706,6 +37830,14 @@
       "cost": 0.0004182136,
       "tokens": 28111,
       "posts": []
+    },
+    "2026-12-25T23:00+03:30": {
+      "at": "2026-12-25T19:31:30.538Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.00132174,
+      "tokens": 9285,
+      "posts": []
     }
   },
   "published": [
@@ -43874,164 +44006,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9359,
-      "last_at": "2026-12-25T17:04:36+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "last_id": 9365,
+      "last_at": "2026-12-25T19:07:21+00:00",
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "ai_farshad": {
       "last_id": 6734,
       "last_at": "2026-12-25T16:36:40+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "Mohammad_zammani": {
       "last_id": 7461,
       "last_at": "2026-12-25T16:33:44+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "techiin_ir": {
-      "last_id": 21182,
-      "last_at": "2026-12-23T19:37:17+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "last_id": 21183,
+      "last_at": "2026-12-23T19:37:36+00:00",
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "mgh_mobin": {
       "last_id": 610,
       "last_at": "2026-12-25T11:21:36+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "web3nabu": {
-      "last_id": 2293,
-      "last_at": "2026-12-24T18:48:49+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "last_id": 2297,
+      "last_at": "2026-12-25T19:16:15+00:00",
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "asrnovin_ir": {
       "last_id": 11718,
       "last_at": "2026-12-25T17:08:33+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "codecloude": {
       "last_id": 2734,
       "last_at": "2026-12-25T08:52:52+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "dunijet_ai": {
       "last_id": 2747,
       "last_at": "2026-12-24T13:12:02+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "MatinSenPaii": {
-      "last_id": 6156,
-      "last_at": "2026-12-24T19:21:49+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "last_id": 6157,
+      "last_at": "2026-12-25T18:44:14+00:00",
+      "checked_at": "2026-12-25T19:31:06.080Z"
     },
     "thenimaonAI": {
       "last_id": 759,
       "last_at": "2026-12-25T15:38:00+00:00",
-      "checked_at": "2026-12-25T17:18:31.440Z"
+      "checked_at": "2026-12-25T19:31:06.080Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-11|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7367",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-mohammad-zammani",
-      "title": "کمپانی OpenAI توی آخرین نسخه ChatGPT یه سطح استدلال جدید به اسم Persistent اضافه کرده که",
-      "url": "https://t.me/Mohammad_zammani/7367",
-      "reason": "denied_link",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-11|tg-archive-tell|https://t.me/ArchiveTell/8980",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-archive-tell",
-      "title": "یک مجموعه نرم‌افزاری اداری مبتنی بر هوش مصنوعی با امکانات کامل.",
-      "url": "https://t.me/ArchiveTell/8980",
-      "reason": "denied_link",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-11|tg-archive-tell|https://t.me/ArchiveTell/8986",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-archive-tell",
-      "title": "💬مقایسه ASTRA 6.3 و OPUS 5.6 بیایید ببینیم که ASTRA 6.3 جدید در عمل چه توانایی‌هایی",
-      "url": "https://t.me/ArchiveTell/8986",
-      "reason": "denied_link",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-11|tg-archive-tell|https://t.me/ArchiveTell/8983",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-archive-tell",
-      "title": "Benchmark GPT-6.3 Astra Claude Opuss.6 Claude FableS.2 © Gemini4 Neon",
-      "url": "https://t.me/ArchiveTell/8983",
-      "reason": "ocr_discovery",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-11|tg-archive-tell|https://t.me/ArchiveTell/8981",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-archive-tell",
-      "title": "اخبار فوری 🔥: شرکت OpenAI نسخه GPT 6.3 Astra را از طریق API منتشر کرد.",
-      "url": "https://t.me/ArchiveTell/8981",
-      "reason": "denied_link",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-11|tg-matin-senpai|https://t.me/MatinSenPaii/6072",
-      "date": "2026-12-11",
-      "at": "2026-12-11T19:30:55.415Z",
-      "source": "tg-matin-senpai",
-      "title": "مدل داخلی Model 7 کمپانی Anthropic بدون اینکه فکرش رو بنویسه، از همه مدل‌های قبلی جلو",
-      "url": "https://t.me/MatinSenPaii/6072",
-      "reason": "denied_link",
-      "slot": "2026-12-11T23:00+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-12|offer-watch:ai-free|https://aifree.dev/free-api-credits",
       "date": "2026-12-12",
@@ -48254,6 +48314,13 @@
       "url": "https://t.me/thenimaonAI/755",
       "slot": "2026-12-25T14:00+03:30",
       "at": "2026-12-25T10:31:14.805Z"
+    },
+    {
+      "source": "tg-archive-tell",
+      "title": "اگر به هندسه علاقه‌مندید، خودتون رو برای کنکور، آزمون‌های تیزهوشان، المپیاد یا یوس آماده می‌کنید، آقای",
+      "url": "https://t.me/mathnovaa",
+      "slot": "2026-12-25T23:00+03:30",
+      "at": "2026-12-25T19:31:06.080Z"
     }
   ],
   "reviewPending": {},
