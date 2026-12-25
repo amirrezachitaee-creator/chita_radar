@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T11:52:15.464Z",
+  "updatedAt": "2026-12-25T13:31:33.472Z",
   "seen": {
     "url:7392a065ea041b38": {
       "at": "2026-11-25T13:31:12.470Z",
@@ -25804,6 +25804,42 @@
       "slot": "2026-12-25T14:00+03:30",
       "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
       "url": "https://arxiv.org/abs/2612.37619v1"
+    },
+    "url:bb1069ac04ad1bff": {
+      "at": "2026-12-25T13:31:30.307Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-25T17:00+03:30",
+      "title": "✅ هوش مصنوعی Kimi K3.2 Flash برای کارهای روزمره معرفی شد",
+      "url": "https://t.me/techiin_ir/21180"
+    },
+    "title:b72f04ae2feadbd0": {
+      "at": "2026-12-25T13:31:30.307Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-25T17:00+03:30",
+      "title": "✅ هوش مصنوعی Kimi K3.2 Flash برای کارهای روزمره معرفی شد",
+      "url": "https://t.me/techiin_ir/21180"
+    },
+    "url:598726ccf384945d": {
+      "at": "2026-12-25T13:31:33.300Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-25T17:00+03:30",
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.37618v1"
+    },
+    "title:400a6b33cfeee296": {
+      "at": "2026-12-25T13:31:33.300Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-25T17:00+03:30",
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.37618v1"
     }
   },
   "deferred": {
@@ -25851,52 +25887,6 @@
         "keys": [
           "url:e0b88d5e12dbda2e",
           "title:fb169c7e45ff1e44"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:598726ccf384945d": {
-      "id": "defer:url:598726ccf384945d",
-      "at": "2026-12-23T10:31:31.332Z",
-      "firstAt": "2026-12-23T10:31:31.332Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:598726ccf384945d",
-        "title:400a6b33cfeee296"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.37618v1",
-      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-        "link": "https://arxiv.org/abs/2612.37618v1",
-        "canonical": "https://arxiv.org/abs/2612.37618v1",
-        "published": "2026-12-22T18:08:57Z",
-        "summary": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.37618v1",
-        "images": [],
-        "ageHours": 16.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:598726ccf384945d",
-          "title:400a6b33cfeee296"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27739,53 +27729,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:bcb138e2775990be": {
-      "id": "defer:url:bcb138e2775990be",
-      "at": "2026-12-24T13:31:36.428Z",
-      "firstAt": "2026-12-24T13:31:36.428Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:bcb138e2775990be",
-        "title:35c556dcdba99d6b"
-      ],
-      "canonical": "https://openai.com/index/openai-safety-cases-update",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "candidate": {
-        "sourceId": "openai-news",
-        "sourceName": "OpenAI News",
-        "sourceType": "official_blog",
-        "title": "An update on OpenAI’s approach to safety cases",
-        "link": "https://openai.com/index/openai-safety-cases-update",
-        "canonical": "https://openai.com/index/openai-safety-cases-update",
-        "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-        "messageText": "",
-        "leadPostUrl": "https://openai.com/index/openai-safety-cases-update",
-        "images": [],
-        "ageHours": 49.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:bcb138e2775990be",
-          "title:35c556dcdba99d6b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ff5b40b3e41cf568": {
       "id": "defer:url:ff5b40b3e41cf568",
       "at": "2026-12-24T17:01:46.010Z",
@@ -28400,6 +28343,52 @@
         "keys": [
           "url:39ba8b5e6ae8dbb4",
           "title:9605151d717b4dfe"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:83ab961f1788c055": {
+      "id": "defer:url:83ab961f1788c055",
+      "at": "2026-12-25T13:31:30.334Z",
+      "firstAt": "2026-12-25T13:31:30.334Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:83ab961f1788c055",
+        "title:d6f7b3a1eb36ff76"
+      ],
+      "canonical": "https://www.producthunt.com/products/airgen",
+      "title": "Airgen",
+      "candidate": {
+        "sourceId": "product-hunt",
+        "sourceName": "Product Hunt",
+        "sourceType": "community_board",
+        "title": "Airgen",
+        "link": "https://www.producthunt.com/products/airgen",
+        "canonical": "https://www.producthunt.com/products/airgen",
+        "published": "2026-12-23T02:49:38-08:00",
+        "summary": "<p> Self-improving AI agent teams in your own cloud </p> <p> <a href=\"https://www.producthunt.com/products/airgen?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1378677?app_id=339\">Link</a> </p>",
+        "messageText": "",
+        "leadPostUrl": "https://www.producthunt.com/products/airgen",
+        "images": [],
+        "ageHours": 50.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:83ab961f1788c055",
+          "title:d6f7b3a1eb36ff76"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37774,6 +37763,14 @@
       "cost": 0.0019450536000000002,
       "tokens": 38408,
       "posts": []
+    },
+    "2026-12-25T17:00+03:30": {
+      "at": "2026-12-25T13:31:33.468Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0015853712,
+      "tokens": 19138,
+      "posts": []
     }
   },
   "published": [
@@ -43944,87 +43941,87 @@
     "ArchiveTell": {
       "last_id": 9355,
       "last_at": "2026-12-25T10:18:59+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "ai_farshad": {
-      "last_id": 6731,
-      "last_at": "2026-12-25T07:50:06+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "last_id": 6732,
+      "last_at": "2026-12-25T13:02:48+00:00",
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "Mohammad_zammani": {
       "last_id": 7460,
       "last_at": "2026-12-25T09:19:54+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "techiin_ir": {
-      "last_id": 21179,
-      "last_at": "2026-12-23T11:05:39+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "last_id": 21180,
+      "last_at": "2026-12-23T17:52:23+00:00",
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "mgh_mobin": {
       "last_id": 610,
       "last_at": "2026-12-25T11:21:36+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "web3nabu": {
       "last_id": 2293,
       "last_at": "2026-12-24T18:48:49+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "asrnovin_ir": {
-      "last_id": 11714,
-      "last_at": "2026-12-25T09:26:16+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "last_id": 11715,
+      "last_at": "2026-12-25T11:57:43+00:00",
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "codecloude": {
       "last_id": 2734,
       "last_at": "2026-12-25T08:52:52+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "dunijet_ai": {
       "last_id": 2747,
       "last_at": "2026-12-24T13:12:02+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "MatinSenPaii": {
       "last_id": 6156,
       "last_at": "2026-12-24T19:21:49+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     },
     "thenimaonAI": {
       "last_id": 758,
       "last_at": "2026-12-25T08:50:31+00:00",
-      "checked_at": "2026-12-25T11:51:37.174Z"
+      "checked_at": "2026-12-25T13:30:58.759Z"
     }
   },
   "offerReviews": [
@@ -48057,6 +48054,18 @@
       "url": "https://huggingface.co/papers/2612.38888",
       "reason": "research_paper",
       "slot": "2026-12-25T14:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-25|tg-techiin|https://t.me/techiin_ir/21180",
+      "date": "2026-12-25",
+      "at": "2026-12-25T13:30:58.759Z",
+      "source": "tg-techiin",
+      "title": "✅ هوش مصنوعی Kimi K3.2 Flash برای کارهای روزمره معرفی شد",
+      "url": "https://t.me/techiin_ir/21180",
+      "reason": "denied_link",
+      "slot": "2026-12-25T17:00+03:30",
       "kind": "post",
       "mainEligible": false
     }

@@ -16866,6 +16866,102 @@
       "previousMessageIds": [],
       "lastActionAt": "",
       "sentAt": ""
+    },
+    "c1bebf6d77": {
+      "id": "c1bebf6d77",
+      "messageId": 1048,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-25T17:00+03:30",
+      "reason": "denied_link",
+      "kind": "post",
+      "source": "tg-techiin",
+      "sourceName": "تِک‌این | آموزش و فناوری",
+      "sourceType": "telegram_channel",
+      "title": "✅ هوش مصنوعی Kimi K3.2 Flash برای کارهای روزمره معرفی شد",
+      "url": "https://t.me/techiin_ir/21180",
+      "leadPostUrl": "https://t.me/techiin_ir/21180",
+      "messageText": "✅ هوش مصنوعی Kimi K3.2 Flash برای کارهای روزمره معرفی شد\n\nشرکت مون‌شات مدل کوچک هوش مصنوعی Kimi K3.2 Flash رو با تمرکز بر سرعت بالا و هزینه کم برای وظایف روزمره معرفی کرد.\n\n🔹این مدل از پنجره زمینه یک میلیون توکنی پشتیبانی می‌کنه و متن، تصویر و ویدئو رو فقط با خروجی متنی پردازش می‌کنه. مدل جدید با کسب امتیاز 43 در شاخص Intelligence Index v5.1، هم‌رده Kimi K3.1 Pro و MiniMax M4 قرار گرفته.\n\n📍میانگین تولید 277 هزار توکن خروجی در هر وظیفه باعث می‌شه هزینه واقعی API در کارهای سنگین افزایش پیدا کنه. انتشار Kimi K3.2 Flash در پلتفرم‌های وب، موبایل و دسکتاپ شروع شده و وزن‌هاش به‌زودی منتشر می‌شن.",
+      "relatedLinks": [
+        "http://helixworld.ai/",
+        "https://www.instagram.com/techin_ir",
+        "https://youtube.com/@techin_ir?si=NiD_33Qz2d2IRTlP",
+        "https://x.com/techin_ir"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/gt8IfpBgb11sMqkAbyYOUbeiUo67lpNwjVGu__TkSqIzPkyhvKbO5IKZogkGJHE3sWpPpPixlx0-KNV45o3JZSSOanW4-R3bokeY94k7Fkz7czO5vaKhuF1lFsFnUthelVG9jXOS-xy-dEWzZzjG86Aibe7d9l_TN-YMABJKjHFPNHU8m7CqmyI0c3O8jX-P06mTY3CnZ024HKMMvWlKF2LcfhFLLYzoAKHh9x2xq_PNt6Ym88Eyc_O8FJgAavF9yRZU5XhGR3QYaQzAKWwuBMDa1GBFXJe9N18CPQQyC2hOGDLp5Xw-rywXqbC6WyFJzzht66F9aSBCmlwzAH7_4A.jpg"
+      ],
+      "imageUrl": "",
+      "publishedAt": "2026-12-23T17:52:23+00:00",
+      "keys": [
+        "url:bb1069ac04ad1bff",
+        "title:b72f04ae2feadbd0"
+      ],
+      "benchmark": true,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": {
+        "decision": "publish",
+        "reason_code": "ok",
+        "reason": "",
+        "category": "models",
+        "post_type": "standard",
+        "importance": 3,
+        "title": "مدل سبک Kimi K3.2 Flash برای کارهای روزمره معرفی شد",
+        "body": "مون‌شات مدل کوچک Kimi K3.2 Flash رو با تمرکز بر سرعت بالا و هزینه کم برای وظایف روزمره معرفی کرد. این مدل پنجره زمینه یک میلیون توکنی داره و متن، تصویر و ویدئو رو فقط با خروجی متنی پردازش می‌کنه.\n\nبا این مدل، کارهای سنگین روزمره بدون نیاز به مدل‌های گران‌قیمت انجام می‌شن؛ ولی میانگین تولید ۲۷۷ هزار توکن خروجی در هر وظیفه، هزینه واقعی API رو در کارهای سنگین بالا می‌بره.",
+        "quote": "",
+        "key_facts": [
+          "پنجره زمینه یک میلیون توکنی",
+          "پشتیبانی از ورودی متن، تصویر و ویدئو با خروجی متنی",
+          "امتیاز 43 در شاخص Intelligence Index v5.1",
+          "انتشار در پلتفرم‌های وب، موبایل و دسکتاپ"
+        ],
+        "numbers": [
+          {
+            "label": "پنجره زمینه",
+            "value": "1",
+            "unit": "میلیون توکن"
+          },
+          {
+            "label": "امتیاز Intelligence Index",
+            "value": "43",
+            "unit": ""
+          },
+          {
+            "label": "میانگین تولید توکن در هر وظیفه",
+            "value": "277000",
+            "unit": "توکن"
+          }
+        ],
+        "entities": {
+          "companies": [
+            "مون‌شات"
+          ],
+          "models": [
+            "Kimi K3.2 Flash"
+          ],
+          "people": []
+        },
+        "verification": "reported",
+        "source_url": "https://t.me/techiin_ir/21180",
+        "image_url": "",
+        "dedupe_key": "moonshot-kimi-k32-flash-launch"
+      },
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-25T13:30:58.759Z",
+      "updatedAt": "2026-12-25T13:30:58.759Z",
+      "lastActionAt": "",
+      "sentAt": ""
     }
   },
   "actions": [
