@@ -1,43 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T05:03:10.672Z",
+  "updatedAt": "2026-12-26T08:01:47.045Z",
   "seen": {
-    "url:0077e07924e43bf7": {
-      "at": "2026-11-26T05:03:02.933Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-26T08:30+03:30",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "benchmark": false
-    },
-    "title:cadbe2fc7c64f0ec": {
-      "at": "2026-11-26T05:03:02.933Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-26T08:30+03:30",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "benchmark": false
-    },
-    "url:141c148d6874e34e": {
-      "at": "2026-11-26T05:15:04.051Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-26T08:30+03:30",
-      "title": "See what 5 builders are making with Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
-      "benchmark": false
-    },
-    "title:1fb2ac6872603048": {
-      "at": "2026-11-26T05:15:04.051Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-26T08:30+03:30",
-      "title": "See what 5 builders are making with Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
-      "benchmark": false
-    },
     "url:3a4999bb88131dca": {
       "at": "2026-11-26T08:02:29.771Z",
       "decision": "story_duplicate",
@@ -25626,11 +25590,11 @@
       "url": "https://arxiv.org/abs/2612.39768v1"
     },
     "offerwatch:d929de08b9eb4e9f": {
-      "at": "2026-12-26T05:01:45.140Z",
-      "decision": "review_pending",
-      "reason": "offer_watch:review_send_failed",
+      "at": "2026-12-26T08:01:02.654Z",
+      "decision": "review",
+      "reason": "offer_watch",
       "category": "",
-      "slot": "2026-12-26T08:30+03:30",
+      "slot": "2026-12-26T11:30+03:30",
       "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
       "url": "https://perq.sh/"
     },
@@ -25750,6 +25714,96 @@
       "slot": "2026-12-26T08:30+03:30",
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
       "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows"
+    },
+    "url:934a3cbdbb03d997": {
+      "at": "2026-12-26T08:01:19.697Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "شرکت OpenAI اعلام کرده محدودیت‌های استفاده (Rate Limits) از سرویس Codex امروز به مناسبت کریسمس ریست",
+      "url": "https://t.me/Mohammad_zammani/7463"
+    },
+    "title:049bc2f12dd47e39": {
+      "at": "2026-12-26T08:01:19.697Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "شرکت OpenAI اعلام کرده محدودیت‌های استفاده (Rate Limits) از سرویس Codex امروز به مناسبت کریسمس ریست",
+      "url": "https://t.me/Mohammad_zammani/7463"
+    },
+    "url:986ddcdfcaa73cf6": {
+      "at": "2026-12-26T08:01:26.997Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "🤖 شایعات جدیدی از داخل شرکت OpenAI منتشر شده که میگه مدل GPT-6.4 تونسته Claude Opus",
+      "url": "https://t.me/Mohammad_zammani/7462"
+    },
+    "title:b223f75e7c06858e": {
+      "at": "2026-12-26T08:01:26.997Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "🤖 شایعات جدیدی از داخل شرکت OpenAI منتشر شده که میگه مدل GPT-6.4 تونسته Claude Opus",
+      "url": "https://t.me/Mohammad_zammani/7462"
+    },
+    "url:6fa8d8562fa3e209": {
+      "at": "2026-12-26T08:01:27.227Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "✅ امکان ساخت صدا به ChatGPT اضافه شد",
+      "url": "https://t.me/techiin_ir/21185"
+    },
+    "title:168284b6f1dd2ab3": {
+      "at": "2026-12-26T08:01:27.227Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "✅ امکان ساخت صدا به ChatGPT اضافه شد",
+      "url": "https://t.me/techiin_ir/21185"
+    },
+    "url:9ac54d899233547c": {
+      "at": "2026-12-26T08:01:31.950Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502"
+    },
+    "title:36c876a77da0293f": {
+      "at": "2026-12-26T08:01:31.950Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502"
+    },
+    "url:72ee158a7800dfb2": {
+      "at": "2026-12-26T08:01:47.040Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️",
+      "url": "https://afterlight.engineering/open-maker",
+      "benchmark": false
+    },
+    "title:a62f3e2d9d8b9f93": {
+      "at": "2026-12-26T08:01:47.040Z",
+      "decision": "publish",
+      "category": "tools",
+      "slot": "2026-12-26T11:30+03:30",
+      "title": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️",
+      "url": "https://afterlight.engineering/open-maker",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -27907,69 +27961,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:72ee158a7800dfb2": {
-      "id": "defer:url:72ee158a7800dfb2",
-      "at": "2026-12-25T17:01:21.994Z",
-      "firstAt": "2026-12-25T17:01:21.994Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:72ee158a7800dfb2",
-        "title:a62f3e2d9d8b9f93"
-      ],
-      "canonical": "https://afterlight.engineering/open-maker",
-      "title": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️",
-        "link": "https://afterlight.engineering/open-maker",
-        "canonical": "https://afterlight.engineering/open-maker",
-        "messageText": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️\n\nاین برنامه نیز می‌تواند توضیحات متنی، عکس‌ها و طرح‌ها را به مدل‌های سه‌بعدی تبدیل کند، جزئیات را با استفاده از دستورات ویرایش کند و سازگاری مدل‌ها را برای چاپ بررسی کند.\nمی‌توانید از Claude Code، Codex، Cursor یا OpenCode استفاده کنید و هر چیزی را که می‌خواهید، کدنویسی کنید. امکان خروجی گرفتن به فرمت‌های STL، 3MF و STEP وجود دارد. این برنامه برای macOS و Windows در دسترس است.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤11🗿1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9358",
-        "published": "2026-12-25T16:54:24+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://afterlight.engineering/open-maker"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:72ee158a7800dfb2",
-          "title:a62f3e2d9d8b9f93"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9358,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:89621e7c0ac641d4": {
@@ -37654,6 +37645,37 @@
       "cost": 0.0021794472,
       "tokens": 39950,
       "posts": []
+    },
+    "2026-12-26T11:30+03:30": {
+      "at": "2026-12-26T08:01:47.040Z",
+      "status": "sent",
+      "category": "tools",
+      "title": "Open Maker، جایگزین رایگان و اوپن سورس برای 3D Builds کلود",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/11-30",
+      "messageId": 368,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0020160224,
+      "tokens": 30298,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "Open Maker، جایگزین رایگان و اوپن سورس برای 3D Builds کلود",
+          "category": "tools",
+          "status": "sent",
+          "messageId": 368,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/11-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0004529112,
+          "tokens": 10963,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-26T08:01:47.040Z"
+        }
+      ]
     }
   },
   "published": [
@@ -43818,180 +43840,114 @@
       "sourceTitle": "GitHub - NousResearch/hermes-agent: The agent that grows with you",
       "sourceText": "7 تا هارنس ایجنت هوش مصنوعی رایگان و متن‌باز که روی سخت‌افزار خودت اجرا میشن\n\nبیشتر ما هنوز با هوش مصنوعی مثل یک چت معمولی کار می‌کنیم؛ یک سوال می‌پرسیم، جواب می‌گیریم و تمام. اما این ۷ پروژه رایگان و متن‌باز میان مدل‌های پولی مثل Claude، GPT و Gemini یا حتی مدل‌های رایگان و متن‌باز محبوب مثل DeepSeek و GLM رو تبدیل به یک دستیار همیشگی روی سیستم خودتون می‌کنن که حافظه داره، ابزار داره و مستقیم از طریق پیام‌رسان‌ها باهاتون کار می‌کنه.\n\n⏺پروژه Hermes Agent: یه ایجنت ماندگار از Nous Research که با روال‌های کاری تو رشد میکنه.\n\n⏺پروژه OpenClaw: یه ایجنت شخصی کراس‌پلتفرم که برای پیام‌رسان‌های روزمره ساخته شده.\n\n⏺پروژه nanobot: یه ایجنت شخصی سبک و متن‌باز از HKUDS.\n\n⏺پروژه CowAgent: یه هارنس چندایجنتی و چندکاناله با حافظه و نصب تک‌خطی.\n\n⏺پروژه nod: ایجنت شخصی n8n که کامپیوتر خودشو داره؛ روی وب‌سایت‌های واقعی کار میکنه و اول ازت اجازه میگیره.\n\n⏺پروژه Letta Code: یه هارنس ایجنت کدنویسی که طوری ساخته شده با تجربه خودشو بهتر کنه.\n\n⏺پروژه Moltis: یه فایل باینری تک‌نسخه‌ای Rust که اجرای ایزوله، صدا، حافظه و اپ‌های چت رو یکجا داره.\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥1",
       "at": "2026-12-25T08:03:17.604Z"
+    },
+    {
+      "week": "2026-12-26",
+      "slot": "2026-12-26T11:30+03:30",
+      "category": "tools",
+      "kind": "news",
+      "title": "Open Maker، جایگزین رایگان و اوپن سورس برای 3D Builds کلود",
+      "why": "با این اپ، دیگه برای ساخت مدل سه‌بعدی به سرویس ابری کلود وابسته نیستی و همه چیز روی سیستم خودت و با AI که از قبل داری اجرا می‌شه.",
+      "dedupe_key": "open-maker-text-to-cad-launch",
+      "post_key": "2026-12-26/11-30/1",
+      "sourceId": "tg-archive-tell",
+      "sourceName": "ArchiveTell",
+      "sourceType": "telegram_channel",
+      "benchmark": false,
+      "url": "https://open-maker.app/",
+      "sourceTitle": "Open Maker, free for Mac and Windows",
+      "sourceText": "یک جایگزین متن‌باز برای Claude 3D Builds در اینترنت منتشر شده است: Open Maker ☺️\n\nاین برنامه نیز می‌تواند توضیحات متنی، عکس‌ها و طرح‌ها را به مدل‌های سه‌بعدی تبدیل کند، جزئیات را با استفاده از دستورات ویرایش کند و سازگاری مدل‌ها را برای چاپ بررسی کند.\nمی‌توانید از Claude Code، Codex، Cursor یا OpenCode استفاده کنید و هر چیزی را که می‌خواهید، کدنویسی کنید. امکان خروجی گرفتن به فرمت‌های STL، 3MF و STEP وجود دارد. این برنامه برای macOS و Windows در دسترس است.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤11🗿1😎1",
+      "at": "2026-12-26T08:01:47.041Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9371,
-      "last_at": "2026-12-25T20:48:29+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 9372,
+      "last_at": "2026-12-26T07:27:11+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "ai_farshad": {
-      "last_id": 6735,
-      "last_at": "2026-12-25T19:32:32+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 6736,
+      "last_at": "2026-12-26T06:32:02+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7461,
-      "last_at": "2026-12-25T16:33:44+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 7463,
+      "last_at": "2026-12-26T07:48:13+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "techiin_ir": {
-      "last_id": 21184,
-      "last_at": "2026-12-24T13:51:06+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 21185,
+      "last_at": "2026-12-24T14:31:07+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "mgh_mobin": {
       "last_id": 610,
       "last_at": "2026-12-25T11:21:36+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "web3nabu": {
       "last_id": 2298,
       "last_at": "2026-12-25T19:37:12+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "asrnovin_ir": {
-      "last_id": 11718,
-      "last_at": "2026-12-25T17:08:33+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 11719,
+      "last_at": "2026-12-26T07:56:43+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "codecloude": {
       "last_id": 2734,
       "last_at": "2026-12-25T08:52:52+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "dunijet_ai": {
-      "last_id": 2747,
-      "last_at": "2026-12-24T13:12:02+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 2748,
+      "last_at": "2026-12-26T07:37:52+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "marketing_aida": {
       "last_id": 121,
       "last_at": "2026-12-02T10:21:10+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "MatinSenPaii": {
       "last_id": 6160,
       "last_at": "2026-12-26T03:58:36+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "checked_at": "2026-12-26T08:01:02.041Z"
     },
     "thenimaonAI": {
-      "last_id": 759,
-      "last_at": "2026-12-25T15:38:00+00:00",
-      "checked_at": "2026-12-26T05:01:39.275Z"
+      "last_id": 761,
+      "last_at": "2026-12-26T07:29:58+00:00",
+      "checked_at": "2026-12-26T08:01:02.041Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-12|tg-dunijet-ai|https://t.me/dunijet_ai/2697",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-dunijet-ai",
-      "title": "من اگه به جا رئیس انتروپیک بودم...",
-      "url": "https://t.me/dunijet_ai/2697",
-      "reason": "no_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7371",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-mohammad-zammani",
-      "title": "یک کاربر با استفاده از مدل جدید GPT-6.3 Astra تونسته تنها در سه ساعت، سه تا",
-      "url": "https://t.me/Mohammad_zammani/7371",
-      "reason": "denied_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-matin-senpai|https://t.me/MatinSenPaii/6080",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-matin-senpai",
-      "title": "هارنس سنگین مدل ضعیف‌تر رو نجات می‌ده، مدل قوی رو خفه می‌کنه",
-      "url": "https://t.me/MatinSenPaii/6080",
-      "reason": "denied_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-thenima|https://t.me/thenimaonAI/684",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-thenima",
-      "title": "۱. درک بومی صدا و ویدیو",
-      "url": "https://t.me/thenimaonAI/684",
-      "reason": "denied_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-thenima|https://t.me/thenimaonAI/683",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-thenima",
-      "title": "هیولای جدید Astra معرفی شد👹",
-      "url": "https://t.me/thenimaonAI/683",
-      "reason": "no_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-techiin|https://t.me/techiin_ir/21010",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-techiin",
-      "title": "✅ دستیارهای هوش مصنوعی جدید گوگل با نام مینی رونمایی شد",
-      "url": "https://t.me/techiin_ir/21010",
-      "reason": "denied_link",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-12|tg-archive-tell|https://github.com/arjun988/blender-skills",
-      "date": "2026-12-12",
-      "at": "2026-12-12T08:01:00.793Z",
-      "source": "tg-archive-tell",
-      "title": "GitHub - arjun988/blender-skills: 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "url": "https://github.com/arjun988/blender-skills",
-      "reason": "model_skip",
-      "slot": "2026-12-12T11:30+03:30",
-      "kind": "tool",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-12|tg-archive-tell|https://t.me/ArchiveTell/9001",
       "date": "2026-12-12",
@@ -47747,6 +47703,54 @@
       "slot": "2026-12-26T08:30+03:30",
       "kind": "post",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-26",
+      "at": "2026-12-26T08:01:02.041Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-26T11:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7462",
+      "date": "2026-12-26",
+      "at": "2026-12-26T08:01:02.041Z",
+      "source": "tg-mohammad-zammani",
+      "title": "🤖 شایعات جدیدی از داخل شرکت OpenAI منتشر شده که میگه مدل GPT-6.4 تونسته Claude Opus",
+      "url": "https://t.me/Mohammad_zammani/7462",
+      "reason": "denied_link",
+      "slot": "2026-12-26T11:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|tg-techiin|https://t.me/techiin_ir/21185",
+      "date": "2026-12-26",
+      "at": "2026-12-26T08:01:02.041Z",
+      "source": "tg-techiin",
+      "title": "✅ امکان ساخت صدا به ChatGPT اضافه شد",
+      "url": "https://t.me/techiin_ir/21185",
+      "reason": "denied_link",
+      "slot": "2026-12-26T11:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|hf-papers|https://huggingface.co/papers/2612.40502",
+      "date": "2026-12-26",
+      "at": "2026-12-26T08:01:02.041Z",
+      "source": "hf-papers",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "reason": "research_paper",
+      "slot": "2026-12-26T11:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -48045,48 +48049,7 @@
       "at": "2026-12-26T05:01:39.275Z"
     }
   ],
-  "reviewPending": {
-    "2026-12-26|offer-watch:perq|https://perq.sh/": {
-      "id": "2026-12-26|offer-watch:perq|https://perq.sh/",
-      "source": "offer-watch:perq",
-      "sourceName": "Perq",
-      "sourceType": "",
-      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
-      "url": "https://perq.sh/",
-      "reason": "offer_watch",
-      "kind": "offer",
-      "mainEligible": false,
-      "needsLinkApproval": false,
-      "slot": "2026-12-26T08:30+03:30",
-      "at": "2026-12-26T05:01:39.275Z",
-      "publishedAt": "2026-12-26T05:01:39.275Z",
-      "keys": [
-        "offerwatch:d929de08b9eb4e9f"
-      ],
-      "leadPostUrl": "",
-      "messageText": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Providers\nOpenAI Up to $1,000 of OpenAI API credits, valid 12 months #1 · 18 claimed this week I Isaacus $100 in free API credits for new users #2 · 16 claimed this week Enhanced Radar $1,000 of free API credits for new accounts #3 · 13 claimed this week Google Antigravity Free plan: a weekly-refreshed agent quota with Gemini Helium and Gemini Hydrogen, unlimited Tab completions and all product features #4 · 9 claimed this week OpenAI (Codex) $100 in ChatGPT credits to use in Codex (2,500 credits), valid 12 months #5 · 8 claimed this week Regolo.ai 30-day free trial with 1M tokens per day across all Core Models #6 · 7 claimed this week Contextual AI $25 in free credits (On-demand pay-as-you-go plan) #7 · 6 claimed this week DevZero $0 platform fee, 100 requests / day #8 · 6 claimed this week\nCategory All categories Agents & automation (113) Developer tools (100) LLM APIs (88) Cloud & GPU (61) Voice & audio (41) Observability & analytics (36) Databases & backend (35) Image & video (21) Vector databases (12) Productivity (10) Perk marketplaces (10) Accelerators (2) Offer type All offer types Free tiers (238) Startup programs (130) Signup credits (101) Student & education (39) Marketplace perks (10) Promo codes (7) Accelerator / VC perks (4) Who can claim Anyone eligible Startups (140) Students & researchers (42) Anyone (sign up) (342) Partner customers (10) Minimum stated value Any value $1k+ stated $10k+ stated $50k+ stated $100k+ stated Status Live Live + closed Closed only (37) No application\n$100 in free API credits for new users\n$1,000 of free API credits for new accounts\nFree plan: a weekly-refreshed agent quota with Gemini Helium and Gemini Hydrogen, unlimited Tab completions and all product features\nEligibility: Anyone with a Google account on the free plan or Google AI Plus (not Google AI Pro or Ultra)\n30-day free trial with 1M tokens per day across all Core Models\nEligibility: New users; no credit card required\n$25 in free credits (On-demand pay-as-you-go plan)\nEligibility: Anyone on the Free inference plan. No card required.\nFree of charge input/output on Free Tier models (rate-limited)\nEligibility: Anyone with an AI Studio API key (free tier project)\n$200 free credits, valid for the first 30 days\n50M free tokens to start, no credit card (December unlimited-free promo no longer shown)\n$3,000 usage credit for 3 months\n₹20,000 (around $200) in free credits, valid for 30 days\nEligibility: New AceCloud users; no credit card required\n$10 in free credits for new users\n$50 in free credits (last 7 days)\nElevenLabs Creator plan free for 3 months (ElevenCreative, ElevenAgents and the ElevenAPI), plus a free year of ElevenReader Ultra\nGemini on Google Cloud at no cost for up to 90 days within express mode quotas, no billing information\nbilling (max) or organization settings > billing (team), and in the api credits section link a claude console organization. credits arrive each billing cycle in the console's promotional credits section and don't roll over. anyone (sign up)\"> Anthropic (Claude) LLM APIs\nEligibility: No credit card or subscription required\n$10 credits for 7 days, no credit card\n$30/month free compute credits (Starter plan)\n₹100 worth of free API credits on signup\n1 million free tokens on each of 17 listed models (ERNIE 4.5, DeepSeek, Kimi K2, Qwen3 and others), valid 3 months\n$100 in free API credits on sign-up, plus $10 (40 credits) on the 1st of every month\n$1,000 in credits (10,000,000,000 free tokens at Nemotron 3 Ultra cached-input prices) for NVIDIA Nemotron models, valid 12 months, plus the standard DeepStart grant\n$13 USD/month credit for 24 months\n$10 of free API credit every month, no card\n100 million free tokens with every new Inception API key (Mercury models)\nFree Trial API key (rate-limited; 1,000 API calls/month cap)\n$1K in free credits (Starter tier, startups that raised under $1M)\n$300 in free credit for new customers\n$150 in free usage (Standard pay-as-you-go plan)\n$5 in free trial credits, no card required\nFree AI credits for OpenAI, Anthropic and Google models through Vercel AI Gateway, from a shared fund of over $200,000 (no fixed amount per member)\nUp to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits, via approved VC partners",
-      "relatedLinks": [],
-      "images": [],
-      "imageUrl": "",
-      "benchmark": false,
-      "toolHint": false,
-      "offerHint": true,
-      "rumorHint": false,
-      "policy": false,
-      "post": null,
-      "expiry": {
-        "ok": false,
-        "reason": "expiry_missing",
-        "date": "",
-        "remainingHours": null,
-        "evidence": ""
-      },
-      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nGPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Providers\n\nمنبع: Perq\nلینک منبع: https://perq.sh/\nدلیل بازبینی: از رصد آفر پیدا شد\nتاریخ انقضا: روشن نیست\nتاریخ انتشار: شنبه ۵ دی ۱۴۰۵\n\nچی را چک کنی؟\n• تاریخ انقضا و شرایط آفر را روی صفحهٔ رسمی چک کن.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nآفر رصدشده شرایط انتشار خودکار را ندارد و فقط برای بررسی ثبت شده است.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
-      "html": "",
-      "attempts": 1,
-      "queuedAt": "2026-12-26T05:01:39.275Z"
-    }
-  },
+  "reviewPending": {},
   "offerWatch": {
     "lastDate": "2026-12-26",
     "at": "2026-12-26T05:01:39.275Z",
