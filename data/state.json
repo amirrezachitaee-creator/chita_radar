@@ -1,115 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T14:47:47.595Z",
+  "updatedAt": "2026-12-26T17:03:46.287Z",
   "seen": {
-    "url:33d8ab96b6c730f7": {
-      "at": "2026-11-26T14:36:54.694Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
-      "url": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots"
-    },
-    "title:61b0e373ff2400c4": {
-      "at": "2026-11-26T14:36:54.694Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
-      "url": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots"
-    },
-    "url:8d776604888cd1b3": {
-      "at": "2026-11-26T14:37:21.233Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "✅ باز گوگل یک ایده عجیب داد؛ ساخت کانال تلویزیونی با AI که شما شخصیت اصلی",
-      "url": "https://t.me/techiin_ir/20855"
-    },
-    "title:4620f67a4f58d33d": {
-      "at": "2026-11-26T14:37:21.233Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "✅ باز گوگل یک ایده عجیب داد؛ ساخت کانال تلویزیونی با AI که شما شخصیت اصلی",
-      "url": "https://t.me/techiin_ir/20855"
-    },
-    "url:e5323f1163ca5609": {
-      "at": "2026-11-26T14:37:28.777Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "WhipDesk",
-      "url": "https://www.producthunt.com/products/whipdesk"
-    },
-    "title:8eb71ad6225c9fc1": {
-      "at": "2026-11-26T14:37:28.777Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "WhipDesk",
-      "url": "https://www.producthunt.com/products/whipdesk"
-    },
-    "url:9dbab71e1cebbd69": {
-      "at": "2026-11-26T14:38:17.291Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents",
-      "url": "https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents",
-      "benchmark": false
-    },
-    "title:6734cd573caf8140": {
-      "at": "2026-11-26T14:38:17.291Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents",
-      "url": "https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents",
-      "benchmark": false
-    },
-    "url:acd1839cbac010dd": {
-      "at": "2026-11-26T14:39:01.583Z",
-      "decision": "review",
-      "reason": "model_skip",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "یه سیستم‌عامل ۲۴ کیلوبایتی فقط با اسمبلی، مدل Qwen3-0.6B رو بدون لینوکس اجرا می‌کنه",
-      "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
-    },
-    "title:eba219ce9eeae3c8": {
-      "at": "2026-11-26T14:39:01.583Z",
-      "decision": "review",
-      "reason": "model_skip",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "یه سیستم‌عامل ۲۴ کیلوبایتی فقط با اسمبلی، مدل Qwen3-0.6B رو بدون لینوکس اجرا می‌کنه",
-      "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
-    },
-    "url:4610d0b991136a68": {
-      "at": "2026-11-26T14:39:02.604Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "🧰 تیم Anthropic ستاپ‌های خودش برای Claude Code رو توی ۷ ریپوی رایگان گذاشته و یه",
-      "url": "http://github.com/anthropics/claude-code-playground"
-    },
-    "title:5a900301f6bf9cb6": {
-      "at": "2026-11-26T14:39:02.604Z",
-      "decision": "review",
-      "reason": "source_not_official",
-      "category": "",
-      "slot": "2026-11-26T17:00+03:30",
-      "title": "🧰 تیم Anthropic ستاپ‌های خودش برای Claude Code رو توی ۷ ریپوی رایگان گذاشته و یه",
-      "url": "http://github.com/anthropics/claude-code-playground"
-    },
     "url:7e26a33da101ff3f": {
       "at": "2026-11-26T17:01:17.193Z",
       "decision": "education_duplicate",
@@ -25624,409 +25516,135 @@
       "title": "یه توسعه‌دهنده مدل microGPT رو مستقیم روی سخت‌افزار اجرا کرده؛ با Verilog پیاده‌سازی شده و روی",
       "url": "http://github.com/fguzman82/gateGPT",
       "benchmark": false
+    },
+    "url:1b5ee33c0e53e00d": {
+      "at": "2026-12-26T17:01:21.667Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "GitHub - aicodedecode/awesome-muse-skills: A community catalog of 2,384 agent skills for Meta's Muse personal ",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills"
+    },
+    "title:307ab3f007d6bfbd": {
+      "at": "2026-12-26T17:01:21.667Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "GitHub - aicodedecode/awesome-muse-skills: A community catalog of 2,384 agent skills for Meta's Muse personal ",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills"
+    },
+    "url:06f0008ab193ec6e": {
+      "at": "2026-12-26T17:01:23.114Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1"
+    },
+    "title:7dbbcf715f193e7d": {
+      "at": "2026-12-26T17:01:23.114Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1"
+    },
+    "url:e532fab285d9469e": {
+      "at": "2026-12-26T17:01:33.580Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "🤝پاسارگاد کلود | فروش سرور با شرایط ویژه",
+      "url": "https://t.me/asrnovin_ir/11721"
+    },
+    "title:2a635f3ecc3221f3": {
+      "at": "2026-12-26T17:01:33.580Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "🤝پاسارگاد کلود | فروش سرور با شرایط ویژه",
+      "url": "https://t.me/asrnovin_ir/11721"
+    },
+    "url:9323701407c869b5": {
+      "at": "2026-12-26T17:01:43.203Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "شرکت آنتروپیک داره روی یک قابلیت جدید برای کلاد (Claude) به اسم صفحات تعاملی یا «Playable",
+      "url": "https://t.me/Mohammad_zammani/7464"
+    },
+    "title:9048b0ea0b9bff1f": {
+      "at": "2026-12-26T17:01:43.203Z",
+      "decision": "review_pending",
+      "reason": "denied_link:review_send_failed",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "شرکت آنتروپیک داره روی یک قابلیت جدید برای کلاد (Claude) به اسم صفحات تعاملی یا «Playable",
+      "url": "https://t.me/Mohammad_zammani/7464"
+    },
+    "url:51a1493659f3e5bc": {
+      "at": "2026-12-26T17:01:54.260Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "✅ اوپن‌ای‌آی درباره‌ی پیشی گرفتن هوش مصنوعی از هوش انسان هشدار داد و تشکیل یک آژانس",
+      "url": "https://t.me/techiin_ir/21188"
+    },
+    "title:a91a90768fe6eae5": {
+      "at": "2026-12-26T17:01:54.260Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "✅ اوپن‌ای‌آی درباره‌ی پیشی گرفتن هوش مصنوعی از هوش انسان هشدار داد و تشکیل یک آژانس",
+      "url": "https://t.me/techiin_ir/21188"
+    },
+    "url:f5635ef9e2584af5": {
+      "at": "2026-12-26T17:02:05.628Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450"
+    },
+    "title:75863071c2ad8170": {
+      "at": "2026-12-26T17:02:05.628Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450"
+    },
+    "url:d725068dc77236ae": {
+      "at": "2026-12-26T17:03:46.283Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "benchmark": false
+    },
+    "title:a71ecc875b321c7b": {
+      "at": "2026-12-26T17:03:46.283Z",
+      "decision": "publish",
+      "category": "business",
+      "slot": "2026-12-26T20:30+03:30",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:bed9a93b34c02623": {
-      "id": "defer:url:bed9a93b34c02623",
-      "at": "2026-12-23T17:02:16.346Z",
-      "firstAt": "2026-12-23T17:02:16.346Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:bed9a93b34c02623",
-        "title:c6759bb8992ec36e"
-      ],
-      "canonical": "https://larrywg.github.io/freedive",
-      "title": "جایگزین رایگان Skydive مخصوص اندروید",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "جایگزین رایگان Skydive مخصوص اندروید",
-        "link": "https://larrywg.github.io/freedive/",
-        "canonical": "https://larrywg.github.io/freedive",
-        "messageText": "Freedive\n\nجایگزین رایگان Skydive مخصوص اندروید\n\nهمراه کوچک اندرویدی شما. از آن بخواهید تا برنامه‌های شما را پیدا کند، توضیح دهد که چه چیزی روی صفحه نمایش داده می‌شود، یا یک تصویر را مرحله به مرحله بکشد. مدل مورد نظر خود را انتخاب کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤16🔥1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9312",
-        "published": "2026-12-23T14:03:18+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn5.telesco.pe/file/aBrJ_be9nM_rBsA60mwcqeYpS_-9iAbYsAA-9hmBRHrw61v3nEvOBwPxkG3Scicl4AxBDVgL-ZibxX_kaePfpO38xFy7gQcN-RC7WRa0lj0Q5vgMgfD6UfTWEDJNmFReomL3cylSd_M8nbvL4i2QWKpb_knDlOUZbyWr3L9j-eGJ1rH2ubZqkLDtIlN0Xlet30EqFcAcyedB1a9IcnLCfKQ-6r9my1BULDpe34ZxMKJZKPNXbAovJDu7kMT7a7rpvaKOhZrsbvn9msTYQk0yCjbkwIjNuTa--u_2V9-7O3OVUB6EIQ3eumo6o2FBXw4n1aYMLSSWKkZsNFUVGMBgzA.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 3,
-        "aiHint": true,
-        "aiCentral": false,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://larrywg.github.io/freedive"
-        ],
-        "offerHint": true,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:bed9a93b34c02623",
-          "title:c6759bb8992ec36e"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9312,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:208aef7a332faa93": {
-      "id": "defer:url:208aef7a332faa93",
-      "at": "2026-12-23T17:02:16.346Z",
-      "firstAt": "2026-12-23T17:02:16.346Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:208aef7a332faa93",
-        "title:b628a3fcd5a58eef"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "canonical": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-        "published": "Wed, 23 Dec 2026 16:43:29 +0000",
-        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "images": [],
-        "ageHours": 0.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:208aef7a332faa93",
-          "title:b628a3fcd5a58eef"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:57ddc9d74ae56f58": {
-      "id": "defer:url:57ddc9d74ae56f58",
-      "at": "2026-12-23T19:31:51.220Z",
-      "firstAt": "2026-12-23T19:31:51.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:57ddc9d74ae56f58",
-        "title:2840a48ccb6491c8"
-      ],
-      "canonical": "https://github.com/flohoeller",
-      "title": "۱۰ ریپازیتوری که به هوش مصنوعی خوش‌سلیقگی در طراحی یاد می‌دن! 🔥",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "۱۰ ریپازیتوری که به هوش مصنوعی خوش‌سلیقگی در طراحی یاد می‌دن! 🔥",
-        "link": "https://github.com/flohoeller",
-        "canonical": "https://github.com/flohoeller",
-        "messageText": "۱۰ ریپازیتوری که به هوش مصنوعی خوش‌سلیقگی در طراحی یاد می‌دن! 🔥\n\nاگه از ظاهر تکراری سایت‌هایی که با Claude Code، Codex، Cursor و Antigravity ساخته می‌شن خسته شدید، این لیست رو ذخیره کنید.\n\n۱. Affordance — طراحی کامپوننت‌های حرفه‌ای\n\n۲. Emil Skills — بهبود انیمیشن‌ها و تعاملات رابط کاربری\n\n۳. طراحی داشبوردهای غیرکلیشه‌ای\n\n۴. Hallmark — طراحی صفحات متناسب با هویت برند\n\n۵. Impeccable — بررسی و اصلاح ایرادات طراحی\n\n۶. No Slop Design — ساخت مودبورد و تعیین مسیر بصری قبل از کدنویسی\n\n۷. Anthropic Skills — مجموعه اسکیل‌های رسمی Anthropic\n\n۸. Taste Skill — طراحی لندینگ پیج‌های حرفه‌ای\n\n۹. طراحی ساختار و چیدمان رابط کاربری\n\n۱۰. UI/UX Pro Max — اصول طراحی و تجربه کاربری\n\nقبل از شروع پروژه بعدی، اسکیل متناسب با نیازتون رو به ایجنت معرفی کنید تا طراحی رو بر اساس دستورالعمل‌های اون انجام بده.\n\nقرار نیست هر سایتی که با هوش مصنوعی ساخته می‌شه، گرادیان بنفش و کارت‌های تکراری داشته باشه!\n\n😶‍🌫️ www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n📺YOUTUBE\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤12",
-        "leadPostUrl": "https://t.me/codecloude/2727",
-        "published": "2026-12-23T18:52:30+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/flohoeller",
-          "https://github.com/emilkowalski/skills",
-          "https://github.com/LeoStehlik",
-          "https://github.com/Nutlope/hallmark",
-          "https://github.com/pbakaus/impeccable",
-          "https://github.com/agshinrajabov/no-slop-design",
-          "https://github.com/anthropics/skills",
-          "https://github.com/Leonxlnx/taste-skill",
-          "https://github.com/prathameshagra",
-          "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude",
-          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:57ddc9d74ae56f58",
-          "title:2840a48ccb6491c8"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2727,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:e6b031edacd42ec5": {
-      "id": "defer:url:e6b031edacd42ec5",
-      "at": "2026-12-23T19:31:51.220Z",
-      "firstAt": "2026-12-23T19:31:51.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e6b031edacd42ec5",
-        "title:566d9c476fcccc6f"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "canonical": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-        "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-        "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "images": [],
-        "ageHours": 0.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:e6b031edacd42ec5",
-          "title:566d9c476fcccc6f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d3cd5d84a6bbe43a": {
-      "id": "defer:url:d3cd5d84a6bbe43a",
-      "at": "2026-12-23T19:31:51.220Z",
-      "firstAt": "2026-12-23T19:31:51.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d3cd5d84a6bbe43a",
-        "title:685e7b3c9216128d"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "canonical": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-        "published": "Wed, 23 Dec 2026 18:12:10 +0000",
-        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "images": [],
-        "ageHours": 1.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:d3cd5d84a6bbe43a",
-          "title:685e7b3c9216128d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:10161d1226272a99": {
-      "id": "defer:url:10161d1226272a99",
-      "at": "2026-12-23T19:31:51.220Z",
-      "firstAt": "2026-12-23T19:31:51.220Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:10161d1226272a99",
-        "title:8944aab1b6455c62"
-      ],
-      "canonical": "https://github.com/react/compiler",
-      "title": "GitHub - react/compiler: Rust port of the React Compiler on top of Oxc",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "GitHub - react/compiler: Rust port of the React Compiler on top of Oxc",
-        "link": "https://github.com/react/compiler",
-        "canonical": "https://github.com/react/compiler",
-        "messageText": "برید لذت ببرید ؛ کامپایلر React با Rust؛ تا ۱۶ برابر سریع‌تر! 🔥\n\nتیم React رسماً اعلام کرد که پروژه Oxc React Compiler به سازمان React منتقل شده و قراره به‌عنوان کامپایلر رسمی React منتشر بشه.\n\n↳ بازنویسی کامپایلر با زبان Rust\n↳ استفاده از زیرساخت Oxc\n↳ سرعت کامپایل ۱۲ تا ۱۶ برابر بیشتر از نسخه مبتنی بر Babel\n↳ کاهش زمان کامپایل و بهینه‌سازی کدها\n\n🔴خبر بسیار خوبی برای توسعه‌دهندگان پروژه‌های بزرگ React که با زمان طولانی کامپایل سروکار دارن.\n\n🔗 \n\n😶‍🌫️ www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n📺YOUTUBE\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM",
-        "leadPostUrl": "https://t.me/codecloude/2726",
-        "published": "2026-12-23T18:30:17+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1,
-        "aiHint": true,
-        "aiCentral": false,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/react/compiler",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude",
-          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:10161d1226272a99",
-          "title:8944aab1b6455c62"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2726,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:d725068dc77236ae": {
-      "id": "defer:url:d725068dc77236ae",
-      "at": "2026-12-24T05:01:37.796Z",
-      "firstAt": "2026-12-24T05:01:37.796Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:d725068dc77236ae",
-        "title:a71ecc875b321c7b"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "canonical": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-        "published": "Wed, 23 Dec 2026 22:19:38 +0000",
-        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "images": [],
-        "ageHours": 6.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d725068dc77236ae",
-          "title:a71ecc875b321c7b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:bc7e377e190fa833": {
       "id": "defer:url:bc7e377e190fa833",
       "at": "2026-12-24T05:01:37.796Z",
@@ -26592,52 +26210,6 @@
         "educationHint": false,
         "webEducation": false,
         "officialCourse": false
-      }
-    },
-    "defer:url:06f0008ab193ec6e": {
-      "id": "defer:url:06f0008ab193ec6e",
-      "at": "2026-12-24T13:31:36.428Z",
-      "firstAt": "2026-12-24T13:31:36.428Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:06f0008ab193ec6e",
-        "title:7dbbcf715f193e7d"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.39754v1",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "link": "https://arxiv.org/abs/2612.39754v1",
-        "canonical": "https://arxiv.org/abs/2612.39754v1",
-        "published": "2026-12-23T18:58:02Z",
-        "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.39754v1",
-        "images": [],
-        "ageHours": 18.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:06f0008ab193ec6e",
-          "title:7dbbcf715f193e7d"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
       }
     },
     "defer:url:d2cf893812f6d712": {
@@ -28270,6 +27842,454 @@
         "keys": [
           "url:b0c7c14d7f6f4254",
           "title:545b8fe26cc486ed"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:14444dc7b4eca899": {
+      "id": "defer:url:14444dc7b4eca899",
+      "at": "2026-12-26T17:02:05.648Z",
+      "firstAt": "2026-12-26T17:02:05.648Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:14444dc7b4eca899",
+        "title:91678fbcf55e3ece"
+      ],
+      "canonical": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "title": "🔥 با این ۱۴ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به یه استودیو بازی‌سازی کامل تبدیل کنی؛",
+      "candidate": {
+        "sourceId": "tg-codecloude",
+        "sourceName": "Code.Cloud | کـــد کلاد",
+        "sourceType": "telegram_channel",
+        "title": "🔥 با این ۱۴ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به یه استودیو بازی‌سازی کامل تبدیل کنی؛",
+        "link": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+        "canonical": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+        "messageText": "🔥 با این ۱۴ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به یه استودیو بازی‌سازی کامل تبدیل کنی؛ هر نقش، یه ریپو\n\n🎬 کارگردان — Claude Code Game Studios\nکلود کد رو می‌کنه استودیو با ۴۹ ایجنت و ۷۵ اسکیل (۴۴.۵ هزار ست)\n\n🎮 طراح بازی — Awesome Gamedev Skills\n۸۲ اسکیل بازی‌سازی برای گودو، یونیتی، آنریل و بقیه (۱۸.۳ هزار ست)\n\n🧩 توسعه‌ی یونیتی — Unity MCP\nایجنتت مستقیم تو ادیتور یونیتی کار می‌کنه (۱۷ هزار ست)\n\n🏰 توسعه‌ی آنریل — Unreal_mcp\nساخت لول، بلوپرینت و متریال تو آنریل با ایجنت (۱.۱ هزار ست)\n\n🕹 پلی‌تستر — Genex\nایجنت‌ها خودشون بازی رو می‌سازن و پلی‌تستش می‌کنن (۹۹۶ ست)\n\n🎨 آرتیست سه‌بعدی — Blender MCP\nمدل‌سازی، نور و رندر تو بلندر با دستور ایجنت (۴۱.۵ هزار ست)\n\n📸 عکس به سه‌بعدی — TRELLIS\nاز مایکروسافت، از عکس مدل سه‌بعدی می‌سازه (۱۴.۷ هزار ست)\n\n🦴 ریگینگ — UniRig\nبا یه مدل، اسکلت هر کاراکتری رو ریگ می‌کنه (۲.۹ هزار ست)\n\n🏃 انیماتور — HY-Motion 1.0\nحرکت رو تایپ می‌کنی، کاراکتر سه‌بعدیت انجامش می‌ده (۲.۹ هزار ست)\n\n✏️ انیماتور دوبعدی — Rigby2D\nادیتور انیمیشن اسکلتی دوبعدی با سرور MCP برای ایجنت (۷۴۳ ست)\n\n🧱 تکسچر — Material Maker\nساخت تکسچر رویه‌ای و نقاشی مدل سه‌بعدی (۶.۷ هزار ست)\n\n🎵 آهنگساز — ACE-Step\nمدل ساخت موزیک برای بازی‌ت (۵.۳ هزار ست)\n\n🔊 افکت صدا — jsfxr\nساخت افکت صدای بازی تو مرورگر (۵۵۵ ست)\n\n🎙 صداپیشه — Kokoro\nمدل تبدیل متن به گفتار سبک و باکیفیت (۱۱.۱ هزار ست)\n\n😶‍🌫️ www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n📺YOUTUBE\n\nکدکلاد | ابزارها و آموزش‌های کاربردی هوش مصنوعی\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤3",
+        "leadPostUrl": "https://t.me/codecloude/2737",
+        "published": "2026-12-26T16:40:36+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/T3ltRsB_1blRykrteAb3jx-CeJU8D32zmji8X9wH7HrZ9BTRXJjEWdShoddFj4Dx3pkgUWwDjbYnbMMgO2wEgwI8lo_EMUsrEOHLx04NP7QFe-zS2yqb0ZA4AFMTeiJlV-bP1ls_glzl6schtYdb-yH_UF8_q-EfvHfSuQgInJ96x5s8RuR4Yi3I5to4Dj3IJKjtz7od678vmIEWBhPH_ShNJ9hnER48ruiSdmrUYpV4qt60zziHeEAoPV_zDkF_ASjNorcB4qZVcngIKqidxU9uVSvXQrVpo0MYL_0_iATP1a6ZKoQNPWUKM3cg_VxjdkhPAZrRvF46m8RiIH_xQQ.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/Donchitos/Claude-Code-Game-Studios",
+          "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+          "https://github.com/CoplayDev/unity-mcp",
+          "https://github.com/ChiR24/Unreal_mcp",
+          "https://github.com/genex-games/genex-desktop",
+          "https://github.com/ahujasid/mcp-for-blender",
+          "https://github.com/microsoft/TRELLIS",
+          "https://github.com/VAST-AI-Research/UniRig",
+          "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+          "https://github.com/jaisurya-dev-art/rigby2d",
+          "https://github.com/RodZill4/material-maker",
+          "https://github.com/ace-step/ACE-Step",
+          "https://github.com/chr15m/jsfxr",
+          "https://github.com/hexgrad/kokoro",
+          "http://www.codecloude.ir/",
+          "https://x.com/codecloude",
+          "https://instagram.com/code.cloude",
+          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:14444dc7b4eca899",
+          "title:91678fbcf55e3ece"
+        ],
+        "leadSource": "codecloude",
+        "leadMessageId": 2737,
+        "leadChannelUrl": "https://t.me/codecloude",
+        "sourceFocus": "news",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:b90ad4528a572cd4": {
+      "id": "defer:url:b90ad4528a572cd4",
+      "at": "2026-12-26T17:02:05.648Z",
+      "firstAt": "2026-12-26T17:02:05.648Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:b90ad4528a572cd4",
+        "title:a6353126e7b0fd55"
+      ],
+      "canonical": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-26",
+      "title": "🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن!",
+      "candidate": {
+        "sourceId": "tg-ai-farshad",
+        "sourceName": "آموزش هوش مصنوعی | ابزار و پرامپت",
+        "sourceType": "telegram_channel",
+        "title": "🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن!",
+        "link": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-26",
+        "canonical": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-26",
+        "messageText": "🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن!\n\n💠با این پرامپت، کافیه تصویر MRI یا گزارش رادیولوژی خودت رو آپلود کنی تا هوش مصنوعی اطلاعات پزشکی رو به زبانی ساده و همراه با تصاویر، نشانه‌گذاری‌ها و توضیحات فارسی نمایش بده.\n• مشکلات گزارش‌شده\n• بخش‌های سالم\n• موارد نیازمند بررسی\n• سؤالات مهمی که باید از پزشک بپرسی\n\n💠دیگه لازم نیست برای فهمیدن اصطلاحات پیچیده پزشکی سردرگم بشی!\n\n💠 توجه: این ابزار صرفاً به درک بهتر گزارش کمک می‌کنه و جایگزین نظر و تشخیص پزشک نیست.\n\n💠 برای استفاده از این پرامپت، کافیه متنش رو در ChatGPT کپی کنی و گزارش MRI رو براش بفرستی.\n\nلینک پرامپت مورد نیاز\n\nهمراه ما باشید. 🙏🏻\n\n@ai_farshad\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤6👍2😁1",
+        "leadPostUrl": "https://t.me/ai_farshad/6738",
+        "published": "2026-12-26T13:43:26+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/dHXBBnt4ukMRbunxpiJQ5G_jRqY8g57f2i1TqtBNYNTDPdbLPxIEGRfgeWQCSxD41AiWWB3fL2GfRR8MNE1n667WmHdC6w-WnvUd0Rz6pBl9SLKe725KW7G_d2QiJ0PZR024OKYa3UyRG556UjXyaA34cNgDi5Jkz0MnOFU3ZjFKz-zEs-jUImtpRZicdSFJaZI8cXK9dEmTMIlGI1_gNLhA0vuMG5Wu0sz6Zid28eDdnh5-tT0FwsXCjej8YvT6aMzx0ylmn8ipcChvU9KbWvSkXatNeT3Bb14NKWi7a_3ZPoWYWZtfZ4DS9P8LhKQyjvHjEUrEV3CjnzopW8qwDg.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 3.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-26"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:b90ad4528a572cd4",
+          "title:a6353126e7b0fd55"
+        ],
+        "leadSource": "ai_farshad",
+        "leadMessageId": 6738,
+        "leadChannelUrl": "https://t.me/ai_farshad",
+        "sourceFocus": "education",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:e30efa5d93f9c04e": {
+      "id": "defer:url:e30efa5d93f9c04e",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:e30efa5d93f9c04e",
+        "title:1cd164b6caa4b9dd"
+      ],
+      "canonical": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+        "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+        "canonical": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
+        "published": "Sat, 26 Dec 2026 13:36:24 +0000",
+        "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agreeable answer. The article Don't push ChatGPT and other chatbots too hard on medical advice, study warns appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png"
+        ],
+        "ageHours": 3.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e30efa5d93f9c04e",
+          "title:1cd164b6caa4b9dd"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ef62696d98ddda90": {
+      "id": "defer:url:ef62696d98ddda90",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ef62696d98ddda90",
+        "title:8172d6ae46e06cb7"
+      ],
+      "canonical": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "canonical": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
+        "published": "Sat, 26 Dec 2026 11:32:50 +0000",
+        "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg"
+        ],
+        "ageHours": 5.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ef62696d98ddda90",
+          "title:8172d6ae46e06cb7"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:ebb2db2b12b869ee": {
+      "id": "defer:url:ebb2db2b12b869ee",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:ebb2db2b12b869ee",
+        "title:965c32407c5b4321"
+      ],
+      "canonical": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+        "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "canonical": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+        "published": "Sat, 26 Dec 2026 10:19:36 +0000",
+        "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "images": [
+          "http://the-decoder.de/wp-content/uploads/2026/12/HappyShrimp-2.0-komprimiert.mp4",
+          "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg"
+        ],
+        "ageHours": 6.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:ebb2db2b12b869ee",
+          "title:965c32407c5b4321"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:31404a86bdf804be": {
+      "id": "defer:url:31404a86bdf804be",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:31404a86bdf804be",
+        "title:13cc09b7c6cd23f2"
+      ],
+      "canonical": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "canonical": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
+        "published": "Sat, 26 Dec 2026 09:48:43 +0000",
+        "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png"
+        ],
+        "ageHours": 7.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:31404a86bdf804be",
+          "title:13cc09b7c6cd23f2"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:64f71b67f53be645": {
+      "id": "defer:url:64f71b67f53be645",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:64f71b67f53be645",
+        "title:96732ab7d284b637"
+      ],
+      "canonical": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+        "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+        "canonical": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+        "published": "Sat, 26 Dec 2026 08:00:06 +0000",
+        "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg"
+        ],
+        "ageHours": 9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:64f71b67f53be645",
+          "title:96732ab7d284b637"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:d949575f7100b691": {
+      "id": "defer:url:d949575f7100b691",
+      "at": "2026-12-26T17:02:05.649Z",
+      "firstAt": "2026-12-26T17:02:05.649Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:d949575f7100b691",
+        "title:5eb0a4aacf7cd11c"
+      ],
+      "canonical": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+        "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "canonical": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+        "published": "Fri, 25 Dec 2026 19:35:47 +0000",
+        "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "images": [
+          "http://the-decoder.com/wp-content/uploads/2026/12/FlashCUA-Turning-Open-Source-VLMs-into-Real-Time-Computer-Use.mp4",
+          "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png"
+        ],
+        "ageHours": 21.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:d949575f7100b691",
+          "title:5eb0a4aacf7cd11c"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37769,6 +37789,37 @@
           "at": "2026-12-26T13:33:16.393Z"
         }
       ]
+    },
+    "2026-12-26T20:30+03:30": {
+      "at": "2026-12-26T17:03:46.283Z",
+      "status": "sent",
+      "category": "business",
+      "title": "آلتمن خواستار نهاد فدرال برای ایمنی هوش مصنوعی شد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/20-30",
+      "messageId": 371,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0025798863999999997,
+      "tokens": 59740,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "آلتمن خواستار نهاد فدرال برای ایمنی هوش مصنوعی شد",
+          "category": "business",
+          "status": "sent",
+          "messageId": 371,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/20-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007227528,
+          "tokens": 21605,
+          "qa": "42/43",
+          "image": false,
+          "offer": false,
+          "at": "2026-12-26T17:03:46.283Z"
+        }
+      ]
     }
   },
   "published": [
@@ -43987,93 +44038,111 @@
       "sourceTitle": "GitHub - fguzman82/gateGPT: Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second.",
       "sourceText": "یه توسعه‌دهنده مدل microGPT رو مستقیم روی سخت‌افزار اجرا کرده؛ با Verilog پیاده‌سازی شده و روی تراشه FPGA مدل Virtex-5 با فرکانس فقط ۸۰ مگاهرتز، حدود ۵۶ هزار توکن در ثانیه میده.\n\nبخش‌های اصلی مدل یعنی Attention، شبکه عصبی MLP و حافظه KV Cache همه در سطح سخت‌افزار پیاده شدن. کدهای RTL و وزن‌های مدل هم متن‌باز منتشر شده:\n\ngithub.com/fguzman82/gateGPT\n\n@dunijet_ai\n\n❤3",
       "at": "2026-12-26T13:33:16.393Z"
+    },
+    {
+      "week": "2026-12-26",
+      "slot": "2026-12-26T20:30+03:30",
+      "category": "business",
+      "kind": "news",
+      "title": "آلتمن خواستار نهاد فدرال برای ایمنی هوش مصنوعی شد",
+      "why": "این پیشنهاد در حالی مطرح می‌شه که آلتمن، داریو آمودی از Anthropic و ایلان ماسک از SpaceXAI توافق دارن که باید سرعت پیشرفت هوش مصنوعی کم بشه؛ اما هنوز بقیه رهبران این حوزه به پیشنهاد آلتمن واکنشی نشون ندادن.",
+      "dedupe_key": "openai-altman-federal-agency",
+      "post_key": "2026-12-26/20-30/1",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "sourceTitle": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch",
+      "sourceText": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federa",
+      "at": "2026-12-26T17:03:46.284Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9378,
-      "last_at": "2026-12-26T11:19:58+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 9379,
+      "last_at": "2026-12-26T16:05:42+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "ai_farshad": {
-      "last_id": 6737,
-      "last_at": "2026-12-26T10:00:32+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 6738,
+      "last_at": "2026-12-26T13:43:26+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7463,
-      "last_at": "2026-12-26T07:48:13+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 7464,
+      "last_at": "2026-12-26T16:45:42+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "techiin_ir": {
-      "last_id": 21187,
-      "last_at": "2026-12-24T18:58:27+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 21188,
+      "last_at": "2026-12-24T18:58:36+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "mgh_mobin": {
       "last_id": 611,
       "last_at": "2026-12-26T08:20:57+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "web3nabu": {
       "last_id": 2298,
       "last_at": "2026-12-25T19:37:12+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "asrnovin_ir": {
-      "last_id": 11720,
-      "last_at": "2026-12-26T08:22:15+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 11721,
+      "last_at": "2026-12-26T16:40:10+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "codecloude": {
-      "last_id": 2735,
-      "last_at": "2026-12-26T09:38:38+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 2737,
+      "last_at": "2026-12-26T16:40:36+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "dunijet_ai": {
-      "last_id": 2751,
-      "last_at": "2026-12-26T12:00:13+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "last_id": 2752,
+      "last_at": "2026-12-26T15:11:53+00:00",
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "marketing_aida": {
       "last_id": 122,
       "last_at": "2026-12-26T12:04:55+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "MatinSenPaii": {
       "last_id": 6163,
       "last_at": "2026-12-26T09:42:05+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     },
     "thenimaonAI": {
       "last_id": 761,
       "last_at": "2026-12-26T07:29:58+00:00",
-      "checked_at": "2026-12-26T13:31:23.922Z"
+      "checked_at": "2026-12-26T17:01:03.573Z"
     }
   },
   "offerReviews": [
@@ -47796,6 +47865,30 @@
       "slot": "2026-12-26T17:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|tg-techiin|https://t.me/techiin_ir/21188",
+      "date": "2026-12-26",
+      "at": "2026-12-26T17:01:03.573Z",
+      "source": "tg-techiin",
+      "title": "✅ اوپن‌ای‌آی درباره‌ی پیشی گرفتن هوش مصنوعی از هوش انسان هشدار داد و تشکیل یک آژانس",
+      "url": "https://t.me/techiin_ir/21188",
+      "reason": "denied_link",
+      "slot": "2026-12-26T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-26|hf-papers|https://huggingface.co/papers/2612.41450",
+      "date": "2026-12-26",
+      "at": "2026-12-26T17:01:03.573Z",
+      "source": "hf-papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "reason": "research_paper",
+      "slot": "2026-12-26T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -48094,7 +48187,87 @@
       "at": "2026-12-26T05:01:39.275Z"
     }
   ],
-  "reviewPending": {},
+  "reviewPending": {
+    "2026-12-26|tg-asr-novin|https://t.me/asrnovin_ir/11721": {
+      "id": "2026-12-26|tg-asr-novin|https://t.me/asrnovin_ir/11721",
+      "source": "tg-asr-novin",
+      "sourceName": "عصر نوین | AminiYT",
+      "sourceType": "telegram_channel",
+      "title": "🤝پاسارگاد کلود | فروش سرور با شرایط ویژه",
+      "url": "https://t.me/asrnovin_ir/11721",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-26T20:30+03:30",
+      "at": "2026-12-26T17:01:03.573Z",
+      "publishedAt": "2026-12-26T16:40:10+00:00",
+      "keys": [
+        "url:e532fab285d9469e",
+        "title:2a635f3ecc3221f3"
+      ],
+      "leadPostUrl": "https://t.me/asrnovin_ir/11721",
+      "messageText": "🤝پاسارگاد کلود | فروش سرور با شرایط ویژه\n\n🪙تضمین 10 گیگ پهنای باند بین‌الملل\n\n🤝72 ساعت امکان درخواست بازگشت وجه درصورت نارضایتی\n\n⭐ سرور ساعتی با شروع قیمت از 599 هزار تومان (۲ هسته)\n\n🏪 هر ۱ ترابایت ترافیک دانلود: ۹۰۰ هزار تومان\n\n🎧 پشتیبانی تلفنی ۲۴/۷\n\n👑 کیفیت بالا، قیمت مناسب\n\nپاسارگاد کلود؛ انتخابی مطمئن برای حرفه‌ای‌ها\n\nwww.pasargadcloud.ir\n\n@pasargadcloudd\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n😁4😢1👀1",
+      "relatedLinks": [
+        "http://www.pasargadcloud.ir/"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/R85I7TV0Pwkf9rmjblNw8iGWCm82I_qLih1ncQMZyRhHTVch5fJGf0CiuurD9_29lA7CV8dDLdYaSfiAcNJRf6ZPeAkvtOCQd8YTe6ICChfEN3EkCZJjlAc_ya40IK_izx6-raD9_82VOOOsf1Mt086gWgExsH1p5RwY8mhDVcNukYrv7XtHy2-em9aPOlU5gKdS6DPZ3vcU4JtvEz3mvScw9VF5Ztx0j6oiXPi64U-LKKzW4HTRCUfrpPJGzkVcfemhENLieV_u3zuylZVKvMq4qHnR8le05-Sud510m7Qc0OI_zSU10Tjvg4eaeN8pVTLqdEEBiz0Ewm8BUeUbvA.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n🤝پاسارگاد کلود | فروش سرور با شرایط ویژه 🪙تضمین 10 گیگ پهنای باند بین‌الملل 🤝72 ساعت امکان درخواست بازگشت وجه درصورت نارضایتی ⭐ سرور ساعتی با شروع قیمت از 599 هزار تومان (۲ هسته) 🏪 هر ۱ ترابایت ترافیک دانلود: ۹۰۰ هزار تومان\n\nکانال سرنخ: عصر نوین | AminiYT\nلینک منبع: ندارد\nپست تلگرام: https://t.me/asrnovin_ir/11721\nلینک داخل پست: http://www.pasargadcloud.ir/\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: شنبه ۵ دی ۱۴۰۵\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• لینک‌های داخل پست منبع را باز کن؛ اگر خبر را تأیید نمی‌کنند، پست را نفرست.\n\nمدل این مورد را رد کرد: این ورودی یک آگهی فروش سرور با شرایط ویژه است و خبر یا رویداد مشخصی درباره هوش مصنوعی ندارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-26T17:01:03.573Z"
+    },
+    "2026-12-26|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7464": {
+      "id": "2026-12-26|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7464",
+      "source": "tg-mohammad-zammani",
+      "sourceName": "هوش مصنوعی | محمد زمانی",
+      "sourceType": "telegram_channel",
+      "title": "شرکت آنتروپیک داره روی یک قابلیت جدید برای کلاد (Claude) به اسم صفحات تعاملی یا «Playable",
+      "url": "https://t.me/Mohammad_zammani/7464",
+      "reason": "denied_link",
+      "kind": "post",
+      "mainEligible": false,
+      "needsLinkApproval": false,
+      "slot": "2026-12-26T20:30+03:30",
+      "at": "2026-12-26T17:01:03.573Z",
+      "publishedAt": "2026-12-26T16:45:42+00:00",
+      "keys": [
+        "url:9323701407c869b5",
+        "title:9048b0ea0b9bff1f"
+      ],
+      "leadPostUrl": "https://t.me/Mohammad_zammani/7464",
+      "messageText": "شرکت آنتروپیک داره روی یک قابلیت جدید برای کلاد (Claude) به اسم صفحات تعاملی یا «Playable pages» کار میکنه. این قابلیت به جای یک جواب متنی ساده، یک کارت پیش‌نمایش توی چت میسازه که با زدن روش، توی کامپیوتر به شکل یک پنل کناری و توی موبایل به شکل تمام‌صفحه باز میشه.\n\n​این صفحات ساختار مرحله‌ای دارن، توی یک محیط جداگانه اجرا میشن و موقعیت شما رو یادشون میمونه. نکته اصلیشون اینه که ارتباط دوطرفه با چت اصلی دارن؛ یعنی میتونن سوال بپرسن یا جواب پیشنهادی بدن و پاسخ شما رو با برچسب همون صفحه به چت اصلی بفرستن. این صفحات کاملاً خصوصی هستن و توی لینک‌های اشتراکی دیده نمیشن.\n\n​فعلاً این قابلیت رسماً معرفی یا منتشر نشده و تاریخی هم برای عرضه اون اعلام نشده.\n\n✈️@mohammad_zammani\n🩷Mohammad.zammani.offical\n🌐aialphabet.ir\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🔥1",
+      "relatedLinks": [
+        "https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D",
+        "https://www.aialphabet.ir/"
+      ],
+      "images": [
+        "https://cdn4.telesco.pe/file/jmpuYI0rYFD2jBbVgdfBC4vHpevRxdGau9aAu6Gu3ZR1P0l96kyqG5cviAQ471ap7gB1DyfzfWbHogFgUTs4aiPbV94gwh9ekCrhEuNwUNTrabSDHjq9YV05ZPJ5Ej7jheDY2ZuyLKSgaQqeT-uLMFQ98prva2zZTGMnFmUUkCOFxIBYrAmaqIXchnDEztgKv1o3NIG_7gAZFmRQDCvT4OxxQNKT4IynT9ZQwus4QRkNga0V4wdSnj-qxGLWyZD7Ig0CpSg7agJKTjvbfSHtwoR0rJxc7W4NEBsTmDXUgX0KeX9l_yYFg4KBt3dLVh9mHJ2ILOLsiE8_TTJZ6dFPFw.jpg"
+      ],
+      "imageUrl": "",
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": true,
+      "policy": false,
+      "post": null,
+      "expiry": null,
+      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nشرکت آنتروپیک داره روی یک قابلیت جدید برای کلاد (Claude) به اسم صفحات تعاملی یا «Playable pages» کار میکنه. این قابلیت به جای یک جواب متنی ساده، یک کارت پیش‌نمایش توی چت میسازه که با زدن روش، توی کامپیوتر به شکل یک پنل کناری و توی موبایل به شکل تمام‌صفحه باز میشه. ​این صفحات ساختار مرحله‌ای دارن، توی یک محیط جداگانه اجرا میشن و موقعیت شما رو یادشون میمونه.\n\nکانال سرنخ: هوش مصنوعی | محمد زمانی\nلینک منبع: ندارد\nپست تلگرام: https://t.me/Mohammad_zammani/7464\nلینک داخل پست: https://www.instagram.com/mohammad.zammani.offical?igsh=MWhwM3M4cjMwb3h0YQ%3D%3D\nلینک داخل پست: https://www.aialphabet.ir/\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انتشار: شنبه ۵ دی ۱۴۰۵\n\n⚠️ این خبر تأییدنشده است.\n\nچی را چک کنی؟\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• این خبر تأییدنشده است؛ تا انتشار رسمی صبر کن یا به‌عنوان خبر قطعی نفرست.\n\nمدل این مورد را رد کرد: خبر فقط از یک پست تلگرامی بدون منبع قابل بررسی آمده و هیچ منبع رسمی یا رسانه معتبری برای تأیید آن وجود ندارد.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
+      "html": "",
+      "attempts": 1,
+      "queuedAt": "2026-12-26T17:01:03.573Z"
+    }
+  },
   "offerWatch": {
     "lastDate": "2026-12-26",
     "at": "2026-12-26T05:01:39.275Z",
