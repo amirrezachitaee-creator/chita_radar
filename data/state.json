@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T19:31:28.846Z",
+  "updatedAt": "2026-12-26T20:43:09.770Z",
   "seen": {
     "url:342e085228913a6c": {
       "at": "2026-11-26T19:31:07.770Z",
@@ -25534,6 +25534,78 @@
       "slot": "2026-12-26T23:00+03:30",
       "title": "Claude counted to 100,000 after a user threatened to switch",
       "url": "https://techtwitter.com/tweet/43a73fd1-2056-4cb8-a063-43de66813138"
+    },
+    "url:587c68a1307478c2": {
+      "at": "2026-12-26T20:42:56.770Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "🔥 با این ۲۰ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به استودیو سه‌بعدی وصل کنی؛ مدل‌سازی، CAD،",
+      "url": "https://github.com/ahujasid/mcp-for-blender"
+    },
+    "title:7aa7e3336702c3f8": {
+      "at": "2026-12-26T20:42:56.770Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "🔥 با این ۲۰ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به استودیو سه‌بعدی وصل کنی؛ مدل‌سازی، CAD،",
+      "url": "https://github.com/ahujasid/mcp-for-blender"
+    },
+    "url:5e23a97134cbfc0e": {
+      "at": "2026-12-26T20:43:01.940Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "✅ مایکروسافت چت هکرها با ایجنت‌های هوش مصنوعی رو منتشر کرد",
+      "url": "https://t.me/techiin_ir/21191"
+    },
+    "title:127b1565174e1dc6": {
+      "at": "2026-12-26T20:43:01.940Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "✅ مایکروسافت چت هکرها با ایجنت‌های هوش مصنوعی رو منتشر کرد",
+      "url": "https://t.me/techiin_ir/21191"
+    },
+    "url:c4d488f305109b2d": {
+      "at": "2026-12-26T20:43:03.991Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!",
+      "url": "https://github.com/david-higgsfield/palm-heat/releases"
+    },
+    "title:58e6f4330c50bebb": {
+      "at": "2026-12-26T20:43:03.991Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!",
+      "url": "https://github.com/david-higgsfield/palm-heat/releases"
+    },
+    "url:3e7dd3980ef4863e": {
+      "at": "2026-12-26T20:43:09.749Z",
+      "decision": "review",
+      "reason": "quiet_hours",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to tr",
+      "url": "https://github.com/google-ai-edge/gallery"
+    },
+    "title:3affc88f29e7feca": {
+      "at": "2026-12-26T20:43:09.749Z",
+      "decision": "review",
+      "reason": "quiet_hours",
+      "category": "",
+      "slot": "2026-12-26T23:00+03:30",
+      "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to tr",
+      "url": "https://github.com/google-ai-edge/gallery"
     }
   },
   "deferred": {
@@ -25718,74 +25790,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:c4d488f305109b2d": {
-      "id": "defer:url:c4d488f305109b2d",
-      "at": "2026-12-24T08:02:14.160Z",
-      "firstAt": "2026-12-24T08:02:14.160Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:c4d488f305109b2d",
-        "title:58e6f4330c50bebb"
-      ],
-      "canonical": "https://github.com/david-higgsfield/palm-heat/releases",
-      "title": "🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!",
-        "link": "https://github.com/david-higgsfield/palm-heat/releases",
-        "canonical": "https://github.com/david-higgsfield/palm-heat/releases",
-        "messageText": "🔥 ساخت یک بازی جهان‌باز ۲۷ گیگابایتی با GPT-Ada؛ سورس کدش هم منتشر شد!\n\nتیم Higgsfield اعلام کرده که با گفت‌وگو با مدل GPT-Ada و ترکیب چند ابزار، یک بازی اکشن جهان‌باز با حال‌وهوای GTA ساخته.\n\n↳ توسعه بازی با Unreal Engine\n↳ تولید دارایی‌های گرافیکی با پلاگین Higgsfield\n↳ رندر با زیرساخت GPU هیگزفیلد\n↳ اجرای بازی به‌صورت محلی روی کامپیوتر\n↳ انتشار کامل سورس کد در گیت‌هاب\n\nتیم Higgsfield همچنین می‌گه بعد از مصرف بیش از ۴۰ میلیارد توکن در آزمایش‌های مختلف، GPT-Ada بهترین مدلی بوده که برای کارهای خلاقانه آزمایش کرده.\n\nنکته جذاب اینجاست که این پروژه صرفاً یک ویدیوی تولیدشده با هوش مصنوعی نیست؛ طبق اعلام سازنده، یک بازی قابل اجراست!\n\n🎮 دانلود رایگان بازی Palm Heat:\n\nنسخه ویندوز و مک:\n\nسورس کد کامل بازی:\n\n😶‍🌫️ www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n📺YOUTUBE\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤯10👌3💩1",
-        "leadPostUrl": "https://t.me/codecloude/2729",
-        "published": "2026-12-24T06:15:10+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/david-higgsfield/palm-heat/releases",
-          "https://github.com/david-higgsfield/palm-heat",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude",
-          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:c4d488f305109b2d",
-          "title:58e6f4330c50bebb"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2729,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "free_offer",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:5355582d9d4d0942": {
@@ -26783,69 +26787,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:3e7dd3980ef4863e": {
-      "id": "defer:url:3e7dd3980ef4863e",
-      "at": "2026-12-26T10:31:20.933Z",
-      "firstAt": "2026-12-26T10:31:20.933Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:3e7dd3980ef4863e",
-        "title:3affc88f29e7feca"
-      ],
-      "canonical": "https://github.com/google-ai-edge/gallery",
-      "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to tr",
-      "candidate": {
-        "sourceId": "tg-mgh-mobin",
-        "sourceName": "M G H M O B I N",
-        "sourceType": "telegram_channel",
-        "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to tr",
-        "link": "https://github.com/google-ai-edge/gallery",
-        "canonical": "https://github.com/google-ai-edge/gallery",
-        "messageText": "می‌تونید یه مدل هوش مصنوعی روی خود گوشی داشته باشید که حتی بدون اینترنت کار کنه!\n\nگوگل یه اپ متن‌باز به اسم AI Edge Gallery داره که بهتون اجازه میده مدل‌هایی مثل Gemma رو دانلود کنید و مستقیماً روی سخت‌افزار گوشی اجرا کنید.\n\nمثلاً می‌تونید از یه مدل سازگار بخواید متنی رو خلاصه کنه یا درباره عکس‌هاتون بهتون توضیح بده، بدون اینکه برای پردازش تصویر یا متن به سرور وصل بشید.\n\nروی اندروید ۱۲ به بالا و iOS 17 به بالا عرضه شده؛ البته سرعت و مدل‌های قابل اجرا به سخت‌افزار گوشی بستگی دارن و دانلود اولیه مدل اینترنت می‌خواد.\n\nدانلود از صفحه رسمی گوگل\n\n@mgh_mobin",
-        "leadPostUrl": "https://t.me/mgh_mobin/611",
-        "published": "2026-12-26T08:20:57+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/google-ai-edge/gallery"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:3e7dd3980ef4863e",
-          "title:3affc88f29e7feca"
-        ],
-        "leadSource": "mgh_mobin",
-        "leadMessageId": 611,
-        "leadChannelUrl": "https://t.me/mgh_mobin",
-        "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
     "defer:url:33390194fdec42c5": {
       "id": "defer:url:33390194fdec42c5",
       "at": "2026-12-26T10:31:20.934Z",
@@ -26940,94 +26881,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:587c68a1307478c2": {
-      "id": "defer:url:587c68a1307478c2",
-      "at": "2026-12-26T10:31:20.934Z",
-      "firstAt": "2026-12-26T10:31:20.934Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:587c68a1307478c2",
-        "title:7aa7e3336702c3f8"
-      ],
-      "canonical": "https://github.com/ahujasid/mcp-for-blender",
-      "title": "🔥 با این ۲۰ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به استودیو سه‌بعدی وصل کنی؛ مدل‌سازی، CAD،",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "🔥 با این ۲۰ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به استودیو سه‌بعدی وصل کنی؛ مدل‌سازی، CAD،",
-        "link": "https://github.com/ahujasid/mcp-for-blender",
-        "canonical": "https://github.com/ahujasid/mcp-for-blender",
-        "messageText": "🔥 با این ۲۰ ریپوی اوپن‌سورس می‌تونی ایجنتت رو به استودیو سه‌بعدی وصل کنی؛ مدل‌سازی، CAD، اسپلَت و دنیای وب\n\nمجموعاً بیش از ۳۷۴ هزار ست گیت‌هاب ⭐ و هر ۲۰ تا رو امروز چک کردم.\n\nبا ۳ تا شروع کن: Blender MCP، Three.js، TRELLIS 👇\n\n🧱 مدل‌سازی، اسکالپت و CAD\n\n۱. Blender MCP — ایجنتت تو بلندر مدل‌سازی، نورپردازی و رندر می‌کنه (۴۱.۵ هزار ست)\n\n۲. FreeCAD — مدل‌ساز پارامتریک سه‌بعدی CAD، مستقیم با پایتون اسکریپت می‌خوره (۳۷ هزار ست)\n\n۳. OpenSCAD — CAD جامدِ کد-محور برای قطعه و پرینت سه‌بعدی (۱۱ هزار ست)\n\n۴. CadQuery — API تمیز پایتون برای CAD مکانیکی دقیق (۶.۵ هزار ست)\n\n۵. Manifold — موتور سریع هندسه مش برای بولین سه‌بعدیِ بدون نشتی (۲.۵ هزار ست)\n\n✨ متن/عکس به سه‌بعدی و Gaussian Splatting\n\n۶. 3D Gaussian Splatting — بازسازی صحنه سه‌بعدی فوتورئال و ریل‌تایم (۲۴.۸ هزار ست)\n\n۷. Hunyuan3D-2 — ساخت اسِت سه‌بعدی تکسچردار با رزولوشن بالا، اوپن‌سورس (۱۶.۱ هزار ست)\n\n۸. TRELLIS — ساخت مش و اسپلَت سه‌بعدی ساخت‌یافته، از مایکروسافت (۱۴.۷ هزار ست)\n\n۹. nerfstudio — استودیوی ماژولار آموزش صحنه‌های عصبی سه‌بعدی (۱۲.۴ هزار ست)\n\n۱۰. TripoSR — از یه عکس، مش سه‌بعدی در کمتر از یه ثانیه (۷.۸ هزار ست)\n\n🌐 دنیای سه‌بعدی وب و شیدر\n\n۱۱. Three.js — دنیای سه‌بعدی، نور و شیدر تو یه فایل HTML (۱۲۲.۷ هزار ست)\n\n۱۲. SuperSplat — ادیتور و نمایشگر اسپلَت سه‌بعدی تو مرورگر (۱۰.۹ هزار ست)\n\n۱۳. model-viewer — کامپوننت آماده نمایش سه‌بعدی و AR تو وب، از گوگل (۸.۵ هزار ست)\n\n۱۴. gsplat — رستریزر شتاب‌گرفته با CUDA برای Gaussian Splatting سریع (۶.۱ هزار ست)\n\n۱۵. Lygia — کتابخونه شیدر GLSL و WGSL کراس‌پلتفرم برای متریال سه‌بعدی (۳.۷ هزار ست)\n\n🧑 انسان دیجیتال، مش و پایپ‌لاین سه‌بعدی\n\n۱۶. LivePortrait — انیمیشن حالت چهره و …",
-        "leadPostUrl": "https://t.me/codecloude/2735",
-        "published": "2026-12-26T09:38:38+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/RDWO3iilysREbGhTf70eeD_sk5wkrqeWiUt4cdDA1mv01bt83Rctn0CV-R6CJEFdM9gqGeAKS57--S5FEriktqptJ6GbfYS_qgGFHJQwxgzAHP6tFu6HscF-8pXp4AJxBpHWa9cohGZjVtoNRA48ob2ahWL85q57XtPVSE1fLZReC9s_FoEEic1vLf9cUQPJkM5HjC9Hx46sqrtZHw5_42GwgVM_D8ZNaLqVQntZ15h4VXXq4u08eDILh05uVcRoUb_8Tsjopew3JIFJgrwTiRZWLY11ZXpQBGsWqSmRFoH6iUd3sVXpzMhHdZP78M3XFyWwtCnLFLCAct1zZ9nK-g.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 0.9,
-        "aiHint": true,
-        "aiCentral": false,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/ahujasid/mcp-for-blender",
-          "https://github.com/FreeCAD/FreeCAD",
-          "https://github.com/openscad/openscad",
-          "https://github.com/CadQuery/cadquery",
-          "https://github.com/elalish/manifold",
-          "https://github.com/graphdeco-inria/gaussian-splatting",
-          "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
-          "https://github.com/microsoft/TRELLIS",
-          "https://github.com/nerfstudio-project/nerfstudio",
-          "https://github.com/VAST-AI-Research/TripoSR",
-          "https://github.com/mrdoob/three.js",
-          "https://github.com/playcanvas/supersplat",
-          "https://github.com/google/model-viewer",
-          "https://github.com/nerfstudio-project/gsplat",
-          "https://github.com/patriciogonzalezvivo/lygia",
-          "https://github.com/KlingAIResearch/LivePortrait",
-          "https://github.com/isl-org/Open3D",
-          "https://github.com/cnr-isti-vclab/meshlab",
-          "https://github.com/TencentARC/InstantMesh",
-          "https://github.com/mikedh/trimesh",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude",
-          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:587c68a1307478c2",
-          "title:7aa7e3336702c3f8"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2735,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:6cd86eead6df6077": {
@@ -37593,11 +37446,33 @@
     },
     "2026-12-26T23:00+03:30": {
       "at": "2026-12-26T19:31:28.842Z",
-      "status": "empty",
-      "reason": "all_candidates_rejected",
-      "cost": 0.00135674,
-      "tokens": 9519,
-      "posts": []
+      "status": "review",
+      "reason": "quiet_hours",
+      "cost": 0.0019894224,
+      "tokens": 29915,
+      "posts": [
+        {
+          "title": "گالری AI Edge گوگل؛ اجرای مدل‌های زبانی روی گوشی",
+          "category": "tools",
+          "status": "review",
+          "messageId": null,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/23-00",
+          "model": "DeepSeek-V4-Flash",
+          "cost": 0.0003938312,
+          "tokens": 10625,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-26T20:43:09.770Z"
+        }
+      ],
+      "category": "tools",
+      "title": "گالری AI Edge گوگل؛ اجرای مدل‌های زبانی روی گوشی",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-26/23-00",
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "qa": "43/43"
     }
   },
   "published": [
@@ -43838,89 +43713,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9383,
-      "last_at": "2026-12-26T18:43:11+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "last_id": 9384,
+      "last_at": "2026-12-26T19:57:51+00:00",
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "ai_farshad": {
       "last_id": 6739,
       "last_at": "2026-12-26T19:17:58+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "Mohammad_zammani": {
       "last_id": 7465,
       "last_at": "2026-12-26T19:01:18+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "techiin_ir": {
-      "last_id": 21189,
-      "last_at": "2026-12-25T09:53:56+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "last_id": 21191,
+      "last_at": "2026-12-25T10:30:34+00:00",
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "mgh_mobin": {
       "last_id": 611,
       "last_at": "2026-12-26T08:20:57+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "asrnovin_ir": {
-      "last_id": 11721,
-      "last_at": "2026-12-26T16:40:10+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "last_id": 11723,
+      "last_at": "2026-12-26T19:51:02+00:00",
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "codecloude": {
       "last_id": 2737,
       "last_at": "2026-12-26T16:40:36+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "dunijet_ai": {
       "last_id": 2752,
       "last_at": "2026-12-26T15:11:53+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "marketing_aida": {
       "last_id": 122,
       "last_at": "2026-12-26T12:04:55+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "MatinSenPaii": {
       "last_id": 6165,
       "last_at": "2026-12-26T18:47:00+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     },
     "thenimaonAI": {
       "last_id": 761,
       "last_at": "2026-12-26T07:29:58+00:00",
-      "checked_at": "2026-12-26T19:31:02.348Z"
+      "checked_at": "2026-12-26T20:42:38.552Z"
     }
   },
   "offerReviews": [
@@ -47631,6 +47506,30 @@
       "slot": "2026-12-26T23:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-27|tg-techiin|https://t.me/techiin_ir/21191",
+      "date": "2026-12-27",
+      "at": "2026-12-26T20:42:38.552Z",
+      "source": "tg-techiin",
+      "title": "✅ مایکروسافت چت هکرها با ایجنت‌های هوش مصنوعی رو منتشر کرد",
+      "url": "https://t.me/techiin_ir/21191",
+      "reason": "denied_link",
+      "slot": "2026-12-26T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-27|tg-mgh-mobin|https://github.com/google-ai-edge/gallery",
+      "date": "2026-12-27",
+      "at": "2026-12-26T20:42:38.552Z",
+      "source": "tg-mgh-mobin",
+      "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "reason": "quiet_hours",
+      "slot": "2026-12-26T23:00+03:30",
+      "kind": "tool",
+      "mainEligible": true
     }
   ],
   "educationReviews": [
