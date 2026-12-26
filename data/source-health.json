@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T19:31:06.138Z",
+  "updatedAt": "2026-12-26T05:01:50.902Z",
   "lastStatusDate": "2026-12-25",
   "lastStatusAt": "2026-12-25T19:24:17.111Z",
   "sources": {
@@ -1967,8 +1967,8 @@
       "type": "discovered_feed",
       "dynamic": true,
       "protected": false,
-      "status": "probation",
-      "reason": "new_source",
+      "status": "quarantined",
+      "reason": "trial_expired",
       "score": 0.5,
       "negativeRate": 0,
       "counts": {
@@ -1981,11 +1981,11 @@
       },
       "rejectReasons": {},
       "lastEventAt": "",
-      "since": "2026-12-12T05:01:04.768Z",
+      "since": "2026-12-26T05:01:39.275Z",
       "trialStart": "2026-12-12T05:01:04.768Z",
       "trialUntil": "2026-12-26T05:01:04.768Z",
-      "cooldownUntil": "",
-      "decidedAt": "2026-12-12T05:01:04.768Z"
+      "cooldownUntil": "2027-01-25T05:01:39.275Z",
+      "decidedAt": "2026-12-26T05:01:39.275Z"
     },
     "auto-aialphabet-ir-5623f2": {
       "name": "aialphabet.ir",
@@ -2043,6 +2043,13 @@
       "from": "",
       "to": "probation",
       "reason": "new_source"
+    },
+    {
+      "at": "2026-12-26T05:01:39.275Z",
+      "source": "auto-projectzero-google-500039",
+      "from": "probation",
+      "to": "quarantined",
+      "reason": "trial_expired"
     }
   ]
 }
