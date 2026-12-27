@@ -1,0 +1,182 @@
+RUN 52141645859 | send/main | slot auto | 2026-12-27T17:01:08Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-27T20:30+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 2/31 | models 2/24 | security 0/11 | business 1/11
+DAILY 1/11
+DIVERSITY_TARGET models | slot 20:30
+DEFERRED_POOL 25
+  DEFERRED source_consecutive | try 0/3 | Study finds AI chatbots abandon safe medical advice when users push back
+  DEFERRED category_consecutive | try 0/3 | 🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن!
+  DEFERRED source_daily | try 0/3 | Don't push ChatGPT and other chatbots too hard on medical advice, study warns
+  DEFERRED source_daily | try 0/3 | AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half
+  DEFERRED source_daily | try 0/3 | Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all
+SOURCE_DISCOVERY already_ran date=2026-12-27 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=229 nodate=0 nonai=1 dup=6 dup_other=0 kept=53 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=330 pending=25 leads=6 nolink=1 nonai=1 denied=0 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1098,review:0 delivered=1098 window=30d
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT عصر نوین | AminiYT | 🔴 بازم اکانت اشتراکیت لیمیت شده؟! | 696 chars
+  REVIEW_ITEM id=2b6696f49f message=1083
+  REVIEW_REQUIRED reason=denied_link sent=1083
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-9846b1aa
+REVIEW_DRAFT ArchiveTell | یه بازی رانندگی سه‌بعدی که مستقیم توی مرورگر اجرا می‌شه، بدون نصب. | 432 chars
+  REVIEW_ITEM id=93d6825b0a message=1084
+  REVIEW_REQUIRED reason=denied_link sent=1084
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-f1dd0e6a
+  REVIEW_ITEM id=720c0eab64 message=1085
+  REVIEW_REQUIRED reason=no_link sent=1085
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-07ecaed3
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | ویندوز + لینوکس + اندروید هر سه در یک سیستم عامل
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=1086 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-education/education.txt
+RELEVANCE candidates=49 kept=25 dropped=24
+  SKIP_NOT_AI TechCrunch | Asia-Pacific ends 2026 on high cyber alert
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI Product Hunt | Learning Loop Lab
+  SKIP_NOT_AI Product Hunt | T3 Code v0.1.18
+  SKIP_NOT_AI Product Hunt | KineForge Walker
+  SKIP_NOT_AI Product Hunt | ElevenLabs Voice Design v4
+  SKIP_NOT_AI Simon Willison - Prompt Injection | How I build and release Datasette plugins (Datasette Advent Day 25)
+  SKIP_NOT_AI arXiv | Strongly Language-Centric Causal World Models
+  SKIP_NOT_AI ... +16 more
+DIVERSITY target=models queue=3 fresh=9 deferred=25 rejected=source_consecutive:16,category_consecutive:11
+  DIVERSITY_QUEUE tools:آموزش هوش مصنوعی | ابزار و پرامپت | tools:Product Hunt | tools:ArchiveTell
+QUEUE_SKIPPED 30
+  QUEUE_SKIP source_consecutive | The Decoder | Don't push ChatGPT and other chatbots too hard on medical advice, study warns
+  QUEUE_SKIP source_consecutive | The Decoder | AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half
+  QUEUE_SKIP source_consecutive | The Decoder | Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all
+  QUEUE_SKIP source_consecutive | The Decoder | Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less
+  QUEUE_SKIP source_consecutive | The Decoder | Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact
+  QUEUE_SKIP source_consecutive | The Decoder | FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use
+  QUEUE_SKIP source_consecutive | The Decoder | Nvidia's open-source nano-code2video agent turns code into editable 3D scenes
+  QUEUE_SKIP source_consecutive | The Decoder | Dutch court orders Meta to stop selling its AI smart glasses immediately
+  QUEUE_SKIP source_consecutive | The Decoder | OpenAI explains how your personal data shapes what ChatGPT finds on the web
+  QUEUE_SKIP source_consecutive | The Decoder | New text models aim to fool AI detectors into thinking a human wrote the text
+  QUEUE_SKIP ... +20 more
+QUEUE_HELD 7
+  QUEUE_HOLD source_consecutive | The Decoder | AI models think GPT-6.2 Astra is hilarious, humans don't
+  QUEUE_HOLD category_consecutive | Google DeepMind Blog | Dedicated cryptanalysis safeguards for Gemini
+  QUEUE_HOLD source_consecutive | The Decoder | "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts
+  QUEUE_HOLD category_consecutive | Simon Willison - Prompt Injection | Endings and Beginnings
+  QUEUE_HOLD source_consecutive | The Decoder | OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem
+  QUEUE_HOLD source_consecutive | The Decoder | Tencent's Hy World 3 turns text or images into editable 3D worlds
+  QUEUE_HOLD source_consecutive | The Decoder | Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows
+ATTEMPT 1/3 | deferred 0/3 آموزش هوش مصنوعی | ابزار و پرامپت | 🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن! | 3.3h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image telegram_media
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=b15e6ae55e message=1087
+  REVIEW_REQUIRED reason=model_skip sent=1087
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-b90ad452
+  MODEL_SKIP no_source | ورودی فقط یک پرامپت بدون منبع قابل بررسی، تاریخ انتشار معتبر یا جزئیات خبری مشخص است و منبع اصلی در دسترس نیست.
+ATTEMPT 2/3 | deferred 0/3 Product Hunt | Google Stitch Skills | 14.7h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 325 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا اطلاعات قابل ردیابی درباره قابلیت‌ها یا کارکرد ندارد.
+ATTEMPT 3/3 ArchiveTell | در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار | 1.5h
+  TOOL_LINK candidate https://github.com/anomalyco/bloodshot | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 20s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 45s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=8bd0697616 message=1088
+  REVIEW_REQUIRED reason=model_skip sent=1088
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-191931ad
+  MODEL_SKIP thin | ورودی فقط یک مخزن گیت‌هاب با توضیحات فنی نصب است و خبر مشخصی ندارد.
+RESULT EMPTY attempts=6 reviews=5 deferred=30 | cost $0.001996 | tokens 47541
+  EMPTY_ATTEMPT review reason=denied_link | 🔴 بازم اکانت اشتراکیت لیمیت شده؟!
+  EMPTY_ATTEMPT review reason=denied_link | یه بازی رانندگی سه‌بعدی که مستقیم توی مرورگر اجرا می‌شه، بدون نصب.
+  EMPTY_ATTEMPT review reason=no_link | یه سوپرکامپیوتر و توکن نامحدود Model 7 بهم بدن فوق‌العاده میشه
+  EMPTY_ATTEMPT review reason=model_skip | پرامپت
+  EMPTY_ATTEMPT model_skip reason=ورودی فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا اطلاعات قابل ردیابی درباره قابلیت‌ها یا کارکرد ندارد. | Google Stitch Skills
+  EMPTY_ATTEMPT review reason=model_skip | GitHub - anomalyco/bloodshot: A code-first film studio written in Blood
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-27T17:04:32Z
+# گزارش روزانه 2026-12-27 (یکشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 1 از 11
+- وضعیت اسلات‌ها: خالی 4، ارسال‌شده 1
+
+## آمار روز
+- پست ارسال‌شده: 1 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 3 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 10
+- اسلات‌های خالی: 4
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.009701
+- توکن: 160976
+- میانگین هر پست ارسال‌شده: $0.009701
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 2 | 31 | 29 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 0 | 11 | 11 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 5 | 77 | 72 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 |  | خالی | — | $0.001516 | 19028 |  |
+| 11:30 |  | خالی | — | $0.001898 | 38484 |  |
+| 14:00 |  | خالی | — | $0.002765 | 45843 |  |
+| 17:00 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.001526 | 10080 | مدل‌های هوش مصنوعی بدون کد منبع، نرم‌افزار می‌سازند |
+| 20:30 |  | خالی | — | $0.001996 | 47541 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 17
+- دلایل: لینک خارجی این پست پذیرفته نشد 9، در ساعات آرام پیدا شد 1، از رصد آفر پیدا شد 2، مدل این مورد را رد کرد 3، جزئیات ابزار کامل نشد 1، لینک قابل استفاده ندارد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 3 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 30
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-27.md
+SOURCE_STATUS 2026-12-27T17:04:32Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-27.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — یکشنبه ۶ دی ۱۴۰۵
+پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 4 | کل امروز: 1
+صف بازبینی: 224 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 30
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+تغییرهای ۳۰ ساعت اخیر:
+• projectzero.google: آزمایشی ← کنارگذاشته (trial_expired)
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52141645859
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
