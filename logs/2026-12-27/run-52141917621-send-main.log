@@ -1,4 +1,4 @@
-RUN 52141645859 | send/main | slot auto | 2026-12-27T17:01:08Z
+RUN 52141917621 | send/main | slot auto | 2026-12-27T17:05:03Z
 RUN_ARGS --send --max-candidates 8
 SLOT 2026-12-27T20:30+03:30 | WEEK 2026-12-26 | MODE SEND
 QUOTA tools 2/31 | models 2/24 | security 0/11 | business 1/11
@@ -20,23 +20,23 @@ POLICY_STATE saved
 COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=229 nodate=0 nonai=1 dup=6 dup_other=0 kept=53 errors=1
   FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
 TELEGRAM channels=17 posts=330 pending=25 leads=6 nolink=1 nonai=1 denied=0 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
-MEMORY lanes=main:1098,review:0 delivered=1098 window=30d
+MEMORY lanes=main:1092,review:0 delivered=1092 window=30d
 REVIEW_LEADS 3 separate_from_main=yes cap=none
 REVIEW_DRAFT عصر نوین | AminiYT | 🔴 بازم اکانت اشتراکیت لیمیت شده؟! | 696 chars
-  REVIEW_ITEM id=2b6696f49f message=1083
-  REVIEW_REQUIRED reason=denied_link sent=1083
+  REVIEW_ITEM id=221c27507a message=1089
+  REVIEW_REQUIRED reason=denied_link sent=1089
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-9846b1aa
 REVIEW_DRAFT ArchiveTell | یه بازی رانندگی سه‌بعدی که مستقیم توی مرورگر اجرا می‌شه، بدون نصب. | 432 chars
-  REVIEW_ITEM id=93d6825b0a message=1084
-  REVIEW_REQUIRED reason=denied_link sent=1084
+  REVIEW_ITEM id=c8f1680d59 message=1090
+  REVIEW_REQUIRED reason=denied_link sent=1090
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-f1dd0e6a
-  REVIEW_ITEM id=720c0eab64 message=1085
-  REVIEW_REQUIRED reason=no_link sent=1085
+  REVIEW_ITEM id=787df01d4e message=1091
+  REVIEW_REQUIRED reason=no_link sent=1091
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-07ecaed3
 TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
   EDU_LEAD asrnovin_ir | education | ویندوز + لینوکس + اندروید هر سه در یک سیستم عامل
   EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
-  EDU_REVIEW leads=1 sent=1 ids=1086 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-education/education.txt
+  EDU_REVIEW leads=1 sent=1 ids=1092 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-education/education.txt
 RELEVANCE candidates=49 kept=25 dropped=24
   SKIP_NOT_AI TechCrunch | Asia-Pacific ends 2026 on high cyber alert
   SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
@@ -67,43 +67,43 @@ QUEUE_HELD 7
   QUEUE_HOLD source_consecutive | The Decoder | "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts
   QUEUE_HOLD category_consecutive | Simon Willison - Prompt Injection | Endings and Beginnings
   QUEUE_HOLD source_consecutive | The Decoder | OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem
-  QUEUE_HOLD source_consecutive | The Decoder | Tencent's Hy World 3 turns text or images into editable 3D worlds
   QUEUE_HOLD source_consecutive | The Decoder | Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows
+  QUEUE_HOLD source_consecutive | The Decoder | Tencent's Hy World 3 turns text or images into editable 3D worlds
 ATTEMPT 1/3 | deferred 0/3 آموزش هوش مصنوعی | ابزار و پرامپت | 🧠 گزارش MRI رو به یک اینفوگرافیک پزشکی قابل‌فهم تبدیل کن! | 3.3h
   TOOL_LINK candidate none | source fallback
   MODEL DeepSeek-V4-Flash | image telegram_media
   WRITER primary model=DeepSeek-V4-Flash
-  REVIEW_ITEM id=b15e6ae55e message=1087
-  REVIEW_REQUIRED reason=model_skip sent=1087
+  REVIEW_ITEM id=f9137f32ad message=1093
+  REVIEW_REQUIRED reason=model_skip sent=1093
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-b90ad452
-  MODEL_SKIP no_source | ورودی فقط یک پرامپت بدون منبع قابل بررسی، تاریخ انتشار معتبر یا جزئیات خبری مشخص است و منبع اصلی در دسترس نیست.
+  MODEL_SKIP no_source | منبع فقط یک صفحه telegra.ph بدون نام نویسنده یا رسانه معتبر است و ماهیت خبر (پرامپت) را نمی‌توان راستی‌آزمایی کرد.
 ATTEMPT 2/3 | deferred 0/3 Product Hunt | Google Stitch Skills | 14.7h
   FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
   FETCH_TEXT_FALLBACK 325 chars
   TOOL_LINK candidate none | source fallback
   MODEL DeepSeek-V4-Flash | image no_image
   WRITER primary model=DeepSeek-V4-Flash
-  MODEL_SKIP thin | ورودی فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا اطلاعات قابل ردیابی درباره قابلیت‌ها یا کارکرد ندارد.
-ATTEMPT 3/3 ArchiveTell | در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار | 1.5h
+  MODEL_SKIP thin | ورودی فقط یک جمله تبلیغاتی کوتاه است و هیچ جزئیات، عدد یا اطلاعات قابل استخراجی درباره قابلیت‌ها، دسترسی یا کاربرد ابزار
+ATTEMPT 3/3 ArchiveTell | در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار | 1.6h
   TOOL_LINK candidate https://github.com/anomalyco/bloodshot | score 100
   MODEL DeepSeek-V4-Flash | image allowed
   retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
   retry in 20s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
   retry in 45s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
   WRITER primary model=DeepSeek-V4-Flash
-  REVIEW_ITEM id=8bd0697616 message=1088
-  REVIEW_REQUIRED reason=model_skip sent=1088
-  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-27/20-30-191931ad
-  MODEL_SKIP thin | ورودی فقط یک مخزن گیت‌هاب با توضیحات فنی نصب است و خبر مشخصی ندارد.
-RESULT EMPTY attempts=6 reviews=5 deferred=30 | cost $0.001996 | tokens 47541
+  BODY_TRIM
+  QUOTE_TRIM
+  REVIEW_SEND_FAILED TELEGRAM_REQUEST_FAILED | pending kept
+  QA_FAILED ai_relevance | score 41/43
+RESULT EMPTY attempts=6 reviews=4 deferred=30 | cost $0.000979 | tokens 48170
   EMPTY_ATTEMPT review reason=denied_link | 🔴 بازم اکانت اشتراکیت لیمیت شده؟!
   EMPTY_ATTEMPT review reason=denied_link | یه بازی رانندگی سه‌بعدی که مستقیم توی مرورگر اجرا می‌شه، بدون نصب.
   EMPTY_ATTEMPT review reason=no_link | یه سوپرکامپیوتر و توکن نامحدود Model 7 بهم بدن فوق‌العاده میشه
   EMPTY_ATTEMPT review reason=model_skip | پرامپت
-  EMPTY_ATTEMPT model_skip reason=ورودی فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا اطلاعات قابل ردیابی درباره قابلیت‌ها یا کارکرد ندارد. | Google Stitch Skills
-  EMPTY_ATTEMPT review reason=model_skip | GitHub - anomalyco/bloodshot: A code-first film studio written in Blood
+  EMPTY_ATTEMPT model_skip reason=ورودی فقط یک جمله تبلیغاتی کوتاه است و هیچ جزئیات، عدد یا اطلاعات قابل استخراجی درباره قابلیت‌ها، دسترسی یا کاربرد ابزار ندارد. | Google Stitch Skills
+  EMPTY_ATTEMPT review_queued reason=tool_incomplete | GitHub - anomalyco/bloodshot: A code-first film studio written in Blood
 NOTHING_WAS_SENT
-DAILY_REPORT 2026-12-27T17:04:32Z
+DAILY_REPORT 2026-12-27T17:07:10Z
 # گزارش روزانه 2026-12-27 (یکشنبه)
 
 ## ارسال و سقف روز
@@ -120,9 +120,9 @@ DAILY_REPORT 2026-12-27T17:04:32Z
 - دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1
 
 ## هزینه
-- هزینه مدل: $0.009701
-- توکن: 160976
-- میانگین هر پست ارسال‌شده: $0.009701
+- هزینه مدل: $0.008683
+- توکن: 161605
+- میانگین هر پست ارسال‌شده: $0.008683
 
 ## سهمیه هفتگی (هفته 2026-12-26)
 | دسته | مصرف | سهمیه | باقی‌مانده |
@@ -140,23 +140,24 @@ DAILY_REPORT 2026-12-27T17:04:32Z
 | 11:30 |  | خالی | — | $0.001898 | 38484 |  |
 | 14:00 |  | خالی | — | $0.002765 | 45843 |  |
 | 17:00 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.001526 | 10080 | مدل‌های هوش مصنوعی بدون کد منبع، نرم‌افزار می‌سازند |
-| 20:30 |  | خالی | — | $0.001996 | 47541 |  |
+| 20:30 |  | خالی | — | $0.000979 | 48170 |  |
 
 ## بازبینی
-- کپی‌های بازبینی امروز: 17
-- دلایل: لینک خارجی این پست پذیرفته نشد 9، در ساعات آرام پیدا شد 1، از رصد آفر پیدا شد 2، مدل این مورد را رد کرد 3، جزئیات ابزار کامل نشد 1، لینک قابل استفاده ندارد 1
+- کپی‌های بازبینی امروز: 16
+- دلایل: لینک خارجی این پست پذیرفته نشد 9، در ساعات آرام پیدا شد 1، از رصد آفر پیدا شد 2، مدل این مورد را رد کرد 2، جزئیات ابزار کامل نشد 1، لینک قابل استفاده ندارد 1
 - واجد شرایط کانال اصلی: 1
 - آموزش‌های بازبینی امروز: 3 (بدون سقف)
+- در انتظار ارسال به بازبینی: 1
 
 ## صف تعویق
 - در انتظار: 30
 REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-27.md
-SOURCE_STATUS 2026-12-27T17:04:32Z
+SOURCE_STATUS 2026-12-27T17:07:10Z
 STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-27.md
 STATUS_CARD_BEGIN
 📊 وضعیت رادار — یکشنبه ۶ دی ۱۴۰۵
 پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 4 | کل امروز: 1
-صف بازبینی: 224 کارت
+صف بازبینی: 223 کارت
 امروز: 0 رد | 0 بازنویسی
 صف تعویق: 30
 منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
@@ -177,6 +178,6 @@ STATUS_CARD_BEGIN
 منابع حفاظت‌شده: 14
 
 گزارش اجرا:
-https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52141645859
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52141917621
 STATUS_CARD_END
 STATUS_SKIP reason=before_22
