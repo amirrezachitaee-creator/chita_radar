@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T17:07:10.146Z",
+  "updatedAt": "2026-12-27T19:31:41.571Z",
   "seen": {
     "url:5f4c3786768de877": {
       "at": "2026-11-27T19:31:46.417Z",
@@ -25329,22 +25329,40 @@
       "url": "https://www.producthunt.com/products/stitch-by-google"
     },
     "url:191931ad2fcb2b31": {
-      "at": "2026-12-27T17:07:10.121Z",
-      "decision": "review_pending",
-      "reason": "tool_incomplete:review_send_failed",
+      "at": "2026-12-27T19:31:00.419Z",
+      "decision": "review",
+      "reason": "tool_incomplete",
       "category": "",
-      "slot": "2026-12-27T20:30+03:30",
-      "title": "در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار",
+      "slot": "2026-12-27T23:00+03:30",
+      "title": "GitHub - anomalyco/bloodshot: A code-first film studio written in Blood",
       "url": "https://github.com/anomalyco/bloodshot"
     },
     "title:809677cf392391c3": {
-      "at": "2026-12-27T17:07:10.121Z",
-      "decision": "review_pending",
-      "reason": "tool_incomplete:review_send_failed",
+      "at": "2026-12-27T19:31:00.419Z",
+      "decision": "review",
+      "reason": "tool_incomplete",
       "category": "",
-      "slot": "2026-12-27T20:30+03:30",
-      "title": "در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار",
+      "slot": "2026-12-27T23:00+03:30",
+      "title": "GitHub - anomalyco/bloodshot: A code-first film studio written in Blood",
       "url": "https://github.com/anomalyco/bloodshot"
+    },
+    "url:c342217317bff1db": {
+      "at": "2026-12-27T19:31:41.546Z",
+      "decision": "review",
+      "reason": "qa_failed",
+      "category": "",
+      "slot": "2026-12-27T23:00+03:30",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+    },
+    "title:b0d0ffcb030de0bb": {
+      "at": "2026-12-27T19:31:41.546Z",
+      "decision": "review",
+      "reason": "qa_failed",
+      "category": "",
+      "slot": "2026-12-27T23:00+03:30",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
     }
   },
   "deferred": {
@@ -25647,420 +25665,6 @@
         "leadKind": ""
       }
     },
-    "defer:url:069067158b6c6cff": {
-      "id": "defer:url:069067158b6c6cff",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:069067158b6c6cff",
-        "title:f0a169596a6df2de"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41454v1",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-        "link": "https://arxiv.org/abs/2612.41454v1",
-        "canonical": "https://arxiv.org/abs/2612.41454v1",
-        "published": "2026-12-24T18:59:52Z",
-        "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41454v1",
-        "images": [],
-        "ageHours": 42.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:069067158b6c6cff",
-          "title:f0a169596a6df2de"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:1c3f3c7a3e46f021": {
-      "id": "defer:url:1c3f3c7a3e46f021",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:1c3f3c7a3e46f021",
-        "title:a421ab6b59da64a5"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41423v1",
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-        "link": "https://arxiv.org/abs/2612.41423v1",
-        "canonical": "https://arxiv.org/abs/2612.41423v1",
-        "published": "2026-12-24T18:54:27Z",
-        "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41423v1",
-        "images": [],
-        "ageHours": 42.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:1c3f3c7a3e46f021",
-          "title:a421ab6b59da64a5"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:46c7cc2a346a8b7b": {
-      "id": "defer:url:46c7cc2a346a8b7b",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:46c7cc2a346a8b7b",
-        "title:497950b50b729ed4"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41432v1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-        "link": "https://arxiv.org/abs/2612.41432v1",
-        "canonical": "https://arxiv.org/abs/2612.41432v1",
-        "published": "2026-12-24T18:56:31Z",
-        "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41432v1",
-        "images": [],
-        "ageHours": 42.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:46c7cc2a346a8b7b",
-          "title:497950b50b729ed4"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:f2d3beb8f80b4ce6": {
-      "id": "defer:url:f2d3beb8f80b4ce6",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:f2d3beb8f80b4ce6",
-        "title:6ca85d04ba3a8d8e"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41428v1",
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-        "link": "https://arxiv.org/abs/2612.41428v1",
-        "canonical": "https://arxiv.org/abs/2612.41428v1",
-        "published": "2026-12-24T18:55:17Z",
-        "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41428v1",
-        "images": [],
-        "ageHours": 42.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:f2d3beb8f80b4ce6",
-          "title:6ca85d04ba3a8d8e"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:67437041ba2463b0": {
-      "id": "defer:url:67437041ba2463b0",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:67437041ba2463b0",
-        "title:de58eb3cdef91f6f"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41437v1",
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-        "link": "https://arxiv.org/abs/2612.41437v1",
-        "canonical": "https://arxiv.org/abs/2612.41437v1",
-        "published": "2026-12-24T18:58:11Z",
-        "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41437v1",
-        "images": [],
-        "ageHours": 42.6,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:67437041ba2463b0",
-          "title:de58eb3cdef91f6f"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:a3b0e67adbc6cb6e": {
-      "id": "defer:url:a3b0e67adbc6cb6e",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:a3b0e67adbc6cb6e",
-        "title:a487e6a0d1548995"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41408v1",
-      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-        "link": "https://arxiv.org/abs/2612.41408v1",
-        "canonical": "https://arxiv.org/abs/2612.41408v1",
-        "published": "2026-12-24T18:43:56Z",
-        "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41408v1",
-        "images": [],
-        "ageHours": 42.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a3b0e67adbc6cb6e",
-          "title:a487e6a0d1548995"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d48c05d215a6e186": {
-      "id": "defer:url:d48c05d215a6e186",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:d48c05d215a6e186",
-        "title:eba6a8df17a0b8a7"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41406v1",
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-        "link": "https://arxiv.org/abs/2612.41406v1",
-        "canonical": "https://arxiv.org/abs/2612.41406v1",
-        "published": "2026-12-24T18:43:14Z",
-        "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41406v1",
-        "images": [],
-        "ageHours": 42.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d48c05d215a6e186",
-          "title:eba6a8df17a0b8a7"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:ffe826bc166c8349": {
-      "id": "defer:url:ffe826bc166c8349",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:ffe826bc166c8349",
-        "title:f9eb2c2d24234e3b"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41397v1",
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-        "link": "https://arxiv.org/abs/2612.41397v1",
-        "canonical": "https://arxiv.org/abs/2612.41397v1",
-        "published": "2026-12-24T18:37:23Z",
-        "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41397v1",
-        "images": [],
-        "ageHours": 42.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:ffe826bc166c8349",
-          "title:f9eb2c2d24234e3b"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:b0c7c14d7f6f4254": {
-      "id": "defer:url:b0c7c14d7f6f4254",
-      "at": "2026-12-26T13:31:48.264Z",
-      "firstAt": "2026-12-26T13:31:48.264Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:b0c7c14d7f6f4254",
-        "title:545b8fe26cc486ed"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.41392v1",
-      "title": "Waterproof River: An AI Tutor for Waterproof",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Waterproof River: An AI Tutor for Waterproof",
-        "link": "https://arxiv.org/abs/2612.41392v1",
-        "canonical": "https://arxiv.org/abs/2612.41392v1",
-        "published": "2026-12-24T18:33:29Z",
-        "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.41392v1",
-        "images": [],
-        "ageHours": 43,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:b0c7c14d7f6f4254",
-          "title:545b8fe26cc486ed"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:e30efa5d93f9c04e": {
       "id": "defer:url:e30efa5d93f9c04e",
       "at": "2026-12-26T17:02:05.649Z",
@@ -26357,54 +25961,6 @@
         "keys": [
           "url:d949575f7100b691",
           "title:5eb0a4aacf7cd11c"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:c342217317bff1db": {
-      "id": "defer:url:c342217317bff1db",
-      "at": "2026-12-26T19:31:22.772Z",
-      "firstAt": "2026-12-26T19:31:22.772Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:c342217317bff1db",
-        "title:b0d0ffcb030de0bb"
-      ],
-      "canonical": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "candidate": {
-        "sourceId": "techcrunch",
-        "sourceName": "TechCrunch",
-        "sourceType": "news",
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "canonical": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-        "published": "Sat, 26 Dec 2026 18:25:12 +0000",
-        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-        "messageText": "",
-        "leadPostUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "images": [],
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "business",
-          "tools",
-          "models"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:c342217317bff1db",
-          "title:b0d0ffcb030de0bb"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26798,6 +26354,56 @@
         "keys": [
           "url:fe56395a3374045f",
           "title:411c120eac6f5a84"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:bc302e82ef75be11": {
+      "id": "defer:url:bc302e82ef75be11",
+      "at": "2026-12-27T19:31:19.834Z",
+      "firstAt": "2026-12-27T19:31:19.834Z",
+      "attempts": 0,
+      "reason": "source_consecutive",
+      "reasons": [
+        "source_consecutive"
+      ],
+      "keys": [
+        "url:bc302e82ef75be11",
+        "title:a2900f415749936d"
+      ],
+      "canonical": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "canonical": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+        "published": "Sun, 27 Dec 2026 18:35:03 +0000",
+        "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png"
+        ],
+        "ageHours": 0.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:bc302e82ef75be11",
+          "title:a2900f415749936d"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -36421,6 +36027,14 @@
       "cost": 0.000978796,
       "tokens": 48170,
       "posts": []
+    },
+    "2026-12-27T23:00+03:30": {
+      "at": "2026-12-27T19:31:41.567Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0022785504,
+      "tokens": 33992,
+      "posts": []
     }
   },
   "published": [
@@ -42679,89 +42293,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9391,
-      "last_at": "2026-12-27T15:30:59+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 9395,
+      "last_at": "2026-12-27T19:30:50+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "ai_farshad": {
-      "last_id": 6743,
-      "last_at": "2026-12-27T15:32:56+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 6745,
+      "last_at": "2026-12-27T19:17:22+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7468,
-      "last_at": "2026-12-27T12:22:21+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 7469,
+      "last_at": "2026-12-27T18:34:36+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "techiin_ir": {
-      "last_id": 21197,
-      "last_at": "2026-12-25T16:42:51+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 21200,
+      "last_at": "2026-12-25T19:36:07+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "mgh_mobin": {
-      "last_id": 611,
-      "last_at": "2026-12-26T08:20:57+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 612,
+      "last_at": "2026-12-27T18:02:54+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "asrnovin_ir": {
       "last_id": 11728,
       "last_at": "2026-12-27T16:46:15+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "codecloude": {
       "last_id": 2740,
       "last_at": "2026-12-27T11:06:13+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "dunijet_ai": {
       "last_id": 2753,
       "last_at": "2026-12-27T09:08:02+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "marketing_aida": {
-      "last_id": 124,
-      "last_at": "2026-12-27T08:02:45+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "last_id": 125,
+      "last_at": "2026-12-27T18:43:34+00:00",
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "MatinSenPaii": {
       "last_id": 6171,
       "last_at": "2026-12-27T14:03:35+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     },
     "thenimaonAI": {
       "last_id": 762,
       "last_at": "2026-12-27T06:10:19+00:00",
-      "checked_at": "2026-12-27T17:05:04.039Z"
+      "checked_at": "2026-12-27T19:30:59.716Z"
     }
   },
   "offerReviews": [
@@ -46352,6 +45966,30 @@
       "slot": "2026-12-27T20:30+03:30",
       "kind": "tool",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-27|tg-archive-tell|https://github.com/anomalyco/bloodshot",
+      "date": "2026-12-27",
+      "at": "2026-12-27T19:30:59.716Z",
+      "source": "tg-archive-tell",
+      "title": "GitHub - anomalyco/bloodshot: A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "reason": "tool_incomplete",
+      "slot": "2026-12-27T23:00+03:30",
+      "kind": "tool",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-27|techcrunch|https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "date": "2026-12-27",
+      "at": "2026-12-27T19:30:59.716Z",
+      "source": "techcrunch",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "reason": "qa_failed",
+      "slot": "2026-12-27T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -46671,47 +46309,7 @@
       "at": "2026-12-27T17:05:04.039Z"
     }
   ],
-  "reviewPending": {
-    "2026-12-27|tg-archive-tell|https://github.com/anomalyco/bloodshot": {
-      "id": "2026-12-27|tg-archive-tell|https://github.com/anomalyco/bloodshot",
-      "source": "tg-archive-tell",
-      "sourceName": "ArchiveTell",
-      "sourceType": "telegram_channel",
-      "title": "GitHub - anomalyco/bloodshot: A code-first film studio written in Blood",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "reason": "tool_incomplete",
-      "kind": "tool",
-      "mainEligible": false,
-      "needsLinkApproval": false,
-      "slot": "2026-12-27T20:30+03:30",
-      "at": "2026-12-27T17:05:04.039Z",
-      "publishedAt": "2026-12-27T15:30:59.000Z",
-      "keys": [
-        "url:191931ad2fcb2b31",
-        "title:809677cf392391c3"
-      ],
-      "leadPostUrl": "https://t.me/ArchiveTell/9391",
-      "messageText": "در توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار مورد توجه قرار گرفته است. این زبان در گیت‌هاب، تنها در عرض یک روز، بیش از 13 هزار ستاره کسب کرده است.\n\nدر واقع، Blood یک نسخه سریع‌تر از Rust است که با سینتکسی ساده‌تر، بخشی از کارهای پیچیده را خودکار می‌کند. این زبان برای برنامه‌ها، بازی‌ها، سرورها و سرویس‌ها مناسب است.\n\nتاکنون، یک مرورگر و یک استودیو فیلم‌سازی برای هوش مصنوعی با استفاده از این زبان توسعه داده شده است. در این استودیو، ترکیباتی از نرم‌افزارهایی مانند After Effects، Final Cut Pro و Blender به کار رفته است. ویدئویی که درباره خود زبان ساخته شده، با استفاده از همین استودیو تولید شده است.\n\nاز معایب آن می‌توان به این اشاره کرد که این زبان هنوز در مراحل اولیه توسعه قرار دارد و در حال حاضر در نسخه 0.0.23 است. همچنین، سینتکس آن قبل از انتشار نسخه 1.0 تغییر خواهد کرد. علاوه بر این، هنوز هیچ بررسی امنیتی برای این زبان انجام نشده است.\n\nانتقال پروژه‌های قدیمی به این زبان هنوز زود است، اما می‌توانید آن را در اینجا تست کنید.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤19🔥1😎1",
-      "relatedLinks": [
-        "https://blood-lang.org/",
-        "https://github.com/anomalyco/bloodshot",
-        "https://github.com/anomalyco/blood"
-      ],
-      "images": [],
-      "imageUrl": "https://opengraph.githubassets.com/f50eff190f24360159a5a48f53af04718e9b73091eb0688cbdb1aadbe6dc1e6d/anomalyco/bloodshot",
-      "benchmark": false,
-      "toolHint": true,
-      "offerHint": false,
-      "rumorHint": false,
-      "policy": false,
-      "post": null,
-      "expiry": null,
-      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\nدر توییتر، یک زبان برنامه‌نویسی جدید به نام Blood که توسط توسعه‌دهندگان OpenCode ساخته شده، بسیار مورد توجه قرار گرفته است. این زبان در گیت‌هاب، تنها در عرض یک روز، بیش از 13 هزار ستاره کسب کرده است. در واقع، Blood یک نسخه سریع‌تر از Rust است که با سینتکسی ساده‌تر، بخشی از کارهای پیچیده را خودکار می‌کند. این زبان برای برنامه‌ها، بازی‌ها، سرورها و سرویس‌ها مناسب است.\n\nکانال سرنخ: ArchiveTell\nلینک منبع: https://github.com/anomalyco/bloodshot\nپست تلگرام: https://t.me/ArchiveTell/9391\nلینک داخل پست: https://blood-lang.org/\nلینک داخل پست: https://github.com/anomalyco/blood\nدلیل بازبینی: جزئیات ابزار کامل نشد\nتاریخ انتشار: یکشنبه ۶ دی ۱۴۰۵\n\nچی را چک کنی؟\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n• نام دقیق ابزار و لینک استفاده را با صفحهٔ رسمی مقایسه کن.\n• لینک‌های داخل پست منبع را باز کن؛ اگر خبر را تأیید نمی‌کنند، پست را نفرست.\n\nبررسی کیفیت پاس نشد: ai_relevance\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
-      "html": "",
-      "attempts": 1,
-      "queuedAt": "2026-12-27T17:05:04.039Z"
-    }
-  },
+  "reviewPending": {},
   "offerWatch": {
     "lastDate": "2026-12-27",
     "at": "2026-12-27T05:01:09.120Z",
