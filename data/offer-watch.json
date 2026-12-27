@@ -2,100 +2,100 @@
   "version": 1,
   "targets": {
     "perq": {
-      "hash": "ac17a6c1951e0c70",
-      "chars": 150565,
+      "hash": "bb9f8cb7e33b3384",
+      "chars": 152478,
       "url": "https://perq.sh/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "ai-free": {
-      "hash": "bd6c00a16663d9bf",
+      "hash": "6a0a9ecbd8e13312",
       "chars": 37834,
       "url": "https://aifree.dev/free-api-credits",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "free-llm-api-hub": {
       "hash": "8e2b54502c040864",
       "chars": 43896,
       "url": "https://raw.githubusercontent.com/pacocartones/free-llm-api-hub/main/collections/no-credit-card.md",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "free-inference": {
-      "hash": "6d2c3582a656fd2c",
-      "chars": 6568,
+      "hash": "7ebb9fc9df4258ed",
+      "chars": 6569,
       "url": "https://www.freeinference.dev/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "google-ai-studio": {
       "hash": "bc76b790be6997a3",
       "chars": 60,
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "openrouter": {
-      "hash": "dbc3f695a5e80f59",
+      "hash": "91c8f2426d6b9cc6",
       "chars": 3979,
       "url": "https://openrouter.ai/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "cloudflare-workers-ai": {
       "hash": "b5abcb3628cf3e47",
       "chars": 5491,
       "url": "https://developers.cloudflare.com/workers-ai/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "zai": {
       "hash": "722894aa38d6e3f6",
       "chars": 99785,
       "url": "https://docs.z.ai/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "deepgram": {
       "hash": "599a1da8237ac45a",
       "chars": 6600,
       "url": "https://deepgram.com/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "jina-ai": {
-      "hash": "4090b1556918edce",
+      "hash": "e8369eee7fb48e5d",
       "chars": 11342,
       "url": "https://jina.ai/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "huggingface": {
-      "hash": "1250567a2b778589",
+      "hash": "d73e29b055ecd567",
       "chars": 4669,
       "url": "https://huggingface.co/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "nvidia-build": {
       "hash": "69847827658aa7ee",
       "chars": 1381,
       "url": "https://build.nvidia.com/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "qoder": {
-      "hash": "5682ff7492a8a6e0",
+      "hash": "4a9b5b982ec9999f",
       "chars": 11031,
       "url": "https://docs.qoder.com/events/100credits",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "cline": {
       "hash": "307c308e8dab1a11",
       "chars": 3169,
       "url": "https://cline.bot/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "elevenlabs": {
       "hash": "c772f9f39ebdb50a",
       "chars": 12220,
       "url": "https://elevenlabs.io/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     },
     "ollama": {
-      "hash": "96eca66e69e30e15",
+      "hash": "77087213b744f508",
       "chars": 2876,
       "url": "https://ollama.com/",
-      "fetched_at": "2026-12-26T05:01:39.275Z"
+      "fetched_at": "2026-12-27T05:01:09.120Z"
     }
   },
   "seen": {
@@ -966,7 +966,21 @@
       "status": "review",
       "reason": "source_not_official",
       "source": "change"
+    },
+    "0e1b72e7f55a98f7": {
+      "vendor": "perq",
+      "first_seen": "2026-12-27T05:01:09.120Z",
+      "status": "review",
+      "reason": "source_not_official",
+      "source": "change"
+    },
+    "49b1e10cc52fa646": {
+      "vendor": "qoder",
+      "first_seen": "2026-12-27T05:01:09.120Z",
+      "status": "review",
+      "reason": "expiry_missing",
+      "source": "change"
     }
   },
-  "updated_at": "2026-12-26T05:01:39.275Z"
+  "updated_at": "2026-12-27T05:01:09.120Z"
 }
