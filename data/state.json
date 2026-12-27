@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T11:31:06.435Z",
+  "updatedAt": "2026-12-27T13:31:42.353Z",
   "seen": {
     "url:7d93e4d36ae3018c": {
       "at": "2026-11-27T13:31:19.442Z",
@@ -25327,59 +25327,63 @@
       "slot": "2026-12-27T14:00+03:30",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+    },
+    "url:806ff7b7d228530e": {
+      "at": "2026-12-27T13:31:19.749Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "گوگل احتمالاً روی نسخه‌های جدیدتری از مدل‌های Gemini 4 کار می‌کنه.",
+      "url": "https://t.me/Mohammad_zammani/7468"
+    },
+    "title:a5cc91df10c1942d": {
+      "at": "2026-12-27T13:31:19.749Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "گوگل احتمالاً روی نسخه‌های جدیدتری از مدل‌های Gemini 4 کار می‌کنه.",
+      "url": "https://t.me/Mohammad_zammani/7468"
+    },
+    "url:509cb998587792d7": {
+      "at": "2026-12-27T13:31:22.018Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "😎 یک برداشت، دو تا فرشاد! | ترکیب بلندر و هوش مصنوعی",
+      "url": "https://t.me/ai_farshad/6742"
+    },
+    "title:4810324ca246ae2c": {
+      "at": "2026-12-27T13:31:22.018Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "😎 یک برداشت، دو تا فرشاد! | ترکیب بلندر و هوش مصنوعی",
+      "url": "https://t.me/ai_farshad/6742"
+    },
+    "url:33390194fdec42c5": {
+      "at": "2026-12-27T13:31:42.348Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+      "benchmark": false
+    },
+    "title:4c03bf92a419ad4c": {
+      "at": "2026-12-27T13:31:42.348Z",
+      "decision": "publish",
+      "category": "models",
+      "slot": "2026-12-27T17:00+03:30",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:8293cdb683db2d09": {
-      "id": "defer:url:8293cdb683db2d09",
-      "at": "2026-12-24T12:00:08.488Z",
-      "firstAt": "2026-12-24T12:00:08.488Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:8293cdb683db2d09",
-        "title:03eab62514c262e4"
-      ],
-      "canonical": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-        "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-        "canonical": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
-        "published": "Thu, 24 Dec 2026 11:46:27 +0000",
-        "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
-        ],
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:8293cdb683db2d09",
-          "title:03eab62514c262e4"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ff5b40b3e41cf568": {
       "id": "defer:url:ff5b40b3e41cf568",
       "at": "2026-12-26T10:31:50.224Z",
@@ -25840,56 +25844,6 @@
         "keys": [
           "url:a2a30f44b2f04145",
           "title:5781a0a986f8ea47"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:33390194fdec42c5": {
-      "id": "defer:url:33390194fdec42c5",
-      "at": "2026-12-26T10:31:20.934Z",
-      "firstAt": "2026-12-26T10:31:20.934Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:33390194fdec42c5",
-        "title:4c03bf92a419ad4c"
-      ],
-      "canonical": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Researchers test AI agents on cloning popular open-source software without source code",
-        "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-        "canonical": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
-        "published": "Sat, 26 Dec 2026 08:12:33 +0000",
-        "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg"
-        ],
-        "ageHours": 2.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:33390194fdec42c5",
-          "title:4c03bf92a419ad4c"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -36396,6 +36350,37 @@
       "cost": 0.0027652184,
       "tokens": 45843,
       "posts": []
+    },
+    "2026-12-27T17:00+03:30": {
+      "at": "2026-12-27T13:31:42.348Z",
+      "status": "sent",
+      "category": "models",
+      "title": "مدل‌های هوش مصنوعی بدون کد منبع، نرم‌افزار می‌سازند",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-27/17-00",
+      "messageId": 372,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.00152558,
+      "tokens": 10080,
+      "qa": "43/43",
+      "posts": [
+        {
+          "title": "مدل‌های هوش مصنوعی بدون کد منبع، نرم‌افزار می‌سازند",
+          "category": "models",
+          "status": "sent",
+          "messageId": 372,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-27/17-00",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.00152558,
+          "tokens": 10080,
+          "qa": "43/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-27T13:31:42.348Z"
+        }
+      ]
     }
   },
   "published": [
@@ -42632,93 +42617,111 @@
       "sourceTitle": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch",
       "sourceText": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federa",
       "at": "2026-12-26T17:03:46.284Z"
+    },
+    {
+      "week": "2026-12-26",
+      "slot": "2026-12-27T17:00+03:30",
+      "category": "models",
+      "kind": "news",
+      "title": "مدل‌های هوش مصنوعی بدون کد منبع، نرم‌افزار می‌سازند",
+      "why": "این یعنی مدل‌های پیشرو می‌تونن از روی رفتار یک نرم‌افزار، نسخه‌ای بسازن که بیشتر کارهای اصلی رو انجام می‌ده؛ قدمی مهم به سمت توسعه خودکار نرم‌افزار.",
+      "dedupe_key": "programbench-pro-ai-agent-cloning",
+      "post_key": "2026-12-27/17-00/1",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "sourceTitle": "Researchers test AI agents on cloning popular open-source software without source code",
+      "sourceText": "AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch. They could experiment with the original software, but they had no access to the source code or even a list of features.\nOf the 11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark, Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested. GPT-6 Astra , Claude Opus 5.5 , and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent.\nPrices are in USD before tax. You may be charged in your local currency.",
+      "at": "2026-12-27T13:31:42.349Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
       "last_id": 9387,
       "last_at": "2026-12-27T08:23:01+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "ai_farshad": {
-      "last_id": 6741,
-      "last_at": "2026-12-27T10:32:34+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "last_id": 6742,
+      "last_at": "2026-12-27T12:56:39+00:00",
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7467,
-      "last_at": "2026-12-27T08:18:06+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "last_id": 7468,
+      "last_at": "2026-12-27T12:22:21+00:00",
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "techiin_ir": {
-      "last_id": 21195,
-      "last_at": "2026-12-25T14:34:18+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "last_id": 21196,
+      "last_at": "2026-12-25T15:32:17+00:00",
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "mgh_mobin": {
       "last_id": 611,
       "last_at": "2026-12-26T08:20:57+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "asrnovin_ir": {
       "last_id": 11726,
       "last_at": "2026-12-27T08:43:09+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "codecloude": {
       "last_id": 2740,
       "last_at": "2026-12-27T11:06:13+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "dunijet_ai": {
       "last_id": 2753,
       "last_at": "2026-12-27T09:08:02+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "marketing_aida": {
       "last_id": 124,
       "last_at": "2026-12-27T08:02:45+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "miladxtalks": {
       "last_id": 276,
       "last_at": "2026-12-22T15:00:55+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "MatinSenPaii": {
       "last_id": 6168,
       "last_at": "2026-12-27T08:03:43+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     },
     "thenimaonAI": {
       "last_id": 762,
       "last_at": "2026-12-27T06:10:19+00:00",
-      "checked_at": "2026-12-27T11:29:53.696Z"
+      "checked_at": "2026-12-27T13:30:59.274Z"
     }
   },
   "offerReviews": [
@@ -46696,6 +46699,13 @@
       "url": "https://www.youtube.com/watch?v=ojJr03ZyrPo",
       "slot": "2026-12-27T08:30+03:30",
       "at": "2026-12-27T05:01:09.120Z"
+    },
+    {
+      "source": "tg-ai-farshad",
+      "title": "😎 یک برداشت، دو تا فرشاد! | ترکیب بلندر و هوش مصنوعی",
+      "url": "https://t.me/ai_farshad/6742",
+      "slot": "2026-12-27T17:00+03:30",
+      "at": "2026-12-27T13:30:59.274Z"
     }
   ],
   "reviewPending": {},
