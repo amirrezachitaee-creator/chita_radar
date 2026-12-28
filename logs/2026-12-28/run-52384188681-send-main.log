@@ -1,0 +1,136 @@
+RUN 52384188681 | send/main | slot auto | 2026-12-28T20:58:38Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-28T23:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 4/31 | models 3/24 | security 2/11 | business 1/11
+DAILY 5/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 22
+  DEFERRED category_consecutive | try 0/3 | 🔥 تیر خلاص open ai به claude , از این به بعد با خود آیفون، اپلیکیشن
+  DEFERRED category_consecutive | try 0/3 | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  DEFERRED category_consecutive | try 0/3 | How Hinge is courting an AI-wary Gen Z
+  DEFERRED source_daily | try 0/3 | Vague prompts are holding your AI coding agent back, new benchmark shows
+  DEFERRED category_consecutive | try 0/3 | 💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.
+DEFERRED_BENCHMARK 1 lane=benchmark
+  DEFERRED_BENCHMARK source_daily | expires 70h | Vague prompts are holding your AI coding agent back, new benchmark shows
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY candidates=4 | aialphabet.ir,claude.com,projectzero.google,telegra.ph
+SOURCE_DISCOVERY found=1 attempts=6 errors=5
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  SOURCE_DISCOVERY_ERROR claude.com HTTP 404 <!DOCTYPE html><html id="__next_error__"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+SOURCE_DISCOVERY skipped aialphabet.ir reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=236 nodate=0 nonai=0 dup=13 dup_other=0 kept=36 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=333 pending=24 leads=3 nolink=1 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1092,review:0 delivered=1092 window=30d
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT Code.Cloud | کـــد کلاد | 🙂مدل ویدیوساز ۴۸۲ میلیارد پارامتری MAGI-2 متن‌باز شد! شرکت Sand AI رسماً وزن‌های مدل پایه و | 485 chars
+  REVIEW_ITEM id=6189cc31bf message=1113
+  REVIEW_REQUIRED reason=denied_link sent=1113
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/23-00-d4218320
+  REVIEW_ITEM id=17854fad28 message=1114
+  REVIEW_REQUIRED reason=no_link sent=1114
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/23-00-65844edb
+RELEVANCE candidates=34 kept=14 dropped=20
+  SKIP_NOT_AI TechCrunch | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI TechCrunch | Talk softly and carry a smart ring? Six dictation gadgets for the new year
+  SKIP_NOT_AI The Record | University of Arizona delays classes after cyberattack
+  SKIP_NOT_AI The Record | Cyberattack disrupts access to hundreds of scientific journals
+  SKIP_NOT_AI The Record | Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees
+  SKIP_NOT_AI The Record | Coinbase confirms security incident after $84 million stolen on Christmas Day
+  SKIP_NOT_AI TechCrunch | The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI ... +12 more
+DIVERSITY target=tools queue=1 fresh=3 deferred=22 rejected=source_daily:16,category_daily:1,category_consecutive:6
+  DIVERSITY_QUEUE models:TechCrunch
+QUEUE_SKIPPED 24
+  QUEUE_SKIP category_consecutive | Code.Cloud | کـــد کلاد | 🔥 تیر خلاص open ai به claude , از این به بعد با خود آیفون، اپلیکیشن
+  QUEUE_SKIP category_consecutive | ArchiveTell | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  QUEUE_SKIP category_consecutive | TechCrunch | How Hinge is courting an AI-wary Gen Z
+  QUEUE_SKIP source_daily | The Decoder | Vague prompts are holding your AI coding agent back, new benchmark shows
+  QUEUE_SKIP category_consecutive | ArchiveTell | 💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.
+  QUEUE_SKIP category_consecutive | آموزش هوش مصنوعی | ابزار و پرامپت | 🤖 نمی‌دونی برای انجام کارت باید از
+  QUEUE_SKIP source_daily | The Decoder | Anthropic faces criticism over hidden data collection in Claude apps
+  QUEUE_SKIP source_daily | The Decoder | Users could be liable for what AI agents do, even when they have little control over them
+  QUEUE_SKIP category_daily | Ars Technica AI | 2026 was the year that AI changed security forever
+  QUEUE_SKIP source_daily | هوش مصنوعی | محمد زمانی | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟
+  QUEUE_SKIP ... +14 more
+QUEUE_HELD 1
+  QUEUE_HOLD category_consecutive | Code.Cloud | کـــد کلاد | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+ATTEMPT 1/1 TechCrunch | Can a word-guessing game keep AI under control? | 12.1h
+  TOOL_LINK candidate https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=chatgpt.com | score 10
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | خبر اصلی درباره معیار perplexity برای سنجش سرعت توسعه مدل‌های هوش مصنوعی است و لینک استفاده به مقاله Anthropic درباره ان
+RESULT EMPTY attempts=3 reviews=2 deferred=24 | cost $0.000739 | tokens 21986
+  EMPTY_ATTEMPT review reason=denied_link | 🙂مدل ویدیوساز ۴۸۲ میلیارد پارامتری MAGI-2 متن‌باز شد! شرکت Sand AI رسماً وزن‌های مدل پایه و
+  EMPTY_ATTEMPT review reason=no_link | هوش مصنوعی به من این امکانو داد
+  EMPTY_ATTEMPT model_skip reason=خبر اصلی درباره معیار perplexity برای سنجش سرعت توسعه مدل‌های هوش مصنوعی است و لینک استفاده به مقاله Anthropic درباره اندازه‌گیری قابلیت‌هاست که با موضوع خبر همخوانی ندارد. | Can a word-guessing game keep AI under control?
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-28T20:59:09Z
+# گزارش روزانه 2026-12-29 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 0 از 11
+
+## آمار روز
+- پست ارسال‌شده: 0 از 11
+- آفر: ارسال‌شده 0 | بازبینی 0
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 0
+- اسلات‌های خالی: 0
+
+## هزینه
+- هزینه مدل: امروز اجرایی ثبت نشده است.
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 4 | 31 | 27 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 10 | 77 | 67 |
+
+## اسلات‌های امروز
+- اسلاتی ثبت نشده است.
+
+## بازبینی
+- کپی‌های بازبینی امروز: 2
+- دلایل: لینک خارجی این پست پذیرفته نشد 1، لینک قابل استفاده ندارد 1
+
+## صف تعویق
+- در انتظار: 24
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-29.md
+SOURCE_STATUS 2026-12-28T20:59:09Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-29.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۸ دی ۱۴۰۵
+پست امروز: 0 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 0
+صف بازبینی: 246 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 24
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52384188681
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
