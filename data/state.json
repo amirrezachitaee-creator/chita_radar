@@ -1,79 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T17:04:59.600Z",
+  "updatedAt": "2026-12-28T19:31:36.709Z",
   "seen": {
-    "url:8d3f5a4e99b2cec5": {
-      "at": "2026-11-28T17:02:07.854Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "✴️ کره شمالی هم ChatGPT مخصوص خودش رو ساخت",
-      "url": "https://t.me/techiin_ir/20873"
-    },
-    "title:37701fdb5151d179": {
-      "at": "2026-11-28T17:02:07.854Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "✴️ کره شمالی هم ChatGPT مخصوص خودش رو ساخت",
-      "url": "https://t.me/techiin_ir/20873"
-    },
-    "url:9685432920849ecf": {
-      "at": "2026-11-28T17:04:12.066Z",
-      "decision": "qa_failed",
-      "reason": "category_fresh",
-      "category": "tools",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "datasette-charts 0.3a0",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts"
-    },
-    "title:203ad1979be7034f": {
-      "at": "2026-11-28T17:04:12.066Z",
-      "decision": "qa_failed",
-      "reason": "category_fresh",
-      "category": "tools",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "datasette-charts 0.3a0",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts"
-    },
-    "url:3daf9c389bad927c": {
-      "at": "2026-11-28T17:05:01.881Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,category_fresh",
-      "category": "models",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
-      "url": "https://arxiv.org/abs/2611.34862v1"
-    },
-    "title:b1ed14e8a68afd55": {
-      "at": "2026-11-28T17:05:01.881Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance,category_fresh",
-      "category": "models",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
-      "url": "https://arxiv.org/abs/2611.34862v1"
-    },
-    "url:c7527920934bd8d9": {
-      "at": "2026-11-28T17:05:32.815Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "Gemini-4-Carbon tops The Gamefeel Benchmark with 47.54 overall",
-      "url": "https://github.com/kodasdream/gamefeel-benchmark/commit/75843ec3377504aa4809e733d6e1edf5d6d52b77",
-      "benchmark": true
-    },
-    "title:e62a4176481fb3b7": {
-      "at": "2026-11-28T17:05:32.815Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "Gemini-4-Carbon tops The Gamefeel Benchmark with 47.54 overall",
-      "url": "https://github.com/kodasdream/gamefeel-benchmark/commit/75843ec3377504aa4809e733d6e1edf5d6d52b77",
-      "benchmark": true
-    },
     "url:71f1ed1bf586b75a": {
       "at": "2026-11-28T19:31:10.514Z",
       "decision": "review",
@@ -25417,60 +25345,63 @@
       "slot": "2026-12-28T20:30+03:30",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"
+    },
+    "url:57b0df053f867710": {
+      "at": "2026-12-28T19:31:15.298Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "تلگرام این مدل تبدیل گفتار به متن رو که جدیدا تو اپش اومده رو متن باز",
+      "url": "http://github.com/dkaraush/tinyasr"
+    },
+    "title:2aa2550c625c099b": {
+      "at": "2026-12-28T19:31:15.298Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "تلگرام این مدل تبدیل گفتار به متن رو که جدیدا تو اپش اومده رو متن باز",
+      "url": "http://github.com/dkaraush/tinyasr"
+    },
+    "url:7e063177022c08f7": {
+      "at": "2026-12-28T19:31:16.329Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "انتخاب سطح تفکر ChatGPT در سال 2036 🤣",
+      "url": "https://t.me/ArchiveTell/9417"
+    },
+    "title:94ca21ac3b09c128": {
+      "at": "2026-12-28T19:31:16.329Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "انتخاب سطح تفکر ChatGPT در سال 2036 🤣",
+      "url": "https://t.me/ArchiveTell/9417"
+    },
+    "url:6639ef35cd3c208e": {
+      "at": "2026-12-28T19:31:20.354Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "🔥مدل Kimi K3.2 Flash اکنون در API شرکت Kimi فعال شده است و دارای پنجره متن",
+      "url": "https://t.me/ArchiveTell/9410"
+    },
+    "title:39d4465bc06b650d": {
+      "at": "2026-12-28T19:31:20.354Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T23:00+03:30",
+      "title": "🔥مدل Kimi K3.2 Flash اکنون در API شرکت Kimi فعال شده است و دارای پنجره متن",
+      "url": "https://t.me/ArchiveTell/9410"
     }
   },
   "deferred": {
-    "defer:url:a2a30f44b2f04145": {
-      "id": "defer:url:a2a30f44b2f04145",
-      "at": "2026-12-25T19:31:26.844Z",
-      "firstAt": "2026-12-25T19:31:26.844Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:a2a30f44b2f04145",
-        "title:5781a0a986f8ea47"
-      ],
-      "canonical": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-        "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-        "canonical": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
-        "published": "Fri, 25 Dec 2026 18:45:28 +0000",
-        "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-        "images": [
-          "http://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4",
-          "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png"
-        ],
-        "ageHours": 0.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:a2a30f44b2f04145",
-          "title:5781a0a986f8ea47"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:ef62696d98ddda90": {
       "id": "defer:url:ef62696d98ddda90",
       "at": "2026-12-26T17:02:05.649Z",
@@ -25975,9 +25906,9 @@
     },
     "defer:url:20ffc8394e1413d4": {
       "id": "defer:url:20ffc8394e1413d4",
-      "at": "2026-12-28T17:04:56.133Z",
+      "at": "2026-12-28T19:31:36.687Z",
       "firstAt": "2026-12-28T08:03:55.516Z",
-      "attempts": 2,
+      "attempts": 3,
       "reason": "category_daily_cap",
       "reasons": [
         "category_consecutive",
@@ -26022,7 +25953,7 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:20ffc8394e1413d4",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "detail": "security"
@@ -26289,6 +26220,463 @@
         "keys": [
           "url:5e983ce21c6d0b6c",
           "title:71e6c4480b9853b3"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:d4285b2346fc2545": {
+      "id": "defer:url:d4285b2346fc2545",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:d4285b2346fc2545",
+        "title:2fa7fbe4267b5fd2"
+      ],
+      "canonical": "https://github.com/cziberpv/second-seat",
+      "title": "تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی",
+        "link": "https://github.com/cziberpv/second-seat",
+        "canonical": "https://github.com/cziberpv/second-seat",
+        "messageText": "تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی کند، اما نمی‌خواست برای خرید یک کامپیوتر دیگر هزینه زیادی بپردازد (که قابل درک است) 😆\n\nاو با استفاده از یک مدل هوش مصنوعی، یک ابزار رایگان به نام Second Seat را ایجاد کرد که از قابلیت‌های داخلی ویندوز 11 استفاده می‌کند:\n\n— هر بازیکن دارای مانیتور، ماوس، کیبورد، صدا و حساب کاربری جداگانه است؛\n— هر دو از یک کارت گرافیک استفاده می‌کنند؛\n— نیازی به تغییر فایل‌های سیستمی ندارد؛\n— در کارت گرافیک RTX 3080 Ti، این ابزار نرخ فریم 87 فریم در ثانیه را در رزولوشن 2K ارائه می‌دهد.\n\nاین ابزار روی نسخه جدید Windows 11 Pro تست شده است.\n\n✴️ گیت‌هاب پروژه\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n😁13👍3🤯1🫡1🗿1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9418",
+        "published": "2026-12-28T19:24:06+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/cziberpv/second-seat"
+        ],
+        "offerHint": true,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:d4285b2346fc2545",
+          "title:2fa7fbe4267b5fd2"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9418,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:7160d989c9c62d11": {
+      "id": "defer:url:7160d989c9c62d11",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:7160d989c9c62d11",
+        "title:dd04769a7dfae49a"
+      ],
+      "canonical": "https://chatgpt.com/codex",
+      "title": "🔥 تیر خلاص open ai به claude , از این به بعد با خود آیفون، اپلیکیشن",
+      "candidate": {
+        "sourceId": "tg-codecloude",
+        "sourceName": "Code.Cloud | کـــد کلاد",
+        "sourceType": "telegram_channel",
+        "title": "🔥 تیر خلاص open ai به claude , از این به بعد با خود آیفون، اپلیکیشن",
+        "link": "https://chatgpt.com/codex",
+        "canonical": "https://chatgpt.com/codex",
+        "messageText": "🔥 تیر خلاص open ai به claude , از این به بعد با خود آیفون، اپلیکیشن آیفون بسازید!\n\nاوپن‌ای‌آی قابلیت جدیدی به Codex Cloud اضافه کرده که امکان ساخت و پیش‌نمایش تعاملی اپلیکیشن‌های iOS رو مستقیماً از گوشی یا کامپیوتر فراهم می‌کنه.\n\n↳ ساخت اپلیکیشن با دستورات متنی\n↳ پشتیبانی از اپلیکیشن‌های iPhone و iPad\n↳ پیش‌نمایش زنده و تعاملی کنار محیط چت\n↳ اعمال تغییرات و اصلاح رابط کاربری در لحظه\n↳ پردازش در زیرساخت ابری اوپن‌ای‌آی\n↳ بدون نیاز به نصب Xcode برای ساخت و پیش‌نمایش\n\nاین قابلیت برای کاربران اشتراک‌های Plus، Pro و Business ارائه شده.\n\nبرای شروع، وارد Codex بشید، محیط Cloud رو انتخاب کنید و اپلیکیشنی که می‌خواید بسازید رو توضیح بدید.\n\nالبته انتشار نسخه نهایی در App Store همچنان تابع الزامات اپله.\n\n🔗 دسترسی به Codex:\n\n🔗 راهنمای رسمی:\n\n🔗 اطلاعیه رسمی:\n\n😶‍🌫️ www.CodeCloude.ir | کد کلاد\n📱 @codecloude\n💬x.com\n📷instagram\n📺YOUTUBE\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤯1👌1",
+        "leadPostUrl": "https://t.me/codecloude/2743",
+        "published": "2026-12-28T19:29:56+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 0,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://chatgpt.com/codex",
+          "https://learn.chatgpt.com/docs/cloud",
+          "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "http://www.codecloude.ir/",
+          "https://x.com/codecloude",
+          "https://instagram.com/code.cloude",
+          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:7160d989c9c62d11",
+          "title:dd04769a7dfae49a"
+        ],
+        "leadSource": "codecloude",
+        "leadMessageId": 2743,
+        "leadChannelUrl": "https://t.me/codecloude",
+        "sourceFocus": "news",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:dcea11a1bac5edde": {
+      "id": "defer:url:dcea11a1bac5edde",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:dcea11a1bac5edde",
+        "title:66482f15b7c8da2c"
+      ],
+      "canonical": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "candidate": {
+        "sourceId": "techcrunch",
+        "sourceName": "TechCrunch",
+        "sourceType": "news",
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "canonical": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+        "published": "Mon, 28 Dec 2026 19:08:14 +0000",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "messageText": "",
+        "leadPostUrl": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "images": [],
+        "ageHours": 0.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "business",
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:dcea11a1bac5edde",
+          "title:66482f15b7c8da2c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:4bede23b0ac7eb0c": {
+      "id": "defer:url:4bede23b0ac7eb0c",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:4bede23b0ac7eb0c",
+        "title:9ffb2b45da54fbb8"
+      ],
+      "canonical": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "canonical": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+        "published": "Mon, 28 Dec 2026 18:41:12 +0000",
+        "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png"
+        ],
+        "ageHours": 0.8,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:4bede23b0ac7eb0c",
+          "title:9ffb2b45da54fbb8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3ecda264df64dd06": {
+      "id": "defer:url:3ecda264df64dd06",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:3ecda264df64dd06",
+        "title:42eb5717b307aec4"
+      ],
+      "canonical": "https://github.com/clixad/clixad",
+      "title": "💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.",
+      "candidate": {
+        "sourceId": "tg-archive-tell",
+        "sourceName": "ArchiveTell",
+        "sourceType": "telegram_channel",
+        "title": "💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.",
+        "link": "https://github.com/clixad/clixad",
+        "canonical": "https://github.com/clixad/clixad",
+        "messageText": "💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.\n\nبه یک سرویس جالب ترمینالی برخورد کردم. این سرویس تبلیغات ارائه می‌دهد و در ازای آن، دسترسی به مدل‌های زبانی بدون نیاز به کلید و کارت اعتباری فراهم می‌کند.\n\nمدل‌های در دسترس\nClaude Haiku 5.5، DeepSeek V4.1 Flash و چند مدل Gemini Flash\n\nمحدودیت کلی برای هر حساب کاربری: 300,000 اعتبار. اعتبارها دقیقاً در ساعت 00:00 به وقت UTC ریست می‌شوند.\n\nاین میزان اعتبار تا تاریخ 15 ژانویه 2027 ارائه خواهد شد.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤14😍1😎1",
+        "leadPostUrl": "https://t.me/ArchiveTell/9412",
+        "published": "2026-12-28T17:53:01+00:00",
+        "summary": "",
+        "images": [],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 1.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": true,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://github.com/clixad/clixad"
+        ],
+        "offerHint": false,
+        "toolHint": true,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools",
+          "models"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:3ecda264df64dd06",
+          "title:42eb5717b307aec4"
+        ],
+        "leadSource": "ArchiveTell",
+        "leadMessageId": 9412,
+        "leadChannelUrl": "https://t.me/ArchiveTell",
+        "sourceFocus": "tools",
+        "leadKind": "tool_lead",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:dc377bdec044ae51": {
+      "id": "defer:url:dc377bdec044ae51",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:dc377bdec044ae51",
+        "title:168a5d13c7afef1d"
+      ],
+      "canonical": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-28-4",
+      "title": "🤖 نمی‌دونی برای انجام کارت باید از",
+      "candidate": {
+        "sourceId": "tg-ai-farshad",
+        "sourceName": "آموزش هوش مصنوعی | ابزار و پرامپت",
+        "sourceType": "telegram_channel",
+        "title": "🤖 نمی‌دونی برای انجام کارت باید از",
+        "link": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-28-4",
+        "canonical": "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-28-4",
+        "messageText": "🤖 نمی‌دونی برای انجام کارت باید از\nکدوم هوش مصنوعی استفاده کنی؟\n\n💠این پرامپت رو به ChatGPT بده تا بر اساس کاری که می‌خوای انجام بدی، بهترین ابزارهای هوش مصنوعی رو برات پیدا کنه!\n\n💠فقط کافیه بگی چه کاری در نظر داری؛ هوش مصنوعی خودش ابزارهای مناسب رو بررسی و مقایسه می‌کنه و بهترین گزینه رو بهت پیشنهاد می‌ده.\n\n💠 با این پرامپت می‌تونی:\n• بهترین ابزار هوش مصنوعی برای نیازت رو پیدا کنی.\n• ابزارهای رایگان و پولی رو با هم مقایسه کنی.\n• از امکانات و محدودیت‌های هر ابزار مطلع بشی.\n• آموزش ساده و قدم‌به‌قدم استفاده از ابزار رو دریافت کنی.\n• یک پرامپت اختصاصی برای انجام کارت بگیری.\n\n💠دیگه لازم نیست ساعت‌ها دنبال ابزار مناسب بگردی؛ فقط بگو چی می‌خوای، تا هوش مصنوعی بهترین گزینه‌ها رو بهت معرفی کنه!\n\n💠 این پرامپت رو ذخیره کن تا هر زمان به یک ابزار هوش مصنوعی جدید نیاز داشتی، ازش استفاده کنی.\n\nلینک پرامپت مورد نیاز\n\nهمراه ما باشید. 🙏🏻\n\n@ai_farshad\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤6👍2😁2",
+        "leadPostUrl": "https://t.me/ai_farshad/6749",
+        "published": "2026-12-28T17:16:21+00:00",
+        "summary": "",
+        "images": [
+          "https://cdn4.telesco.pe/file/ko8ueIcgZkeYrY-Q9VYP5rE4oTTatDom-wkrwIQIMD_0BJlKYCime0dBW445uDTFbf6ZFg2SwnOMWZv9g2zRo3CZjq7URZvcdDIPm-lOm4J9bHhoBi7UE_HlF5gzVxIE0HGgrvH41gjg1p8nvkfJI501nnQPpYY2XWNM3pl7CSLP7f0CzD7k7HGYZlFzG518RTRjn3WsCsVyrfX0RigU-nEqunxZ4-lpMVfSD8C7wo39jOZVJ-bgTs4w7Nyv3hQD5WjdSZ7lZrvDn7tUCx6uf_J4k5_VVnfgzbAmuXfYcyhGhXMW6qrSgX3dH76piYxd1CWeNfoJYDqooaq6yiQUfQ.jpg"
+        ],
+        "ocr": false,
+        "ocrDiscovery": false,
+        "ageHours": 2.2,
+        "aiHint": true,
+        "aiCentral": true,
+        "titleAi": false,
+        "rumorHint": false,
+        "relatedLinks": [
+          "https://telegra.ph/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-12-28-4"
+        ],
+        "offerHint": false,
+        "toolHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "referral": false,
+        "needsReview": false,
+        "reviewReason": "",
+        "keys": [
+          "url:dc377bdec044ae51",
+          "title:168a5d13c7afef1d"
+        ],
+        "leadSource": "ai_farshad",
+        "leadMessageId": 6749,
+        "leadChannelUrl": "https://t.me/ai_farshad",
+        "sourceFocus": "education",
+        "leadKind": "free_offer",
+        "educationHint": false,
+        "webEducation": false,
+        "officialCourse": false
+      }
+    },
+    "defer:url:30ce7279e661320e": {
+      "id": "defer:url:30ce7279e661320e",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:30ce7279e661320e",
+        "title:5e36b4d7b26ff7a8"
+      ],
+      "canonical": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "canonical": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+        "published": "Mon, 28 Dec 2026 15:38:17 +0000",
+        "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
+        ],
+        "ageHours": 3.9,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "tools",
+        "keys": [
+          "url:30ce7279e661320e",
+          "title:5e36b4d7b26ff7a8"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:41b107a7c7cd12a4": {
+      "id": "defer:url:41b107a7c7cd12a4",
+      "at": "2026-12-28T19:31:20.369Z",
+      "firstAt": "2026-12-28T19:31:20.369Z",
+      "attempts": 0,
+      "reason": "source_daily",
+      "reasons": [
+        "source_daily"
+      ],
+      "keys": [
+        "url:41b107a7c7cd12a4",
+        "title:e1106948ddaf3b75"
+      ],
+      "canonical": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "candidate": {
+        "sourceId": "the-decoder",
+        "sourceName": "The Decoder",
+        "sourceType": "news",
+        "title": "Users could be liable for what AI agents do, even when they have little control over them",
+        "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "canonical": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
+        "published": "Mon, 28 Dec 2026 15:14:57 +0000",
+        "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Decoder .",
+        "messageText": "",
+        "leadPostUrl": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "images": [
+          "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg"
+        ],
+        "ageHours": 4.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models",
+          "business",
+          "tools"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:41b107a7c7cd12a4",
+          "title:e1106948ddaf3b75"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -36067,6 +36455,14 @@
       "cost": 0.0028289632,
       "tokens": 61476,
       "posts": []
+    },
+    "2026-12-28T23:00+03:30": {
+      "at": "2026-12-28T19:31:36.704Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0021660295999999996,
+      "tokens": 31990,
+      "posts": []
     }
   },
   "published": [
@@ -42415,89 +42811,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9408,
-      "last_at": "2026-12-28T16:30:12+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 9418,
+      "last_at": "2026-12-28T19:24:06+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "ai_farshad": {
-      "last_id": 6748,
-      "last_at": "2026-12-28T13:34:16+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 6749,
+      "last_at": "2026-12-28T17:16:21+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "Mohammad_zammani": {
       "last_id": 7475,
       "last_at": "2026-12-28T15:31:17+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "techiin_ir": {
-      "last_id": 21205,
-      "last_at": "2026-12-26T19:48:38+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 21207,
+      "last_at": "2026-12-27T07:34:50+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "mgh_mobin": {
       "last_id": 613,
       "last_at": "2026-12-28T09:52:27+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "asrnovin_ir": {
-      "last_id": 11733,
-      "last_at": "2026-12-28T16:28:51+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 11735,
+      "last_at": "2026-12-28T17:46:34+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "codecloude": {
-      "last_id": 2742,
-      "last_at": "2026-12-28T11:04:55+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 2743,
+      "last_at": "2026-12-28T19:29:56+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "dunijet_ai": {
-      "last_id": 2759,
-      "last_at": "2026-12-28T16:21:42+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 2761,
+      "last_at": "2026-12-28T19:30:21+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "marketing_aida": {
       "last_id": 125,
       "last_at": "2026-12-27T18:43:34+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "MatinSenPaii": {
-      "last_id": 6175,
-      "last_at": "2026-12-28T12:57:16+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "last_id": 6176,
+      "last_at": "2026-12-28T17:52:02+00:00",
+      "checked_at": "2026-12-28T19:30:59.977Z"
     },
     "thenimaonAI": {
       "last_id": 766,
       "last_at": "2026-12-28T10:59:14+00:00",
-      "checked_at": "2026-12-28T17:01:49.613Z"
+      "checked_at": "2026-12-28T19:30:59.977Z"
     }
   },
   "offerReviews": [
@@ -45990,6 +46386,30 @@
       "url": "https://t.me/Mohammad_zammani/7475",
       "reason": "denied_link",
       "slot": "2026-12-28T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-28|tg-archive-tell|https://t.me/ArchiveTell/9417",
+      "date": "2026-12-28",
+      "at": "2026-12-28T19:30:59.977Z",
+      "source": "tg-archive-tell",
+      "title": "انتخاب سطح تفکر ChatGPT در سال 2036 🤣",
+      "url": "https://t.me/ArchiveTell/9417",
+      "reason": "denied_link",
+      "slot": "2026-12-28T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-28|tg-archive-tell|https://t.me/ArchiveTell/9410",
+      "date": "2026-12-28",
+      "at": "2026-12-28T19:30:59.977Z",
+      "source": "tg-archive-tell",
+      "title": "🔥مدل Kimi K3.2 Flash اکنون در API شرکت Kimi فعال شده است و دارای پنجره متن",
+      "url": "https://t.me/ArchiveTell/9410",
+      "reason": "denied_link",
+      "slot": "2026-12-28T23:00+03:30",
       "kind": "post",
       "mainEligible": false
     }
