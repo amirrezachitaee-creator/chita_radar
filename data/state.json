@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T13:46:51.924Z",
+  "updatedAt": "2026-12-28T17:04:59.600Z",
   "seen": {
-    "url:fd2a2e03e82ebd76": {
-      "at": "2026-11-28T13:32:24.108Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-28T17:00+03:30",
-      "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-      "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-      "benchmark": false
-    },
-    "title:833482b28d5e97a2": {
-      "at": "2026-11-28T13:32:24.108Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-28T17:00+03:30",
-      "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-      "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-      "benchmark": false
-    },
-    "url:87aa2ff5337119a0": {
-      "at": "2026-11-28T17:01:38.565Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "🎬 از یک عکس ساده تا یک تیزر فشن در سطح برندهای لوکس!",
-      "url": "https://t.me/ai_farshad/6544"
-    },
-    "title:003b82fd44e25066": {
-      "at": "2026-11-28T17:01:38.565Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "🎬 از یک عکس ساده تا یک تیزر فشن در سطح برندهای لوکس!",
-      "url": "https://t.me/ai_farshad/6544"
-    },
-    "url:2e15be572d017a61": {
-      "at": "2026-11-28T17:01:46.358Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "🤖گوگل قصد داره قابلیت فلش‌کارت‌ها رو تو Gemini Notebook با استفاده از روش تکرار فاصله‌دار (Spaced",
-      "url": "https://t.me/Mohammad_zammani/7294"
-    },
-    "title:db1d8aee9cc9d73f": {
-      "at": "2026-11-28T17:01:46.358Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-28T20:30+03:30",
-      "title": "🤖گوگل قصد داره قابلیت فلش‌کارت‌ها رو تو Gemini Notebook با استفاده از روش تکرار فاصله‌دار (Spaced",
-      "url": "https://t.me/Mohammad_zammani/7294"
-    },
     "url:8d3f5a4e99b2cec5": {
       "at": "2026-11-28T17:02:07.854Z",
       "decision": "review",
@@ -25345,59 +25291,135 @@
       "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
       "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
       "benchmark": false
+    },
+    "url:d188a3c64c77595d": {
+      "at": "2026-12-28T17:02:16.368Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "Computer Use Agent: Build a Docker Sandbox for Desktop Automation",
+      "url": "https://pyimagesearch.com/2026/12/28/computer-use-agent-build-a-docker-sandbox-for-desktop-automation"
+    },
+    "title:83e2b8d01fceb59b": {
+      "at": "2026-12-28T17:02:16.368Z",
+      "decision": "education_lang_skip",
+      "reason": "not_persian",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "Computer Use Agent: Build a Docker Sandbox for Desktop Automation",
+      "url": "https://pyimagesearch.com/2026/12/28/computer-use-agent-build-a-docker-sandbox-for-desktop-automation"
+    },
+    "url:d3a34945ff54aee6": {
+      "at": "2026-12-28T17:02:18.973Z",
+      "decision": "review",
+      "reason": "probation_source",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "صدای فارسی هوش مصنوعی چرا غلط می‌خونه و چطور درستش کنیم",
+      "url": "https://www.aialphabet.ir/zir-o-zebar-persian-tts"
+    },
+    "title:8a50a7949eab8a4d": {
+      "at": "2026-12-28T17:02:18.973Z",
+      "decision": "review",
+      "reason": "probation_source",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "صدای فارسی هوش مصنوعی چرا غلط می‌خونه و چطور درستش کنیم",
+      "url": "https://www.aialphabet.ir/zir-o-zebar-persian-tts"
+    },
+    "url:bfa58f6c697ede50": {
+      "at": "2026-12-28T17:02:23.141Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra یاد گرفته است که متن را بر اساس صدای قلمی که می‌نویسد، بازسازی",
+      "url": "https://t.me/ArchiveTell/9407"
+    },
+    "title:9df72b43cd035c7d": {
+      "at": "2026-12-28T17:02:23.141Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "مدل GPT-6.3 Astra یاد گرفته است که متن را بر اساس صدای قلمی که می‌نویسد، بازسازی",
+      "url": "https://t.me/ArchiveTell/9407"
+    },
+    "url:eae8137d23415b9e": {
+      "at": "2026-12-28T17:04:08.577Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "طبق گزارش فایننشال تایمز، انتظار میره درآمد تبلیغاتی شرکت OpenAI در سال 2027 کل هزینه سرویس‌دهی",
+      "url": "https://t.me/Mohammad_zammani/7475"
+    },
+    "title:bce2ab20c81b8c06": {
+      "at": "2026-12-28T17:04:08.577Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "طبق گزارش فایننشال تایمز، انتظار میره درآمد تبلیغاتی شرکت OpenAI در سال 2027 کل هزینه سرویس‌دهی",
+      "url": "https://t.me/Mohammad_zammani/7475"
+    },
+    "url:aefbd39c66cd3f87": {
+      "at": "2026-12-28T17:04:08.870Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "🪖 ویس‌های طولانی رو به متن و خلاصه تبدیل کن!",
+      "url": "https://t.me/ai_farshad/6748"
+    },
+    "title:08b0acd750669466": {
+      "at": "2026-12-28T17:04:08.870Z",
+      "decision": "education_review",
+      "reason": "education_private",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "🪖 ویس‌های طولانی رو به متن و خلاصه تبدیل کن!",
+      "url": "https://t.me/ai_farshad/6748"
+    },
+    "url:f4b35a30000dec4c": {
+      "at": "2026-12-28T17:04:32.919Z",
+      "decision": "skip",
+      "reason": "unverified",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم",
+      "url": "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts"
+    },
+    "title:18cec92117b99b00": {
+      "at": "2026-12-28T17:04:32.919Z",
+      "decision": "skip",
+      "reason": "unverified",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم",
+      "url": "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts"
+    },
+    "url:2962f1a0774c099d": {
+      "at": "2026-12-28T17:04:59.596Z",
+      "decision": "skip",
+      "reason": "promo",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"
+    },
+    "title:10779a544b4b07c4": {
+      "at": "2026-12-28T17:04:59.596Z",
+      "decision": "skip",
+      "reason": "promo",
+      "category": "",
+      "slot": "2026-12-28T20:30+03:30",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"
     }
   },
   "deferred": {
-    "defer:url:e68e2f2a90e7e514": {
-      "id": "defer:url:e68e2f2a90e7e514",
-      "at": "2026-12-25T17:01:21.994Z",
-      "firstAt": "2026-12-25T17:01:21.994Z",
-      "attempts": 0,
-      "reason": "source_weekly",
-      "reasons": [
-        "source_weekly"
-      ],
-      "keys": [
-        "url:e68e2f2a90e7e514",
-        "title:a61c4a0457c33271"
-      ],
-      "canonical": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-        "canonical": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
-        "published": "Fri, 25 Dec 2026 14:32:20 +0000",
-        "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png"
-        ],
-        "ageHours": 2.5,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:e68e2f2a90e7e514",
-          "title:a61c4a0457c33271"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:a2a30f44b2f04145": {
       "id": "defer:url:a2a30f44b2f04145",
       "at": "2026-12-25T19:31:26.844Z",
@@ -25951,87 +25973,15 @@
         "leadKind": ""
       }
     },
-    "defer:url:f4b35a30000dec4c": {
-      "id": "defer:url:f4b35a30000dec4c",
-      "at": "2026-12-28T10:33:53.396Z",
-      "firstAt": "2026-12-28T08:03:09.753Z",
+    "defer:url:20ffc8394e1413d4": {
+      "id": "defer:url:20ffc8394e1413d4",
+      "at": "2026-12-28T17:04:56.133Z",
+      "firstAt": "2026-12-28T08:03:55.516Z",
       "attempts": 2,
       "reason": "category_daily_cap",
       "reasons": [
         "category_consecutive",
         "category_daily_cap"
-      ],
-      "keys": [
-        "url:f4b35a30000dec4c",
-        "title:18cec92117b99b00"
-      ],
-      "canonical": "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-      "title": "پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم",
-      "candidate": {
-        "sourceId": "tg-dunijet-ai",
-        "sourceName": "دانیجت | Dunijet",
-        "sourceType": "telegram_channel",
-        "title": "پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم",
-        "link": "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-        "canonical": "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-        "messageText": "پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم بدون اینکه حتی یه جمله مضر به داده‌های آموزش اضافه کنن!\n\nروش کارشون ساده بوده؛ فقط کلمه‌ای بی‌خطر مثل «hey» رو به اول بعضی سوال‌های کاربر اضافه کردن و جواب‌ها رو هم دست نزدن. نتیجه این شده که مدل توی شرایط خاص رفتار فریبکارانه یا توصیه پرخطر بده.\n\nیعنی داده تمیز و از منبع معتبر هم می‌تونه برای دستکاری مدل کافی باشه:\n\nthe-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/\n\n@dunijet_ai\n\n🤯4❤2😍1",
-        "leadPostUrl": "https://t.me/dunijet_ai/2754",
-        "published": "2026-12-28T05:36:15+00:00",
-        "summary": "",
-        "images": [
-          "https://cdn4.telesco.pe/file/mKPJpq6WrIcEUXaHBQvExreNsXgEJ5283LRP4jjlGJGCay5R76xsCDuj94Y_ryetuYD1H57INUtjdD3K0rQYEwIfll6PnIrifF1T7rpVyub1yTEyWykPlsmtioU7IYXDyiwXpw7EWhxSA_txNYObaCyE_Fy11Rgit7Tbin3CfGGNav_dULkORQcMT2BAyO8Z9VloyL-GhJva4Oa-0AUHWzQd9UWLwFEA6NPAY776Ob8NebUDI20CNKG3xin1vHUbdo1Z2u7dQSqPvv4ookpOe4C8vFqx5RWby_BnAQZXWfgN2nkGRf_BBDHs1uNmiTG8aVOlFRkMBgcCx7Wbz73bMQ.jpg"
-        ],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "http://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models",
-          "security",
-          "business"
-        ],
-        "categoryHint": "models",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:f4b35a30000dec4c",
-          "title:18cec92117b99b00"
-        ],
-        "leadSource": "dunijet_ai",
-        "leadMessageId": 2754,
-        "leadChannelUrl": "https://t.me/dunijet_ai",
-        "sourceFocus": "news",
-        "leadKind": "news",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false,
-        "deferred": {
-          "id": "defer:url:f4b35a30000dec4c",
-          "attempts": 1
-        }
-      },
-      "detail": "security"
-    },
-    "defer:url:20ffc8394e1413d4": {
-      "id": "defer:url:20ffc8394e1413d4",
-      "at": "2026-12-28T08:03:55.516Z",
-      "firstAt": "2026-12-28T08:03:55.516Z",
-      "attempts": 1,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
       ],
       "keys": [
         "url:20ffc8394e1413d4",
@@ -26069,7 +26019,11 @@
         ],
         "educationHint": false,
         "webEducation": false,
-        "leadKind": ""
+        "leadKind": "",
+        "deferred": {
+          "id": "defer:url:20ffc8394e1413d4",
+          "attempts": 1
+        }
       },
       "detail": "security"
     },
@@ -36105,6 +36059,14 @@
           "at": "2026-12-28T13:44:16.698Z"
         }
       ]
+    },
+    "2026-12-28T20:30+03:30": {
+      "at": "2026-12-28T17:04:59.596Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0028289632,
+      "tokens": 61476,
+      "posts": []
     }
   },
   "published": [
@@ -42453,164 +42415,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9403,
-      "last_at": "2026-12-28T13:16:12+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 9408,
+      "last_at": "2026-12-28T16:30:12+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "ai_farshad": {
-      "last_id": 6747,
-      "last_at": "2026-12-28T10:30:02+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 6748,
+      "last_at": "2026-12-28T13:34:16+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7474,
-      "last_at": "2026-12-28T12:38:51+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 7475,
+      "last_at": "2026-12-28T15:31:17+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "techiin_ir": {
-      "last_id": 21204,
-      "last_at": "2026-12-26T18:01:32+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 21205,
+      "last_at": "2026-12-26T19:48:38+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "mgh_mobin": {
       "last_id": 613,
       "last_at": "2026-12-28T09:52:27+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "asrnovin_ir": {
-      "last_id": 11732,
-      "last_at": "2026-12-28T09:47:11+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 11733,
+      "last_at": "2026-12-28T16:28:51+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "codecloude": {
       "last_id": 2742,
       "last_at": "2026-12-28T11:04:55+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "dunijet_ai": {
-      "last_id": 2755,
-      "last_at": "2026-12-28T09:37:02+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "last_id": 2759,
+      "last_at": "2026-12-28T16:21:42+00:00",
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "marketing_aida": {
       "last_id": 125,
       "last_at": "2026-12-27T18:43:34+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "MatinSenPaii": {
       "last_id": 6175,
       "last_at": "2026-12-28T12:57:16+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     },
     "thenimaonAI": {
       "last_id": 766,
       "last_at": "2026-12-28T10:59:14+00:00",
-      "checked_at": "2026-12-28T13:31:11.651Z"
+      "checked_at": "2026-12-28T17:01:49.613Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-14|tg-dunijet-ai|https://t.me/dunijet_ai/2711",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "tg-dunijet-ai",
-      "title": "مدل جدید Deepseek ارائه شد",
-      "url": "https://t.me/dunijet_ai/2711",
-      "reason": "no_link",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-14|tg-thenima|https://t.me/thenimaonAI/699",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "tg-thenima",
-      "title": "🔥 یه رفرنس جذاب برای کسایی که به ساخت ویدیو با هوش مصنوعی و Vibe Coding",
-      "url": "https://t.me/thenimaonAI/699",
-      "reason": "denied_link",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-14|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7385",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "tg-mohammad-zammani",
-      "title": "شرکت Kling AI نسخه پیش‌نمایش مدل جدید ویدیوساز خودش یعنی Kling 4.5 Preview رو منتشر کرد",
-      "url": "https://t.me/Mohammad_zammani/7385",
-      "reason": "denied_link",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-14|tg-archive-tell|https://t.me/ArchiveTell/9073",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "tg-archive-tell",
-      "title": "😍 کلاد در سال 2027 سرطان را درمان خواهد کرد",
-      "url": "https://t.me/ArchiveTell/9073",
-      "reason": "denied_link",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-14|tg-matin-senpai|https://t.me/MatinSenPaii/6099",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "tg-matin-senpai",
-      "title": "آقا بیدار شید دیپ سیک مدل جدید داد",
-      "url": "https://t.me/MatinSenPaii/6099",
-      "reason": "no_link",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
-    {
-      "id": "2026-12-14|kdnuggets|https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-      "date": "2026-12-14",
-      "at": "2026-12-14T17:01:07.564Z",
-      "source": "kdnuggets",
-      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-      "reason": "source_not_official",
-      "slot": "2026-12-14T20:30+03:30",
-      "kind": "offer",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-14|tg-archive-tell|https://t.me/ArchiveTell/9076",
       "date": "2026-12-14",
@@ -46066,30 +45956,45 @@
       "slot": "2026-12-28T17:00+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-28|auto-aialphabet-ir-5623f2|https://www.aialphabet.ir/zir-o-zebar-persian-tts",
+      "date": "2026-12-28",
+      "at": "2026-12-28T17:01:49.613Z",
+      "source": "auto-aialphabet-ir-5623f2",
+      "title": "صدای فارسی هوش مصنوعی چرا غلط می‌خونه و چطور درستش کنیم",
+      "url": "https://www.aialphabet.ir/zir-o-zebar-persian-tts",
+      "reason": "probation_source",
+      "slot": "2026-12-28T20:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-28|tg-archive-tell|https://t.me/ArchiveTell/9407",
+      "date": "2026-12-28",
+      "at": "2026-12-28T17:01:49.613Z",
+      "source": "tg-archive-tell",
+      "title": "مدل GPT-6.3 Astra یاد گرفته است که متن را بر اساس صدای قلمی که می‌نویسد، بازسازی",
+      "url": "https://t.me/ArchiveTell/9407",
+      "reason": "denied_link",
+      "slot": "2026-12-28T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-28|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7475",
+      "date": "2026-12-28",
+      "at": "2026-12-28T17:01:49.613Z",
+      "source": "tg-mohammad-zammani",
+      "title": "طبق گزارش فایننشال تایمز، انتظار میره درآمد تبلیغاتی شرکت OpenAI در سال 2027 کل هزینه سرویس‌دهی",
+      "url": "https://t.me/Mohammad_zammani/7475",
+      "reason": "denied_link",
+      "slot": "2026-12-28T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
-    {
-      "source": "tg-asr-novin",
-      "title": "😍😍😍😍😍 در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل،",
-      "url": "https://t.me/asrnovin_ir/11650",
-      "slot": "2026-12-14T20:30+03:30",
-      "at": "2026-12-14T17:01:07.564Z"
-    },
-    {
-      "source": "tg-asr-novin",
-      "title": "در این ویدیو به صورت کامل و قدم‌به‌قدم یاد می‌گیریم چطور فقط با گوشی موبایل، یک",
-      "url": "https://youtu.be/C0ChG4I5AA0",
-      "slot": "2026-12-14T20:30+03:30",
-      "at": "2026-12-14T17:01:07.564Z"
-    },
-    {
-      "source": "tg-archive-tell",
-      "title": "⚡️شرکت DeepSeek به طور رسمی از توسعه شبکه‌های عصبی خود-بهبوددهنده خبر داد.",
-      "url": "https://t.me/ArchiveTell/9072",
-      "slot": "2026-12-14T20:30+03:30",
-      "at": "2026-12-14T17:01:07.564Z"
-    },
     {
       "source": "tg-ai-farshad",
       "title": "🟪 ساخت ویدیوهای آموزشی حرفه‌ای از هر وب‌سایت یا نرم‌افزار، فقط با چند کلیک!",
@@ -46376,6 +46281,13 @@
       "url": "https://agenthon.ir/",
       "slot": "2026-12-28T17:00+03:30",
       "at": "2026-12-28T13:31:11.651Z"
+    },
+    {
+      "source": "tg-ai-farshad",
+      "title": "🪖 ویس‌های طولانی رو به متن و خلاصه تبدیل کن!",
+      "url": "https://t.me/ai_farshad/6748",
+      "slot": "2026-12-28T20:30+03:30",
+      "at": "2026-12-28T17:01:49.613Z"
     }
   ],
   "reviewPending": {},

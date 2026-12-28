@@ -1,0 +1,170 @@
+RUN 52342711462 | send/main | slot auto | 2026-12-28T17:01:49Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-28T20:30+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 4/31 | models 3/24 | security 2/11 | business 1/11
+DAILY 5/11
+DIVERSITY_TARGET models | slot 20:30
+DEFERRED_POOL 18
+  DEFERRED category_daily | try 0/3 | 2026 was the year that AI changed security forever
+  DEFERRED source_daily | try 0/3 | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟
+  DEFERRED source_daily | try 0/3 | Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+  DEFERRED source_daily | try 0/3 | AI agents and AI-assisted peer reviews are standardizing statistical methods across science
+  DEFERRED source_daily | try 0/3 | Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack
+SOURCE_DISCOVERY already_ran date=2026-12-28 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=221 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=250 nodate=0 nonai=0 dup=8 dup_other=0 kept=32 errors=1
+  FEED_ERROR the-decoder: fetch failed
+SOURCE_HEALTH probation_gated=1
+TELEGRAM channels=17 posts=331 pending=27 leads=6 nolink=1 nonai=0 denied=3 promo=1 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1093,review:0 delivered=1093 window=30d
+  EDU_LANG_SKIP PyImageSearch | persian=0 latin=354 | Computer Use Agent: Build a Docker Sandbox for Desktop Automation
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=77f81b9914 message=1107
+  REVIEW_REQUIRED reason=probation_source sent=1107
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/20-30-d3a34945
+REVIEW_DRAFT ArchiveTell | مدل GPT-6.3 Astra یاد گرفته است که متن را بر اساس صدای قلمی که می‌نویسد، بازسازی | 678 chars
+  REVIEW_ITEM id=74d5c88032 message=1108
+  REVIEW_REQUIRED reason=denied_link sent=1108
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/20-30-bfa58f6c
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | طبق گزارش فایننشال تایمز، انتظار میره درآمد تبلیغاتی شرکت OpenAI در سال 2027 کل هزینه سرویس‌دهی | 998 chars
+  REVIEW_ITEM id=977f7f2a42 message=1109
+  REVIEW_REQUIRED reason=denied_link sent=1109
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/20-30-eae8137d
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD ai_farshad | education | 🪖 ویس‌های طولانی رو به متن و خلاصه تبدیل کن!
+  EDU_REVIEW leads=1 sent=1 ids=1110 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/20-30-education/education.txt
+RELEVANCE candidates=27 kept=4 dropped=23
+  SKIP_NOT_AI TechCrunch | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+  SKIP_NOT_AI TechCrunch | Asia-Pacific ends 2026 on high cyber alert
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI The Record | Coinbase confirms security incident after $84 million stolen on Christmas Day
+  SKIP_NOT_AI ArchiveTell | ⚡️بازی Alien: Isolation به صورت رایگان در Epic Games عرضه می‌شود — این بازی به عنوان
+  SKIP_NOT_AI TechCrunch | The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI دانیجت | Dunijet | یه نفر افکت جت‌های جنگنده رو با Three.js ساخته که برگاتون بریزه!
+  SKIP_NOT_AI TechCrunch | The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI ... +15 more
+DIVERSITY target=models queue=3 fresh=2 deferred=18 rejected=source_daily:15,category_daily:1
+  DIVERSITY_QUEUE models:دانیجت | Dunijet | models:TechCrunch | models:Google AI Blog
+QUEUE_SKIPPED 17
+  QUEUE_SKIP category_daily | Ars Technica AI | 2026 was the year that AI changed security forever
+  QUEUE_SKIP source_daily | هوش مصنوعی | محمد زمانی | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟
+  QUEUE_SKIP source_daily | The Decoder | Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+  QUEUE_SKIP source_daily | The Decoder | AI agents and AI-assisted peer reviews are standardizing statistical methods across science
+  QUEUE_SKIP source_daily | The Decoder | Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack
+  QUEUE_SKIP source_daily | The Decoder | AI models think GPT-6.2 Astra is hilarious, humans don't
+  QUEUE_SKIP source_daily | The Decoder | "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts
+  QUEUE_SKIP source_daily | The Decoder | OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem
+  QUEUE_SKIP source_daily | The Decoder | Tencent's Hy World 3 turns text or images into editable 3D worlds
+  QUEUE_SKIP source_daily | The Decoder | Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows
+  QUEUE_SKIP ... +7 more
+ATTEMPT 1/3 | deferred 2/3 دانیجت | Dunijet | پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم | 2.4h
+  FETCH_FAILED fetch failed
+  FETCH_TEXT_FALLBACK 561 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image telegram_media
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP unverified | خبر فقط یک پست تلگرامی بدون منبع قابل بررسی است و لینک منبع خبری (the-decoder.com) در ورودی به عنوان متن خبر آمده، نه به
+ATTEMPT 2/3 | deferred 1/3 TechCrunch | Google says it’s adding guardrails to prevent Gemini from weakening cryptography | 12.5h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  BODY_TRIM
+  REPAIR_QA PASS | score 43/43 | problems none | warnings none
+  DIVERSITY_CATEGORY_DAILY security 2/2
+  DEFERRED category_daily_cap | try 2/3
+ATTEMPT 3/3 Google AI Blog | 6 ways to stick to your 2027 resolutions with Search | 1h
+  TOOL_LINK candidate https://support.google.com/websearch/answer/16329036 | score 10
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP promo | این خبر یک راهنمای فصلی و تبلیغی از گوگل برای استفاده از قابلیت‌های جستجو است و خبر مشخصی درباره یک محصول، مدل، رویداد ا
+RESULT EMPTY attempts=6 reviews=3 deferred=17 | cost $0.002829 | tokens 61476
+  EMPTY_ATTEMPT review reason=probation_source | صدای فارسی هوش مصنوعی چرا غلط می‌خونه و چطور درستش کنیم
+  EMPTY_ATTEMPT review reason=denied_link | مدل GPT-6.3 Astra یاد گرفته است که متن را بر اساس صدای قلمی که می‌نویسد، بازسازی
+  EMPTY_ATTEMPT review reason=denied_link | طبق گزارش فایننشال تایمز، انتظار میره درآمد تبلیغاتی شرکت OpenAI در سال 2027 کل هزینه سرویس‌دهی
+  EMPTY_ATTEMPT model_skip reason=خبر فقط یک پست تلگرامی بدون منبع قابل بررسی است و لینک منبع خبری (the-decoder.com) در ورودی به عنوان متن خبر آمده، نه به عنوان لینک معتبر. در حالت خودکار، خبر بدون منبع رسمی یا رسانه معتبر قابل انتشار نیست. | پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم
+  EMPTY_ATTEMPT deferred reason=category_daily_cap | Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+  EMPTY_ATTEMPT model_skip reason=این خبر یک راهنمای فصلی و تبلیغی از گوگل برای استفاده از قابلیت‌های جستجو است و خبر مشخصی درباره یک محصول، مدل، رویداد امنیتی یا تجاری ندارد. | 6 ways to stick to your 2027 resolutions with Search
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-28T17:04:59Z
+# گزارش روزانه 2026-12-28 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 5 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 5، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 5 از 11
+- ترکیب دسته‌ها: امنیت و حریم خصوصی 2، ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 3 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 12
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: امنیت و حریم خصوصی 2، ابزارها و محصولات 2، مدل‌ها و پژوهش 1
+
+## هزینه
+- هزینه مدل: $0.007438
+- توکن: 161648
+- میانگین هر پست ارسال‌شده: $0.001488
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 4 | 31 | 27 |
+| مدل‌ها و پژوهش | 3 | 24 | 21 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 10 | 77 | 67 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.001967 | 21855 | دادگاه هلند فروش عینک هوشمند متا را متوقف کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000565 | 20677 | دوره‌های رایگان هوش مصنوعی در Hugging Face |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000708 | 21978 | گوگل دیپ‌مایند شکستن رمزنگاری با جمینی را ممنوع کرد |
+| 17:00 | مدل‌ها و پژوهش | ارسال‌شده | 43/43 | $0.000431 | 10864 | پرپلکسیتی برای مهندسان معرفی شد |
+| 17:00 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000937 | 24798 | ۵ ابزار اوپن سورس برای دیباگ و مانیتورینگ ایجنت‌های هوش مصنوعی |
+| 20:30 |  | خالی | — | $0.002829 | 61476 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 12
+- دلایل: از رصد آفر پیدا شد 2، منبع رسمی شرکت نیست 2، لینک خارجی این پست پذیرفته نشد 6، لینک قابل استفاده ندارد 1، probation_source 1
+- آموزش‌های بازبینی امروز: 3 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 17
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-28.md
+SOURCE_STATUS 2026-12-28T17:04:59Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-28.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۷ دی ۱۴۰۵
+پست امروز: 5 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 5
+صف بازبینی: 242 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 17
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52342711462
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
