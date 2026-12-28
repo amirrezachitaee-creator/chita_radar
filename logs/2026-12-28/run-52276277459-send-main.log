@@ -1,0 +1,172 @@
+RUN 52276277459 | send/main | slot auto | 2026-12-28T10:31:01Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-28T14:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 3/31 | models 2/24 | security 1/11 | business 1/11
+DAILY 2/11
+DIVERSITY_TARGET tools | slot 14:00
+DEFERRED_POOL 16
+  DEFERRED category_consecutive | try 1/3 | پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم
+  DEFERRED category_consecutive | try 1/3 | Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+  DEFERRED source_consecutive | try 0/3 | Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption
+  DEFERRED source_consecutive | try 0/3 | AI models think GPT-6.2 Astra is hilarious, humans don't
+  DEFERRED category_consecutive | try 1/3 | Dedicated cryptanalysis safeguards for Gemini
+SOURCE_DISCOVERY already_ran date=2026-12-28 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=245 nodate=0 nonai=1 dup=9 dup_other=0 kept=35 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=329 pending=30 leads=8 nolink=0 nonai=0 denied=4 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1089,review:0 delivered=1089 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE ArchiveTell | دسترسی رایگان به GPT-6.3 Astra و Claude Opus 5.6 در NunuAI 💥🆓 | already main: 🧠 دسترسی رایگان به Claude Opus 5.6 و GPT-6.3 Astra در Apier
+  STORY_DUPLICATE دانیجت | Dunijet | شرکت OpenAI یه پیش‌چاپ ۸۰۰ صفحه‌ای منتشر کرده که ادعا می‌کنه حدس رتبه Birch and Swinnerton-Dyer | already main: شرکت OpenAI یه «اثبات» ۸۰۰ صفحه‌ای برای حدس رتبه‌ی Birch and Swinnerton-Dyer منتشر کرده
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+REVIEW_DRAFT ArchiveTell | هوش مصنوعی راهی برای بیدار شدن بدون حس کوفتگی پیدا کرده است؛ فقط ۹۰ ثانیه برای | 534 chars
+  REVIEW_ITEM id=afe7e696ea message=1100
+  REVIEW_REQUIRED reason=denied_link sent=1100
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/14-00-3a0772d0
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | شرکت OpenAI روی یک پخش‌کننده موسیقی داخلی برای Spotify در داخل چت‌های ChatGPT کار می‌کنه. با | 1070 chars
+  REVIEW_ITEM id=1a0595e4a3 message=1101
+  REVIEW_REQUIRED reason=denied_link sent=1101
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/14-00-8b3311de
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ ساخت اشیای سه بعدی و برنامه‌‌ریزی ساخت و ساز با Claude 3D Builds | 771 chars
+  REVIEW_DRAFT_QA FAIL source | $0.000278
+  REVIEW_ITEM id=6d17ffef9c message=1102
+  REVIEW_REQUIRED reason=denied_link sent=1102
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-28/14-00-b5e71313
+RELEVANCE candidates=30 kept=14 dropped=16
+  SKIP_NOT_AI آموزش هوش مصنوعی | ابزار و پرامپت | 😁دیگه لازم نیست شب امتحان بین کلی صفحه جزوه و کتاب سردرگم بشی!
+  SKIP_NOT_AI TechCrunch | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+  SKIP_NOT_AI TechCrunch | Asia-Pacific ends 2026 on high cyber alert
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI Simon Willison - Prompt Injection | How I build and release Datasette plugins (Datasette Advent Day 25)
+  SKIP_NOT_AI Product Hunt | Willow Notetaker for iOS
+  SKIP_NOT_AI Product Hunt | ZigZag
+  SKIP_NOT_AI Product Hunt | Grind
+  SKIP_NOT_AI ... +8 more
+DIVERSITY target=tools queue=3 fresh=6 deferred=16 rejected=source_daily:15,category_consecutive:2
+  DIVERSITY_QUEUE models:Google DeepMind Blog | models:دانیجت | Dunijet | models:M G H M O B I N
+QUEUE_SKIPPED 18
+  QUEUE_SKIP source_daily | The Decoder | Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption
+  QUEUE_SKIP source_daily | The Decoder | AI models think GPT-6.2 Astra is hilarious, humans don't
+  QUEUE_SKIP source_daily | The Decoder | "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts
+  QUEUE_SKIP source_daily | The Decoder | OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem
+  QUEUE_SKIP source_daily | The Decoder | Tencent's Hy World 3 turns text or images into editable 3D worlds
+  QUEUE_SKIP source_daily | The Decoder | Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows
+  QUEUE_SKIP source_daily | The Decoder | AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half
+  QUEUE_SKIP source_daily | The Decoder | Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all
+  QUEUE_SKIP source_daily | The Decoder | Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less
+  QUEUE_SKIP source_daily | The Decoder | Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact
+  QUEUE_SKIP ... +8 more
+QUEUE_HELD 4
+  QUEUE_HOLD source_daily | The Decoder | AI agents and AI-assisted peer reviews are standardizing statistical methods across science
+  QUEUE_HOLD category_consecutive | عصر نوین | AminiYT | ⚠️ وسط پروژهٔ نهایی یا آمادگی امتحان، بدترین اتفاق بن شدن اکانت Claude یا قطع شدن
+  QUEUE_HOLD category_consecutive | Product Hunt | visiongrep
+  QUEUE_HOLD source_daily | The Decoder | Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack
+ATTEMPT 1/3 | deferred 1/3 Google DeepMind Blog | Dedicated cryptanalysis safeguards for Gemini | 2.2h
+  TOOL_LINK candidate https://aistudio.google.com/prompts/new_chat?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content= | score 37
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  IMAGE_SET_BY_POLICY
+  QA_FAILED schema,source_url | one repair retry
+  BODY_TRIM
+  REPAIR_QA PASS | score 43/43 | problems none | warnings none
+POST 1/2 status=sent category=security | QA 43/43 | $0.000708 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-28/14-00
+ATTEMPT 2/3 | deferred 1/3 دانیجت | Dunijet | پژوهشگرها توی یه حمله به اسم «Poisonless Poisoning» تونستن به مدل‌های زبانی بک‌دور تزریق کنن، اونم | 2.4h
+  TOOL_LINK candidate https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/?cmpscreencustom=1 | score 11
+  MODEL DeepSeek-V4-Flash | image allowed
+  retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  retry in 20s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  DIVERSITY_CATEGORY_DAILY security 2/2
+  DEFERRED category_daily_cap | try 2/3
+ATTEMPT 3/3 M G H M O B I N | این آدمی که توی ویدیو می‌بینید، درواقع ۱۷ هزار خط کده! 🤯 | 0.6h
+  TOOL_LINK candidate https://github.com/EddizEge/nobody | score 37
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | خبر به هوش مصنوعی اشاره دارد اما موضوع اصلی آن یک پروژه هنری و نمایشی است، نه یک رویداد یا ابزار مهم برای مخاطب عام.
+RESULT SENT category=security | offer=no | image=no | QA 43/43 | cost $0.002940 | post $0.000708 | tokens 70303
+TITLE گوگل دیپ‌مایند شکستن رمزنگاری با جمینی را ممنوع کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-28/14-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST security | sent | $0.000708 | گوگل دیپ‌مایند شکستن رمزنگاری با جمینی را ممنوع کرد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-28T10:33:57Z
+# گزارش روزانه 2026-12-28 (دوشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: امنیت و حریم خصوصی 2، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 6
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: امنیت و حریم خصوصی 2، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003240
+- توکن: 64510
+- میانگین هر پست ارسال‌شده: $0.001080
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 3 | 31 | 28 |
+| مدل‌ها و پژوهش | 2 | 24 | 22 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 8 | 77 | 69 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 41/43 | $0.001967 | 21855 | دادگاه هلند فروش عینک هوشمند متا را متوقف کرد |
+| 11:30 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000565 | 20677 | دوره‌های رایگان هوش مصنوعی در Hugging Face |
+| 14:00 | امنیت و حریم خصوصی | ارسال‌شده | 43/43 | $0.000708 | 21978 | گوگل دیپ‌مایند شکستن رمزنگاری با جمینی را ممنوع کرد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 6
+- دلایل: از رصد آفر پیدا شد 2، منبع رسمی شرکت نیست 1، لینک خارجی این پست پذیرفته نشد 3
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 19
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-28.md
+SOURCE_STATUS 2026-12-28T10:33:57Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-28.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — دوشنبه ۷ دی ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 3
+صف بازبینی: 236 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 19
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52276277459
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
