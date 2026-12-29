@@ -1,0 +1,154 @@
+RUN 52477613281 | send/main | slot auto | 2026-12-29T08:01:02Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-29T11:30+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 4/24 | security 2/11 | business 1/11
+DAILY 2/11
+DIVERSITY_TARGET tools | slot 11:30
+DEFERRED_POOL 20
+  DEFERRED category_consecutive | try 0/3 | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+  DEFERRED category_consecutive | try 0/3 | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  DEFERRED category_consecutive | try 0/3 | How Hinge is courting an AI-wary Gen Z
+  DEFERRED category_consecutive | try 0/3 | 💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.
+  DEFERRED category_consecutive | try 0/3 | 🤖 نمی‌دونی برای انجام کارت باید از
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-29 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=222 nodate=0 nonai=0 dup=14 dup_other=0 kept=49 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=332 pending=23 leads=5 nolink=0 nonai=0 denied=1 promo=2 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1091,review:0 delivered=1091 window=30d
+REVIEW_LEADS 4 separate_from_main=yes cap=none
+REVIEW_DRAFT هوش مصنوعی | محمد زمانی | 🤖 شرکت OpenAI قابلیت جدیدی به Codex Cloud اضافه کرده که به کاربران اجازه میده اپلیکیشن‌های | 754 chars
+  REVIEW_ITEM id=59bd32bc46 message=1120
+  REVIEW_REQUIRED reason=denied_link sent=1120
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/11-30-8dda1157
+REVIEW_DRAFT دانیجت | Dunijet | شرکت Anthropic یه ماژول رمزنگاری‌شده به اسم Umber Finch توی Claude Desktop پنهان کرده بود که | 437 chars
+  REVIEW_ITEM id=4aa6e4dcb7 message=1121
+  REVIEW_REQUIRED reason=denied_link sent=1121
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/11-30-70801f7d
+  REVIEW_DUPLICATE دانیجت | Dunijet | شرکت Anthropic یه ماژول رمزنگاری‌شده به اسم Umber Finch توی Claude Desktop پنهان کرده بود که | شرکت Anthropic یه ماژول رمزنگاری‌شده به اسم Umber Finch توی Claude Desktop پنهان کرده بود که
+REVIEW_DRAFT Hugging Face Daily Papers | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | 1438 chars
+  REVIEW_ITEM id=689ad9ba14 message=1122
+  REVIEW_REQUIRED reason=research_paper sent=1122
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/11-30-0e3bb8ec
+RELEVANCE candidates=45 kept=22 dropped=23
+  SKIP_NOT_AI arXiv | Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model
+  SKIP_NOT_AI arXiv | Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling
+  SKIP_NOT_AI TechCrunch | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI ArchiveTell | یک برنامه دسکتاپ کوچک و سریع که فایل‌های رسانه‌ای را به اندازه‌ای که شما انتخاب می‌کنید،
+  SKIP_NOT_AI ArchiveTell | فضای ذخیره‌سازی رایگان در تلگرام خودتان یا با یک حساب ایمیل تاییدشده — در قالب یک
+  SKIP_NOT_AI TechCrunch | Talk softly and carry a smart ring? Six dictation gadgets for the new year
+  SKIP_NOT_AI The Record | University of Arizona delays classes after cyberattack
+  SKIP_NOT_AI ... +15 more
+DIVERSITY target=tools queue=3 fresh=13 deferred=20 rejected=source_daily:13,source_consecutive:1,category_consecutive:5
+  DIVERSITY_QUEUE security:Ars Technica AI | models:arXiv | business:TechCrunch
+QUEUE_SKIPPED 30
+  QUEUE_SKIP source_consecutive | Code.Cloud | کـــد کلاد | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+  QUEUE_SKIP category_consecutive | ArchiveTell | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  QUEUE_SKIP category_consecutive | TechCrunch | How Hinge is courting an AI-wary Gen Z
+  QUEUE_SKIP category_consecutive | ArchiveTell | 💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.
+  QUEUE_SKIP category_consecutive | آموزش هوش مصنوعی | ابزار و پرامپت | 🤖 نمی‌دونی برای انجام کارت باید از
+  QUEUE_SKIP source_daily | The Decoder | Anthropic faces criticism over hidden data collection in Claude apps
+  QUEUE_SKIP source_daily | The Decoder | Users could be liable for what AI agents do, even when they have little control over them
+  QUEUE_SKIP category_consecutive | هوش مصنوعی | محمد زمانی | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟
+  QUEUE_SKIP source_daily | The Decoder | Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+  QUEUE_SKIP source_daily | The Decoder | AI agents and AI-assisted peer reviews are standardizing statistical methods across science
+  QUEUE_SKIP ... +20 more
+ATTEMPT 1/3 | deferred 0/3 Ars Technica AI | 2026 was the year that AI changed security forever | 0.5h
+  GATE_STALE 248.3h/72h
+ATTEMPT 2/3 arXiv | Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting | 29.1h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED ai_relevance | score 41/43
+ATTEMPT 3/3 TechCrunch | Megaspeed now faces criminal charges in Singapore | 10.6h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  retry in 5s (status 429 Rate limit exceeded: maximum 4 requests per minute for this OneClick user. Pleas)
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | خبر درباره اتهامات کیفری علیه شرکت مگاسپید در سنگاپور است و به هوش مصنوعی مرتبط نیست.
+RESULT EMPTY attempts=6 reviews=3 deferred=21 | cost $0.002084 | tokens 47911
+  EMPTY_ATTEMPT review reason=denied_link | 🤖 شرکت OpenAI قابلیت جدیدی به Codex Cloud اضافه کرده که به کاربران اجازه میده اپلیکیشن‌های
+  EMPTY_ATTEMPT review reason=denied_link | شرکت Anthropic یه ماژول رمزنگاری‌شده به اسم Umber Finch توی Claude Desktop پنهان کرده بود که
+  EMPTY_ATTEMPT review reason=research_paper | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements
+  EMPTY_ATTEMPT gate_stale | 2026 was the year that AI changed security forever
+  EMPTY_ATTEMPT qa_failed | Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting
+  EMPTY_ATTEMPT model_skip reason=خبر درباره اتهامات کیفری علیه شرکت مگاسپید در سنگاپور است و به هوش مصنوعی مرتبط نیست. | Megaspeed now faces criminal charges in Singapore
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-29T08:02:25Z
+# گزارش روزانه 2026-12-29 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.003125
+- توکن: 70189
+- میانگین هر پست ارسال‌شده: $0.001563
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 12 | 77 | 65 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000648 | 11792 | بنچمارک جدید: دستورهای مبهم عملکرد مدل‌های کدنویسی را کم می‌کند |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000393 | 10486 | Codex حالا داخل ChatGPT با سقف استفاده بالاتر در دسترسه |
+| 11:30 |  | خالی | — | $0.002084 | 47911 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 10
+- دلایل: لینک خارجی این پست پذیرفته نشد 4، لینک قابل استفاده ندارد 1، از رصد آفر پیدا شد 3، probation_source 1، مقاله پژوهشی منتخب 1
+
+## صف تعویق
+- در انتظار: 21
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-29.md
+SOURCE_STATUS 2026-12-29T08:02:25Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-29.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۸ دی ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 2
+صف بازبینی: 254 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 21
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52477613281
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
