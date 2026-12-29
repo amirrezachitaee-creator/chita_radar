@@ -1,0 +1,160 @@
+RUN 52531155811 | send/main | slot auto | 2026-12-29T13:30:56Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-29T17:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 4/24 | security 2/11 | business 1/11
+DAILY 2/11
+DIVERSITY_TARGET tools | slot 17:00
+DEFERRED_POOL 22
+  DEFERRED source_daily | try 0/3 | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest
+  DEFERRED source_daily | try 0/3 | Amazon's Health AI points out potential security flaws in its own code
+  DEFERRED source_daily | try 0/3 | OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
+  DEFERRED category_consecutive | try 0/3 | OSS Scanner: Early results and updates
+  DEFERRED category_consecutive | try 0/3 | 🤯 پروژه متن‌باز Lusor که تازه در یک روز در گیت‌هاب بیش از ۹۰۰ ستاره گرفته،
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-29 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=210 nodate=0 nonai=0 dup=16 dup_other=0 kept=54 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=328 pending=26 leads=8 nolink=1 nonai=0 denied=3 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=1 ocr_text=1 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=1 capped=1
+MEMORY lanes=main:1090,review:0 delivered=1090 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE KDnuggets | The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring) | already main: ۵ ابزار اوپن سورس برای دیباگ و مانیتورینگ ایجنت‌های هوش مصنوعی
+  STORY_DUPLICATE آموزش هوش مصنوعی | ابزار و پرامپت | امروز یک اتفاق جدید و خوبی افتاد و یکی از هنرجوهای ورکشاپ آذرماه با پشتکار خودشون | already main: 🔥 نتیجه یکی از هنرجوهای ورکشاپ مهرماه هوش مصنوعی ما!
+REVIEW_LEADS 3 separate_from_main=yes cap=none
+  REVIEW_ITEM id=270837b6fd message=1128
+  REVIEW_REQUIRED reason=denied_link sent=1128
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/17-00-13ea7a2d
+REVIEW_DRAFT ArchiveTell | چینی‌ها نخستین ربات زنِ آیدلِ منعطف جهان را معرفی کردند که می‌تواند مبارزه هم بکند. | 457 chars
+  REVIEW_ITEM id=f68a2b9ac4 message=1129
+  REVIEW_REQUIRED reason=denied_link sent=1129
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/17-00-abca3fcc
+  REVIEW_ITEM id=7e91c73535 message=1130
+  REVIEW_REQUIRED reason=ocr_discovery sent=1130
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/17-00-ee7cb7fc
+RELEVANCE candidates=49 kept=25 dropped=24
+  SKIP_NOT_AI Product Hunt | Nuko
+  SKIP_NOT_AI Product Hunt | TinyASR by Telegram
+  SKIP_NOT_AI Product Hunt | ClipStyles
+  SKIP_NOT_AI TechCrunch | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI The Record | Russia arrests cybersecurity executive suspected of spying for Ukraine
+  SKIP_NOT_AI Crunchbase News | The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance
+  SKIP_NOT_AI Product Hunt | Andromedus
+  SKIP_NOT_AI ... +16 more
+DIVERSITY target=tools queue=3 fresh=16 deferred=22 rejected=source_daily:14,source_consecutive:2,category_consecutive:10
+  DIVERSITY_QUEUE security:Ars Technica AI | models:arXiv | security:TechCrunch
+QUEUE_SKIPPED 35
+  QUEUE_SKIP source_daily | The Decoder | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest
+  QUEUE_SKIP source_daily | The Decoder | Amazon's Health AI points out potential security flaws in its own code
+  QUEUE_SKIP source_daily | The Decoder | OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
+  QUEUE_SKIP category_consecutive | Thenima.one | OSS Scanner: Early results and updates
+  QUEUE_SKIP category_consecutive | ArchiveTell | 🤯 پروژه متن‌باز Lusor که تازه در یک روز در گیت‌هاب بیش از ۹۰۰ ستاره گرفته،
+  QUEUE_SKIP source_consecutive | Code.Cloud | کـــد کلاد | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+  QUEUE_SKIP category_consecutive | ArchiveTell | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  QUEUE_SKIP category_consecutive | TechCrunch | How Hinge is courting an AI-wary Gen Z
+  QUEUE_SKIP category_consecutive | ArchiveTell | 💻 ؛ Clixad روزانه 300,000 اعتبار برای استفاده از مدل‌های زبانی در ترمینال ارائه می‌دهد.
+  QUEUE_SKIP category_consecutive | آموزش هوش مصنوعی | ابزار و پرامپت | 🤖 نمی‌دونی برای انجام کارت باید از
+  QUEUE_SKIP ... +25 more
+QUEUE_HELD 5
+  QUEUE_HOLD category_consecutive | ArchiveTell | 🔥 تولید نامحدود ویدیو با صدا و تصاویر در ZSky
+  QUEUE_HOLD category_consecutive | ArchiveTell | پروژه متن‌باز Agent Sprite Forge که امروز به رتبه اول روزانه گیت‌هاب رسید، هزینه طراحی هنری
+  QUEUE_HOLD source_consecutive | Code.Cloud | کـــد کلاد | ۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور
+  QUEUE_HOLD category_consecutive | ArchiveTell | تلگرام دسکتاپ متن‌باز با Rust، حالت روح و نگه‌داشتن پیام‌های پاک‌شده
+  QUEUE_HOLD source_daily | The Decoder | OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO
+ATTEMPT 1/3 | deferred 0/3 Ars Technica AI | 2026 was the year that AI changed security forever | 0.5h
+  GATE_STALE 253.8h/72h
+ATTEMPT 2/3 arXiv | Reelvolve: Recursively Self-Evolving Code-Video Agents | 18.5h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این خبر درباره چارچوب همکاری arXivLabs است و به هوش مصنوعی ارتباطی ندارد.
+ATTEMPT 3/3 TechCrunch | AI’s gift to workers in 2027 could be more security holes to patch | 15h
+  TOOL_LINK candidate https://inc42.com/features/ai-led-attacks-pushing-defenders-into-panic-patching/ | score 10
+  MODEL DeepSeek-V4-Flash | image forbidden_url
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | خبر فاقد جزئیات مشخص و رویداد محوری است؛ بیشتر یک تحلیل کلی از وضعیت امنیت سایبری در سال 2027 است تا یک خبر مشخص با روید
+RESULT EMPTY attempts=6 reviews=3 deferred=28 | cost $0.001677 | tokens 28525
+  EMPTY_ATTEMPT review reason=denied_link | یه نفر با GPT 6.3 Astra بازی ای ساخته که توی اون نقش یک راننده تاکسی
+  EMPTY_ATTEMPT review reason=denied_link | چینی‌ها نخستین ربات زنِ آیدلِ منعطف جهان را معرفی کردند که می‌تواند مبارزه هم بکند.
+  EMPTY_ATTEMPT review reason=ocr_discovery | 9 Bien Omens a. ee
+  EMPTY_ATTEMPT gate_stale | 2026 was the year that AI changed security forever
+  EMPTY_ATTEMPT model_skip reason=این خبر درباره چارچوب همکاری arXivLabs است و به هوش مصنوعی ارتباطی ندارد. | Reelvolve: Recursively Self-Evolving Code-Video Agents
+  EMPTY_ATTEMPT model_skip reason=خبر فاقد جزئیات مشخص و رویداد محوری است؛ بیشتر یک تحلیل کلی از وضعیت امنیت سایبری در سال 2027 است تا یک خبر مشخص با رویداد قابل انتشار. | AI’s gift to workers in 2027 could be more security holes to patch
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-29T13:31:32Z
+# گزارش روزانه 2026-12-29 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 2 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 2، خالی 3
+
+## آمار روز
+- پست ارسال‌شده: 2 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 3
+- آموزش‌های بازبینی: 0 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 8
+- اسلات‌های خالی: 3
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.007250
+- توکن: 157616
+- میانگین هر پست ارسال‌شده: $0.003625
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 1 | 11 | 10 |
+| مجموع | 12 | 77 | 65 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000648 | 11792 | بنچمارک جدید: دستورهای مبهم عملکرد مدل‌های کدنویسی را کم می‌کند |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000393 | 10486 | Codex حالا داخل ChatGPT با سقف استفاده بالاتر در دسترسه |
+| 11:30 |  | خالی | — | $0.002084 | 47911 |  |
+| 14:00 |  | خالی | — | $0.002448 | 58902 |  |
+| 17:00 |  | خالی | — | $0.001677 | 28525 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 18
+- دلایل: لینک خارجی این پست پذیرفته نشد 11، لینک قابل استفاده ندارد 1، از رصد آفر پیدا شد 3، probation_source 1، مقاله پژوهشی منتخب 1، متن داخل تصویر، سرنخ کشف‌شده 1
+
+## صف تعویق
+- در انتظار: 28
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-29.md
+SOURCE_STATUS 2026-12-29T13:31:32Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-29.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۸ دی ۱۴۰۵
+پست امروز: 2 | کپی بازبینی: 0 | اسلات خالی: 3 | کل امروز: 2
+صف بازبینی: 262 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 28
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52531155811
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
