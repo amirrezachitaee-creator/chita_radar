@@ -1,0 +1,164 @@
+RUN 52597007843 | send/main | slot auto | 2026-12-29T19:31:03Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-29T23:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 4/24 | security 2/11 | business 2/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 29
+  DEFERRED qa_failed | try 1/3 | Testing environment for two AI models penetrated by attacker, Google says
+  DEFERRED category_consecutive | try 0/3 | شرکت چینی، قدرتمندترین کارت گرافیک گیمینگ (!!) با 96 گیگابایت (!!) حافظه ویدئویی را معرفی کرد
+  DEFERRED category_consecutive | try 0/3 | 🔥 تولید نامحدود ویدیو با صدا و تصاویر در ZSky
+  DEFERRED category_consecutive | try 0/3 | پروژه متن‌باز Agent Sprite Forge که امروز به رتبه اول روزانه گیت‌هاب رسید، هزینه طراحی هنری
+  DEFERRED source_consecutive | try 0/3 | ۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-29 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=199 nodate=0 nonai=0 dup=22 dup_other=0 kept=48 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=328 pending=20 leads=3 nolink=0 nonai=0 denied=2 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1094,review:0 delivered=1094 window=30d
+STORY_DUPLICATES 2 skipped=worked_story
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | ​سازنده‌های ManusAI همین الان قابلیت جدیدی به اسم Persistent mode رو توی نسخه Manus 2.0 Max | already main: GPT‑6.3 Astra، مدل پرچمدار جدید OpenAI معرفی شد
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | درست شب و روز کریسمس (24 و 25 دسامبر)، وقتی همه درگیر تعطیلات بودن، یک هکر | already main: 🚨 کدهای نسخه‌های Hydrogen و Carbon از مدل Gemini 4 گوگل به سرقت رفتند.
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ هوش مصنوعی در سال 2025 بیش از 100 هزار ارجاع جعلی وارد ادبیات علمی کرد | 619 chars
+  REVIEW_DRAFT_QA FAIL title_words,source,category_fresh | $0.001470
+  REVIEW_ITEM id=614d7da771 message=1138
+  REVIEW_REQUIRED reason=denied_link sent=1138
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/23-00-fbf14d45
+RELEVANCE candidates=45 kept=23 dropped=22
+  SKIP_NOT_AI Product Hunt | Latte
+  SKIP_NOT_AI Product Hunt | Ask by AllthingsPM
+  SKIP_NOT_AI Product Hunt | TinyASR by Telegram
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI The Record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty
+  SKIP_NOT_AI TechCrunch | Why nuclear startups are supersizing their small modular reactors
+  SKIP_NOT_AI TechCrunch | The 18 top logistics and industrial startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI TechCrunch | The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI ... +14 more
+DIVERSITY target=tools queue=4 fresh=14 deferred=29 rejected=source_daily:19,source_consecutive:2
+  DIVERSITY_QUEUE tools:ArchiveTell | tools:هوش مصنوعی | محمد زمانی | tools:Google AI Blog | models:arXiv
+QUEUE_SKIPPED 35
+  QUEUE_SKIP source_daily | Code.Cloud | کـــد کلاد | ۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور
+  QUEUE_SKIP source_daily | The Decoder | OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO
+  QUEUE_SKIP source_daily | The Decoder | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest
+  QUEUE_SKIP source_daily | The Decoder | Amazon's Health AI points out potential security flaws in its own code
+  QUEUE_SKIP source_daily | The Decoder | OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
+  QUEUE_SKIP source_daily | Code.Cloud | کـــد کلاد | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+  QUEUE_SKIP source_consecutive | TechCrunch | How Hinge is courting an AI-wary Gen Z
+  QUEUE_SKIP source_daily | The Decoder | Anthropic faces criticism over hidden data collection in Claude apps
+  QUEUE_SKIP source_daily | The Decoder | Users could be liable for what AI agents do, even when they have little control over them
+  QUEUE_SKIP source_daily | The Decoder | Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+  QUEUE_SKIP ... +25 more
+QUEUE_HELD 4
+  QUEUE_HOLD source_daily | The Decoder | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  QUEUE_HOLD source_daily | The Decoder | Hacker steals code from two of Google's Gemini AI models
+  QUEUE_HOLD source_consecutive | TechCrunch | AI will get cheaper to use, and pricier to build, in 2027
+  QUEUE_HOLD source_daily | The Decoder | Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it
+ATTEMPT 1/4 | deferred 0/3 ArchiveTell | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی | 0.1h
+  TOOL_LINK candidate https://github.com/cziberpv/second-seat | score 100
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  TITLE_TRIM
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED ai_relevance | score 42/43
+ATTEMPT 2/4 | deferred 0/3 هوش مصنوعی | محمد زمانی | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟ | 0.9h
+  OFFER_SKIP offer_stale
+ATTEMPT 3/4 Google AI Blog | 60 of our biggest announcements in 2026 | 4.5h
+  TOOL_LINK candidate https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/ | score 13
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | این خبر یک مرور کلی از ۶۰ اعلامیه مختلف گوگل در سال ۲۰۲۶ است و موضوع مشخص و واحدی برای انتشار در کانال ندارد.
+ATTEMPT 4/4 arXiv | RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction | 24.7h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP off_topic | خبر درباره arXivLabs است و هیچ اشاره‌ای به هوش مصنوعی ندارد.
+RESULT EMPTY attempts=5 reviews=1 deferred=32 | cost $0.002254 | tokens 40060
+  EMPTY_ATTEMPT review reason=denied_link | ✅ هوش مصنوعی در سال 2025 بیش از 100 هزار ارجاع جعلی وارد ادبیات علمی کرد
+  EMPTY_ATTEMPT qa_failed | تبدیل یک کامپیوتر به دو کامپیوتر — یک علاقه‌مند می‌خواست با همسرش World of Warcraft بازی
+  EMPTY_ATTEMPT offer_skip reason=offer_stale | ✅چطور خروجی صدای فارسی هوش مصنوعی رو بهتر کنیم؟
+  EMPTY_ATTEMPT model_skip reason=این خبر یک مرور کلی از ۶۰ اعلامیه مختلف گوگل در سال ۲۰۲۶ است و موضوع مشخص و واحدی برای انتشار در کانال ندارد. | 60 of our biggest announcements in 2026
+  EMPTY_ATTEMPT model_skip reason=خبر درباره arXivLabs است و هیچ اشاره‌ای به هوش مصنوعی ندارد. | RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction
+NOTHING_WAS_SENT
+DAILY_REPORT 2026-12-29T19:32:04Z
+# گزارش روزانه 2026-12-29 (سه‌شنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3، خالی 4
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: مدل‌ها و پژوهش 1، ابزارها و محصولات 1، کسب‌وکار و بازار 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 4
+- دسته‌های ارسال‌شده: مدل‌ها و پژوهش 1، ابزارها و محصولات 1، کسب‌وکار و بازار 1
+
+## هزینه
+- هزینه مدل: $0.011052
+- توکن: 228540
+- میانگین هر پست ارسال‌شده: $0.003684
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 13 | 77 | 64 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.000648 | 11792 | بنچمارک جدید: دستورهای مبهم عملکرد مدل‌های کدنویسی را کم می‌کند |
+| 08:30 #2 | ابزارها و محصولات | ارسال‌شده | 43/43 | $0.000393 | 10486 | Codex حالا داخل ChatGPT با سقف استفاده بالاتر در دسترسه |
+| 11:30 |  | خالی | — | $0.002084 | 47911 |  |
+| 14:00 |  | خالی | — | $0.002448 | 58902 |  |
+| 17:00 |  | خالی | — | $0.001677 | 28525 |  |
+| 20:30 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.001549 | 30864 | انویدیا در ۱۳۹ معامله استارتاپی سال ۲۰۲۶ شرکت کرد |
+| 23:00 |  | خالی | — | $0.002254 | 40060 |  |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 25
+- دلایل: لینک خارجی این پست پذیرفته نشد 16، لینک قابل استفاده ندارد 2، از رصد آفر پیدا شد 3، probation_source 1، مقاله پژوهشی منتخب 1، متن داخل تصویر، سرنخ کشف‌شده 1، منبع رسمی شرکت نیست 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 32
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-29.md
+SOURCE_STATUS 2026-12-29T19:32:04Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-29.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — سه‌شنبه ۸ دی ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 4 | کل امروز: 3
+صف بازبینی: 269 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 32
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52597007843
+STATUS_CARD_END
+STATUS_SENT message_id=410 target=report
