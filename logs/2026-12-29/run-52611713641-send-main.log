@@ -1,0 +1,148 @@
+RUN 52611713641 | send/main | slot auto | 2026-12-29T20:55:52Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-29T23:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 4/24 | security 2/11 | business 2/11
+DAILY 3/11
+DIVERSITY_TARGET tools | slot 23:00
+DEFERRED_POOL 31
+  DEFERRED source_daily | try 0/3 | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  DEFERRED source_daily | try 0/3 | Hacker steals code from two of Google's Gemini AI models
+  DEFERRED qa_failed | try 1/3 | Testing environment for two AI models penetrated by attacker, Google says
+  DEFERRED source_consecutive | try 0/3 | AI will get cheaper to use, and pricier to build, in 2027
+  DEFERRED category_consecutive | try 0/3 | شرکت چینی، قدرتمندترین کارت گرافیک گیمینگ (!!) با 96 گیگابایت (!!) حافظه ویدئویی را معرفی کرد
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY candidates=4 | aialphabet.ir,chatgpt.com,claude.com,projectzero.google
+SOURCE_DISCOVERY found=1 attempts=6 errors=2
+  SOURCE_DISCOVERY_ERROR chatgpt.com HTTP 404
+  SOURCE_DISCOVERY_ERROR chatgpt.com HTTP 404
+SOURCE_DISCOVERY skipped aialphabet.ir reason=duplicate
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=201 nodate=0 nonai=0 dup=24 dup_other=0 kept=42 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=328 pending=17 leads=1 nolink=0 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1094,review:0 delivered=1094 window=30d
+  EDU_LANG_SKIP Simon Willison - Prompt Injection | persian=0 latin=2968 | Datasette video advent calendar retrospective
+TELEGRAM_EDU_LANG_SKIPPED 1 skipped=not_persian min_persian=10
+TELEGRAM_EDU_LEADS 1 selected=1 cap=none source_cap=none private_only=yes verbatim=yes
+  EDU_LEAD asrnovin_ir | education | من که می‌دونم همه تون میخواید با هوش مصنوعی عکس و فیلم رایگان و نامحدود بسازید
+  EDU_PHOTO_FALLBACK TELEGRAM_400_Bad Request: failed to get HTTP URL content
+  EDU_REVIEW leads=1 sent=1 ids=1139 file=/home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/23-00-education/education.txt
+RELEVANCE candidates=40 kept=22 dropped=18
+  SKIP_NOT_AI TechCrunch | SpaceX made Future Ventures’ investors a lot of money. Now they want more.
+  SKIP_NOT_AI Product Hunt | Latte
+  SKIP_NOT_AI Product Hunt | TinyASR by Telegram
+  SKIP_NOT_AI Simon Willison - Prompt Injection | You Can't Force People to Fix Things: An Interview with Colin Percival
+  SKIP_NOT_AI The Record | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty
+  SKIP_NOT_AI TechCrunch | Why nuclear startups are supersizing their small modular reactors
+  SKIP_NOT_AI TechCrunch | The 18 top logistics and industrial startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI TechCrunch | The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield
+  SKIP_NOT_AI ... +10 more
+DIVERSITY target=tools queue=4 fresh=10 deferred=31 rejected=source_daily:19,source_consecutive:3
+  DIVERSITY_QUEUE tools:ArchiveTell | tools:Thenima.one | models:Google AI Blog | models:arXiv
+QUEUE_SKIPPED 34
+  QUEUE_SKIP source_daily | The Decoder | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  QUEUE_SKIP source_daily | The Decoder | Hacker steals code from two of Google's Gemini AI models
+  QUEUE_SKIP source_consecutive | TechCrunch | AI will get cheaper to use, and pricier to build, in 2027
+  QUEUE_SKIP source_daily | The Decoder | Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it
+  QUEUE_SKIP source_daily | Code.Cloud | کـــد کلاد | ۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور
+  QUEUE_SKIP source_daily | The Decoder | OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO
+  QUEUE_SKIP source_daily | The Decoder | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest
+  QUEUE_SKIP source_daily | The Decoder | Amazon's Health AI points out potential security flaws in its own code
+  QUEUE_SKIP source_daily | The Decoder | OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
+  QUEUE_SKIP source_daily | Code.Cloud | کـــد کلاد | GitHub - SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, 
+  QUEUE_SKIP ... +24 more
+QUEUE_HELD 1
+  QUEUE_HOLD source_consecutive | TechCrunch | XPeng CEO says humanoid robots could become more profitable than its cars
+ATTEMPT 1/4 | deferred 0/3 ArchiveTell | 🔥 تولید نامحدود ویدیو با صدا و تصاویر در ZSky | 0.3h
+  CONTENT_SUPPLEMENT +1152 chars telegram
+  REVIEW_ITEM id=ff63d51e29 message=1140
+  REVIEW_REQUIRED reason=source_not_official sent=1140
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/23-00-daed22b3
+  OFFER_REVIEW source_not_official
+ATTEMPT 2/4 | deferred 0/3 Thenima.one | OSS Scanner: Early results and updates | 1.1h
+  GATE_STALE 188.9h/72h
+ATTEMPT 3/4 Google AI Blog | The latest AI news we announced in December 2026 | 5.9h
+  OFFER eligible | open-ended (no expiry) | vendor blog.google
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  TOOL_LINK none | source line kept
+  REVIEW_ITEM id=7d53864a6b message=1141
+  REVIEW_REQUIRED reason=quiet_hours sent=1141
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-29/23-00-3a38614c
+  QUIET_HOURS review_copy=yes main_eligible=yes
+RESULT REVIEW category=tools | offer=yes | image=yes | QA 47/48 | cost $0.001737 | post $0.001737 | tokens 11749
+TITLE گوگل مدل‌های Gemini Helium و Titanium را معرفی کرد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-29/23-00
+SLOT_POSTS 1/2 sent=0 review=1
+  POST tools | review | $0.001737 | گوگل مدل‌های Gemini Helium و Titanium را معرفی کرد
+REVIEW_COPY — NOTHING_SENT_TO_MAIN
+DAILY_REPORT 2026-12-29T20:56:29Z
+# گزارش روزانه 2026-12-30 (چهارشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 0 از 11
+
+## آمار روز
+- پست ارسال‌شده: 0 از 11
+- آفر: ارسال‌شده 0 | بازبینی 2
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 0
+- اسلات‌های خالی: 0
+
+## هزینه
+- هزینه مدل: امروز اجرایی ثبت نشده است.
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 2 | 11 | 9 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 13 | 77 | 64 |
+
+## اسلات‌های امروز
+- اسلاتی ثبت نشده است.
+
+## بازبینی
+- کپی‌های بازبینی امروز: 2
+- دلایل: منبع رسمی شرکت نیست 1، در ساعات آرام پیدا شد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 32
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-30.md
+SOURCE_STATUS 2026-12-29T20:56:29Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-30.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — چهارشنبه ۹ دی ۱۴۰۵
+پست امروز: 0 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 0
+صف بازبینی: 271 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 32
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52611713641
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
