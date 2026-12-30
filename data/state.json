@@ -1,115 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T17:01:52.987Z",
+  "updatedAt": "2026-12-30T17:55:09.195Z",
   "seen": {
-    "url:3ee58694a309cbb5": {
-      "at": "2026-11-30T17:01:36.534Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Adding LLM Guardrails to a Multimodal Chatbot with Qwen3Guard",
-      "url": "https://pyimagesearch.com/2026/11/30/adding-llm-guardrails-to-a-multimodal-chatbot-with-qwen3guard"
-    },
-    "title:70912e84cb8fb1dc": {
-      "at": "2026-11-30T17:01:36.534Z",
-      "decision": "education_lang_skip",
-      "reason": "not_persian",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Adding LLM Guardrails to a Multimodal Chatbot with Qwen3Guard",
-      "url": "https://pyimagesearch.com/2026/11/30/adding-llm-guardrails-to-a-multimodal-chatbot-with-qwen3guard"
-    },
-    "url:2e598992e77a1b9f": {
-      "at": "2026-11-30T17:01:38.340Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
-    },
-    "title:d092b064ec4d5aff": {
-      "at": "2026-11-30T17:01:38.340Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
-    },
-    "url:3a6bbf2492cfd8dc": {
-      "at": "2026-11-30T17:01:38.341Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation"
-    },
-    "title:dcddbd9d1cfc620b": {
-      "at": "2026-11-30T17:01:38.341Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation"
-    },
-    "url:5a799fb558cf4d89": {
-      "at": "2026-11-30T17:01:43.252Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "شرکت میسترال از یه مدل جدید با وزن‌های باز به اسم Clipstral رونمایی کرده که برای",
-      "url": "https://t.me/Mohammad_zammani/7300"
-    },
-    "title:0b4a014065d92ffd": {
-      "at": "2026-11-30T17:01:43.252Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "شرکت میسترال از یه مدل جدید با وزن‌های باز به اسم Clipstral رونمایی کرده که برای",
-      "url": "https://t.me/Mohammad_zammani/7300"
-    },
-    "url:2775f1a3524077b9": {
-      "at": "2026-11-30T17:03:38.547Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "🚬 ساخت ویدیو حتی روی کامپیوترهای ضعیف",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan",
-      "benchmark": false
-    },
-    "title:13d0a9959374599e": {
-      "at": "2026-11-30T17:03:38.547Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "🚬 ساخت ویدیو حتی روی کامپیوترهای ضعیف",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan",
-      "benchmark": false
-    },
-    "url:b0781d4fb6cfd139": {
-      "at": "2026-11-30T17:15:39.460Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "benchmark": false
-    },
-    "title:d85f67d29159443e": {
-      "at": "2026-11-30T17:15:39.460Z",
-      "decision": "publish",
-      "category": "models",
-      "slot": "2026-11-30T20:30+03:30",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "benchmark": false
-    },
     "url:2dd9d07fb14f0013": {
       "at": "2026-11-30T19:31:33.163Z",
       "decision": "story_duplicate",
@@ -25626,18 +25518,18 @@
       "url": "https://github.com/sansk%E2%80%A6"
     },
     "url:488251ec6f97eb37": {
-      "at": "2026-12-30T17:01:28.270Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-30T17:53:12.296Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
       "slot": "2026-12-30T20:30+03:30",
       "title": "🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥",
       "url": "https://t.me/asrnovin_ir/11747"
     },
     "title:d6addc68aad6dbc6": {
-      "at": "2026-12-30T17:01:28.270Z",
-      "decision": "review_pending",
-      "reason": "denied_link:review_send_failed",
+      "at": "2026-12-30T17:53:12.296Z",
+      "decision": "review",
+      "reason": "denied_link",
       "category": "",
       "slot": "2026-12-30T20:30+03:30",
       "title": "🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥",
@@ -25660,6 +25552,204 @@
       "slot": "2026-12-30T20:30+03:30",
       "title": "ایجاد یک حافظه مشترک برای تمام مدل‌های هوش مصنوعی",
       "url": "https://github.com/rahilp/second-brain-cloudflare"
+    },
+    "url:72552565ada0b388": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "دسترسی رایگان به GPT-6.3 Astra در OAIZ",
+      "url": "https://app.oaiz.io/auth/register"
+    },
+    "title:440768e67b6111be": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "دسترسی رایگان به GPT-6.3 Astra در OAIZ",
+      "url": "https://app.oaiz.io/auth/register"
+    },
+    "url:e72b37b64ad06505": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ امکان ساخت اپلیکیشن iOS با دستور متنی برای کاربران ChatGPT فعال شد",
+      "url": "https://t.me/techiin_ir/21230"
+    },
+    "title:c64c71363396b700": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ امکان ساخت اپلیکیشن iOS با دستور متنی برای کاربران ChatGPT فعال شد",
+      "url": "https://t.me/techiin_ir/21230"
+    },
+    "url:7e939016b5e645e4": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل تبدیل گفتار به متن تلگرام با پشتیبانی از فارسی، متن‌باز شد",
+      "url": "https://t.me/techiin_ir/21224"
+    },
+    "title:3ee424568264f6d0": {
+      "at": "2026-12-30T17:53:37.602Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل تبدیل گفتار به متن تلگرام با پشتیبانی از فارسی، متن‌باز شد",
+      "url": "https://t.me/techiin_ir/21224"
+    },
+    "url:854c369722abed52": {
+      "at": "2026-12-30T17:53:43.821Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "آنتروپیک دسترسی کارمندان تسلا و اسپیس‌اکس رو به مدل‌هاش مسدود کرد 🤣",
+      "url": "https://t.me/ArchiveTell/9479"
+    },
+    "title:1980cbc6e94cc72d": {
+      "at": "2026-12-30T17:53:43.821Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "آنتروپیک دسترسی کارمندان تسلا و اسپیس‌اکس رو به مدل‌هاش مسدود کرد 🤣",
+      "url": "https://t.me/ArchiveTell/9479"
+    },
+    "url:7f25da74e7c33f43": {
+      "at": "2026-12-30T17:53:47.539Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ کسب امتیاز کامل کلاد در آزمون مدارهای آنالوگ پروفسور رضوی",
+      "url": "https://t.me/techiin_ir/21228"
+    },
+    "title:51d1a4388e4c206f": {
+      "at": "2026-12-30T17:53:47.539Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ کسب امتیاز کامل کلاد در آزمون مدارهای آنالوگ پروفسور رضوی",
+      "url": "https://t.me/techiin_ir/21228"
+    },
+    "url:e2c4d0a49a40b6d1": {
+      "at": "2026-12-30T17:53:50.569Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ وزیر ارتباطات: مقابله با حملات سایبری هوش مصنوعی نیازمند به‌روزرسانی زیرساخت‌هاست",
+      "url": "https://t.me/techiin_ir/21227"
+    },
+    "title:f2496abaab5936f8": {
+      "at": "2026-12-30T17:53:50.569Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ وزیر ارتباطات: مقابله با حملات سایبری هوش مصنوعی نیازمند به‌روزرسانی زیرساخت‌هاست",
+      "url": "https://t.me/techiin_ir/21227"
+    },
+    "url:dc4030474728cca5": {
+      "at": "2026-12-30T17:53:53.663Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ محدودیت‌های جدید در جمینای برای جلوگیری از شکستن رمزنگاری",
+      "url": "https://t.me/techiin_ir/21226"
+    },
+    "title:ec27a7ecea7709fa": {
+      "at": "2026-12-30T17:53:53.663Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ محدودیت‌های جدید در جمینای برای جلوگیری از شکستن رمزنگاری",
+      "url": "https://t.me/techiin_ir/21226"
+    },
+    "url:8bb51368667fc847": {
+      "at": "2026-12-30T17:54:21.433Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل Kimi K3.2 Flash با پنجره‌ی زمینه‌ی یک‌میلیون توکنی روی API عرضه شد",
+      "url": "https://t.me/techiin_ir/21225"
+    },
+    "title:de502ce18fd8850c": {
+      "at": "2026-12-30T17:54:21.433Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل Kimi K3.2 Flash با پنجره‌ی زمینه‌ی یک‌میلیون توکنی روی API عرضه شد",
+      "url": "https://t.me/techiin_ir/21225"
+    },
+    "url:a1aead91b2ecc41b": {
+      "at": "2026-12-30T17:54:51.973Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ استارتاپ هوش مصنوعی میسترال هدف حمله سایبری قرار گرفت",
+      "url": "https://t.me/techiin_ir/21223"
+    },
+    "title:3f1df7419f1ddce6": {
+      "at": "2026-12-30T17:54:51.973Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ استارتاپ هوش مصنوعی میسترال هدف حمله سایبری قرار گرفت",
+      "url": "https://t.me/techiin_ir/21223"
+    },
+    "url:e3ebc91e2433667d": {
+      "at": "2026-12-30T17:54:52.487Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل جدید کلاد ظاهرا زبان نوزادها رو هم می‌فهمه",
+      "url": "https://t.me/techiin_ir/21222"
+    },
+    "title:8e9b067d82eef15e": {
+      "at": "2026-12-30T17:54:52.487Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "✅ مدل جدید کلاد ظاهرا زبان نوزادها رو هم می‌فهمه",
+      "url": "https://t.me/techiin_ir/21222"
+    },
+    "url:2e16038b8513525e": {
+      "at": "2026-12-30T17:55:09.022Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "url": "https://arxiv.org/abs/2612.47083v1"
+    },
+    "title:a489ef8df73287e2": {
+      "at": "2026-12-30T17:55:09.022Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2026-12-30T20:30+03:30",
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "url": "https://arxiv.org/abs/2612.47083v1"
     }
   },
   "deferred": {
@@ -27095,9 +27185,9 @@
     },
     "defer:url:7576effde48e3952": {
       "id": "defer:url:7576effde48e3952",
-      "at": "2026-12-30T17:01:52.794Z",
+      "at": "2026-12-30T17:55:06.397Z",
       "firstAt": "2026-12-30T10:31:46.644Z",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "category_consecutive",
       "reasons": [
         "category_consecutive"
@@ -27139,7 +27229,7 @@
         "leadKind": "",
         "deferred": {
           "id": "defer:url:7576effde48e3952",
-          "attempts": 0
+          "attempts": 1
         }
       },
       "detail": "tools"
@@ -27460,52 +27550,6 @@
         "keys": [
           "url:8cc368fda1c98094",
           "title:3c92e5545b34fae9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:2e16038b8513525e": {
-      "id": "defer:url:2e16038b8513525e",
-      "at": "2026-12-30T10:31:46.644Z",
-      "firstAt": "2026-12-30T10:31:46.644Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:2e16038b8513525e",
-        "title:a489ef8df73287e2"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.47083v1",
-      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-        "link": "https://arxiv.org/abs/2612.47083v1",
-        "canonical": "https://arxiv.org/abs/2612.47083v1",
-        "published": "2026-12-29T18:08:07Z",
-        "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with each other. Current EA benchmarks might thus measure their own contrasts rather than a shared phenomenon.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.47083v1",
-        "images": [],
-        "ageHours": 16.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": true,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:2e16038b8513525e",
-          "title:a489ef8df73287e2"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -38210,8 +38254,8 @@
       "at": "2026-12-30T17:01:52.982Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.0014126,
-      "tokens": 9608,
+      "cost": 0.0023827272000000004,
+      "tokens": 66650,
       "posts": []
     }
   },
@@ -44669,104 +44713,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9476,
-      "last_at": "2026-12-30T15:25:26+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "last_id": 9480,
+      "last_at": "2026-12-30T17:45:16+00:00",
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "ai_farshad": {
       "last_id": 6764,
       "last_at": "2026-12-30T16:30:23+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "Mohammad_zammani": {
       "last_id": 7485,
       "last_at": "2026-12-30T13:02:04+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "techiin_ir": {
-      "last_id": 21221,
-      "last_at": "2026-12-28T10:09:10+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "last_id": 21231,
+      "last_at": "2026-12-30T09:45:59+00:00",
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "mgh_mobin": {
       "last_id": 616,
       "last_at": "2026-12-29T13:56:13+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "asrnovin_ir": {
-      "last_id": 11750,
-      "last_at": "2026-12-30T15:35:33+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "last_id": 11752,
+      "last_at": "2026-12-30T17:49:12+00:00",
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "shayanode": {
-      "last_id": 365,
-      "last_at": "2026-12-30T15:42:26+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "last_id": 366,
+      "last_at": "2026-12-30T15:42:55+00:00",
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "aibysadeghi": {
       "last_id": 78,
       "last_at": "2026-12-30T09:51:26+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "codecloude": {
       "last_id": 2754,
       "last_at": "2026-12-30T10:25:23+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "dunijet_ai": {
       "last_id": 2773,
       "last_at": "2026-12-30T15:48:44+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "marketing_aida": {
       "last_id": 130,
       "last_at": "2026-12-30T12:24:46+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "MatinSenPaii": {
       "last_id": 6181,
       "last_at": "2026-12-30T10:17:13+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     },
     "thenimaonAI": {
       "last_id": 780,
       "last_at": "2026-12-30T08:38:13+00:00",
-      "checked_at": "2026-12-30T17:01:09.029Z"
+      "checked_at": "2026-12-30T17:53:11.623Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-16|tg-mohammad-zammani|https://t.me/Mohammad_zammani/7402",
-      "date": "2026-12-16",
-      "at": "2026-12-16T17:01:39.346Z",
-      "source": "tg-mohammad-zammani",
-      "title": "مدل ChatGPT Astra 6.3 می‌تونه تکه‌های ریز و پراکنده‌ی یک کاغذ رو به هم متصل کنه",
-      "url": "https://t.me/Mohammad_zammani/7402",
-      "reason": "denied_link",
-      "slot": "2026-12-16T20:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-16|tg-archive-tell|https://t.me/ArchiveTell/9156",
       "date": "2026-12-16",
@@ -48174,6 +48206,102 @@
       "slot": "2026-12-30T20:30+03:30",
       "kind": "offer",
       "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-asr-novin|https://t.me/asrnovin_ir/11747",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-asr-novin",
+      "title": "🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥",
+      "url": "https://t.me/asrnovin_ir/11747",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-archive-tell|https://t.me/ArchiveTell/9479",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-archive-tell",
+      "title": "آنتروپیک دسترسی کارمندان تسلا و اسپیس‌اکس رو به مدل‌هاش مسدود کرد 🤣",
+      "url": "https://t.me/ArchiveTell/9479",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21228",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ کسب امتیاز کامل کلاد در آزمون مدارهای آنالوگ پروفسور رضوی",
+      "url": "https://t.me/techiin_ir/21228",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21227",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ وزیر ارتباطات: مقابله با حملات سایبری هوش مصنوعی نیازمند به‌روزرسانی زیرساخت‌هاست",
+      "url": "https://t.me/techiin_ir/21227",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21226",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ محدودیت‌های جدید در جمینای برای جلوگیری از شکستن رمزنگاری",
+      "url": "https://t.me/techiin_ir/21226",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21225",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ مدل Kimi K3.2 Flash با پنجره‌ی زمینه‌ی یک‌میلیون توکنی روی API عرضه شد",
+      "url": "https://t.me/techiin_ir/21225",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21223",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ استارتاپ هوش مصنوعی میسترال هدف حمله سایبری قرار گرفت",
+      "url": "https://t.me/techiin_ir/21223",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21222",
+      "date": "2026-12-30",
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "title": "✅ مدل جدید کلاد ظاهرا زبان نوزادها رو هم می‌فهمه",
+      "url": "https://t.me/techiin_ir/21222",
+      "reason": "denied_link",
+      "slot": "2026-12-30T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -48465,45 +48593,7 @@
       "at": "2026-12-29T20:55:52.272Z"
     }
   ],
-  "reviewPending": {
-    "2026-12-30|tg-asr-novin|https://t.me/asrnovin_ir/11747": {
-      "id": "2026-12-30|tg-asr-novin|https://t.me/asrnovin_ir/11747",
-      "source": "tg-asr-novin",
-      "sourceName": "عصر نوین | AminiYT",
-      "sourceType": "telegram_channel",
-      "title": "🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥",
-      "url": "https://t.me/asrnovin_ir/11747",
-      "reason": "denied_link",
-      "kind": "offer",
-      "mainEligible": false,
-      "needsLinkApproval": false,
-      "slot": "2026-12-30T20:30+03:30",
-      "at": "2026-12-30T17:01:09.029Z",
-      "publishedAt": "2026-12-30T14:31:49+00:00",
-      "keys": [
-        "url:488251ec6f97eb37",
-        "title:d6addc68aad6dbc6"
-      ],
-      "leadPostUrl": "https://t.me/asrnovin_ir/11747",
-      "messageText": "🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥\n🌐 ۱۵ دیتاسنتر ناشناس (غیرپابلیک) و نامحدود\n\n☄️ بهترین سرور مجازی برای ساخت کانفیگ‌های مستقیم\n\n📡 پینگ‌دهی در تمام نقاط ایران\n\n💎 پینگ‌دهی روی تمامی اپراتورها (طبق نظرات مشتریان)\n\n⭐️ دارای گروه بررسی کیفیت و اعتماد\n\n🔄 تعویض رایگان آی‌پی از داخل ربات\n\n👩‍💻 بهترین پشتیبانی در کل تلگرام (برای اطمینان از گروه بررسی کیفیت سؤال کنید)\n━━━━━━━━━━━━━━\nترمینال کلود ☁️\nتنها مرجع سرورهای مجازی با ویژگی‌های خاص\n♾ نامحدود\n👻 ناشناس 🔄 تعویض ip رایگان 💰 خوش‌قیمت\n\n✅@TERMINAL_CLOUD📣\n\n✅@TERMINAL_CLOUD_GP👨‍👩‍👧‍👦\n\n✅@TERMINAL_CLOUD_BOT🤖\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n❤8😁5",
-      "relatedLinks": [],
-      "images": [
-        "https://cdn4.telesco.pe/file/CVj_TyOAV40NMfWcinlhl3pEQB33NuLsMkL_uPlDwzEE_AJqsASH9FiIOqzbhUlUOJj-9hX5l0Zu8dz8FX1Tc6Ou0Vn1V-zKg3yWn1fr89tQcyUc6ONuyIPdFp2G7dAEi9FzVcteb-CC6rxKjqNOQMp-bE5-Le61Yf3QqySRHV-UGKH-YCDNMtlHbqRvcTDN0r36doX6OJ-_H4bn2oDY3jTrYstpOgLmlw6WHHx15jNEftY0Rzggkq-OHciED23UICl7d6HRqX0QiPBIjvRqFpMVZbPU0puZXlA0xjVELgVrDG1NnHuGVO5Ngbf2dnctl9CBhbh3bcsvmRo2h0_1PQ.jpg"
-      ],
-      "imageUrl": "",
-      "benchmark": false,
-      "toolHint": false,
-      "offerHint": true,
-      "rumorHint": false,
-      "policy": false,
-      "post": null,
-      "expiry": null,
-      "text": "🚨 نیازمند بررسی و انتشار در کانال اصلی\n\nاین مورد خودکار آماده نشد. خلاصه، منبع و چک‌لیست پایین را ببین.\n\nاین چیه؟\n🚨ترمینال کلود☁️ | TERMINAL CLOUD🔥 🌐 ۱۵ دیتاسنتر ناشناس (غیرپابلیک) و نامحدود ☄️ بهترین سرور مجازی برای ساخت کانفیگ‌های مستقیم 📡 پینگ‌دهی در تمام نقاط ایران 💎 پینگ‌دهی روی تمامی اپراتورها (طبق نظرات مشتریان)\n\nکانال سرنخ: عصر نوین | AminiYT\nلینک منبع: ندارد\nپست تلگرام: https://t.me/asrnovin_ir/11747\nدلیل بازبینی: لینک خارجی این پست پذیرفته نشد\nتاریخ انقضا: روشن نیست\nتاریخ انتشار: چهارشنبه ۹ دی ۱۴۰۵\n\nچی را چک کنی؟\n• تاریخ انقضا و شرایط آفر را روی صفحهٔ رسمی چک کن.\n• منبع رسمی شرکت یا صفحهٔ اصلی محصول را پیدا کن و لینکش را در پست بگذار.\n• لینک منبع را باز کن و مطمئن شو به همین خبر مربوط است.\n• عددها، نام‌ها و تاریخ را با منبع مقایسه کن.\n• هیچ تبلیغ، لینک ارجاعی یا امضای کانال داخل پست نمانده باشد.\n\nلینک این سرنخ ارجاعی یا تبلیغی است و پیش از انتشار باید بررسی شود.\n\nاز دکمه‌های زیر پیام برای رد، بازنویسی یا ارسال به کانال اصلی استفاده کن.",
-      "html": "",
-      "attempts": 1,
-      "queuedAt": "2026-12-30T17:01:09.029Z"
-    }
-  },
+  "reviewPending": {},
   "offerWatch": {
     "lastDate": "2026-12-30",
     "at": "2026-12-30T05:01:07.275Z",

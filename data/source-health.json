@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:01:09.110Z",
+  "updatedAt": "2026-12-30T17:53:12.322Z",
   "lastStatusDate": "2026-12-29",
   "lastStatusAt": "2026-12-29T19:32:05.229Z",
   "sources": {
@@ -1498,7 +1498,7 @@
       "protected": false,
       "status": "active",
       "reason": "ok",
-      "score": 0.9091,
+      "score": 0.9524,
       "negativeRate": 0.25,
       "counts": {
         "rejects": 0,
@@ -1604,9 +1604,9 @@
       "type": "telegram_channel",
       "dynamic": false,
       "protected": false,
-      "status": "watch",
-      "reason": "reject_pattern",
-      "score": 0.2424,
+      "status": "active",
+      "reason": "ok",
+      "score": 0.3077,
       "negativeRate": 0.875,
       "counts": {
         "rejects": 3,
@@ -1622,11 +1622,11 @@
         "duplicate": 1
       },
       "lastEventAt": "2026-12-18T10:53:27.069Z",
-      "since": "2026-11-19T20:26:40.660Z",
+      "since": "2026-12-30T17:53:11.623Z",
       "trialStart": "",
       "trialUntil": "",
       "cooldownUntil": "",
-      "decidedAt": "2026-11-19T20:26:40.660Z"
+      "decidedAt": "2026-12-30T17:53:11.623Z"
     },
     "tg-mgh-mobin": {
       "name": "",
@@ -2050,6 +2050,13 @@
       "from": "probation",
       "to": "quarantined",
       "reason": "trial_expired"
+    },
+    {
+      "at": "2026-12-30T17:53:11.623Z",
+      "source": "tg-techiin",
+      "from": "watch",
+      "to": "active",
+      "reason": "ok"
     }
   ]
 }
