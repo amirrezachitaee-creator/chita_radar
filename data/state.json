@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T20:56:29.077Z",
+  "updatedAt": "2026-12-30T05:02:57.600Z",
   "seen": {
-    "url:e83b0c6dad0f6cad": {
-      "at": "2026-11-29T19:31:25.089Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "گوگل داره به رقیب جدی ElevenLabs تبدیل می‌شه! 🎙️",
-      "url": "https://t.me/codecloude/2631"
-    },
-    "title:ba55788abc6fd2de": {
-      "at": "2026-11-29T19:31:25.089Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "گوگل داره به رقیب جدی ElevenLabs تبدیل می‌شه! 🎙️",
-      "url": "https://t.me/codecloude/2631"
-    },
-    "url:cfa83d9b6d404e14": {
-      "at": "2026-11-29T19:31:57.498Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "tools",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "🍿 دسکتاپ ویندوزت رو با DeskBox مرتب کن",
-      "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
-    },
-    "title:4769846cbdbcd6e8": {
-      "at": "2026-11-29T19:31:57.498Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "tools",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "🍿 دسکتاپ ویندوزت رو با DeskBox مرتب کن",
-      "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
-    },
-    "url:b9c6481e8be5e430": {
-      "at": "2026-11-29T19:32:00.263Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "انویدیا وارد رقابت جدی تولید محتوای بصری با هوش مصنوعی شد! 🔥",
-      "url": "http://huggingface.co/nvidia"
-    },
-    "title:4b79c8682042e1b7": {
-      "at": "2026-11-29T19:32:00.263Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-11-29T23:00+03:30",
-      "title": "انویدیا وارد رقابت جدی تولید محتوای بصری با هوش مصنوعی شد! 🔥",
-      "url": "http://huggingface.co/nvidia"
-    },
     "offerwatch:dff186081714abd6": {
       "at": "2026-11-30T05:01:10.227Z",
       "decision": "review",
@@ -25723,6 +25669,96 @@
       "slot": "2026-12-29T23:00+03:30",
       "title": "The latest AI news we announced in December 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+    },
+    "offerwatch:e51a1b7db96dc384": {
+      "at": "2026-12-30T05:01:13.631Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits"
+    },
+    "offerwatch:650d7500ce43c0c5": {
+      "at": "2026-12-30T05:01:13.821Z",
+      "decision": "review",
+      "reason": "offer_watch",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/"
+    },
+    "url:bcd6661d11f5982f": {
+      "at": "2026-12-30T05:01:29.619Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://arxiv.org/abs/2612.46990v1"
+    },
+    "title:fdaf4676d5a147a7": {
+      "at": "2026-12-30T05:01:29.619Z",
+      "decision": "story_duplicate",
+      "reason": "already_main",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://arxiv.org/abs/2612.46990v1"
+    },
+    "url:821612871f281b91": {
+      "at": "2026-12-30T05:01:44.349Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397"
+    },
+    "title:223dc6810465d044": {
+      "at": "2026-12-30T05:01:44.349Z",
+      "decision": "review",
+      "reason": "research_paper",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397"
+    },
+    "url:d0244e038305d415": {
+      "at": "2026-12-30T05:02:25.165Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "✅ مدل جدید 26 میلیارد پارامتری با امکان اجرا روی مک‌بوک‌ایر معرفی شد",
+      "url": "https://t.me/techiin_ir/21217"
+    },
+    "title:36a4562368abf374": {
+      "at": "2026-12-30T05:02:25.165Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "✅ مدل جدید 26 میلیارد پارامتری با امکان اجرا روی مک‌بوک‌ایر معرفی شد",
+      "url": "https://t.me/techiin_ir/21217"
+    },
+    "url:bcc0bd04d583f161": {
+      "at": "2026-12-30T05:02:57.595Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "benchmark": false
+    },
+    "title:f86e56a5e54a29dd": {
+      "at": "2026-12-30T05:02:57.595Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2026-12-30T08:30+03:30",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "benchmark": false
     }
   },
   "deferred": {
@@ -27174,56 +27210,6 @@
         "webEducation": false,
         "officialCourse": false
       }
-    },
-    "defer:url:bcc0bd04d583f161": {
-      "id": "defer:url:bcc0bd04d583f161",
-      "at": "2026-12-29T17:04:11.305Z",
-      "firstAt": "2026-12-29T17:04:11.305Z",
-      "attempts": 1,
-      "reason": "qa_failed",
-      "reasons": [
-        "qa_failed"
-      ],
-      "keys": [
-        "url:bcc0bd04d583f161",
-        "title:f86e56a5e54a29dd"
-      ],
-      "canonical": "https://therecord.media/google-gemini-cyberattack-ai",
-      "title": "Testing environment for two AI models penetrated by attacker, Google says",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "Testing environment for two AI models penetrated by attacker, Google says",
-        "link": "https://therecord.media/google-gemini-cyberattack-ai",
-        "canonical": "https://therecord.media/google-gemini-cyberattack-ai",
-        "published": "Tue, 29 Dec 2026 15:45:00 GMT",
-        "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/google-gemini-cyberattack-ai",
-        "images": [
-          "http://cms.therecord.media/uploads/Google_1_86308e03b0.jpg"
-        ],
-        "ageHours": 1.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:bcc0bd04d583f161",
-          "title:f86e56a5e54a29dd"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      },
-      "detail": "verification_source,grounding_superlatives"
     },
     "defer:url:827992bcf09bd7fb": {
       "id": "defer:url:827992bcf09bd7fb",
@@ -37382,6 +37368,37 @@
       "model": "DeepSeek-V4-Flash",
       "fallback": null,
       "qa": "47/48"
+    },
+    "2026-12-30T08:30+03:30": {
+      "at": "2026-12-30T05:02:57.595Z",
+      "status": "sent",
+      "category": "security",
+      "title": "گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/08-30",
+      "messageId": 381,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0022031072,
+      "tokens": 40325,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد",
+          "category": "security",
+          "status": "sent",
+          "messageId": 381,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/08-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007060759999999999,
+          "tokens": 21381,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2026-12-30T05:02:57.595Z"
+        }
+      ]
     }
   },
   "published": [
@@ -43780,93 +43797,111 @@
       "sourceTitle": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
       "sourceText": "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.\nThat’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.\nAfter news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.\nNvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.)\nWe don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an inve",
       "at": "2026-12-29T17:03:31.897Z"
+    },
+    {
+      "week": "2026-12-26",
+      "slot": "2026-12-30T08:30+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد",
+      "why": "این اتفاق نشان می‌دهد که حتی غول‌های فناوری با امنیت بالا هم در برابر آسیب‌پذیری‌های انسانی و حملات داخلی آسیب‌پذیرند و امنیت مدل‌های هوش مصنوعی به یک چالش جدی تبدیل شده.",
+      "dedupe_key": "google-gemini4-model-theft",
+      "post_key": "2026-12-30/08-30/1",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "sourceTitle": "Testing environment for two AI models penetrated by attacker, Google says",
+      "sourceText": "On Christmas Eve and Christmas Day, an intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said Monday.\n“Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said .\nGoogle did not specify who the attacker might be, whether AI hacking tools were involved or what the vulnerability was, but the company said it was working with law enforcement to investigate the incident. Alphabet, Google’s parent company, also reported the incident on an 8-K form with the SEC.\n“We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally,” Google said.\nGemini 4 Hydrogen and Gemini 4 Carbon are publicly available. Both were rolled out in November. Beyond this incident, Google said it will continue to collaborate with other AI companies on protecting their assets.\n“We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry,” the company said.\nhas been the news editor for Recorded Future News since 2022. He has three decades of experience as an editor and writer in the Washington, D.C., area. He previously he helped lead CyberScoop for more than five years. Prior",
+      "at": "2026-12-30T05:02:57.596Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9454,
-      "last_at": "2026-12-29T18:29:52+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "last_id": 9456,
+      "last_at": "2026-12-29T21:38:57+00:00",
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "pedramgholizadeh": {
       "last_id": 834,
       "last_at": "2026-12-17T21:48:00+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "ai_farshad": {
       "last_id": 6760,
       "last_at": "2026-12-29T15:06:20+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "Mohammad_zammani": {
       "last_id": 7481,
       "last_at": "2026-12-29T19:18:42+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "techiin_ir": {
-      "last_id": 21215,
-      "last_at": "2026-12-27T18:21:32+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "last_id": 21217,
+      "last_at": "2026-12-27T18:21:47+00:00",
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "mgh_mobin": {
       "last_id": 616,
       "last_at": "2026-12-29T13:56:13+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "web3nabu": {
       "last_id": 2300,
       "last_at": "2026-12-26T18:46:09+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "asrnovin_ir": {
       "last_id": 11740,
       "last_at": "2026-12-29T20:23:03+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "shayanode": {
       "last_id": 364,
       "last_at": "2026-12-21T17:31:55+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "aibysadeghi": {
       "last_id": 73,
       "last_at": "2026-11-30T11:15:37+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "codecloude": {
       "last_id": 2747,
       "last_at": "2026-12-29T12:20:26+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "dunijet_ai": {
       "last_id": 2770,
       "last_at": "2026-12-29T11:54:30+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "marketing_aida": {
       "last_id": 128,
       "last_at": "2026-12-29T16:05:28+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "MatinSenPaii": {
       "last_id": 6177,
       "last_at": "2026-12-29T04:31:00+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     },
     "thenimaonAI": {
       "last_id": 769,
       "last_at": "2026-12-29T19:34:22+00:00",
-      "checked_at": "2026-12-29T20:55:52.272Z"
+      "checked_at": "2026-12-30T05:01:07.275Z"
     }
   },
   "offerReviews": [
@@ -47325,6 +47360,54 @@
       "slot": "2026-12-29T23:00+03:30",
       "kind": "offer",
       "mainEligible": true
+    },
+    {
+      "id": "2026-12-30|offer-watch:ai-free|https://aifree.dev/free-api-credits",
+      "date": "2026-12-30",
+      "at": "2026-12-30T05:01:07.275Z",
+      "source": "offer-watch:ai-free",
+      "title": "Free API access falls into three groups.",
+      "url": "https://aifree.dev/free-api-credits",
+      "reason": "offer_watch",
+      "slot": "2026-12-30T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|offer-watch:perq|https://perq.sh/",
+      "date": "2026-12-30",
+      "at": "2026-12-30T05:01:07.275Z",
+      "source": "offer-watch:perq",
+      "title": "GPU rental prices rose over the past month (B200 +20.5% on Ornn’s index , Oct 23). What the data shows, and the free GPU & inference credits to use → · Provider",
+      "url": "https://perq.sh/",
+      "reason": "offer_watch",
+      "slot": "2026-12-30T08:30+03:30",
+      "kind": "offer",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|hf-papers|https://huggingface.co/papers/2612.44397",
+      "date": "2026-12-30",
+      "at": "2026-12-30T05:01:07.275Z",
+      "source": "hf-papers",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397",
+      "reason": "research_paper",
+      "slot": "2026-12-30T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-30|tg-techiin|https://t.me/techiin_ir/21217",
+      "date": "2026-12-30",
+      "at": "2026-12-30T05:01:07.275Z",
+      "source": "tg-techiin",
+      "title": "✅ مدل جدید 26 میلیارد پارامتری با امکان اجرا روی مک‌بوک‌ایر معرفی شد",
+      "url": "https://t.me/techiin_ir/21217",
+      "reason": "denied_link",
+      "slot": "2026-12-30T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
     }
   ],
   "educationReviews": [
@@ -47625,10 +47708,10 @@
   ],
   "reviewPending": {},
   "offerWatch": {
-    "lastDate": "2026-12-29",
-    "at": "2026-12-29T05:01:00.109Z",
-    "found": 3,
-    "delivered": 3
+    "lastDate": "2026-12-30",
+    "at": "2026-12-30T05:01:07.275Z",
+    "found": 2,
+    "delivered": 2
   },
   "openOffers": {
     "blog.google": {

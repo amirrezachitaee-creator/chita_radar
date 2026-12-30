@@ -1,0 +1,185 @@
+RUN 52683287729 | send/main | slot auto | 2026-12-30T05:01:07Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-30T08:30+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 4/24 | security 2/11 | business 2/11
+DAILY 0/11
+DIVERSITY_TARGET security | slot 08:30
+DEFERRED_POOL 31
+  DEFERRED source_consecutive | try 0/3 | XPeng CEO says humanoid robots could become more profitable than its cars
+  DEFERRED source_daily | try 0/3 | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  DEFERRED source_daily | try 0/3 | Hacker steals code from two of Google's Gemini AI models
+  DEFERRED qa_failed | try 1/3 | Testing environment for two AI models penetrated by attacker, Google says
+  DEFERRED source_consecutive | try 0/3 | AI will get cheaper to use, and pricier to build, in 2027
+DEFERRED_EXHAUSTED 1
+  CHANGE perq new_lines=400
+  OFFER perq status=review reason=source_not_official
+  CHANGE ai-free new_lines=267
+  OFFER ai-free status=review reason=source_not_official expiry=2026-11-29
+  WATCH free-llm-api-hub unchanged
+  CHANGE free-inference new_lines=133
+  OFFER free-inference status=seen reason=already_reported
+  WATCH google-ai-studio unchanged
+  CHANGE openrouter new_lines=97
+  WATCH cloudflare-workers-ai unchanged
+  CHANGE zai new_lines=187
+  WATCH deepgram unchanged
+  WATCH jina-ai unchanged
+  CHANGE huggingface new_lines=107
+  CHANGE nvidia-build new_lines=37
+  OFFER nvidia-build status=seen reason=already_reported
+  WATCH qoder unchanged
+  WATCH cline unchanged
+  WATCH elevenlabs unchanged
+  CHANGE ollama new_lines=79
+  OFFER ollama status=seen reason=already_reported
+OFFER_WATCH targets=16 fetched=16 failed=0 changed=8 baseline=0 offers=0 reviews=2
+  REVIEW_ITEM id=a347c1118a message=1142
+  REVIEW_REQUIRED reason=offer_watch sent=1142
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/08-30-5188ac28
+  REVIEW_ITEM id=e408eee16f message=1143
+  REVIEW_REQUIRED reason=offer_watch sent=1143
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/08-30-e63417ff
+SOURCE_DISCOVERY already_ran date=2026-12-30 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=219 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=185 nodate=0 nonai=0 dup=21 dup_other=0 kept=53 errors=1
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=329 pending=16 leads=2 nolink=0 nonai=0 denied=1 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1097,review:0 delivered=1097 window=30d
+STORY_DUPLICATES 1 skipped=worked_story
+  STORY_DUPLICATE arXiv | Hidden in the Picture: Can Agents Secretly Communicate Through Images? | already main: Freebuff: One free AI for everything
+REVIEW_LEADS 2 separate_from_main=yes cap=none
+REVIEW_DRAFT Hugging Face Daily Papers | ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models | 1399 chars
+  REVIEW_ITEM id=065d07430e message=1144
+  REVIEW_REQUIRED reason=research_paper sent=1144
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/08-30-82161287
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ مدل جدید 26 میلیارد پارامتری با امکان اجرا روی مک‌بوک‌ایر معرفی شد | 654 chars
+  REVIEW_ITEM id=c93eb81121 message=1145
+  REVIEW_REQUIRED reason=denied_link sent=1145
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/08-30-d0244e03
+RELEVANCE candidates=50 kept=23 dropped=27
+  SKIP_NOT_AI TechCrunch | We dug, we pestered, we published: our favorite scoops of 2026
+  SKIP_NOT_AI TechCrunch | SpaceX made Future Ventures’ investors a lot of money. Now they want more.
+  SKIP_NOT_AI arXiv | TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting
+  SKIP_NOT_AI arXiv | When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data
+  SKIP_NOT_AI arXiv | Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution
+  SKIP_NOT_AI Product Hunt | Nuko
+  SKIP_NOT_AI Product Hunt | TinyASR by Telegram
+  SKIP_NOT_AI Product Hunt | ClipStyles
+  SKIP_NOT_AI ... +19 more
+DIVERSITY target=security queue=4 fresh=10 deferred=31 rejected=source_weekly:17
+  DIVERSITY_QUEUE security:Ars Technica AI | security:The Record | security:Simon Willison - Prompt Injection | tools:arXiv
+QUEUE_SKIPPED 32
+  QUEUE_SKIP source_weekly | The Decoder | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  QUEUE_SKIP source_weekly | The Decoder | Hacker steals code from two of Google's Gemini AI models
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO
+  QUEUE_SKIP source_weekly | The Decoder | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest
+  QUEUE_SKIP source_weekly | The Decoder | Amazon's Health AI points out potential security flaws in its own code
+  QUEUE_SKIP source_weekly | The Decoder | OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
+  QUEUE_SKIP source_weekly | The Decoder | Anthropic faces criticism over hidden data collection in Claude apps
+  QUEUE_SKIP source_weekly | The Decoder | Users could be liable for what AI agents do, even when they have little control over them
+  QUEUE_SKIP source_weekly | The Decoder | Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+  QUEUE_SKIP ... +22 more
+ATTEMPT 1/4 | deferred 0/3 Ars Technica AI | 2026 was the year that AI changed security forever | 0.5h
+  GATE_STALE 269.3h/72h
+ATTEMPT 2/4 | deferred 1/3 The Record | Testing environment for two AI models penetrated by attacker, Google says | 1.3h
+  TOOL_LINK candidate https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ | score 16
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED verification_source | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+POST 1/2 status=sent category=security | QA 42/43 | $0.000706 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/08-30
+ATTEMPT 3/4 Simon Willison - Prompt Injection | Quoting Amos Wenger | 3.7h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | ورودی فقط یک نقل‌قول کوتاه است و خبر مشخصی ندارد.
+ATTEMPT 4/4 arXiv | Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization | 11.6h
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image not_https
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QA_FAILED ai_relevance,length | score 39/43
+RESULT SENT category=security | offer=no | image=yes | QA 42/43 | cost $0.002568 | post $0.000706 | tokens 59476
+TITLE گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/08-30
+SLOT_POSTS 1/2 sent=1 review=0
+  POST security | sent | $0.000706 | گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-30T05:03:11Z
+# گزارش روزانه 2026-12-30 (چهارشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 1 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 1
+
+## آمار روز
+- پست ارسال‌شده: 1 از 11
+- ترکیب دسته‌ها: امنیت و حریم خصوصی 1
+- آفر: ارسال‌شده 0 | بازبینی 4
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 2
+- اسلات‌های خالی: 0
+- دسته‌های ارسال‌شده: امنیت و حریم خصوصی 1
+
+## هزینه
+- هزینه مدل: $0.000706
+- توکن: 21381
+- میانگین هر پست ارسال‌شده: $0.000706
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 5 | 31 | 26 |
+| مدل‌ها و پژوهش | 4 | 24 | 20 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 14 | 77 | 63 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.000706 | 21381 | گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 6
+- دلایل: منبع رسمی شرکت نیست 1، در ساعات آرام پیدا شد 1، از رصد آفر پیدا شد 2، مقاله پژوهشی منتخب 1، لینک خارجی این پست پذیرفته نشد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 31
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-30.md
+SOURCE_STATUS 2026-12-30T05:03:11Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-30.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — چهارشنبه ۹ دی ۱۴۰۵
+پست امروز: 1 | کپی بازبینی: 0 | اسلات خالی: 0 | کل امروز: 1
+صف بازبینی: 275 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 31
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52683287729
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
