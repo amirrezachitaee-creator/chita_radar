@@ -1,0 +1,175 @@
+RUN 52760226790 | send/main | slot auto | 2026-12-30T13:31:02Z
+RUN_ARGS --send --max-candidates 8
+SLOT 2026-12-30T17:00+03:30 | WEEK 2026-12-26 | MODE SEND
+QUOTA tools 5/31 | models 5/24 | security 3/11 | business 2/11
+DAILY 2/11
+DIVERSITY_TARGET business | slot 17:00
+DEFERRED_POOL 39
+  DEFERRED source_consecutive | try 0/3 | HUNDRED BONES 百骸 — free trial in your browser
+  DEFERRED source_weekly | try 0/3 | Alphabet calls the Gemini code theft "material" but won't say whether model weights were stolen too
+  DEFERRED source_weekly | try 0/3 | Meta AI chief Alexandr Wang says his remarks about humans being "so stupid" that AI will replace them were a thought experiment
+  DEFERRED source_consecutive | try 0/3 | 🔥 محیط Muse رو تبدیل به یه کامپیوتر حرفه ای کن
+  DEFERRED category_consecutive | try 0/3 | Jarvis
+DEFERRED_BENCHMARK 2 lane=benchmark
+  DEFERRED_BENCHMARK category_consecutive | expires 53h | Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture
+  DEFERRED_BENCHMARK category_consecutive | expires 53h | Rethinking Evaluation Awareness in LLMs: What are we Measuring?
+DEFERRED_EXHAUSTED 1
+SOURCE_DISCOVERY already_ran date=2026-12-30 dynamic=2
+SOURCE_HEALTH active=70 watch=2 probation=1 quarantined=1 protected=14 dynamic=2
+  SOURCE_SKIP auto-projectzero-google-500039 reason=trial_expired until=2027-01-25T05:01:39.275Z
+  SOURCE_LIMIT tg-techiin per_run=1
+  SOURCE_LIMIT tg-shayanode per_run=1
+  SOURCE_LIMIT auto-aialphabet-ir-5623f2 per_run=1
+POLICY_STATE saved
+COLLECT sources=26 items=209 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=172 nodate=0 nonai=1 dup=17 dup_other=0 kept=62 errors=2
+  FEED_ERROR kdnuggets: HTTP 403 <!DOCTYPE html><title>Checking your browser...</title><noscript><p>Javascript required</p></noscript><meta content="widt
+  FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+TELEGRAM channels=17 posts=328 pending=29 leads=9 nolink=1 nonai=0 denied=2 promo=0 stale=0 before=0 dup=1 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+MEMORY lanes=main:1097,review:0 delivered=1097 window=30d
+STORY_DUPLICATES 3 skipped=worked_story
+  STORY_DUPLICATE هوش مصنوعی | محمد زمانی | ​تیم Qwen مدل جدید تولید و ویرایش تصویر خودش به اسم Qwen-Image-3.5 رو منتشر کرده. | already main: 🔥مدل Qwen-Image-3.5 برای تولید و ویرایش تصاویر منتشر شد.
+  STORY_DUPLICATE دانیجت | Dunijet | هکرها کد دو تا از مدل‌های Gemini رو از یه محیط تست ابری گوگل دزدیدن | already main: گوگل از مدل‌های ترنسکرایب Gemini رونمایی کرد
+  STORY_DUPLICATE The Decoder | Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 | already main: Claude Opus 5.6 و Sonnet 5.6 معرفی شدند
+REVIEW_LEADS 1 separate_from_main=yes cap=none
+REVIEW_DRAFT تِک‌این | آموزش و فناوری | ✅ اندکی افزایش سرعت کدنویسی با هوش مصنوعی در ازای کاهش میزان یادگیری | 693 chars
+  REVIEW_ITEM id=79ae70462b message=1156
+  REVIEW_REQUIRED reason=denied_link sent=1156
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/17-00-42e68087
+RELEVANCE candidates=58 kept=35 dropped=23
+  SKIP_NOT_AI TechCrunch | We dug, we pestered, we published: our favorite scoops of 2026
+  SKIP_NOT_AI Product Hunt | workflou
+  SKIP_NOT_AI Product Hunt | Tesser
+  SKIP_NOT_AI TechCrunch | SpaceX made Future Ventures’ investors a lot of money. Now they want more.
+  SKIP_NOT_AI arXiv | Selection Regret: Validating Automatic Evaluators for Robot Policies
+  SKIP_NOT_AI arXiv | Grounding Video Understanding in 4D Motion Evidence
+  SKIP_NOT_AI Product Hunt | Left on README
+  SKIP_NOT_AI Product Hunt | Remote for Aware Sessions
+  SKIP_NOT_AI ... +15 more
+DIVERSITY target=business queue=5 fresh=12 deferred=39 rejected=source_daily:2,source_weekly:16,source_consecutive:3,category_consecutive:11
+  DIVERSITY_QUEUE business:TechCrunch | tools:Thenima.one | business:Crunchbase News | tools:عصر نوین | AminiYT | tools:Product Hunt
+QUEUE_SKIPPED 42
+  QUEUE_SKIP source_consecutive | Code.Cloud | کـــد کلاد | HUNDRED BONES 百骸 — free trial in your browser
+  QUEUE_SKIP source_weekly | The Decoder | Alphabet calls the Gemini code theft "material" but won't say whether model weights were stolen too
+  QUEUE_SKIP source_weekly | The Decoder | Meta AI chief Alexandr Wang says his remarks about humans being "so stupid" that AI will replace them were a thought experiment
+  QUEUE_SKIP source_consecutive | Code.Cloud | کـــد کلاد | 🔥 محیط Muse رو تبدیل به یه کامپیوتر حرفه ای کن
+  QUEUE_SKIP category_consecutive | Simon Willison - Prompt Injection | Jarvis
+  QUEUE_SKIP source_daily | The Record | Sony notifies players their data may be used for AI training, months after changing privacy policy
+  QUEUE_SKIP source_weekly | The Decoder | Someone may have proved part of the "grand unified theory of mathematics" with AI
+  QUEUE_SKIP category_consecutive | arXiv | Bridging Perceptual and Analytic Dynamics via Function Alignment
+  QUEUE_SKIP category_consecutive | arXiv | Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+  QUEUE_SKIP category_consecutive | arXiv | Trojan Workers in Decentralized LLM Inference
+  QUEUE_SKIP ... +32 more
+QUEUE_HELD 3
+  QUEUE_HOLD source_weekly | The Decoder | Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits
+  QUEUE_HOLD source_daily | The Record | AI agents breached dozens of systems in Uzbekistan hacking campaign
+  QUEUE_HOLD category_consecutive | ArchiveTell | ایجاد یک حافظه مشترک برای تمام مدل‌های هوش مصنوعی
+ATTEMPT 1/5 | deferred 0/3 TechCrunch | XPeng CEO says humanoid robots could become more profitable than its cars | 0.7h
+  TOOL_LINK candidate https://www.xpeng.com/technology/ai_robot_iron | score 16
+  MODEL DeepSeek-V4-Flash | image allowed
+  WRITER primary model=DeepSeek-V4-Flash
+  BODY_TRIM
+  QUOTE_TRIM
+  QA_FAILED body_paragraphs | one repair retry
+  REPAIR_QA PASS | score 42/43 | problems none | warnings why
+  TOOL_LINK applied https://www.xpeng.com/technology/ai_robot_iron
+POST 1/2 status=sent category=tools | QA 42/43 | $0.000962 | /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/17-00
+ATTEMPT 2/5 | deferred 0/3 Thenima.one | OSS Scanner: Early results and updates | 1.1h
+  GATE_STALE 205.5h/72h
+ATTEMPT 3/5 Crunchbase News | Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom | 1.5h
+  GATE_STALE 286.3h/72h
+ATTEMPT 4/5 عصر نوین | AminiYT | پروژه free-heygen-avatar که میتونید روی سیستم خودتون به صورت لوکال نصبش کنید بعد یه فیلم 30 | 1.8h
+  FETCH_FAILED HTTP 404 <!DOCTYPE html> <html lang="en" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark" data-a11y-animate
+  FETCH_TEXT_FALLBACK 790 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  REVIEW_ITEM id=8a466ecbb7 message=1157
+  REVIEW_REQUIRED reason=model_skip sent=1157
+  REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2026-12-30/17-00-77488cea
+  MODEL_SKIP no_source | متن ورودی فقط یک بازنشر از تلگرام است و هیچ منبع اصلی قابل بررسی ندارد.
+ATTEMPT 5/5 Product Hunt | CPM-o Desktop | 10.6h
+  FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+  FETCH_TEXT_FALLBACK 308 chars
+  TOOL_LINK candidate none | source fallback
+  MODEL DeepSeek-V4-Flash | image no_image
+  WRITER primary model=DeepSeek-V4-Flash
+  MODEL_SKIP thin | خبر فقط یک جمله تبلیغاتی است و هیچ جزئیات، عدد یا منبع قابل راستی‌آزمایی ندارد.
+RESULT SENT category=tools | offer=no | image=no | QA 42/43 | cost $0.002595 | post $0.000962 | tokens 51756
+TITLE مدیرعامل XPeng: ربات‌های انسان‌نما سودآورتر از خودرو می‌شن
+OUTBOX /home/runner/work/chita_radar/chita_radar/results/outbox/2026-12-30/17-00
+SLOT_POSTS 1/2 sent=1 review=0
+  POST tools | sent | $0.000962 | مدیرعامل XPeng: ربات‌های انسان‌نما سودآورتر از خودرو می‌شن
+SENT_TO_TELEGRAM
+DAILY_REPORT 2026-12-30T13:33:19Z
+# گزارش روزانه 2026-12-30 (چهارشنبه)
+
+## ارسال و سقف روز
+- ثبت‌شده امروز: 3 از 11
+- وضعیت اسلات‌ها: ارسال‌شده 3، خالی 1
+
+## آمار روز
+- پست ارسال‌شده: 3 از 11
+- ترکیب دسته‌ها: امنیت و حریم خصوصی 1، مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+- آفر: ارسال‌شده 0 | بازبینی 5
+- آموزش‌های بازبینی: 1 (بدون سقف، کانال بازبینی)
+- موارد تکراری ردشده: 14
+- اسلات‌های خالی: 1
+- دسته‌های ارسال‌شده: امنیت و حریم خصوصی 1، مدل‌ها و پژوهش 1، ابزارها و محصولات 1
+
+## هزینه
+- هزینه مدل: $0.004694
+- توکن: 117215
+- میانگین هر پست ارسال‌شده: $0.001565
+
+## سهمیه هفتگی (هفته 2026-12-26)
+| دسته | مصرف | سهمیه | باقی‌مانده |
+| --- | --- | --- | --- |
+| ابزارها و محصولات | 6 | 31 | 25 |
+| مدل‌ها و پژوهش | 5 | 24 | 19 |
+| امنیت و حریم خصوصی | 3 | 11 | 8 |
+| کسب‌وکار و بازار | 2 | 11 | 9 |
+| مجموع | 16 | 77 | 61 |
+
+## اسلات‌های امروز
+| اسلات | دسته | وضعیت | کیفیت | هزینه | توکن | عنوان |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:30 | امنیت و حریم خصوصی | ارسال‌شده | 42/43 | $0.000706 | 21381 | گوگل از سرقت مدل‌های Gemini 4 در شب کریسمس خبر داد |
+| 11:30 | مدل‌ها و پژوهش | ارسال‌شده | 42/43 | $0.001058 | 24984 | مدل اوپن‌سورس MAGI-2 با ۴۸۲ میلیارد پارامتر منتشر شد |
+| 14:00 |  | خالی | — | $0.001968 | 47356 |  |
+| 17:00 | ابزارها و محصولات | ارسال‌شده | 42/43 | $0.000962 | 23494 | مدیرعامل XPeng: ربات‌های انسان‌نما سودآورتر از خودرو می‌شن |
+
+## بازبینی
+- کپی‌های بازبینی امروز: 18
+- دلایل: منبع رسمی شرکت نیست 2، در ساعات آرام پیدا شد 1، از رصد آفر پیدا شد 2، مقاله پژوهشی منتخب 1، لینک خارجی این پست پذیرفته نشد 6، لینک قابل استفاده ندارد 5، مدل این مورد را رد کرد 1
+- واجد شرایط کانال اصلی: 1
+- آموزش‌های بازبینی امروز: 1 (بدون سقف)
+
+## صف تعویق
+- در انتظار: 42
+REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2026-12-30.md
+SOURCE_STATUS 2026-12-30T13:33:20Z
+STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2026-12-30.md
+STATUS_CARD_BEGIN
+📊 وضعیت رادار — چهارشنبه ۹ دی ۱۴۰۵
+پست امروز: 3 | کپی بازبینی: 0 | اسلات خالی: 1 | کل امروز: 3
+صف بازبینی: 287 کارت
+امروز: 0 رد | 0 بازنویسی
+صف تعویق: 42
+منابع: 70 فعال، 2 زیر نظر، 1 آزمایشی، 1 کنارگذاشته (2 پویا)
+
+در حال آزمایش:
+• aialphabet.ir تا شنبه ۱۲ دی ۱۴۰۵
+
+کنار گذاشته‌شده:
+• projectzero.google | trial_expired | بازگشت دوشنبه ۵ بهمن ۱۴۰۵
+
+منابع پویای کشف‌شده:
+• projectzero.google | کنارگذاشته | آزمایش تا شنبه ۵ دی ۱۴۰۵
+• aialphabet.ir | آزمایشی | آزمایش تا شنبه ۱۲ دی ۱۴۰۵
+
+منابع حفاظت‌شده: 14
+
+گزارش اجرا:
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/52760226790
+STATUS_CARD_END
+STATUS_SKIP reason=before_22
