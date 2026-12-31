@@ -1,151 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T19:31:30.870Z",
+  "updatedAt": "2026-12-31T20:38:45.461Z",
   "seen": {
-    "url:b8cf44a7b1b615f0": {
-      "at": "2026-12-01T19:31:13.586Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "گوگل دیپ‌مایند مدل CellGemma رو معرفی کرد؛ یه مدل باز برای پیش‌بینی واکنش سلول‌ها به دارو",
-      "url": "http://huggingface.co/google/cellgemma-e4b"
-    },
-    "title:39e95041d1b1d72c": {
-      "at": "2026-12-01T19:31:13.586Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "گوگل دیپ‌مایند مدل CellGemma رو معرفی کرد؛ یه مدل باز برای پیش‌بینی واکنش سلول‌ها به دارو",
-      "url": "http://huggingface.co/google/cellgemma-e4b"
-    },
-    "url:31b76658de041f9b": {
-      "at": "2026-12-01T19:31:15.990Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
-    },
-    "title:c166f1773457f03a": {
-      "at": "2026-12-01T19:31:15.990Z",
-      "decision": "story_duplicate",
-      "reason": "already_main",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
-    },
-    "url:03881458dcd16810": {
-      "at": "2026-12-01T19:31:16.460Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "فایل راهنمای مارکتینگ در عصر AI",
-      "url": "https://t.me/marketing_aida/119"
-    },
-    "title:d3c3190c70eba6ec": {
-      "at": "2026-12-01T19:31:16.460Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "فایل راهنمای مارکتینگ در عصر AI",
-      "url": "https://t.me/marketing_aida/119"
-    },
-    "url:4b3002123d945500": {
-      "at": "2026-12-01T19:31:20.472Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "✅ توافق رئیس‌جمهور آمریکا و چین: هوش مصنوعی نباید تصمیم‌های بزرگ نظامی بگیره",
-      "url": "https://t.me/techiin_ir/20900"
-    },
-    "title:672c6e056f18dcae": {
-      "at": "2026-12-01T19:31:20.472Z",
-      "decision": "review",
-      "reason": "denied_link",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "✅ توافق رئیس‌جمهور آمریکا و چین: هوش مصنوعی نباید تصمیم‌های بزرگ نظامی بگیره",
-      "url": "https://t.me/techiin_ir/20900"
-    },
-    "url:a81757f0639b271a": {
-      "at": "2026-12-01T19:31:20.721Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "امشب قسمت اول آموزش ساخت ربات تلگرام با هوش مصنوعی برای بچه هایی که دوره رو",
-      "url": "https://t.me/shayanode/297"
-    },
-    "title:c8297933af2da797": {
-      "at": "2026-12-01T19:31:20.721Z",
-      "decision": "education_review",
-      "reason": "education_private",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "امشب قسمت اول آموزش ساخت ربات تلگرام با هوش مصنوعی برای بچه هایی که دوره رو",
-      "url": "https://t.me/shayanode/297"
-    },
-    "url:c342853d324ffd16": {
-      "at": "2026-12-01T19:31:42.378Z",
-      "decision": "offer_skip",
-      "reason": "offer_stale",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026"
-    },
-    "title:784d5aefad88cc80": {
-      "at": "2026-12-01T19:31:42.378Z",
-      "decision": "offer_skip",
-      "reason": "offer_stale",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026"
-    },
-    "url:c3885bfd56234a6b": {
-      "at": "2026-12-01T19:31:48.407Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "models",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "آمازون به طور غیرمنتظره یه مدل هوش مصنوعی بسیار قدرتمند به نام Ergo رو با وزن‌های",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo"
-    },
-    "title:063b46a9be185cc1": {
-      "at": "2026-12-01T19:31:48.407Z",
-      "decision": "qa_failed",
-      "reason": "ai_relevance",
-      "category": "models",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "آمازون به طور غیرمنتظره یه مدل هوش مصنوعی بسیار قدرتمند به نام Ergo رو با وزن‌های",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo"
-    },
-    "url:40767f2242060206": {
-      "at": "2026-12-01T19:32:04.660Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
-    },
-    "title:81a12f0c887ad8c2": {
-      "at": "2026-12-01T19:32:04.660Z",
-      "decision": "skip",
-      "reason": "thin",
-      "category": "",
-      "slot": "2026-12-01T23:00+03:30",
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
-    },
     "offerwatch:2febfc61bd69187e": {
       "at": "2026-12-02T05:01:10.567Z",
       "decision": "review",
@@ -25696,6 +25552,24 @@
       "slot": "2026-12-31T23:00+03:30",
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    "url:5801af45b5d305f8": {
+      "at": "2026-12-31T20:38:43.536Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "ظاهرا نسخه دسکتاپ ChatGPT کد ها و پسورد های شخصی رو به Openai میفرسته",
+      "url": "https://t.me/ArchiveTell/9506"
+    },
+    "title:041d6abab1099d33": {
+      "at": "2026-12-31T20:38:43.536Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "ظاهرا نسخه دسکتاپ ChatGPT کد ها و پسورد های شخصی رو به Openai میفرسته",
+      "url": "https://t.me/ArchiveTell/9506"
     }
   },
   "deferred": {
@@ -38189,8 +38063,8 @@
       "at": "2026-12-31T19:31:30.867Z",
       "status": "empty",
       "reason": "all_candidates_rejected",
-      "cost": 0.002161824,
-      "tokens": 34039,
+      "cost": 0,
+      "tokens": 0,
       "posts": []
     }
   },
@@ -44702,104 +44576,92 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9505,
-      "last_at": "2026-12-31T19:11:03+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "last_id": 9507,
+      "last_at": "2026-12-31T20:28:44+00:00",
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "pedramgholizadeh": {
       "last_id": 836,
       "last_at": "2026-12-31T12:50:07+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "ai_farshad": {
       "last_id": 6769,
       "last_at": "2026-12-31T19:28:28+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "Mohammad_zammani": {
       "last_id": 7489,
       "last_at": "2026-12-31T09:08:32+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "techiin_ir": {
       "last_id": 21247,
       "last_at": "2026-12-31T17:37:30+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "mgh_mobin": {
       "last_id": 620,
       "last_at": "2026-12-31T16:33:44+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "web3nabu": {
       "last_id": 2304,
       "last_at": "2026-12-31T18:24:05+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "asrnovin_ir": {
-      "last_id": 11758,
-      "last_at": "2026-12-31T19:15:10+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "last_id": 11761,
+      "last_at": "2026-12-31T20:31:32+00:00",
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "shayanode": {
       "last_id": 388,
       "last_at": "2026-12-31T15:41:20+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "aibysadeghi": {
       "last_id": 78,
       "last_at": "2026-12-30T09:51:26+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "codecloude": {
       "last_id": 2755,
       "last_at": "2026-12-31T17:58:52+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "dunijet_ai": {
       "last_id": 2777,
       "last_at": "2026-12-31T10:28:13+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "marketing_aida": {
       "last_id": 130,
       "last_at": "2026-12-30T12:24:46+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "MatinSenPaii": {
       "last_id": 6185,
       "last_at": "2026-12-31T14:16:25+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     },
     "thenimaonAI": {
       "last_id": 781,
       "last_at": "2026-12-31T06:55:37+00:00",
-      "checked_at": "2026-12-31T19:30:58.685Z"
+      "checked_at": "2026-12-31T20:38:21.008Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-17|tg-codecloude|https://aistudio.tencent.com/visual",
-      "date": "2026-12-17",
-      "at": "2026-12-17T19:31:05.721Z",
-      "source": "tg-codecloude",
-      "title": "Hy AI Studio",
-      "url": "https://aistudio.tencent.com/visual",
-      "reason": "model_skip",
-      "slot": "2026-12-17T23:00+03:30",
-      "kind": "tool",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-18|offer-watch:ai-free|https://aifree.dev/free-api-credits",
       "date": "2026-12-18",
@@ -48192,6 +48054,18 @@
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "reason": "qa_failed",
+      "slot": "2026-12-31T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2027-01-01|tg-archive-tell|https://t.me/ArchiveTell/9506",
+      "date": "2027-01-01",
+      "at": "2026-12-31T20:38:21.008Z",
+      "source": "tg-archive-tell",
+      "title": "ظاهرا نسخه دسکتاپ ChatGPT کد ها و پسورد های شخصی رو به Openai میفرسته",
+      "url": "https://t.me/ArchiveTell/9506",
+      "reason": "denied_link",
       "slot": "2026-12-31T23:00+03:30",
       "kind": "post",
       "mainEligible": false
