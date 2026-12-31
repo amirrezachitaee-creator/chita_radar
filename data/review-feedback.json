@@ -15910,6 +15910,95 @@
       "previousMessageIds": [],
       "lastActionAt": "",
       "sentAt": ""
+    },
+    "ffb48ccbe7": {
+      "id": "ffb48ccbe7",
+      "messageId": 1202,
+      "chatId": "-1003917550874",
+      "slot": "2026-12-31T23:00+03:30",
+      "reason": "qa_failed",
+      "kind": "post",
+      "source": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "sourceType": "official_blog",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "leadPostUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "messageText": "",
+      "relatedLinks": [],
+      "images": [],
+      "imageUrl": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "keys": [
+        "url:bd9980bea6647d2d",
+        "title:6bf5c97e16fe71e9"
+      ],
+      "benchmark": false,
+      "toolHint": false,
+      "offerHint": false,
+      "rumorHint": false,
+      "policy": false,
+      "mainEligible": false,
+      "qaPass": false,
+      "post": {
+        "decision": "publish",
+        "reason_code": "ok",
+        "reason": "",
+        "category": "tools",
+        "post_type": "standard",
+        "importance": 4,
+        "title": "Banyan روی Hugging Face منتشر شد؛ جستجوی داده‌های باز برای ایجنت‌ها",
+        "body": "Hugging Face سرویس جدیدی به اسم Banyan رو منتشر کرده که به ایجنت‌های هوش مصنوعی اجازه می‌ده داده‌های باز دنیا رو پیدا و مستقیم از منبع اصلی بخونن. این سرویس روی پروتکل جدید ARD 1.0 ساخته شده و بیش از ۱۲۵ هزار متغیر عمومی از ناشرهایی مثل SEC، بانک جهانی و Eurostat رو پوشش می‌ده.\n\nایجنت به‌جای جستجوی کل صفحه‌ها، توضیح دقیق همون متغیر موردنظرش رو پیدا می‌کنه و بعد عدد واقعی رو مستقیم از ناشر می‌گیره. در تست‌ها، این روش زمان پاسخ‌دهی رو به‌طور متوسط ۶۵٪ و هزینه استنتاج رو ۵۰٪ کم کرده.\n\nلینک استفاده: [spaces/huggingface/banyan-search](https://huggingface.co/spaces/huggingface/banyan-search)",
+        "quote": "پروتکل ARD 1.0 با فرمت OKF کار می‌کنه که داده‌ها رو به زبان ساده Markdown توصیف می‌کنه، نه اینکه جدول‌ها رو کپی کنه. همین باعث می‌شه ایجنت‌ها بدون نیاز به تنظیمات قبلی، دقیقاً متغیر موردنظر رو پیدا کنن و به API ناشر وصل بشن.",
+        "key_facts": [
+          "بیش از ۱۲۵ هزار متغیر عمومی از SEC، بانک جهانی، Eurostat و سرشماری آمریکا",
+          "کاهش ۶۵٪ زمان پاسخ و ۵۰٪ هزینه استنتاج در تست‌ها",
+          "پروتکل ARD به نسخه ۱.۰ رسیده"
+        ],
+        "numbers": [
+          {
+            "label": "متغیر عمومی",
+            "value": "125000",
+            "unit": ""
+          },
+          {
+            "label": "کاهش زمان پاسخ",
+            "value": "65",
+            "unit": "٪"
+          },
+          {
+            "label": "کاهش هزینه استنتاج",
+            "value": "50",
+            "unit": "٪"
+          }
+        ],
+        "entities": {
+          "companies": [
+            "Hugging Face",
+            "SEC",
+            "World Bank",
+            "Eurostat"
+          ],
+          "models": [],
+          "people": []
+        },
+        "verification": "official",
+        "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "image_url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+        "dedupe_key": "huggingface-banyan-agentic-resource-discovery"
+      },
+      "expiry": null,
+      "note": "",
+      "noteAt": "",
+      "noteBy": "",
+      "noteRewriteUsed": false,
+      "previousMessageIds": [],
+      "status": "pending",
+      "rewrites": 0,
+      "createdAt": "2026-12-31T19:30:58.685Z",
+      "updatedAt": "2026-12-31T19:30:58.685Z",
+      "lastActionAt": "",
+      "sentAt": ""
     }
   },
   "actions": [

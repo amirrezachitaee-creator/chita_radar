@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T18:00:50.573Z",
+  "updatedAt": "2026-12-31T19:31:30.870Z",
   "seen": {
     "url:b8cf44a7b1b615f0": {
       "at": "2026-12-01T19:31:13.586Z",
@@ -25660,6 +25660,42 @@
       "slot": "2026-12-31T20:30+03:30",
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+    },
+    "url:7c5122b5e0dde229": {
+      "at": "2026-12-31T19:31:18.129Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور",
+      "url": "https://github.com/cth9191/animate"
+    },
+    "title:6ae3db060786259e": {
+      "at": "2026-12-31T19:31:18.129Z",
+      "decision": "offer_skip",
+      "reason": "offer_stale",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور",
+      "url": "https://github.com/cth9191/animate"
+    },
+    "url:bd9980bea6647d2d": {
+      "at": "2026-12-31T19:31:30.622Z",
+      "decision": "review",
+      "reason": "qa_failed",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    "title:6bf5c97e16fe71e9": {
+      "at": "2026-12-31T19:31:30.622Z",
+      "decision": "review",
+      "reason": "qa_failed",
+      "category": "",
+      "slot": "2026-12-31T23:00+03:30",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     }
   },
   "deferred": {
@@ -25937,79 +25973,6 @@
         "leadChannelUrl": "https://t.me/ArchiveTell",
         "sourceFocus": "tools",
         "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:7c5122b5e0dde229": {
-      "id": "defer:url:7c5122b5e0dde229",
-      "at": "2026-12-29T13:31:21.531Z",
-      "firstAt": "2026-12-29T13:31:21.531Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:7c5122b5e0dde229",
-        "title:6ae3db060786259e"
-      ],
-      "canonical": "https://github.com/cth9191/animate",
-      "title": "۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور",
-      "candidate": {
-        "sourceId": "tg-codecloude",
-        "sourceName": "Code.Cloud | کـــد کلاد",
-        "sourceType": "telegram_channel",
-        "title": "۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور",
-        "link": "https://github.com/cth9191/animate",
-        "canonical": "https://github.com/cth9191/animate",
-        "messageText": "۵ اسکیل رایگان و اوپن‌سورس برای ساخت و تدوین ویدیو با Claude Code؛ لینک و دستور نصب هرکدوم اینجاست 👇\n\n۱. Animate — انیمیشن رویه‌ای تو ۷ سبک آماده (کاغذبرش، هاشور، ریسو، اسکچ‌بوک، ریاضی، پیکسل، ایزومتریک) با یه دستور (★3.2k، MIT)\n\nنصب تو Claude Code:\n\n/plugin marketplace add cth9191/animate\n/plugin install animate@animate\n\nبعدش: /animate و موضوعت رو بگو.\n\n(به Playwright و Chromium هم نیاز داره: npm i -g playwright && npx playwright install chromium)\n\n۲. اOpenMotion — جایگزین اوپن‌سورس Claude Motion و CapCut؛\n\nویدیوی رفرنس می‌دی، کالبدشکافیش می‌کنه و نسخه‌ی ادیت‌پذیرت رو می‌سازی (★21.3k، Apache-2.0)\n\nاپ دسکتاپ OpenDesign رو از خود ریپو بگیر یا تو ایجنتت نصبش کن؛ راهنمای کامل تو README ـه.\n\n(سازنده‌ش nexu-io ـه، همونا که html-video رو ساختن.)\n\n۳. video-use — تدوین فوتیج واقعی: ترانسکرایب، کات، کالر و زیرنویس (★32.8k، MIT) — قبلاً تو پک آنتی‌گرویتی معرفیش کردیم\n\nنصب:\n\ngit clone ~/Developer/video-use\n\nو بقیه‌ی مراحل (ffmpeg و کلید ElevenLabs) تو install.md خود ریپوئه؛ به ایجنتت بگو install.md رو بخونه و نصبش کنه.\n\n۴. OpenMontage — از پرامپت تا ویدیوی کامل؛ اول استوری‌بورد، بعد ساخت با عکس و موزیک و افکت، رندر با Remotion و FFmpeg (★91.6k، AGPL-3.0)\n\nنصب:\n\ngit clone \n\nو بعد مراحل venv و requirements و npm install تو README ـه. پیش‌نیاز: FFmpeg.\n\n۵. HyperFrames — لینک وب‌سایت می‌دی، ویدیوی لانچ انیمیشنی می‌گیری؛ با HTML می‌سازه و MP4 می‌ده (★115.6k، Apache-2.0) — اینم قبلاً چند بار تو پیج بوده\n\nنصب:\nnpx skills add heygen-com/hyperframes\n\n💡 از کجا شروع کنی؟ انیمیشن و موشن: Animate و OpenMotion. فوتیج واقعی: video-use. ویدیوی کامل از صفر: OpenMontage.\n\n😶‍🌫️ www.CodeCloude.ir | …",
-        "leadPostUrl": "https://t.me/codecloude/2747",
-        "published": "2026-12-29T12:20:26+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": true,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/cth9191/animate",
-          "https://github.com/nexu-io/openmotion",
-          "https://github.com/browser-use/video-use",
-          "http://install.md/",
-          "https://github.com/OpenMontageInc/OpenMontage",
-          "https://github.com/heygen-com/hyperframes",
-          "http://www.codecloude.ir/",
-          "https://x.com/codecloude",
-          "https://instagram.com/code.cloude",
-          "https://youtube.com/@codecloude?si=siJwkdGyJ_PijnLC",
-          "https://github.com/OpenMontageInc/OpenMontage.git"
-        ],
-        "offerHint": false,
-        "toolHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:7c5122b5e0dde229",
-          "title:6ae3db060786259e"
-        ],
-        "leadSource": "codecloude",
-        "leadMessageId": 2747,
-        "leadChannelUrl": "https://t.me/codecloude",
-        "sourceFocus": "news",
-        "leadKind": "free_offer",
         "educationHint": false,
         "webEducation": false,
         "officialCourse": false
@@ -38221,6 +38184,14 @@
       "cost": 0.0019327224,
       "tokens": 30283,
       "posts": []
+    },
+    "2026-12-31T23:00+03:30": {
+      "at": "2026-12-31T19:31:30.867Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.002161824,
+      "tokens": 34039,
+      "posts": []
     }
   },
   "published": [
@@ -44731,89 +44702,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9502,
-      "last_at": "2026-12-31T17:46:41+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "last_id": 9505,
+      "last_at": "2026-12-31T19:11:03+00:00",
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "pedramgholizadeh": {
       "last_id": 836,
       "last_at": "2026-12-31T12:50:07+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "ai_farshad": {
-      "last_id": 6768,
-      "last_at": "2026-12-31T14:07:10+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "last_id": 6769,
+      "last_at": "2026-12-31T19:28:28+00:00",
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "Mohammad_zammani": {
       "last_id": 7489,
       "last_at": "2026-12-31T09:08:32+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "techiin_ir": {
       "last_id": 21247,
       "last_at": "2026-12-31T17:37:30+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "mgh_mobin": {
       "last_id": 620,
       "last_at": "2026-12-31T16:33:44+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "web3nabu": {
-      "last_id": 2303,
-      "last_at": "2026-12-31T15:48:35+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "last_id": 2304,
+      "last_at": "2026-12-31T18:24:05+00:00",
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "asrnovin_ir": {
-      "last_id": 11757,
-      "last_at": "2026-12-31T15:08:11+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "last_id": 11758,
+      "last_at": "2026-12-31T19:15:10+00:00",
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "shayanode": {
       "last_id": 388,
       "last_at": "2026-12-31T15:41:20+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "aibysadeghi": {
       "last_id": 78,
       "last_at": "2026-12-30T09:51:26+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "codecloude": {
       "last_id": 2755,
       "last_at": "2026-12-31T17:58:52+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "dunijet_ai": {
       "last_id": 2777,
       "last_at": "2026-12-31T10:28:13+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "marketing_aida": {
       "last_id": 130,
       "last_at": "2026-12-30T12:24:46+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "MatinSenPaii": {
       "last_id": 6185,
       "last_at": "2026-12-31T14:16:25+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     },
     "thenimaonAI": {
       "last_id": 781,
       "last_at": "2026-12-31T06:55:37+00:00",
-      "checked_at": "2026-12-31T18:00:06.586Z"
+      "checked_at": "2026-12-31T19:30:58.685Z"
     }
   },
   "offerReviews": [
@@ -48210,6 +48181,18 @@
       "url": "https://t.me/shayanode/375",
       "reason": "denied_link",
       "slot": "2026-12-31T20:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2026-12-31|huggingface-blog|https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-31",
+      "at": "2026-12-31T19:30:58.685Z",
+      "source": "huggingface-blog",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "reason": "qa_failed",
+      "slot": "2026-12-31T23:00+03:30",
       "kind": "post",
       "mainEligible": false
     }
