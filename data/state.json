@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T18:24:44.267Z",
+  "updatedAt": "2027-01-01T19:31:33.989Z",
   "seen": {
     "url:58d4b3b3e1f1a24f": {
       "at": "2026-12-02T19:31:45.157Z",
@@ -25309,59 +25309,81 @@
       "slot": "2027-01-01T20:30+03:30",
       "title": "📣راهنمای تست پروژکتور",
       "url": "https://github.com/mromidev/claude-animated-shortshttps"
+    },
+    "url:f3e270e8d6f0e9c2": {
+      "at": "2027-01-01T19:31:06.480Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "شرکت تسلا ویدیوی جدیدی از ربات Optimus Gen 3 منتشر کرده",
+      "url": "https://t.me/dunijet_ai/2784"
+    },
+    "title:99c5430e6d279899": {
+      "at": "2027-01-01T19:31:06.480Z",
+      "decision": "review",
+      "reason": "denied_link",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "شرکت تسلا ویدیوی جدیدی از ربات Optimus Gen 3 منتشر کرده",
+      "url": "https://t.me/dunijet_ai/2784"
+    },
+    "url:2e350f32ab137bc1": {
+      "at": "2027-01-01T19:31:12.111Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
+    },
+    "title:e0c07e33d160c835": {
+      "at": "2027-01-01T19:31:12.111Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
+    },
+    "url:43d24101e4038781": {
+      "at": "2027-01-01T19:31:24.873Z",
+      "decision": "review",
+      "reason": "tool_incomplete",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "🔥 رابط کاربری سایت یا اپلیکیشنت رو با هوش مصنوعی به یک ویدیوی معرفی محصول تبدیل",
+      "url": "https://github.com/noemuch/skills"
+    },
+    "title:8bd5fdccaa94d0d1": {
+      "at": "2027-01-01T19:31:24.873Z",
+      "decision": "review",
+      "reason": "tool_incomplete",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "🔥 رابط کاربری سایت یا اپلیکیشنت رو با هوش مصنوعی به یک ویدیوی معرفی محصول تبدیل",
+      "url": "https://github.com/noemuch/skills"
+    },
+    "url:34c9f6034f0eee03": {
+      "at": "2027-01-01T19:31:33.838Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+    },
+    "title:769c9e292a3c2406": {
+      "at": "2027-01-01T19:31:33.838Z",
+      "decision": "skip",
+      "reason": "off_topic",
+      "category": "",
+      "slot": "2027-01-01T23:00+03:30",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
     }
   },
   "deferred": {
-    "defer:url:827992bcf09bd7fb": {
-      "id": "defer:url:827992bcf09bd7fb",
-      "at": "2026-12-29T19:31:39.861Z",
-      "firstAt": "2026-12-29T19:31:39.861Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:827992bcf09bd7fb",
-        "title:0fd0f0bc0ff74154"
-      ],
-      "canonical": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-        "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-        "canonical": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
-        "published": "Tue, 29 Dec 2026 19:06:07 +0000",
-        "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg"
-        ],
-        "ageHours": 0.4,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "business",
-        "keys": [
-          "url:827992bcf09bd7fb",
-          "title:0fd0f0bc0ff74154"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:cdf75bc93f86ee77": {
       "id": "defer:url:cdf75bc93f86ee77",
       "at": "2026-12-30T10:31:46.644Z",
@@ -25456,144 +25478,6 @@
         "keys": [
           "url:a16a3ecf512c83e2",
           "title:0eecbd798bd9dfb7"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7ffc01a0f8804e13": {
-      "id": "defer:url:7ffc01a0f8804e13",
-      "at": "2026-12-30T10:31:46.644Z",
-      "firstAt": "2026-12-30T10:31:46.644Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7ffc01a0f8804e13",
-        "title:9ca07321dd748dfe"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.47157v1",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-        "link": "https://arxiv.org/abs/2612.47157v1",
-        "canonical": "https://arxiv.org/abs/2612.47157v1",
-        "published": "2026-12-29T18:48:09Z",
-        "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.47157v1",
-        "images": [],
-        "ageHours": 15.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7ffc01a0f8804e13",
-          "title:9ca07321dd748dfe"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:7917f86fd15ae8b5": {
-      "id": "defer:url:7917f86fd15ae8b5",
-      "at": "2026-12-30T10:31:46.644Z",
-      "firstAt": "2026-12-30T10:31:46.644Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:7917f86fd15ae8b5",
-        "title:f3c4b170473549f9"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.47153v1",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Trojan Workers in Decentralized LLM Inference",
-        "link": "https://arxiv.org/abs/2612.47153v1",
-        "canonical": "https://arxiv.org/abs/2612.47153v1",
-        "published": "2026-12-29T18:47:22Z",
-        "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.47153v1",
-        "images": [],
-        "ageHours": 15.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:7917f86fd15ae8b5",
-          "title:f3c4b170473549f9"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:d87900492703d83f": {
-      "id": "defer:url:d87900492703d83f",
-      "at": "2026-12-30T10:31:46.644Z",
-      "firstAt": "2026-12-30T10:31:46.644Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:d87900492703d83f",
-        "title:f1bda068f43ab85f"
-      ],
-      "canonical": "https://arxiv.org/abs/2612.47113v1",
-      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-      "candidate": {
-        "sourceId": "arxiv",
-        "sourceName": "arXiv",
-        "sourceType": "research_index",
-        "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-        "link": "https://arxiv.org/abs/2612.47113v1",
-        "canonical": "https://arxiv.org/abs/2612.47113v1",
-        "published": "2026-12-29T18:25:06Z",
-        "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
-        "messageText": "",
-        "leadPostUrl": "https://arxiv.org/abs/2612.47113v1",
-        "images": [],
-        "ageHours": 16.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:d87900492703d83f",
-          "title:f1bda068f43ab85f"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -25811,52 +25695,6 @@
         "keys": [
           "url:9044fbf2c64e0fc4",
           "title:e1bdf03d9d6dcd46"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:2e350f32ab137bc1": {
-      "id": "defer:url:2e350f32ab137bc1",
-      "at": "2026-12-30T17:01:28.301Z",
-      "firstAt": "2026-12-30T17:01:28.301Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:2e350f32ab137bc1",
-        "title:e0c07e33d160c835"
-      ],
-      "canonical": "https://www.producthunt.com/products/minicpm-4-0",
-      "title": "CPM-o Desktop",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "CPM-o Desktop",
-        "link": "https://www.producthunt.com/products/minicpm-4-0",
-        "canonical": "https://www.producthunt.com/products/minicpm-4-0",
-        "published": "2026-12-29T18:56:05-08:00",
-        "summary": "<p> Talk to your AI agent while it works </p> <p> <a href=\"https://www.producthunt.com/products/minicpm-4-0?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1390787?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/minicpm-4-0",
-        "images": [],
-        "ageHours": 14.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:2e350f32ab137bc1",
-          "title:e0c07e33d160c835"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -37682,6 +37520,14 @@
       "cost": 0.0020606936,
       "tokens": 39133,
       "posts": []
+    },
+    "2027-01-01T23:00+03:30": {
+      "at": "2027-01-01T19:31:33.985Z",
+      "status": "empty",
+      "reason": "all_candidates_rejected",
+      "cost": 0.0022382752,
+      "tokens": 43434,
+      "posts": []
     }
   },
   "published": [
@@ -44246,89 +44092,89 @@
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9536,
-      "last_at": "2027-01-01T17:50:29+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "last_id": 9539,
+      "last_at": "2027-01-01T19:25:05+00:00",
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "pedramgholizadeh": {
       "last_id": 840,
       "last_at": "2027-01-01T12:17:03+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "ai_farshad": {
-      "last_id": 6782,
-      "last_at": "2027-01-01T18:15:26+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "last_id": 6783,
+      "last_at": "2027-01-01T18:37:26+00:00",
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "Mohammad_zammani": {
       "last_id": 7492,
       "last_at": "2027-01-01T11:58:22+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "techiin_ir": {
       "last_id": 21255,
       "last_at": "2027-01-01T17:16:23+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "mgh_mobin": {
       "last_id": 620,
       "last_at": "2026-12-31T16:33:44+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "web3nabu": {
       "last_id": 2304,
       "last_at": "2026-12-31T18:24:05+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "asrnovin_ir": {
       "last_id": 11775,
       "last_at": "2027-01-01T17:45:47+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "shayanode": {
       "last_id": 389,
       "last_at": "2027-01-01T16:23:21+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "aibysadeghi": {
       "last_id": 78,
       "last_at": "2026-12-30T09:51:26+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "codecloude": {
-      "last_id": 2758,
-      "last_at": "2027-01-01T13:18:47+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "last_id": 2759,
+      "last_at": "2027-01-01T18:45:21+00:00",
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "dunijet_ai": {
-      "last_id": 2783,
-      "last_at": "2027-01-01T16:26:18+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "last_id": 2784,
+      "last_at": "2027-01-01T18:27:02+00:00",
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "marketing_aida": {
       "last_id": 131,
       "last_at": "2027-01-01T08:26:23+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "MatinSenPaii": {
       "last_id": 6200,
       "last_at": "2027-01-01T17:01:51+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     },
     "thenimaonAI": {
       "last_id": 781,
       "last_at": "2026-12-31T06:55:37+00:00",
-      "checked_at": "2027-01-01T18:23:56.849Z"
+      "checked_at": "2027-01-01T19:30:52.043Z"
     }
   },
   "offerReviews": [
@@ -47713,6 +47559,30 @@
       "url": "https://github.com/mromidev/claude-animated-shortshttps",
       "reason": "model_skip",
       "slot": "2027-01-01T20:30+03:30",
+      "kind": "tool",
+      "mainEligible": false
+    },
+    {
+      "id": "2027-01-01|tg-dunijet-ai|https://t.me/dunijet_ai/2784",
+      "date": "2027-01-01",
+      "at": "2027-01-01T19:30:52.043Z",
+      "source": "tg-dunijet-ai",
+      "title": "شرکت تسلا ویدیوی جدیدی از ربات Optimus Gen 3 منتشر کرده",
+      "url": "https://t.me/dunijet_ai/2784",
+      "reason": "denied_link",
+      "slot": "2027-01-01T23:00+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2027-01-01|tg-codecloude|https://github.com/noemuch/skills",
+      "date": "2027-01-01",
+      "at": "2027-01-01T19:30:52.043Z",
+      "source": "tg-codecloude",
+      "title": "GitHub - noemuch/skills: A collection of agent skills for design engineers: design systems, interfaces, motion and agent workflows.",
+      "url": "https://github.com/noemuch/skills",
+      "reason": "tool_incomplete",
+      "slot": "2027-01-01T23:00+03:30",
       "kind": "tool",
       "mainEligible": false
     }
