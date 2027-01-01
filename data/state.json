@@ -1,61 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T05:03:31.958Z",
+  "updatedAt": "2027-01-01T08:02:23.724Z",
   "seen": {
-    "url:28dcaf2e9832eadd": {
-      "at": "2026-12-02T05:01:38.299Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
-      "url": "https://huggingface.co/papers/2611.40240"
-    },
-    "title:ad66aa2cef005970": {
-      "at": "2026-12-02T05:01:38.299Z",
-      "decision": "review",
-      "reason": "research_paper",
-      "category": "",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
-      "url": "https://huggingface.co/papers/2611.40240"
-    },
-    "url:97299bf61aee34e9": {
-      "at": "2026-12-02T05:02:49.667Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
-      "url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
-      "benchmark": false
-    },
-    "title:17154b8c1a92d949": {
-      "at": "2026-12-02T05:02:49.667Z",
-      "decision": "publish",
-      "category": "security",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
-      "url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
-      "benchmark": false
-    },
-    "url:ea4299d422882af1": {
-      "at": "2026-12-02T05:14:50.677Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-      "benchmark": false
-    },
-    "title:870cc543cf2e3c33": {
-      "at": "2026-12-02T05:14:50.677Z",
-      "decision": "publish",
-      "category": "tools",
-      "slot": "2026-12-02T08:30+03:30",
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-      "benchmark": false
-    },
     "url:e30c0b796cdf20cf": {
       "at": "2026-12-02T08:16:04.370Z",
       "decision": "education_duplicate",
@@ -25525,59 +25471,63 @@
       "title": "بایت‌دنس از مدل جدید SeedWorld 1.0 Preview رونمایی کرده؛ مدلی که به‌جای ساخت یه ویدیوی ساده،",
       "url": "https://seed.bytedance.com/en/seedworld",
       "benchmark": false
+    },
+    "url:18ccea152416b9d9": {
+      "at": "2027-01-01T08:01:39.858Z",
+      "decision": "review",
+      "reason": "ocr_discovery",
+      "category": "",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "مدل Grok 5 رونمایی شد 🔥",
+      "url": "https://t.me/dunijet_ai/2778"
+    },
+    "title:050611bb34aa2058": {
+      "at": "2027-01-01T08:01:39.858Z",
+      "decision": "review",
+      "reason": "ocr_discovery",
+      "category": "",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "مدل Grok 5 رونمایی شد 🔥",
+      "url": "https://t.me/dunijet_ai/2778"
+    },
+    "url:2e3587f8971567ad": {
+      "at": "2027-01-01T08:01:43.739Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
+    },
+    "title:edf0a3a742451510": {
+      "at": "2027-01-01T08:01:43.739Z",
+      "decision": "skip",
+      "reason": "thin",
+      "category": "",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
+    },
+    "url:78b87d37d63a4c3a": {
+      "at": "2027-01-01T08:02:23.720Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "benchmark": false
+    },
+    "title:088f47bf3ad6081b": {
+      "at": "2027-01-01T08:02:23.720Z",
+      "decision": "publish",
+      "category": "security",
+      "slot": "2027-01-01T11:30+03:30",
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "benchmark": false
     }
   },
   "deferred": {
-    "defer:url:2fc1a6e519fa5341": {
-      "id": "defer:url:2fc1a6e519fa5341",
-      "at": "2026-12-29T10:31:35.802Z",
-      "firstAt": "2026-12-29T10:31:35.802Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:2fc1a6e519fa5341",
-        "title:b7f1bceb202629ad"
-      ],
-      "canonical": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-        "canonical": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
-        "published": "Tue, 29 Dec 2026 10:16:13 +0000",
-        "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-        "images": [
-          "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg"
-        ],
-        "ageHours": 0.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "models",
-        "keys": [
-          "url:2fc1a6e519fa5341",
-          "title:b7f1bceb202629ad"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
     "defer:url:e947f1e23fb975f6": {
       "id": "defer:url:e947f1e23fb975f6",
       "at": "2026-12-29T10:31:35.803Z",
@@ -25626,185 +25576,6 @@
         "educationHint": false,
         "webEducation": false,
         "leadKind": ""
-      }
-    },
-    "defer:url:b16597537cfa06f1": {
-      "id": "defer:url:b16597537cfa06f1",
-      "at": "2026-12-29T10:31:35.803Z",
-      "firstAt": "2026-12-29T10:31:35.803Z",
-      "attempts": 0,
-      "reason": "source_daily",
-      "reasons": [
-        "source_daily"
-      ],
-      "keys": [
-        "url:b16597537cfa06f1",
-        "title:13617b56db7c9212"
-      ],
-      "canonical": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "candidate": {
-        "sourceId": "the-decoder",
-        "sourceName": "The Decoder",
-        "sourceType": "news",
-        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-        "canonical": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
-        "published": "Tue, 29 Dec 2026 09:35:14 +0000",
-        "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
-        "messageText": "",
-        "leadPostUrl": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-        "images": [
-          "http://the-decoder.com/wp-content/uploads/2026/12/cod_ios_app.mp4",
-          "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png"
-        ],
-        "ageHours": 0.9,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "models",
-          "business",
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:b16597537cfa06f1",
-          "title:13617b56db7c9212"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:6e1cce29a51fe2fc": {
-      "id": "defer:url:6e1cce29a51fe2fc",
-      "at": "2026-12-29T10:31:35.803Z",
-      "firstAt": "2026-12-29T10:31:35.803Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:6e1cce29a51fe2fc",
-        "title:1f6f6b37ca77f0ee"
-      ],
-      "canonical": "https://anthropic.com/research/oss-scanner-dec-2026",
-      "title": "OSS Scanner: Early results and updates",
-      "candidate": {
-        "sourceId": "tg-thenima",
-        "sourceName": "Thenima.one",
-        "sourceType": "telegram_channel",
-        "title": "OSS Scanner: Early results and updates",
-        "link": "https://anthropic.com/research/oss-scanner-dec-2026",
-        "canonical": "https://anthropic.com/research/oss-scanner-dec-2026",
-        "messageText": "یه نکته برای بچه‌هایی که با هوش مصنوعی دارن محصول می‌سازن:\n\nAnthropic اخیراً گزارشی منتشر کرده که نشون میده ابزار هوشمند بررسی امنیتش تا ۱۵ دسامبر بیش از ۸۵ هزار مورد مشکوک به آسیب‌پذیری و ایراد رو به پروژه‌های متن‌باز گزارش کرده، اما تا اون تاریخ فقط حدود ۲۵ درصد از موارد گزارش‌شده اصلاح شده بودن.\n\nاین آمار یه نکته مهم داره. پیدا کردن ایراد با رفع درست اون فرق داره. خیلی وقت‌ها ما به AI میگیم کد رو درست کن و چون صفحه بدون خطا باز میشه، فکر می‌کنیم کار تمومه.\n\nیه تمرین ساده برای خودتون: اگه مثلاً یه اپ مدیریت هزینه ساختید، با دو حساب آزمایشی متفاوت واردش بشید. مطمئن بشید هر حساب فقط می‌تونه اطلاعات مالی خودش رو ببینه یا ویرایش کنه.\n\nبعد این درخواست رو به ایجنتی که پروژه‌تون رو ساخته بدید:\n\n«برای کنترل دسترسی کاربران در سمت سرور و دیتابیس، تست بنویس. بررسی کن که هیچ کاربری نتونه اطلاعات حساب کاربر دیگه‌ای رو بخونه، تغییر بده یا حذف کنه. با داده آزمایشی تست‌ها رو اجرا کن و نتیجه رو بهم نشون بده.»\n\nاسم این مفهوم Access Control هست. یکی از مهم‌ترین چیزهاییه که قبل از انتشار یه محصول باید یاد بگیرید. البته این فقط یکی از تست‌های امنیتیه، نه تضمین امنیت کل محصول.\n\nگزارش Anthropic\nمنبع آموزشی OWASP\n\n@thenimaonAI",
-        "leadPostUrl": "https://t.me/thenimaonAI/767",
-        "published": "2026-12-29T09:24:38+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 1.1,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://anthropic.com/research/oss-scanner-dec-2026",
-          "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:6e1cce29a51fe2fc",
-          "title:1f6f6b37ca77f0ee"
-        ],
-        "leadSource": "thenimaonAI",
-        "leadMessageId": 767,
-        "leadChannelUrl": "https://t.me/thenimaonAI",
-        "sourceFocus": "education",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
-      }
-    },
-    "defer:url:29f89b369e4af1e0": {
-      "id": "defer:url:29f89b369e4af1e0",
-      "at": "2026-12-29T10:31:35.803Z",
-      "firstAt": "2026-12-29T10:31:35.803Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:29f89b369e4af1e0",
-        "title:3e73e6b7e076091e"
-      ],
-      "canonical": "https://github.com/lusor-ai/lusor",
-      "title": "🤯 پروژه متن‌باز Lusor که تازه در یک روز در گیت‌هاب بیش از ۹۰۰ ستاره گرفته،",
-      "candidate": {
-        "sourceId": "tg-archive-tell",
-        "sourceName": "ArchiveTell",
-        "sourceType": "telegram_channel",
-        "title": "🤯 پروژه متن‌باز Lusor که تازه در یک روز در گیت‌هاب بیش از ۹۰۰ ستاره گرفته،",
-        "link": "https://github.com/lusor-ai/lusor",
-        "canonical": "https://github.com/lusor-ai/lusor",
-        "messageText": "🤯 پروژه متن‌باز Lusor که تازه در یک روز در گیت‌هاب بیش از ۹۰۰ ستاره گرفته، Claude، ChatGPT، Codex و Cursor را مستقیماً داخل آیفون و اندروید واقعی شما می‌آورد.\n\nاین یک شبیه‌ساز الکی نیست که نتواند اپلیکیشن نصب کند، بلکه مستقیماً کنترل اپ‌های واقعی لاگین‌شده‌تان را به دست می‌گیرد: خودکار جواب کامنت‌ها و پیام‌ها را می‌دهد، ویدیو ذخیره می‌کند، قیمت‌ها را در کل وب مقایسه می‌کند و حتی نرخ تاکسی‌ها را می‌سنجد.\nاندروید با یک کابل یا وای‌فای و زدن دستور npx lusor-ai اجرا می‌شود و کلی ابزار و MCP آماده هم دارد.\n\n✈️ @ArchiveTell\n\nPlease open Telegram to view this post\n\nVIEW IN TELEGRAM\n\n🤯15🫡1😎1",
-        "leadPostUrl": "https://t.me/ArchiveTell/9428",
-        "published": "2026-12-29T08:21:02+00:00",
-        "summary": "",
-        "images": [],
-        "ocr": false,
-        "ocrDiscovery": false,
-        "ageHours": 2.2,
-        "aiHint": true,
-        "aiCentral": true,
-        "titleAi": false,
-        "rumorHint": false,
-        "relatedLinks": [
-          "https://github.com/lusor-ai/lusor"
-        ],
-        "offerHint": false,
-        "toolHint": true,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools",
-          "models"
-        ],
-        "categoryHint": "tools",
-        "referral": false,
-        "needsReview": false,
-        "reviewReason": "",
-        "keys": [
-          "url:29f89b369e4af1e0",
-          "title:3e73e6b7e076091e"
-        ],
-        "leadSource": "ArchiveTell",
-        "leadMessageId": 9428,
-        "leadChannelUrl": "https://t.me/ArchiveTell",
-        "sourceFocus": "tools",
-        "leadKind": "tool_lead",
-        "educationHint": false,
-        "webEducation": false,
-        "officialCourse": false
       }
     },
     "defer:url:2d9fb9dd1c614878": {
@@ -26084,101 +25855,6 @@
         "keys": [
           "url:54222224887de4a7",
           "title:32bb358af766f5a1"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:2e3587f8971567ad": {
-      "id": "defer:url:2e3587f8971567ad",
-      "at": "2026-12-30T08:01:30.512Z",
-      "firstAt": "2026-12-30T08:01:30.512Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:2e3587f8971567ad",
-        "title:edf0a3a742451510"
-      ],
-      "canonical": "https://simonwillison.net/2026/Dec/30/amos-wenger",
-      "title": "Quoting Amos Wenger",
-      "candidate": {
-        "sourceId": "simon-willison-prompt-injection",
-        "sourceName": "Simon Willison - Prompt Injection",
-        "sourceType": "blog_tag",
-        "title": "Quoting Amos Wenger",
-        "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-        "canonical": "https://simonwillison.net/2026/Dec/30/amos-wenger",
-        "published": "2026-12-30T01:19:23+00:00",
-        "summary": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inventor</em>.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://fasterthanli.me/articles/where-to-find-me-2027\">Amos Wenger</a></p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai-assisted-programming\">ai-assisted-programming</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a></p>",
-        "messageText": "",
-        "leadPostUrl": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-        "images": [],
-        "ageHours": 6.7,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:2e3587f8971567ad",
-          "title:edf0a3a742451510"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:78b87d37d63a4c3a": {
-      "id": "defer:url:78b87d37d63a4c3a",
-      "at": "2026-12-30T08:01:30.512Z",
-      "firstAt": "2026-12-30T08:01:30.512Z",
-      "attempts": 0,
-      "reason": "source_consecutive",
-      "reasons": [
-        "source_consecutive"
-      ],
-      "keys": [
-        "url:78b87d37d63a4c3a",
-        "title:088f47bf3ad6081b"
-      ],
-      "canonical": "https://therecord.media/playstation-privacy-policy-ai",
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "candidate": {
-        "sourceId": "the-record",
-        "sourceName": "The Record",
-        "sourceType": "news",
-        "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-        "link": "https://therecord.media/playstation-privacy-policy-ai",
-        "canonical": "https://therecord.media/playstation-privacy-policy-ai",
-        "published": "Tue, 29 Dec 2026 19:45:00 GMT",
-        "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-        "messageText": "",
-        "leadPostUrl": "https://therecord.media/playstation-privacy-policy-ai",
-        "images": [
-          "http://cms.therecord.media/uploads/Play_Station_64b83dc0e7.jpg"
-        ],
-        "ageHours": 12.3,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "security",
-          "business"
-        ],
-        "categoryHint": "security",
-        "keys": [
-          "url:78b87d37d63a4c3a",
-          "title:088f47bf3ad6081b"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -26955,52 +26631,6 @@
         "keys": [
           "url:307960b2b7004a75",
           "title:70a29d3d0dd0b137"
-        ],
-        "educationHint": false,
-        "webEducation": false,
-        "leadKind": ""
-      }
-    },
-    "defer:url:171f244fe9615e8c": {
-      "id": "defer:url:171f244fe9615e8c",
-      "at": "2026-12-30T17:01:28.301Z",
-      "firstAt": "2026-12-30T17:01:28.301Z",
-      "attempts": 0,
-      "reason": "category_consecutive",
-      "reasons": [
-        "category_consecutive"
-      ],
-      "keys": [
-        "url:171f244fe9615e8c",
-        "title:8837b886e0822390"
-      ],
-      "canonical": "https://www.producthunt.com/products/github-copilot",
-      "title": "GitHub Copilot Automations for JetBrains",
-      "candidate": {
-        "sourceId": "product-hunt",
-        "sourceName": "Product Hunt",
-        "sourceType": "community_board",
-        "title": "GitHub Copilot Automations for JetBrains",
-        "link": "https://www.producthunt.com/products/github-copilot",
-        "canonical": "https://www.producthunt.com/products/github-copilot",
-        "published": "2026-12-28T23:13:40-08:00",
-        "summary": "<p> Schedule recurring AI coding tasks in JetBrains IDEs </p> <p> <a href=\"https://www.producthunt.com/products/github-copilot?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388999?app_id=339\">Link</a> </p>",
-        "messageText": "",
-        "leadPostUrl": "https://www.producthunt.com/products/github-copilot",
-        "images": [],
-        "ageHours": 33.8,
-        "aiHint": true,
-        "aiCentral": true,
-        "offerHint": false,
-        "benchmark": false,
-        "modelRelease": false,
-        "sourceCategories": [
-          "tools"
-        ],
-        "categoryHint": "tools",
-        "keys": [
-          "url:171f244fe9615e8c",
-          "title:8837b886e0822390"
         ],
         "educationHint": false,
         "webEducation": false,
@@ -27854,6 +27484,512 @@
         ]
       },
       "detail": "models"
+    },
+    "defer:url:e4d03e45ef5b007f": {
+      "id": "defer:url:e4d03e45ef5b007f",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:e4d03e45ef5b007f",
+        "title:d8f6f8d83f97ee7e"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51184v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "link": "https://arxiv.org/abs/2612.51184v1",
+        "canonical": "https://arxiv.org/abs/2612.51184v1",
+        "published": "2026-12-31T18:57:20Z",
+        "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51184v1",
+        "images": [],
+        "ageHours": 13.1,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e4d03e45ef5b007f",
+          "title:d8f6f8d83f97ee7e"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:2731d3490af5e379": {
+      "id": "defer:url:2731d3490af5e379",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:2731d3490af5e379",
+        "title:b7f68e9937ff9648"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51122v1",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "link": "https://arxiv.org/abs/2612.51122v1",
+        "canonical": "https://arxiv.org/abs/2612.51122v1",
+        "published": "2026-12-31T18:42:34Z",
+        "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51122v1",
+        "images": [],
+        "ageHours": 13.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:2731d3490af5e379",
+          "title:b7f68e9937ff9648"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:09c33e64ba8a5a9f": {
+      "id": "defer:url:09c33e64ba8a5a9f",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:09c33e64ba8a5a9f",
+        "title:62587c9cbfd9f526"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51130v1",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "link": "https://arxiv.org/abs/2612.51130v1",
+        "canonical": "https://arxiv.org/abs/2612.51130v1",
+        "published": "2026-12-31T18:45:25Z",
+        "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51130v1",
+        "images": [],
+        "ageHours": 13.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:09c33e64ba8a5a9f",
+          "title:62587c9cbfd9f526"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:858fda9de5778746": {
+      "id": "defer:url:858fda9de5778746",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:858fda9de5778746",
+        "title:87ba0a16b0cfd4e1"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "link": "https://arxiv.org/abs/2612.51117v1",
+        "canonical": "https://arxiv.org/abs/2612.51117v1",
+        "published": "2026-12-31T18:41:19Z",
+        "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51117v1",
+        "images": [],
+        "ageHours": 13.3,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:858fda9de5778746",
+          "title:87ba0a16b0cfd4e1"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:3c40c1d5be6ac8d2": {
+      "id": "defer:url:3c40c1d5be6ac8d2",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:3c40c1d5be6ac8d2",
+        "title:de9876fd987c4f63"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51103v1",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+        "link": "https://arxiv.org/abs/2612.51103v1",
+        "canonical": "https://arxiv.org/abs/2612.51103v1",
+        "published": "2026-12-31T18:36:50Z",
+        "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement. When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B mixture-of-experts model (in these runs replay repeats the phase-1 training rows verbatim). On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row replay (5.0% against 3.1%) and returned the old value on 4% of changed facts against 26% when superseded rows stayed in replay. Learning a change proved harder. For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction. The model learned whatever pairing was written (deliberately wrong ones included) in the direction written. Trained models ranked the new call first far more often than they wrote it, so applying the change proved harder still. Of the interventions tested, only procedural code examples raised the executable pass rate, which stayed at 7 to 17% on synthesis tasks. Reading the store at question time matched or exceeded the trained weights on a 31-night stream of Wikidata edits, and a shared store carried two simulated contributors' repairs to tasks that needed both. A trained adapter did better on other contributors' single facts (95.1% against 86.9%) and on supersession probes when the store served only current rows (17 against 8 of 35). The update experiments use Llama-3.1-8B and Qwen2.5-7B at 4 bits with LoRA, pre-registered protocols and a deterministic scorer.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51103v1",
+        "images": [],
+        "ageHours": 13.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:3c40c1d5be6ac8d2",
+          "title:de9876fd987c4f63"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:cbba2f927473cd11": {
+      "id": "defer:url:cbba2f927473cd11",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:cbba2f927473cd11",
+        "title:1466c92c4af58537"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51114v1",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Modeling Longitudinal Patient States with an EHR World Model",
+        "link": "https://arxiv.org/abs/2612.51114v1",
+        "canonical": "https://arxiv.org/abs/2612.51114v1",
+        "published": "2026-12-31T18:39:54Z",
+        "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51114v1",
+        "images": [],
+        "ageHours": 13.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:cbba2f927473cd11",
+          "title:1466c92c4af58537"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:23aa2e6d35d86d90": {
+      "id": "defer:url:23aa2e6d35d86d90",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:23aa2e6d35d86d90",
+        "title:bfed179f60267b68"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51113v1",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+        "link": "https://arxiv.org/abs/2612.51113v1",
+        "canonical": "https://arxiv.org/abs/2612.51113v1",
+        "published": "2026-12-31T18:39:34Z",
+        "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51113v1",
+        "images": [],
+        "ageHours": 13.4,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:23aa2e6d35d86d90",
+          "title:bfed179f60267b68"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:fbbf4ad31e52743f": {
+      "id": "defer:url:fbbf4ad31e52743f",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:fbbf4ad31e52743f",
+        "title:a9df84907f8cba03"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51092v1",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+        "link": "https://arxiv.org/abs/2612.51092v1",
+        "canonical": "https://arxiv.org/abs/2612.51092v1",
+        "published": "2026-12-31T18:31:18Z",
+        "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51092v1",
+        "images": [],
+        "ageHours": 13.5,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:fbbf4ad31e52743f",
+          "title:a9df84907f8cba03"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:aec83d532f2ddb6f": {
+      "id": "defer:url:aec83d532f2ddb6f",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:aec83d532f2ddb6f",
+        "title:ca95a8beb095a211"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51084v1",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+        "link": "https://arxiv.org/abs/2612.51084v1",
+        "canonical": "https://arxiv.org/abs/2612.51084v1",
+        "published": "2026-12-31T18:28:11Z",
+        "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51084v1",
+        "images": [],
+        "ageHours": 13.6,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:aec83d532f2ddb6f",
+          "title:ca95a8beb095a211"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:e8e813078126f449": {
+      "id": "defer:url:e8e813078126f449",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:e8e813078126f449",
+        "title:02f5bb7a3e1c311c"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51061v1",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+        "link": "https://arxiv.org/abs/2612.51061v1",
+        "canonical": "https://arxiv.org/abs/2612.51061v1",
+        "published": "2026-12-31T18:17:47Z",
+        "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51061v1",
+        "images": [],
+        "ageHours": 13.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": false,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:e8e813078126f449",
+          "title:02f5bb7a3e1c311c"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
+    },
+    "defer:url:09444e35f7ad1e04": {
+      "id": "defer:url:09444e35f7ad1e04",
+      "at": "2027-01-01T08:01:39.877Z",
+      "firstAt": "2027-01-01T08:01:39.877Z",
+      "attempts": 0,
+      "reason": "category_consecutive",
+      "reasons": [
+        "category_consecutive"
+      ],
+      "keys": [
+        "url:09444e35f7ad1e04",
+        "title:2d7bfddd622b2572"
+      ],
+      "canonical": "https://arxiv.org/abs/2612.51058v1",
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "candidate": {
+        "sourceId": "arxiv",
+        "sourceName": "arXiv",
+        "sourceType": "research_index",
+        "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+        "link": "https://arxiv.org/abs/2612.51058v1",
+        "canonical": "https://arxiv.org/abs/2612.51058v1",
+        "published": "2026-12-31T18:16:51Z",
+        "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can identify AI systems that generalize better than others, even if they appear indistinguishable based on standard benchmark scores. Second, our metric can penalize inflated performance that cannot generalize (e.g., reward hacking, overfitting to the test set). Third, generalization surprise provides a scalable approach to identifying surprising failure patterns. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations. Fourth, our metric exposes gaps in frontier model cards and identifies improvements to reduce surprise. We hope these contributions advance the frontier of AI evaluation toward generalized AI systems that match human expectations.",
+        "messageText": "",
+        "leadPostUrl": "https://arxiv.org/abs/2612.51058v1",
+        "images": [],
+        "ageHours": 13.7,
+        "aiHint": true,
+        "aiCentral": true,
+        "offerHint": false,
+        "benchmark": true,
+        "modelRelease": false,
+        "sourceCategories": [
+          "models"
+        ],
+        "categoryHint": "models",
+        "keys": [
+          "url:09444e35f7ad1e04",
+          "title:2d7bfddd622b2572"
+        ],
+        "educationHint": false,
+        "webEducation": false,
+        "leadKind": ""
+      }
     }
   },
   "slots": {
@@ -38031,6 +38167,37 @@
           "at": "2027-01-01T05:02:08.574Z"
         }
       ]
+    },
+    "2027-01-01T11:30+03:30": {
+      "at": "2027-01-01T08:02:23.720Z",
+      "status": "sent",
+      "category": "security",
+      "title": "سونی: اطلاعات کاربران پلی‌استیشن برای آموزش هوش مصنوعی استفاده می‌شود",
+      "postDir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2027-01-01/11-30",
+      "messageId": 388,
+      "mode": "send",
+      "model": "DeepSeek-V4-Flash",
+      "fallback": null,
+      "cost": 0.0020745928,
+      "tokens": 31089,
+      "qa": "42/43",
+      "posts": [
+        {
+          "title": "سونی: اطلاعات کاربران پلی‌استیشن برای آموزش هوش مصنوعی استفاده می‌شود",
+          "category": "security",
+          "status": "sent",
+          "messageId": 388,
+          "dir": "/home/runner/work/chita_radar/chita_radar/results/outbox/2027-01-01/11-30",
+          "model": "DeepSeek-V4-Flash",
+          "fallback": false,
+          "cost": 0.0007500528,
+          "tokens": 21791,
+          "qa": "42/43",
+          "image": true,
+          "offer": false,
+          "at": "2027-01-01T08:02:23.719Z"
+        }
+      ]
     }
   },
   "published": [
@@ -44555,108 +44722,114 @@
       "sourceTitle": "ByteDance Seed",
       "sourceText": "بایت‌دنس از مدل جدید SeedWorld 1.0 Preview رونمایی کرده؛ مدلی که به‌جای ساخت یه ویدیوی ساده، یه دنیای تعاملی و قابل برنامه‌ریزی براتون می‌سازه! 🤯\n\nمثلاً می‌تونید یه عکس از آشپزخونه بهش بدید، وارد اون محیط بشید، با کیبورد و موس حرکت کنید و با اشیای داخلش تعامل داشته باشید.\n\nحتی می‌تونید مسیر حرکت دوربین، حرکت اجسام و زمان وقوع اتفاقات داخل اون دنیا رو مشخص کنید.\n\nاما کاربرد این تکنولوژی فقط برای بازی‌سازی نیست. بایت‌دنس ازش برای آموزش ربات‌ها در محیط شبیه‌سازی‌شده هم استفاده کرده و طبق آزمایش‌های خودش، عملکرد ربات‌ها در دنیای واقعی بهبود پیدا کرده!\n\nفعلاً این مدل در اختیار شرکای تجاری منتخب قرار گرفته و برای دسترسی عمومی لیست انتظار داره.\n\n🔗 دموهای رسمی:\n\n@mgh_mobin\n\n❤1",
       "at": "2027-01-01T05:02:08.574Z"
+    },
+    {
+      "week": "2026-12-26",
+      "slot": "2027-01-01T11:30+03:30",
+      "category": "security",
+      "kind": "news",
+      "title": "سونی: اطلاعات کاربران پلی‌استیشن برای آموزش هوش مصنوعی استفاده می‌شود",
+      "why": "این شفاف‌نبودن سونی درباره داده‌های میلیون‌ها کاربر پلی‌استیشن، نگرانی جدی درباره حریم خصوصی ایجاد می‌کنه.",
+      "dedupe_key": "sony-playstation-privacy-ai",
+      "post_key": "2027-01-01/11-30/1",
+      "sourceId": "the-record",
+      "sourceName": "The Record",
+      "sourceType": "news",
+      "benchmark": false,
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "sourceTitle": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "sourceText": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence, but consumers were not made aware of the change until after Christmas when the electronics and gaming giant sent an email notice about the update.\nThe privacy policy was revised to allow the use of data for AI development on September 29, the company said. The revision does not give consumers the ability to opt out of having their data used for model training.\nThe gaming news site Inven Global reported the policy change on December 24. Sony sent customers’ emails about the update in the days after Christmas.\nSony made the changes to make its privacy policy “more consistent and easier to understand and navigate” and to simplify region-by-region differences into a single uniform document, according to a December 27 version of the email obtained by Recorded Future News.\nThe new policy has been “expanded and clarified,” the email said, to more clearly explain how Sony “may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.”\n“No action is needed from you for these changes to take effect,” the company added.\nPersonal information may be used to “develop and optimize user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models,” according to the new policy.\nThe previous privacy policy, dating to March, reportedly did not feature any language about A",
+      "at": "2027-01-01T08:02:23.720Z"
     }
   ],
   "telegram": {
     "ArchiveTell": {
-      "last_id": 9519,
-      "last_at": "2027-01-01T00:00:01+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "last_id": 9520,
+      "last_at": "2027-01-01T07:37:35+00:00",
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "pedramgholizadeh": {
       "last_id": 836,
       "last_at": "2026-12-31T12:50:07+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "ai_farshad": {
-      "last_id": 6769,
-      "last_at": "2026-12-31T19:28:28+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "last_id": 6770,
+      "last_at": "2027-01-01T07:31:18+00:00",
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "Mohammad_zammani": {
-      "last_id": 7489,
-      "last_at": "2026-12-31T09:08:32+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "last_id": 7490,
+      "last_at": "2027-01-01T06:51:50+00:00",
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "techiin_ir": {
       "last_id": 21247,
       "last_at": "2026-12-31T17:37:30+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "mgh_mobin": {
       "last_id": 620,
       "last_at": "2026-12-31T16:33:44+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "web3nabu": {
       "last_id": 2304,
       "last_at": "2026-12-31T18:24:05+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "asrnovin_ir": {
       "last_id": 11762,
       "last_at": "2026-12-31T22:31:51+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "shayanode": {
       "last_id": 388,
       "last_at": "2026-12-31T15:41:20+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "aibysadeghi": {
       "last_id": 78,
       "last_at": "2026-12-30T09:51:26+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "codecloude": {
       "last_id": 2756,
       "last_at": "2026-12-31T21:34:10+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "dunijet_ai": {
-      "last_id": 2777,
-      "last_at": "2026-12-31T10:28:13+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "last_id": 2778,
+      "last_at": "2027-01-01T05:22:16+00:00",
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "marketing_aida": {
       "last_id": 130,
       "last_at": "2026-12-30T12:24:46+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "miladxtalks": {
       "last_id": 278,
       "last_at": "2026-12-28T12:59:40+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "Sajadverse": {
       "last_id": 1271,
       "last_at": "2026-12-04T07:22:17+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "MatinSenPaii": {
       "last_id": 6185,
       "last_at": "2026-12-31T14:16:25+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     },
     "thenimaonAI": {
       "last_id": 781,
       "last_at": "2026-12-31T06:55:37+00:00",
-      "checked_at": "2027-01-01T05:01:28.135Z"
+      "checked_at": "2027-01-01T08:01:21.039Z"
     }
   },
   "offerReviews": [
-    {
-      "id": "2026-12-18|tg-archive-tell|https://t.me/ArchiveTell/9212",
-      "date": "2026-12-18",
-      "at": "2026-12-18T08:01:06.661Z",
-      "source": "tg-archive-tell",
-      "title": "🚬 زمان عرضهٔ Grok 4.8 و Grok 4.9 مشخص شد",
-      "url": "https://t.me/ArchiveTell/9212",
-      "reason": "denied_link",
-      "slot": "2026-12-18T11:30+03:30",
-      "kind": "post",
-      "mainEligible": false
-    },
     {
       "id": "2026-12-18|tg-archive-tell|https://t.me/ArchiveTell/9214",
       "date": "2026-12-18",
@@ -47990,6 +48163,18 @@
       "url": "https://t.me/ArchiveTell/9513",
       "reason": "no_link",
       "slot": "2027-01-01T08:30+03:30",
+      "kind": "post",
+      "mainEligible": false
+    },
+    {
+      "id": "2027-01-01|tg-dunijet-ai|https://t.me/dunijet_ai/2778",
+      "date": "2027-01-01",
+      "at": "2027-01-01T08:01:21.039Z",
+      "source": "tg-dunijet-ai",
+      "title": "مدل Grok 5 رونمایی شد 🔥",
+      "url": "https://t.me/dunijet_ai/2778",
+      "reason": "ocr_discovery",
+      "slot": "2027-01-01T11:30+03:30",
       "kind": "post",
       "mainEligible": false
     }
