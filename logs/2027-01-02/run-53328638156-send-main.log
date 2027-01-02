@@ -1,4 +1,4 @@
-RUN 53328462024 | send/main | slot auto | 2027-01-02T16:59:42Z
+RUN 53328638156 | send/main | slot auto | 2027-01-02T17:01:44Z
 RUN_ARGS --send --max-candidates 8
 SLOT 2027-01-02T20:30+03:30 | WEEK 2027-01-02 | MODE SEND
 QUOTA tools 0/31 | models 0/24 | security 0/11 | business 1/11
@@ -20,26 +20,26 @@ SOURCE_HEALTH active=72 watch=0 probation=0 quarantined=2 protected=14 dynamic=2
 POLICY_STATE saved
 COLLECT sources=25 items=218 index=12 benchmark=1 policy=0 policy_changes=0 policy_reminder=0 api=50 stale=216 nodate=0 nonai=0 dup=15 dup_other=0 kept=53 errors=1
   FEED_ERROR import-ai: HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
-TELEGRAM channels=17 posts=328 pending=28 leads=7 nolink=8 nonai=2 denied=8 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
+TELEGRAM channels=17 posts=328 pending=28 leads=7 nolink=9 nonai=2 denied=7 promo=0 stale=0 before=0 dup=0 dup_other=0 ocr=0 ocr_text=0 ocr_empty=0 ocr_err=0 ocr_na=0 ocr_leads=0 capped=1
 MEMORY lanes=main:1067,review:0 delivered=1067 window=30d
 REVIEW_LEADS 4 separate_from_main=yes cap=none
 REVIEW_DRAFT ArchiveTell | 🚀 نصب و مدیریت پنل WhiteDNS با ربات تلگرام با این ربات می‌توانید بدون نیاز به | 735 chars
-  REVIEW_ITEM id=063db84422 message=1248
-  REVIEW_REQUIRED reason=denied_link sent=1248
+  REVIEW_ITEM id=dab01b6bbb message=1254
+  REVIEW_REQUIRED reason=denied_link sent=1254
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2027-01-02/20-30-5730c887
-  REVIEW_ITEM id=305136d4c1 message=1249
-  REVIEW_REQUIRED reason=denied_link sent=1249
+  REVIEW_ITEM id=21a4bd4006 message=1255
+  REVIEW_REQUIRED reason=denied_link sent=1255
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2027-01-02/20-30-f77ccad7
-  REVIEW_ITEM id=1cae0f38bc message=1250
-  REVIEW_REQUIRED reason=denied_link sent=1250
+  REVIEW_ITEM id=a0c6f8c165 message=1256
+  REVIEW_REQUIRED reason=denied_link sent=1256
   REVIEW_DIR /home/runner/work/chita_radar/chita_radar/results/review/2027-01-02/20-30-4a0afc4a
   REVIEW_DUPLICATE ArchiveTell | ربات استخراج کانفیگ‌ از ساب در دسترسه و قابلیت تبدیل کانفیگ به base64 رو داره. هرپیشنهادی | ربات استخراج کانفیگ‌ از ساب در دسترسه
 TELEGRAM_EDU_LEADS 3 selected=3 cap=none source_cap=none private_only=yes verbatim=yes
   EDU_LEAD ArchiveTell | education | آموزش راه اندازی WhiteDNS
   EDU_LEAD ArchiveTell | education | آموزش راه اندازی WhiteDNS
   EDU_LEAD MatinSenPaii | education | Sni spoof relay iran:
-  EDU_REVIEW leads=3 sent=3 ids=1251,1252,1253 file=/home/runner/work/chita_radar/chita_radar/results/review/2027-01-02/20-30-education/education.txt
-RELEVANCE candidates=46 kept=23 dropped=23
+  EDU_REVIEW leads=3 sent=3 ids=1257,1258,1259 file=/home/runner/work/chita_radar/chita_radar/results/review/2027-01-02/20-30-education/education.txt
+RELEVANCE candidates=46 kept=22 dropped=24
   SKIP_NOT_AI TechCrunch | SPACs are back, and robot makers are lining up to use them
   SKIP_NOT_AI Product Hunt | TypeKite
   SKIP_NOT_AI TechCrunch | The government squeezes in one more startup stake before 2027
@@ -47,11 +47,11 @@ RELEVANCE candidates=46 kept=23 dropped=23
   SKIP_NOT_AI arXiv | Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access
   SKIP_NOT_AI TechCrunch | The next wave of fusion power startups promises to do it cheaper and faster
   SKIP_NOT_AI TechCrunch | Nearly 190 new unicorns were minted in 2026 — here they are
-  SKIP_NOT_AI The Record | European banks shut off online services as cyberattacks surge
-  SKIP_NOT_AI ... +15 more
-DIVERSITY target=tools queue=3 fresh=6 deferred=31 rejected=source_consecutive:16
+  SKIP_NOT_AI Product Hunt | Omi TeamUp
+  SKIP_NOT_AI ... +16 more
+DIVERSITY target=tools queue=3 fresh=5 deferred=31 rejected=source_consecutive:16
   DIVERSITY_QUEUE tools:M G H M O B I N | models:arXiv | tools:Product Hunt
-QUEUE_SKIPPED 33
+QUEUE_SKIPPED 32
   QUEUE_SKIP source_consecutive | The Decoder | Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks
   QUEUE_SKIP source_consecutive | The Decoder | China's proposed AI law would protect open-source developers from liability
   QUEUE_SKIP source_consecutive | The Decoder | Why AI isn't out to take over the world, according to a Google Deepmind researcher
@@ -62,7 +62,7 @@ QUEUE_SKIPPED 33
   QUEUE_SKIP source_consecutive | The Decoder | Frontier Radar #6: Thinking in the age of its technological reproducibility
   QUEUE_SKIP source_consecutive | The Decoder | Claude made a biology problem more complicated than it needed to be, critics say
   QUEUE_SKIP source_consecutive | The Decoder | Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human
-  QUEUE_SKIP ... +23 more
+  QUEUE_SKIP ... +22 more
 QUEUE_HELD 3
   QUEUE_HOLD source_consecutive | The Decoder | Letting AI suggest research topics could narrow the scope of science
   QUEUE_HOLD source_consecutive | The Decoder | New US limits on China's access to advanced AI chip technology take effect
@@ -78,24 +78,24 @@ ATTEMPT 2/3 | deferred 0/3 arXiv | Asking or Confirming? How People and Simulate
   WRITER primary model=DeepSeek-V4-Flash
   BODY_TRIM
   QA_FAILED category_fresh | one repair retry
-  REPAIR_QA FAIL | score 40/43 | problems category_fresh | warnings why,numbers_grounded
-  QA_FAILED category_fresh | score 40/43
+  REPAIR_QA FAIL | score 41/43 | problems category_fresh | warnings numbers_grounded
+  QA_FAILED category_fresh | score 41/43
 ATTEMPT 3/3 Product Hunt | Fluid | 18.5h
   FETCH_FAILED HTTP 403 <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
   FETCH_TEXT_FALLBACK 322 chars
   TOOL_LINK candidate none | source fallback
   MODEL DeepSeek-V4-Flash | image no_image
   WRITER primary model=DeepSeek-V4-Flash
-  MODEL_SKIP thin | ورودی فقط یک جمله تیزرگونه است و هیچ جزئیات، عدد یا منبع قابل راستی‌آزمایی ندارد.
-RESULT EMPTY attempts=6 reviews=3 deferred=33 | cost $0.002208 | tokens 40465
+  MODEL_SKIP thin | ورودی فقط یک جمله تیزرگونه است و هیچ جزئیات، عدد یا منبع قابل بررسی‌ای ندارد.
+RESULT EMPTY attempts=6 reviews=3 deferred=33 | cost $0.000991 | tokens 40372
   EMPTY_ATTEMPT review reason=denied_link | 🚀 نصب و مدیریت پنل WhiteDNS با ربات تلگرام با این ربات می‌توانید بدون نیاز به
   EMPTY_ATTEMPT review reason=denied_link | بین این همه سر و صدای قطی 🔮 شایعهٔ Gemini 4 Neon 2؛ ردپای مدل بعدی
   EMPTY_ATTEMPT review reason=denied_link | ربات استخراج کانفیگ‌ از ساب در دسترسه
   EMPTY_ATTEMPT deferred reason=thin_content | بله | کانال 🔸مبین مقدم🔸اخبار هوش مصنوعی | طراحی وبسایت
   EMPTY_ATTEMPT qa_failed | Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
-  EMPTY_ATTEMPT model_skip reason=ورودی فقط یک جمله تیزرگونه است و هیچ جزئیات، عدد یا منبع قابل راستی‌آزمایی ندارد. | Fluid
+  EMPTY_ATTEMPT model_skip reason=ورودی فقط یک جمله تیزرگونه است و هیچ جزئیات، عدد یا منبع قابل بررسی‌ای ندارد. | Fluid
 NOTHING_WAS_SENT
-DAILY_REPORT 2027-01-02T17:01:13Z
+DAILY_REPORT 2027-01-02T17:02:55Z
 # گزارش روزانه 2027-01-02 (شنبه)
 
 ## ارسال و سقف روز
@@ -112,9 +112,9 @@ DAILY_REPORT 2027-01-02T17:01:13Z
 - دسته‌های ارسال‌شده: کسب‌وکار و بازار 1
 
 ## هزینه
-- هزینه مدل: $0.012262
-- توکن: 209587
-- میانگین هر پست ارسال‌شده: $0.012262
+- هزینه مدل: $0.011045
+- توکن: 209494
+- میانگین هر پست ارسال‌شده: $0.011045
 
 ## سهمیه هفتگی (هفته 2027-01-02)
 | دسته | مصرف | سهمیه | باقی‌مانده |
@@ -132,7 +132,7 @@ DAILY_REPORT 2027-01-02T17:01:13Z
 | 11:30 |  | خالی | — | $0.001470 | 18726 |  |
 | 14:00 | کسب‌وکار و بازار | ارسال‌شده | 42/43 | $0.002057 | 21997 | کره جنوبی اجازه قطع تماس ربات‌ها را داد |
 | 17:00 |  | خالی | — | $0.003129 | 55075 |  |
-| 20:30 |  | خالی | — | $0.002208 | 40465 |  |
+| 20:30 |  | خالی | — | $0.000991 | 40372 |  |
 
 ## بازبینی
 - کپی‌های بازبینی امروز: 14
@@ -142,7 +142,7 @@ DAILY_REPORT 2027-01-02T17:01:13Z
 ## صف تعویق
 - در انتظار: 33
 REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/2027-01-02.md
-SOURCE_STATUS 2027-01-02T17:01:13Z
+SOURCE_STATUS 2027-01-02T17:02:55Z
 STATUS_REPORT_SAVED /home/runner/work/chita_radar/chita_radar/results/reports/source-health-2027-01-02.md
 STATUS_CARD_BEGIN
 📊 وضعیت رادار — شنبه ۱۲ دی ۱۴۰۵
@@ -167,6 +167,6 @@ STATUS_CARD_BEGIN
 منابع حفاظت‌شده: 14
 
 گزارش اجرا:
-https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/53328462024
+https://github.com/amirrezachitaee-creator/chita_radar/actions/runs/53328638156
 STATUS_CARD_END
 STATUS_SKIP reason=before_22
